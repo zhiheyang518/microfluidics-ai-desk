@@ -1,0 +1,317 @@
+{
+  "app": {
+    "title": "微流控 & AI 每日情报站",
+    "port": 18765,
+    "lookback_days": 120,
+    "max_items_keep": 600,
+    "auto_ai_limit_per_run": 8
+  },
+  "sources": {
+    "openalex_queries": [
+      {
+        "name": "AI + 微流控核心研究",
+        "query": "microfluidic machine learning",
+        "must_any": ["microfluid", "droplet", "lab-on-a-chip", "microchannel"],
+        "col": "paper",
+        "tags": ["AI+微流控", "液滴"],
+        "per_page": 10
+      },
+      {
+        "name": "微粒逆向设计与智能制备",
+        "query": "microfluidic microparticles machine learning",
+        "must_any": ["microfluid", "droplet", "microparticle", "microsphere", "emulsion"],
+        "col": "paper",
+        "tags": ["微颗粒", "逆向设计"],
+        "per_page": 8
+      },
+      {
+        "name": "自驱动流体实验室 / LNP",
+        "query": "self-driving laboratory microfluidic OR lipid nanoparticle machine learning",
+        "must_any": ["microfluid", "lipid nanoparticle", "self-driving", "flow chemistry", "microreactor"],
+        "col": "paper",
+        "tags": ["SDL", "LNP"],
+        "per_page": 8
+      }
+    ],
+    "openalex_scholars": [
+      {
+        "name": "褚良银团队（四川大学）",
+        "author_query": "Liang-Yin Chu",
+        "topic_filter": "microfluid",
+        "col": "topic",
+        "tags": ["褚良银", "学者追踪"],
+        "per_page": 6
+      },
+      {
+        "name": "潘大伟（四川大学）",
+        "author_query": "Da-Wei Pan",
+        "topic_filter": "microfluid",
+        "col": "topic",
+        "tags": ["潘大伟", "学者追踪"],
+        "per_page": 4
+      },
+      {
+        "name": "骆广生团队（清华大学）",
+        "author_query": "Guangsheng Luo",
+        "topic_filter": "micro",
+        "col": "topic",
+        "tags": ["骆广生", "学者追踪"],
+        "per_page": 6
+      }
+    ],
+    "openalex_journals": [
+      {
+        "name": "Lab on a Chip (RSC 顶刊)",
+        "issn": "1473-0197",
+        "col": "paper",
+        "tags": ["Lab on a Chip", "顶刊"],
+        "per_page": 6
+      },
+      {
+        "name": "Microsystems & Nanoengineering (Nature)",
+        "issn": "2055-7434",
+        "col": "paper",
+        "tags": ["Microsystems", "Nature子刊"],
+        "per_page": 6
+      }
+    ],
+    "github_queries": [
+      {
+        "name": "微流控仿真与芯片开源工具",
+        "query": "microfluidics OR microfluidic stars:>15",
+        "col": "tool",
+        "tags": ["GitHub开源", "微流控工具"],
+        "per_page": 5
+      },
+      {
+        "name": "PINN 与流体 AI 开源框架",
+        "query": "physics-informed neural network fluid OR openfoam machine-learning stars:>50",
+        "col": "tool",
+        "tags": ["GitHub开源", "PINN/CFD"],
+        "per_page": 5
+      },
+      {
+        "name": "自驱动实验室与自动化移液",
+        "query": "self-driving-lab OR pylabrobot OR opentrons liquid-handling stars:>40",
+        "col": "tool",
+        "tags": ["GitHub开源", "自驱动实验室"],
+        "per_page": 5
+      }
+    ],
+    "pubmed": {
+      "enabled": true,
+      "query": "(microfluidics[Title/Abstract]) AND (\"machine learning\"[Title/Abstract] OR \"deep learning\"[Title/Abstract] OR \"artificial intelligence\"[Title/Abstract])",
+      "col": "paper",
+      "tags": ["PubMed", "生医微流控"],
+      "max_results": 8
+    },
+    "huggingface_papers": {
+      "enabled": true,
+      "col": "ai",
+      "tags": ["HF精选", "AI前沿"],
+      "max_results": 6
+    },
+    "clinical_trials": {
+      "enabled": true,
+      "query": "microfluidic OR \"organ-on-a-chip\" OR \"lipid nanoparticle\"",
+      "col": "clinical",
+      "tags": ["临床试验", "ClinicalTrials"],
+      "max_results": 8
+    },
+    "rss_feeds": [
+      {
+        "name": "微流控行业与公司报道（中文）",
+        "url": "https://www.bing.com/news/search?q=%E5%BE%AE%E6%B5%81%E6%8E%A7&format=rss",
+        "col": "company",
+        "category": "微流控企业与产品动态",
+        "keywords": [],
+        "tags": ["微流控企业", "行业报道"],
+        "max_items": 10,
+        "fetch_fulltext": true
+      },
+      {
+        "name": "器官芯片与微球产业动态（中文）",
+        "url": "https://www.bing.com/news/search?q=%E5%99%A8%E5%AE%98%E8%8A%AF%E7%89%87&format=rss",
+        "col": "company",
+        "category": "微流控企业与产品动态",
+        "keywords": [],
+        "tags": ["器官芯片", "公司动态"],
+        "max_items": 8,
+        "fetch_fulltext": true
+      },
+      {
+        "name": "微球制备与高通量微流控动态",
+        "url": "https://www.bing.com/news/search?q=%E5%BE%AE%E7%90%83+%E5%BE%AE%E6%B5%81%E6%8E%A7&format=rss",
+        "col": "company",
+        "category": "微流控企业与产品动态",
+        "keywords": [],
+        "tags": ["功能微球", "高通量微流控"],
+        "max_items": 8,
+        "fetch_fulltext": true
+      },
+      {
+        "name": "LNP 递送与连续微流控动态",
+        "url": "https://www.bing.com/news/search?q=%E8%84%82%E8%B4%A8%E7%BA%B3%E7%B1%B3%E9%A2%97%E7%B2%92+%E5%BE%AE%E6%B5%81%E6%8E%A7&format=rss",
+        "col": "company",
+        "category": "微流控企业与产品动态",
+        "keywords": [],
+        "tags": ["LNP", "连续微流控"],
+        "max_items": 6,
+        "fetch_fulltext": true
+      },
+      {
+        "name": "单细胞与数字微流控动态",
+        "url": "https://www.bing.com/news/search?q=%E5%8D%95%E7%BB%86%E8%83%9E+%E5%BE%AE%E6%B5%81%E6%8E%A7&format=rss",
+        "col": "company",
+        "category": "微流控企业与产品动态",
+        "keywords": [],
+        "tags": ["单细胞", "数字微流控"],
+        "max_items": 6,
+        "fetch_fulltext": true
+      },
+      {
+        "name": "器官芯片与 FDA/NMPA 监管动态",
+        "url": "https://www.bing.com/news/search?q=%E5%99%A8%E5%AE%98%E8%8A%AF%E7%89%87+FDA&format=rss",
+        "col": "industry",
+        "category": "行业政策与监管",
+        "keywords": [],
+        "tags": ["FDA监管", "行业标准"],
+        "max_items": 6,
+        "fetch_fulltext": true
+      },
+      {
+        "name": "微流控与微球投融资动态",
+        "url": "https://www.bing.com/news/search?q=%E5%BE%AE%E6%B5%81%E6%8E%A7+%E8%9E%8D%E8%B5%84&format=rss",
+        "col": "funding",
+        "category": "投融资与并购",
+        "keywords": [],
+        "tags": ["投融资", "微流控产业"],
+        "max_items": 8,
+        "fetch_fulltext": true
+      },
+      {
+        "name": "微流控芯片与工艺专利动态",
+        "url": "https://www.bing.com/news/search?q=%E5%BE%AE%E6%B5%81%E6%8E%A7+%E4%B8%93%E5%88%A9&format=rss",
+        "col": "patent",
+        "category": "知识产权与专利",
+        "keywords": [],
+        "tags": ["专利授权", "芯片工艺"],
+        "max_items": 8,
+        "fetch_fulltext": true
+      },
+      {
+        "name": "AI 制药与自动化实验公司动态",
+        "url": "https://www.bing.com/news/search?q=%E6%99%B6%E6%B3%B0%E7%A7%91%E6%8A%80&format=rss",
+        "col": "company",
+        "category": "微流控企业与产品动态",
+        "keywords": [],
+        "tags": ["AI4S企业", "公司动态"],
+        "max_items": 6,
+        "fetch_fulltext": true
+      },
+      {
+        "name": "Fluigent 官方动态与产品",
+        "url": "https://www.fluigent.com/feed/",
+        "col": "company",
+        "category": "微流控企业与产品动态",
+        "keywords": [],
+        "tags": ["Fluigent", "海外微流控"],
+        "max_items": 6,
+        "fetch_fulltext": true
+      },
+      {
+        "name": "全球微流控产业报道（国际）",
+        "url": "https://www.bing.com/news/search?q=microfluidics&format=rss",
+        "col": "company",
+        "category": "微流控企业与产品动态",
+        "keywords": [],
+        "tags": ["海外微流控", "产业报道"],
+        "max_items": 8,
+        "fetch_fulltext": true
+      },
+      {
+        "name": "量子位 QbitAI",
+        "url": "https://www.qbitai.com/feed",
+        "col": "ai",
+        "category": "AI 圈热点",
+        "keywords": [],
+        "tags": ["AI热点", "中文资讯"],
+        "max_items": 8,
+        "fetch_fulltext": true
+      },
+      {
+        "name": "Nature 综合科研动态",
+        "url": "https://www.nature.com/nature.rss",
+        "col": "industry",
+        "category": "综合科研动态",
+        "keywords": ["ai", "artificial intelligence", "machine learning", "microfluid", "robot", "laboratory", "material", "nanoparticle", "science", "model"],
+        "tags": ["Nature", "科研热点"],
+        "max_items": 6,
+        "fetch_fulltext": true
+      },
+      {
+        "name": "Chemical Engineering Journal",
+        "url": "https://rss.sciencedirect.com/publication/science/13858947",
+        "col": "paper",
+        "category": "微流控与化工期刊",
+        "keywords": ["microfluid", "droplet", "microparticle", "microsphere", "microreactor", "machine learning", "neural network", "artificial intelligence", "deep learning"],
+        "tags": ["CEJ", "期刊RSS"],
+        "max_items": 6,
+        "fetch_fulltext": false
+      },
+      {
+        "name": "Green Chemical Engineering",
+        "url": "https://rss.sciencedirect.com/publication/science/26669528",
+        "col": "paper",
+        "category": "微流控与化工期刊",
+        "keywords": [],
+        "tags": ["GreenChE", "期刊RSS"],
+        "max_items": 6,
+        "fetch_fulltext": false
+      },
+      {
+        "name": "arXiv Fluid Dynamics",
+        "url": "https://rss.arxiv.org/rss/physics.flu-dyn",
+        "col": "paper",
+        "category": "预印本",
+        "keywords": ["microfluid", "droplet", "emulsion", "particle", "machine learning", "neural", "surrogate", "cfd", "inverse"],
+        "tags": ["arXiv", "流体力学"],
+        "max_items": 6,
+        "fetch_fulltext": false
+      },
+      {
+        "name": "arXiv AI for Science",
+        "url": "https://rss.arxiv.org/rss/cs.AI",
+        "col": "ai",
+        "category": "AI 圈热点",
+        "keywords": ["scientific", "chemistry", "chemical", "material", "microfluid", "fluid", "laboratory", "discovery", "surrogate", "simulation", "molecule", "physics"],
+        "tags": ["arXiv", "AI4S"],
+        "max_items": 6,
+        "fetch_fulltext": false
+      }
+    ]
+  },
+  "llm": {
+    "enabled": false,
+    "provider": "deepseek",
+    "base_url": "https://api.deepseek.com/v1",
+    "api_key": "",
+    "model": "deepseek-chat",
+    "timeout": 60
+  },
+  "push": {
+    "enabled": false,
+    "feishu_webhook": "",
+    "wecom_webhook": "",
+    "email": {
+      "enabled": false,
+      "smtp_host": "",
+      "smtp_port": 465,
+      "smtp_ssl": true,
+      "username": "",
+      "password": "",
+      "from_addr": "",
+      "to_addrs": []
+    }
+  }
+}

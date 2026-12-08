@@ -1,0 +1,386 @@
+[
+  {
+    "id": "fluidiclab",
+    "name": "澎赞生物",
+    "en_name": "FluidicLab",
+    "region": "中国 · 上海",
+    "region_type": "domestic",
+    "category": "微流控装备与芯片",
+    "stage": "国产微流控流体控制与 LNP 装备代表",
+    "ai_level": "中（精密压控 + 视觉在线监测，智能寻优拓展中）",
+    "website": "https://www.fluidiclab.com",
+    "keywords": ["澎赞生物", "FluidicLab"],
+    "tagline": "全栈微流控流体控制设备、LNP 合成仪、微球制备系统与定制芯片供应商",
+    "products": [
+      {"name": "微流控精密压力控制器 & 流量传感器", "spec": "多通道高精度气压驱动、毫秒级压力响应，适配微液滴与器官芯片"},
+      {"name": "智能 LNP / 微球制备系统", "spec": "集成精密压控与实时显微影像监测，覆盖实验研发至放大制备"},
+      {"name": "定制微流控芯片与配套试剂", "spec": "PDMS / 玻璃 / COC 芯片加工、器官芯片、Drop-Surf 破乳与表面活性剂"}
+    ],
+    "strengths": "硬件产品线完整度在国内领先，从泵阀、传感器、芯片到配套试剂一站式配齐，科研与生物医药客户基础扎实。",
+    "takeaway": "其硬件压控与在线显微监测基础扎实，但跨配方小样本建模与逆向工艺推荐仍具拓展空间，适合作为算法上层对接参考。"
+  },
+  {
+    "id": "dpbio",
+    "name": "达普生物",
+    "en_name": "DPBIO",
+    "region": "中国 · 深圳 / 上海",
+    "region_type": "domestic",
+    "category": "微流控装备与芯片",
+    "stage": "高通量液滴微流控生命科学仪器头部",
+    "ai_level": "中高（高通量单细胞液滴筛选 + 图像/荧光智能分选）",
+    "website": "https://dp-bio.cn",
+    "keywords": ["达普生物", "DPBIO", "OMNIdrop", "CytoSpark"],
+    "tagline": "聚焦高通量皮升级液滴微流控平台，覆盖抗体发现、单细胞测序与数字 PCR",
+    "products": [
+      {"name": "CytoSpark / Comet 高通量液滴筛选系统", "spec": "皮升级单细胞包裹与荧光分选，面向抗体发现与酶定向进化"},
+      {"name": "OMNIdrop 全能液滴微流控分析系统", "spec": "模块化液滴生成、融合、孵育与分选一体化科研平台"},
+      {"name": "Galaxy 星海单细胞建库 & Nebula 星云数字 PCR", "spec": "微流控单细胞测序建库与绝对定量数字 PCR 临床/科研设备"}
+    ],
+    "strengths": "将液滴微流控深度产品化并切入高价值生命科学仪器赛道，在单细胞、抗体筛选与数字 PCR 形成多条商业化产线。",
+    "takeaway": "从“卖通用微流控组件”升级为“卖垂直应用整机 + 配套耗材芯片”，客单价和复购粘性显著更高。"
+  },
+  {
+    "id": "dxfluidics",
+    "name": "顶旭微控",
+    "en_name": "DxFluidics",
+    "region": "中国 · 苏州",
+    "region_type": "domestic",
+    "category": "微流控装备与芯片",
+    "stage": "微流控芯片定制加工与实验室成套设备商",
+    "ai_level": "基础（自动化泵控与视觉监测）",
+    "website": "https://www.dxfluidics.com",
+    "keywords": ["顶旭微控", "DxFluidics"],
+    "tagline": "专注微流控芯片加工定制、表面亲疏水改性及全套微流控实验室装备",
+    "products": [
+      {"name": "多材质微流控芯片定制加工", "spec": "涵盖 PDMS、玻璃、PMMA/COC 塑胶芯片及细胞/器官芯片"},
+      {"name": "微流控流体驱动与键合设备", "spec": "恒压泵、注射泵、蠕动泵、光刻机、等离子键合机"},
+      {"name": "芯片通道表面改性服务", "spec": "针对油包水/水包油体系的亲水/疏水涂层处理与专用微流控耗材"}
+    ],
+    "strengths": "芯片加工工艺覆盖全、交付响应快，在高校与科研院所微流控定制加工市场渗透率高。",
+    "takeaway": "芯片表面润湿性与通道一致性直接决定液滴稳定性，工程落地必须重视材料与表面改性工艺积累。"
+  },
+  {
+    "id": "haolitech",
+    "name": "毫厘科技",
+    "en_name": "Haoli Tech",
+    "region": "中国 · 杭州",
+    "region_type": "domestic",
+    "category": "微球量产与器官芯片",
+    "stage": "高通量生产型微流控芯片与均一微球制造",
+    "ai_level": "中（数字化工艺参数控制与规模化质控）",
+    "website": "http://www.haolitech.com",
+    "keywords": ["毫厘科技", "Haoli Tech"],
+    "tagline": "以半导体先进制程打造高通量微流控生产芯片，实现均一功能微球规模化制造",
+    "products": [
+      {"name": "半导体级高通量并行微流控生产芯片", "spec": "高耐压、多通道并行放大芯片，突破传统微流控低产能瓶颈"},
+      {"name": "均一生物制药纯化微球 & 聚合物微球", "spec": "面向 Protein A 层析填料、药物缓释递送、IVD 诊断等高值微球材料"}
+    ],
+    "strengths": "用微流控芯片替代传统搅拌乳化法，将微球粒径方差（CV）稳定在极窄区间，切中生物制药高端耗材国产替代刚需。",
+    "takeaway": "微流控量产的核心瓶颈在“多通道并行放大一致性”，算法模型若能从单通道扩展至并行流阻均衡将极具产业价值。"
+  },
+  {
+    "id": "xellar",
+    "name": "耀速科技",
+    "en_name": "Xellar Biosystems",
+    "region": "中国 · 深圳 / 美国 · 波士顿",
+    "region_type": "domestic",
+    "category": "微球量产与器官芯片",
+    "stage": "AI + 器官芯片领军企业（2026 年累计融资近 4 亿元）",
+    "ai_level": "高（生成式 AI + 3D 高内涵视觉 + 器官芯片数据闭环）",
+    "website": "https://xellarbio.com",
+    "keywords": ["耀速科技", "Xellar"],
+    "tagline": "打造“3D Bio Intelligence”平台，融合高通量微流控器官芯片与 AI 赋能新药筛选",
+    "products": [
+      {"name": "3D Bio Intelligence 器官芯片智能平台", "spec": "高通量微流控器官芯片 + 3D 高内涵细胞成像 + AI 毒理与药效预测"},
+      {"name": "非临床替代实验（NAMs）数据服务", "spec": "面向药企提供替代动物实验的人源化药代/毒理评估解决方案"}
+    ],
+    "strengths": "精准卡位“FDA 非动物实验趋势 + AI for Science”，把微流控芯片变成高质量生物学数据生成器，资本认可度极高。",
+    "takeaway": "资本与药企最愿意为“微流控产数据 + AI 降本增效 + 明确付费场景”的闭环模式买单。"
+  },
+  {
+    "id": "xtalpi",
+    "name": "晶泰科技",
+    "en_name": "XtalPi",
+    "region": "中国 · 深圳 / 上海（港股上市）",
+    "region_type": "domestic",
+    "category": "AI4S 与自驱动平台",
+    "stage": "国内规模最大的 AI + 机器人自动化实验平台",
+    "ai_level": "极高（AI 预测 + 机器人自动化湿实验大规模闭环）",
+    "website": "https://www.xtalpi.com",
+    "keywords": ["晶泰科技", "XtalPi"],
+    "tagline": "以量子物理、人工智能与大规模自动化机器人实验集群驱动新药与新材料研发",
+    "products": [
+      {"name": "AI + 机器人自动化合成与筛选工站", "spec": "覆盖连续流微反应、结晶、高分子及功能材料高通量自动化筛选"},
+      {"name": "XtalPi 智能研发云与定制平台服务", "spec": "面向药企与化工材料企业提供 AI 预测 + 自动化湿实验交付"}
+    ],
+    "strengths": "工程化与规模化能力国内第一，自动化数据积累深厚；但单套重资产工站投入达数百万级。",
+    "takeaway": "重资产全自动工站适合头部平台；垂直细分团队更宜以“轻量化仿真 + 代理模型 + 紧凑闭环”切入。"
+  },
+  {
+    "id": "dptech",
+    "name": "深势科技",
+    "en_name": "DP Technology",
+    "region": "中国 · 北京 / 上海",
+    "region_type": "domestic",
+    "category": "AI4S 与自驱动平台",
+    "stage": "AI for Science 基础设施与实验室操作系统代表",
+    "ai_level": "极高（多尺度科学大模型 + 科研云 + 实验室 OS）",
+    "website": "https://www.dp.tech",
+    "keywords": ["深势科技", "DP Technology", "Bohrium", "Uni-Mol"],
+    "tagline": "以“AI + 分子模拟”重构微尺度工业设计，打造 Bohrium 科研云与 Uni-Lab OS",
+    "products": [
+      {"name": "Bohrium 玻尔科研空间站", "spec": "面向材料、化学与生命科学的云端算力、仿真软件与 AI 科研平台"},
+      {"name": "Uni-Mol / DPA 科学大模型", "spec": "分子、MOF、高分子三维预训练模型，支持物性预测与逆向生成"},
+      {"name": "Uni-Lab OS 智能实验室操作系统", "spec": "连接 AI 调度与自动化实验设备，打通计算与湿实验闭环"}
+    ],
+    "strengths": "软硬解耦思路清晰，通过云平台和科学大模型建立开发者与科研生态。",
+    "takeaway": "微流控 CFD 代理模型与逆向设计工具可借鉴其云端工具化、标准化 API 接入思路。"
+  },
+  {
+    "id": "chemicalai",
+    "name": "智化科技 / 欧世盛",
+    "en_name": "Chemical.AI / OUCH",
+    "region": "中国 · 武汉 / 北京",
+    "region_type": "domestic",
+    "category": "AI4S 与自驱动平台",
+    "stage": "AI 化学合成规划与微反应连续流装备代表",
+    "ai_level": "高（逆合成路线规划 + 连续流微反应 + 在线 PAT 寻优）",
+    "website": "https://www.chemical.ai",
+    "keywords": ["智化科技", "Chemical.AI", "欧世盛", "连续流"],
+    "tagline": "聚焦“AI 合成路线规划 + 连续流微反应器 + 在线光谱监测”的智能化学合成闭环",
+    "products": [
+      {"name": "ChemAIRS 智能逆合成与路线规划系统", "spec": "基于机器学习与海量化学反应库自动规划合成路径与条件"},
+      {"name": "全自动连续流微反应与在线 PAT 系统", "spec": "集成高压柱塞泵、精准温控、在线红外/拉曼监测与收率自动寻优"}
+    ],
+    "strengths": "将在线过程分析技术（PAT）与微反应连续流深度集成，实现反应条件自动寻优。",
+    "takeaway": "“在线实时表征（视觉/光谱）+ 自动寻优”是微流控从自动化迈向智能化的关键桥梁。"
+  },
+  {
+    "id": "fluigent",
+    "name": "Fluigent",
+    "en_name": "Fluigent",
+    "region": "法国 · 巴黎",
+    "region_type": "overseas",
+    "category": "海外智能微流控装备",
+    "stage": "全球科研级微流控压控系统标杆",
+    "ai_level": "开放生态（提供全套 Python / C++ / LabVIEW SDK，全球团队在其上跑 CNN 闭环）",
+    "website": "https://www.fluigent.com",
+    "keywords": ["Fluigent", "Flow EZ", "LineUp"],
+    "tagline": "全球领先的高精度气压驱动微流控流体控制系统与液滴/LNP 自动化平台提供商",
+    "products": [
+      {"name": "LineUp / Flow EZ 模块化压力控制器", "spec": "无脉冲气压驱动、高精度流量闭环控制，响应时间达毫秒级"},
+      {"name": "RayDrop 液滴生成与单/双乳液封装平台", "spec": "无需复杂芯片表面改性的高精度微液滴与微颗粒连续制备系统"},
+      {"name": "开放软件生态（OxyGEN & Python SDK）", "spec": "全开放底层控制接口，支持科研团队直接接入视觉 CNN 实时流型识别与闭环稳流"}
+    ],
+    "strengths": "稳定性与控制精度行业公认标杆，通过开放 Python API 成为全球 AI+微流控论文最常用的底层硬件底座。",
+    "takeaway": "硬件厂商开放清晰 API 就能借力全球开发者生态；其 RayDrop 抗污染结构也值得液滴制备借鉴。"
+  },
+  {
+    "id": "elveflow",
+    "name": "Elveflow",
+    "en_name": "Elveflow (Elvesys)",
+    "region": "法国 · 巴黎",
+    "region_type": "overseas",
+    "category": "海外智能微流控装备",
+    "stage": "全球高速压控与微流控模块化仪器领军者",
+    "ai_level": "开放生态（ESI 软件 + Python / MATLAB SDK 便于接入 ML 算法）",
+    "website": "https://www.elveflow.com",
+    "keywords": ["Elveflow", "OB1"],
+    "tagline": "以压电微阀技术实现超快响应流量控制，广泛用于液滴微流控、器官芯片与动态细胞刺激",
+    "products": [
+      {"name": "OB1 MK4 压电压力流量控制器", "spec": "压电调节技术实现 9ms 级超快稳定时间，多通道独立正负压控制"},
+      {"name": "MFS / BFS 流量传感器与 MUX 旋转阀", "spec": "覆盖纳升至毫升级流量监测，支持多试剂自动顺序进样"},
+      {"name": "Elveflow Smart Interface & SDK", "spec": "支持 Python / MATLAB / LabVIEW 二次开发，易于集成机器学习实时反馈"}
+    ],
+    "strengths": "压电控制响应速度极快，社区教程与开源文档极其完善，深受微流控与生物医学实验室喜爱。",
+    "takeaway": "极致的开发者文档、标准应用笔记与开放 SDK 是建立专业仪器品牌护城河的重要手段。"
+  },
+  {
+    "id": "spherebio",
+    "name": "Sphere Bio（原 Sphere Fluidics）",
+    "en_name": "Sphere Bio",
+    "region": "英国 · 剑桥",
+    "region_type": "overseas",
+    "category": "海外智能微流控装备",
+    "stage": "皮升级液滴单细胞筛选商业化领导者",
+    "ai_level": "高（皮升液滴高速 AI 图像识别 + 自动荧光/形态分选）",
+    "website": "https://spherebio.com",
+    "keywords": ["Sphere Bio", "Sphere Fluidics", "Cyto-Mine"],
+    "tagline": "专注皮升级液滴微流控（Picodroplet）单细胞功能分析与细胞株开发自动化整机",
+    "products": [
+      {"name": "Cyto-Mine / Cyto-Mine Chroma 平台", "spec": "将单细胞包裹、孵育、荧光检测、AI 视觉判断与分选整合于全自动台式机"},
+      {"name": "Pico-Surf 氟油表面活性剂与专用芯片耗材", "spec": "保障数百万皮升液滴长时间孵育稳定不聚并"}
+    ],
+    "strengths": "将微流控全流程黑盒化为 GMP 友好的自动化单细胞筛选仪，已获众多跨国药企采用。",
+    "takeaway": "把 AI 视觉识别嵌入液滴分选闭环，用“单细胞级高通量功能筛选”创造极高商业价值。"
+  },
+  {
+    "id": "particleworks",
+    "name": "Particle Works & Secoya",
+    "en_name": "Particle Works / Secoya",
+    "region": "英国 / 比利时",
+    "region_type": "overseas",
+    "category": "海外智能微流控装备",
+    "stage": "微球与纳米颗粒（LNP）连续制造专用设备商",
+    "ai_level": "初级（菜单式配方管理 + 压力流量闭环监控，AI 自主寻优尚浅）",
+    "website": "https://particle-works.com",
+    "keywords": ["Particle Works", "Dolomite", "Secoya", "ANP", "RayDrop"],
+    "tagline": "专注用于医药递送的纳米颗粒（LNP）、微球与微胶囊连续微流控制备及 GMP 放大",
+    "products": [
+      {"name": "ALiS / ANP 自动纳米颗粒制备系统", "spec": "支持高通量 LNP 配方筛选、菜单式参数输入、闭环压力监控与自动冲洗"},
+      {"name": "Secoya 微流控结晶与包封连续制造平台", "spec": "面向制药工艺的连续流乳化、包封与放大生产装备"}
+    ],
+    "strengths": "聚焦医药级微粒连续制造与合规放大（原 Dolomite 科研线已停产，市场重心进一步向高值 LNP 与微球产线集中）。",
+    "takeaway": "海外设备硬件成熟但内置 AI 配方寻优仍偏初级，用“代理模型 + 逆向设计”赋能设备软件是明显差异化机会。"
+  },
+  {
+    "id": "manabio",
+    "name": "Mana.bio",
+    "en_name": "Mana.bio",
+    "region": "以色列 / 美国",
+    "region_type": "overseas",
+    "category": "AI4S 与自驱动平台",
+    "stage": "AI + 高通量微流控 LNP 递送载体先锋",
+    "ai_level": "极高（高通量微流控产数据 + ML 代理模型预测靶向递送）",
+    "website": "https://www.mana.bio",
+    "keywords": ["Mana.bio", "LNP", "lipid nanoparticle"],
+    "tagline": "结合高通量微流控筛选与机器学习代理模型，将非肝靶向 LNP 配方开发提速 10–100 倍",
+    "products": [
+      {"name": "AI 驱动 LNP 配方发现平台", "spec": "高通量微流控批量制备 LNP 文库，训练机器学习模型预测体内外递送效率"}
+    ],
+    "strengths": "不卖通用仪器，而是用“高通量微流控 + AI 模型”构建数据飞轮，直接与药企合作开发靶向递送管线。",
+    "takeaway": "“先建标准化高通量产数据管线，再以数据喂养代理模型”是 AI+微流控最高效的研发范式。"
+  },
+  {
+    "id": "chemify",
+    "name": "Chemify",
+    "en_name": "Chemify",
+    "region": "英国 · 格拉斯哥",
+    "region_type": "overseas",
+    "category": "AI4S 与自驱动平台",
+    "stage": "数字化学（Chemputation）与全自动微反应闭环代表",
+    "ai_level": "极高（AI 分子设计 + 化学编程语言 + 自动连续流合成闭环）",
+    "website": "https://chemify.com",
+    "keywords": ["Chemify", "Lee Cronin"],
+    "tagline": "由 Lee Cronin 创立，将连续流微反应、自动进样与主动学习打通，实现按目标性质自动合成",
+    "products": [
+      {"name": "Chemputation 数字化学合成平台", "spec": "输入目标分子/性质，由 AI 与 χDL 化学描述语言自动驱动流体反应模块执行合成"}
+    ],
+    "strengths": "以“代码驱动化学合成”的底层抽象实现跨反应体系的可复现自动化。",
+    "takeaway": "“输入目标指标 → 反向求解工艺 → 自动化执行验证”的闭环逻辑与微流控颗粒逆向设计高度一致。"
+  },
+  {
+    "id": "avatarget",
+    "name": "艾玮得生物",
+    "en_name": "Avatarget",
+    "region": "中国 · 南京",
+    "region_type": "domestic",
+    "category": "微球量产与器官芯片",
+    "stage": "国内器官芯片与玻璃基芯片标杆",
+    "ai_level": "高（玻璃基原位成像 + 电生理传感器集成，构建 AI for Biology 标准化数据）",
+    "website": "https://www.avatarget.com",
+    "keywords": ["艾玮得", "Avatarget", "AWA-HT", "玻璃基器官芯片"],
+    "tagline": "联合沃格光电推出全球首款玻璃基器官芯片 AWA-HT，推动器官芯片向规模化制造与 AI 感知升级",
+    "products": [
+      {"name": "第三代 AWA-HT 玻璃基器官芯片", "spec": "玻璃基底兼具光学通透与精密微电极集成，支持原位实时成像与高通量人源生理数据产出"},
+      {"name": "类器官芯片自动化培养与药敏评价系统", "spec": "面向新药毒理、临床前替代与精准医疗的仿生微流控培养体系"}
+    ],
+    "strengths": "从 PDMS 科研型芯片跨越到半导体/显示级玻璃精密制造，兼顾规模化良率与多模态传感集成。",
+    "takeaway": "以“精密基材 + 原位传感”输出 AI 可直接解析的高质量训练数据，是器官芯片与微流控商业化破局关键。"
+  },
+  {
+    "id": "metis",
+    "name": "剂泰科技",
+    "en_name": "METiS Pharmaceuticals",
+    "region": "中国 · 北京 / 美国 · 波士顿（港股上市）",
+    "region_type": "domestic",
+    "category": "AI4S 与自驱动平台",
+    "stage": "AI + 纳米递送与 LNP 微流控头部企业",
+    "ai_level": "极高（AiLNP / AiRNA / AiTEM 三大 AI 递送模型 + 高通量微流控验证闭环）",
+    "website": "https://www.metispharma.com",
+    "keywords": ["剂泰科技", "METiS", "AiLNP"],
+    "tagline": "由晶泰科技生态赋能并成功 IPO，以 AI 算法驱动脂质纳米颗粒（LNP）微流控设计与核酸递送研发",
+    "products": [
+      {"name": "AiLNP 人工智能脂质递送平台", "spec": "结合分子生成模型、高通量微流控包封筛选与体内外数据闭环，加速肝外靶向递送开发"},
+      {"name": "AiTEM 智能小分子制剂平台", "spec": "面向难溶性药物的高通量制剂配方预测与微流控纳米沉淀工艺放大"}
+    ],
+    "strengths": "已跑通“AI 预测分子/配方 → 微流控高通量制备 → 湿实验验证 → 管线商业化/IPO”完整路径。",
+    "takeaway": "证明“微流控制备工艺 + AI 配方发现模型”在生物医药递送载体领域具备极高的资本与商业化认可度。"
+  },
+  {
+    "id": "singleron",
+    "name": "新格元生物",
+    "en_name": "Singleron Biotechnologies",
+    "region": "中国 · 南京 / 苏州",
+    "region_type": "domestic",
+    "category": "微流控装备与芯片",
+    "stage": "微流控单细胞测序芯片与自动化建库龙头",
+    "ai_level": "中高（单细胞生物信息 AI 分析云平台 + 微孔阵列自动化建库）",
+    "website": "https://www.singleronbio.com",
+    "keywords": ["新格元", "Singleron", "SCOPE-chip", "单细胞微流控"],
+    "tagline": "以自主微流控微孔芯片 SCOPE-chip 与全自动建库仪，降低单细胞测序门槛并覆盖全球科研与临床",
+    "products": [
+      {"name": "SCOPE-chip 高通量微流控单细胞芯片", "spec": "高密度微孔阵列捕获单细胞与磁珠，无需昂贵液滴微流控主机即可实现高回收率分选"},
+      {"name": "Matrix 全自动单细胞文库构建系统", "spec": "整合微流控流体控制、温控与温育模块，实现样本到文库全流程自动化"}
+    ],
+    "strengths": "芯片耗材与自动化仪器双轮驱动，临床转化与国际出海布局成熟。",
+    "takeaway": "把复杂微流控流体操作封装进标准化耗材芯片 + 傻瓜式自动主机，是打入医院与药企终端的核心经验。"
+  },
+  {
+    "id": "10xgenomics",
+    "name": "10x Genomics",
+    "en_name": "10x Genomics",
+    "region": "美国 · 加州（纳斯达克：TXG）",
+    "region_type": "overseas",
+    "category": "海外智能微流控装备",
+    "stage": "全球微液滴单细胞与空间多组学绝对龙头",
+    "ai_level": "高（多模态单细胞/空间转录组大模型生态 + 精密微液滴油包水微流控）",
+    "website": "https://www.10xgenomics.com",
+    "keywords": ["10x Genomics", "Chromium", "GEM-X"],
+    "tagline": "凭借 Chromium 凝胶微珠乳液（GEM）微流控技术定义单细胞测序行业标准，构建耗材+软件生态壁垒",
+    "products": [
+      {"name": "Chromium X / GEM-X 微液滴单细胞平台", "spec": "新一代高通量微流控芯片实现高达 80% 细胞捕获效率与超低双胞率"},
+      {"name": "Visium / Xenium 空间原位分析系统", "spec": "微流控流体循环杂交结合高分辨荧光成像，实现亚细胞级空间多组学解析"}
+    ],
+    "strengths": "“微流控芯片 + 编码凝胶微球 + 试剂盒 + 云端分析软件”全栈闭环，耗材复购率极高。",
+    "takeaway": "微流控设备真正的长期护城河在于“专用功能微球/耗材芯片 + 数据分析软件”一体化绑定。"
+  },
+  {
+    "id": "dolomite",
+    "name": "Dolomite Microfluidics",
+    "en_name": "Dolomite / Blacktrace",
+    "region": "英国 · 剑桥",
+    "region_type": "overseas",
+    "category": "海外智能微流控装备",
+    "stage": "全球玻璃微流控芯片与并行放大微球装备先驱",
+    "ai_level": "中（精密气压流控 + 高速显微成像质控）",
+    "website": "https://www.dolomite-microfluidics.com",
+    "keywords": ["Dolomite", "Telos", "µEncapsulator", "微流控玻璃芯片"],
+    "tagline": "以高耐压耐溶剂玻璃微流控芯片与 Telos 多通道并行放大系统闻名，深耕均一微球与乳液制备",
+    "products": [
+      {"name": "Telos 高通量并行微流控放大系统", "spec": "模块化并联多枚玻璃液滴芯片，将实验室单通道微球产量线性放大至公斤级/小时"},
+      {"name": "3D 流动聚焦耐溶剂玻璃芯片", "spec": "支持强有机溶剂与高温反应，生成 CV < 3% 的单分散聚合物微球与微胶囊"}
+    ],
+    "strengths": "玻璃湿法刻蚀工艺与防堵管表面疏水/亲水改性技术积淀深厚。",
+    "takeaway": "“单芯片工艺验证 → Telos 并行阵列放大”是微流控微球跨过量产瓶颈的经典工程路线。"
+  },
+  {
+    "id": "emulate",
+    "name": "Emulate Bio",
+    "en_name": "Emulate, Inc.",
+    "region": "美国 · 波士顿",
+    "region_type": "overseas",
+    "category": "海外智能微流控装备",
+    "stage": "全球器官芯片先驱与 FDA 毒理验证标杆",
+    "ai_level": "中高（标准化多器官微生理数据 + 预测性毒理建模）",
+    "website": "https://emulatebio.com",
+    "keywords": ["Emulate", "Zoë", "Liver-Chip", "Organ-Chip"],
+    "tagline": "源自哈佛 Wyss 研究所，其人源肝芯片在大型药企药物肝毒性预测中展现出显著高于动物模型的灵敏度",
+    "products": [
+      {"name": "Zoë 器官芯片自动化培养主机与 Pod 流体模块", "spec": "同时驱动 12 枚微流控器官芯片，精确模拟流体剪切力与周期性机械拉伸"},
+      {"name": "Chip-S1 / 肝芯片、肠芯片、血脑屏障芯片", "spec": "双通道多孔膜微流控结构，重现组织-血管界面微环境"}
+    ],
+    "strengths": "率先在 Nature Communications Medicine 等发表大规模临床前药物肝毒性盲测数据，深度参与 FDA 监管替代进程。",
+    "takeaway": "用公开可核验的大规模盲测基准数据建立监管与药企信任，是高端微流控系统进入核心研发流程的关键。"
+  }
+]

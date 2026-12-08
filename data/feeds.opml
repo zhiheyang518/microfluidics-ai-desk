@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>AI + 微流控 信息咨询台订阅源</title>
+    <dateCreated>Tue, 08 Dec 2026 02:05:45 GMT</dateCreated>
+  </head>
+  <body>
+    <outline text="微流控企业与产品动态" title="微流控企业与产品动态">
+      <outline type="rss" text="微流控行业与公司报道（中文）" title="微流控行业与公司报道（中文）" xmlUrl="https://www.bing.com/news/search?q=%E5%BE%AE%E6%B5%81%E6%8E%A7&amp;format=rss"/>
+      <outline type="rss" text="器官芯片与微球产业动态（中文）" title="器官芯片与微球产业动态（中文）" xmlUrl="https://www.bing.com/news/search?q=%E5%99%A8%E5%AE%98%E8%8A%AF%E7%89%87&amp;format=rss"/>
+      <outline type="rss" text="微球制备与高通量微流控动态" title="微球制备与高通量微流控动态" xmlUrl="https://www.bing.com/news/search?q=%E5%BE%AE%E7%90%83+%E5%BE%AE%E6%B5%81%E6%8E%A7&amp;format=rss"/>
+      <outline type="rss" text="LNP 递送与连续微流控动态" title="LNP 递送与连续微流控动态" xmlUrl="https://www.bing.com/news/search?q=%E8%84%82%E8%B4%A8%E7%BA%B3%E7%B1%B3%E9%A2%97%E7%B2%92+%E5%BE%AE%E6%B5%81%E6%8E%A7&amp;format=rss"/>
+      <outline type="rss" text="单细胞与数字微流控动态" title="单细胞与数字微流控动态" xmlUrl="https://www.bing.com/news/search?q=%E5%8D%95%E7%BB%86%E8%83%9E+%E5%BE%AE%E6%B5%81%E6%8E%A7&amp;format=rss"/>
+      <outline type="rss" text="AI 制药与自动化实验公司动态" title="AI 制药与自动化实验公司动态" xmlUrl="https://www.bing.com/news/search?q=%E6%99%B6%E6%B3%B0%E7%A7%91%E6%8A%80&amp;format=rss"/>
+      <outline type="rss" text="Fluigent 官方动态与产品" title="Fluigent 官方动态与产品" xmlUrl="https://www.fluigent.com/feed/"/>
+      <outline type="rss" text="全球微流控产业报道（国际）" title="全球微流控产业报道（国际）" xmlUrl="https://www.bing.com/news/search?q=microfluidics&amp;format=rss"/>
+    </outline>
+    <outline text="行业政策与监管" title="行业政策与监管">
+      <outline type="rss" text="器官芯片与 FDA/NMPA 监管动态" title="器官芯片与 FDA/NMPA 监管动态" xmlUrl="https://www.bing.com/news/search?q=%E5%99%A8%E5%AE%98%E8%8A%AF%E7%89%87+FDA&amp;format=rss"/>
+    </outline>
+    <outline text="投融资与并购" title="投融资与并购">
+      <outline type="rss" text="微流控与微球投融资动态" title="微流控与微球投融资动态" xmlUrl="https://www.bing.com/news/search?q=%E5%BE%AE%E6%B5%81%E6%8E%A7+%E8%9E%8D%E8%B5%84&amp;format=rss"/>
+    </outline>
+    <outline text="知识产权与专利" title="知识产权与专利">
+      <outline type="rss" text="微流控芯片与工艺专利动态" title="微流控芯片与工艺专利动态" xmlUrl="https://www.bing.com/news/search?q=%E5%BE%AE%E6%B5%81%E6%8E%A7+%E4%B8%93%E5%88%A9&amp;format=rss"/>
+    </outline>
+    <outline text="AI 圈热点" title="AI 圈热点">
+      <outline type="rss" text="量子位 QbitAI" title="量子位 QbitAI" xmlUrl="https://www.qbitai.com/feed"/>
+      <outline type="rss" text="arXiv AI for Science" title="arXiv AI for Science" xmlUrl="https://rss.arxiv.org/rss/cs.AI"/>
+    </outline>
+    <outline text="综合科研动态" title="综合科研动态">
+      <outline type="rss" text="Nature 综合科研动态" title="Nature 综合科研动态" xmlUrl="https://www.nature.com/nature.rss"/>
+    </outline>
+    <outline text="微流控与化工期刊" title="微流控与化工期刊">
+      <outline type="rss" text="Chemical Engineering Journal" title="Chemical Engineering Journal" xmlUrl="https://rss.sciencedirect.com/publication/science/13858947"/>
+      <outline type="rss" text="Green Chemical Engineering" title="Green Chemical Engineering" xmlUrl="https://rss.sciencedirect.com/publication/science/26669528"/>
+    </outline>
+    <outline text="预印本" title="预印本">
+      <outline type="rss" text="arXiv Fluid Dynamics" title="arXiv Fluid Dynamics" xmlUrl="https://rss.arxiv.org/rss/physics.flu-dyn"/>
+    </outline>
+  </body>
+</opml>

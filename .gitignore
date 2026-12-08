@@ -1,0 +1,7 @@
+config.local.json
+.env
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db

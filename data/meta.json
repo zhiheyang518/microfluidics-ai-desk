@@ -1,0 +1,887 @@
+{
+  "last_fetch": "2026-12-08T10:05:45",
+  "total_items": 231,
+  "new_items": 25,
+  "ai_summarized": 0,
+  "zh_translated": 25,
+  "ai_errors": [],
+  "llm_ready": false,
+  "briefing": {
+    "date": "2026-12-08",
+    "headline": "微流控迈向“玻璃基量产 + 原位感知 + 物理约束 AI”三线融合",
+    "lead": "剔除无关泛科技噪音后，本期呈现三条高度一致的工程与商业化主线：硬件端从科研 PDMS 跨越至**玻璃基芯片**与**原位在线监测**；算法端以 **PINN 物理神经网络**与深度学习液滴分选压低试错成本；资本与临床端则通过**亿元级融资**与 **FDA / ClinicalTrials** 加速验证闭环商业价值。",
+    "sections": [
+      {
+        "key": "signals",
+        "badge": "核心研判",
+        "color": "accent",
+        "title": "本期 3 个最值得关注的关键变化",
+        "points": [
+          {
+            "lead": "硬件基材升级与原位在线监测并行突破",
+            "text": "**艾玮得生物**联合**沃格光电**发布的“**全球首款玻璃基器官芯片**——第三代 **AWA-HT** 系列产品”成功入选，以从材料体系到制造工艺的跨领域创新，展现器官芯片技术的产业化新路径；同时，华南理工大学刘大渔&暨南大学王丽辉团队开发了一种基于微流控芯片的单细胞来源肿瘤类器官阵列技术（STO），该技术通过创建大规模单细胞类器官阵列。两项进展共同指向微流控工业化的核心痛点——摆脱实验室 PDMS 手工瓶颈，实现规模化制造与过程实时感知。",
+            "refs": [
+              {
+                "id": "item_13e6abfd6f7b",
+                "col": "company",
+                "date": "2026-12-04",
+                "src": "新浪财经",
+                "label": "艾玮得联合沃格光电首款玻璃基器官芯片入选…"
+              },
+              {
+                "id": "item_35507c37f433",
+                "col": "company",
+                "date": "2025-12-24",
+                "src": "腾讯网",
+                "label": "微流控芯片突破！华南理工大学刘大渔&暨南…"
+              }
+            ]
+          },
+          {
+            "lead": "物理约束 AI 与智能液滴分选走向高精度闭环",
+            "text": "前沿顶刊聚焦“算法+**微通道**”深度耦合：我们开发了一种智能可编程**液滴微流控**平台（ProgDrop-Met），该平台集成了介电泳（DEP）辅助的细胞封装、**深度学习**（DL）辅助的无标记液滴分类和分选以及用于定量**单细胞**葡萄糖分析的化学发光…。相比传统试错与纯黑盒拟合，将物理守恒或深度学习直接嵌入**微流控**分选与仿真环节，正成为降本提速的主流路径。",
+            "refs": [
+              {
+                "id": "item_b2e4da2916fa",
+                "col": "paper",
+                "date": "2026-12-07",
+                "src": "Biosensors & bioelectronics",
+                "label": "具有确定性细胞控制的智能可编程液滴"
+              },
+              {
+                "id": "item_203da6ed2d08",
+                "col": "paper",
+                "date": "2026-12-07",
+                "src": "arXiv Fluid Dynamics",
+                "label": "微通道声流控中的强波-液滴耦合"
+              }
+            ]
+          },
+          {
+            "lead": "资本密集押注“微流控 + AI 数据平台”，监管合规加速落地",
+            "text": "全球领先的 “AI+**器官芯片**”驱动的科技平台企业**耀速科技**（**Xellar** Biosystems）宣布完成超 **2 亿元**人民币 A 轮**融资**；同时 晶泰生态赋能项目剂泰科技成功IPO 也迎来重要资本进展；监管与临床侧，器官芯片“上海方案”为FDA定标准 释放出明确的合规替代信号。行业商业模式正从单一科研设备向“高通量平台 + 标准化数据服务”跃迁。",
+            "refs": [
+              {
+                "id": "item_55b26dca8b3c",
+                "col": "company",
+                "date": "2026-04-03",
+                "src": "经济日报",
+                "label": "晶泰科技参与耀速科技超2亿元A轮融资"
+              },
+              {
+                "id": "item_746ca194d71b",
+                "col": "company",
+                "date": "2025-08-24",
+                "src": "新浪网",
+                "label": "器官芯片“上海方案”为FDA定标准"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "industry",
+        "badge": "产业 · 融资 · 专利",
+        "color": "amber",
+        "title": "企业新品、投融资与核心专利拆解",
+        "points": [
+          {
+            "lead": "融资动态 · 晶泰生态赋能项目剂泰科技成功IPO",
+            "text": "2026 年 5 月 13 日，由**晶泰科技**（**XtalPi**，2228.HK）参与早期投资与生态赋能的“全球 AI 药物递送第一股”剂泰科技（METiS TechBio，7666.HK）正式挂牌港交所，IPO 募资超 21 亿港元。",
+            "refs": [
+              {
+                "id": "item_2685dd173530",
+                "col": "company",
+                "date": "2026-05-13",
+                "src": "irblog.prnewswire.com",
+                "label": "晶泰生态赋能项目剂泰科技成功IPO"
+              }
+            ]
+          },
+          {
+            "lead": "融资动态 · 以微流控与单细胞技术赋能生命科学研究",
+            "text": "其中，系统创新性地引入激光诱导向前转移（LIFT）技术，实现可视化、非接触式**单细胞**分离，单细胞得率与纯度超过**99%**，分选后培养成功率超过**95%**。",
+            "refs": [
+              {
+                "id": "item_912eaecf2ec2",
+                "col": "funding",
+                "date": "2026-11-04",
+                "src": "电子工程专辑",
+                "label": "以微流控与单细胞技术赋能生命科学研究"
+              }
+            ]
+          },
+          {
+            "lead": "工艺突破 · 单个芯片总通量提升至百万微球级别",
+            "text": "作为**微流控**生产型芯片领域的创新企业，2022年成立的**毫厘科技**致力于解决产能问题，将微流控技术打造成为**微球**材料的通用型生产平台，为微球产品的性能提升和功能创新提供解决方案。",
+            "refs": [
+              {
+                "id": "item_f9a6e52673c7",
+                "col": "company",
+                "date": "2024-12-26",
+                "src": "腾讯网",
+                "label": "单个芯片总通量提升至百万微球级别"
+              }
+            ]
+          },
+          {
+            "lead": "专利布局 · 视觉分选与芯片降本",
+            "text": "宝利化（南京）制药有限公司联合杭州康晟健康管理咨询有限公司共同研发的“基于发酵菌株筛选的**微流控**液滴阵列视觉检测系统及方法”正式获得国家发明专利授权；天津微纳芯科技股份有限公司申请一项名为“离心式微流控生化分析芯片”的专利，授权公告号CN224100736U，授权公告日为2026年4月10日。",
+            "refs": [
+              {
+                "id": "item_7715a7ad72d7",
+                "col": "patent",
+                "date": "2026-08-11",
+                "src": "投资界",
+                "label": "攻克菌株筛选成像难题"
+              },
+              {
+                "id": "item_29de5aae9270",
+                "col": "patent",
+                "date": "2026-04-11",
+                "src": "新浪网",
+                "label": "微纳芯科技取得微流控芯片相关专利"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "tech",
+        "badge": "论文 · 学者 · 临床",
+        "color": "blue",
+        "title": "顶刊算法突破、重点团队与临床转化",
+        "points": [
+          {
+            "lead": "顶刊突破 · arXiv Fluid Dynamics",
+            "text": "《**微通道**声流控中的强波-液滴耦合》：在这项理论研究中，我们表明，一旦液滴尺寸和声学对比度的乘积变得显着，这种单向（弱）耦合假设就会崩溃，这种情况以无量纲耦合数 Γ 为特征。",
+            "refs": [
+              {
+                "id": "item_203da6ed2d08",
+                "col": "paper",
+                "date": "2026-12-07",
+                "src": "arXiv Fluid Dynamics",
+                "label": "微通道声流控中的强波-液滴耦合"
+              }
+            ]
+          },
+          {
+            "lead": "顶刊突破 · Green Chemical Engineering",
+            "text": "《人工智能集成**微流控**平台》：使用经过实验验证的计算流体动力学（**CFD**）数据集开发了特定形状的**机器学习**模型，以预测受限圆形和矩形**微通道**中子弹形和盘形液滴的尺寸。",
+            "refs": [
+              {
+                "id": "item_e2ecda598792",
+                "col": "paper",
+                "date": "2026-11-01",
+                "src": "Green Chemical Engineering",
+                "label": "人工智能集成微流控平台"
+              }
+            ]
+          },
+          {
+            "lead": "重点团队 · 川大褚良银/潘大伟 & 清华骆广生",
+            "text": "两大国内**微流控**标杆团队持续推进**高通量**微液滴生成与微分散强化研究（代表文献《微流控高通量可控微滴生成研究进展》），其多通道并行放大与液滴防聚并机理，对均一**功能微球**规模化量产具备直接工程参考价值。",
+            "refs": [
+              {
+                "id": "item_eaa332f544ee",
+                "col": "topic",
+                "date": "2026-09-01",
+                "src": "工程科学与技术",
+                "label": "微流控高通量可控微滴生成研究进展"
+              },
+              {
+                "id": "item_23198c9866c3",
+                "col": "topic",
+                "date": "2026-08-25",
+                "src": "Industrial & Engineering Chemistry Research",
+                "label": "微毛细管喷射流中的微分散和液滴聚结与传质"
+              }
+            ]
+          },
+          {
+            "lead": "临床转化 · ClinicalTrials 追踪（8 项）",
+            "text": "最新同步 NCT06005311、NCT06023472、NCT07652242 等**微流控芯片**与 mRNA-**LNP** 临床研究。以 NCT06005311（招募中）为例：实验室工作人员将在卵母细胞取出当天将其随机分配到以下两组之一：（1）微流控芯片组和（2）用于精子制备和随后在受精中使用的密度梯度组。",
+            "refs": [
+              {
+                "id": "item_3d219afe1e40",
+                "col": "clinical",
+                "date": "2026-12-01",
+                "src": "ClinicalTrials · NA",
+                "label": "IVF 中的微流控芯片方法与密度梯度离心…"
+              },
+              {
+                "id": "item_32d273d654e8",
+                "col": "clinical",
+                "date": "2026-12-01",
+                "src": "ClinicalTrials · NA",
+                "label": "微流控芯片与密度梯度离心对植入前基因检测…"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "action",
+        "badge": "工具 · 研判 · 建议",
+        "color": "green",
+        "title": "可复用开源工具与下一步行动建议",
+        "points": [
+          {
+            "lead": "可直接复用的 GitHub 开源工具",
+            "text": "研发团队可直接评估复现：CIDARLAB/3DuF（87★/TypeScript，交互式**微流控**设计编辑器）；PINA-org/PINA（804★/Python，用于高级建模的**物理信息神经网络**）；SciML/NeuralPDE.jl（1244★/Julia，用于科学**机器学习** (SciML) 加…），完整覆盖**微流控芯片** CAD 设计、多相流仿真与自动化实验控制。",
+            "refs": [
+              {
+                "id": "item_45a85a72176b",
+                "col": "tool",
+                "date": "2026-11-18",
+                "src": "GitHub · TypeScript",
+                "label": "CIDARLAB/3DuF"
+              },
+              {
+                "id": "item_48f87ba9408b",
+                "col": "tool",
+                "date": "2026-12-03",
+                "src": "GitHub · Python",
+                "label": "PINA-org/PINA"
+              }
+            ]
+          },
+          {
+            "lead": "硬件与工艺对标建议",
+            "text": "建议重点拆解两条高确定性工程路线：① 以玻璃基精密芯片 + 原位光散射/显微视觉监测打通“实时粒径与形貌采集 → 压控闭环调节”；② 对标**毫厘科技**与 Dolomite Telos 的并行多通道架构，评估均一**微球**产线放大中的压降均衡与防堵管方案。",
+            "refs": [
+              {
+                "id": "item_13e6abfd6f7b",
+                "col": "company",
+                "date": "2026-12-04",
+                "src": "新浪财经",
+                "label": "艾玮得联合沃格光电首款玻璃基器官芯片入选…"
+              },
+              {
+                "id": "item_7715a7ad72d7",
+                "col": "patent",
+                "date": "2026-08-11",
+                "src": "投资界",
+                "label": "攻克菌株筛选成像难题"
+              }
+            ]
+          },
+          {
+            "lead": "AI 算法与竞品调研建议",
+            "text": "在**微流控**工艺寻优场景下，建议优先采用“少量实验/**CFD** 数据 + 物理约束**代理模型**（**PINN** / **贝叶斯优化**）”实现逆向参数求解；可通过右下角“AI 副驾”直接跨全库追问任意竞品或论文细节。",
+            "refs": [
+              {
+                "id": "item_203da6ed2d08",
+                "col": "paper",
+                "date": "2026-12-07",
+                "src": "arXiv Fluid Dynamics",
+                "label": "微通道声流控中的强波-液滴耦合"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mode": "structured_synthesis",
+    "model": "本地事实提炼与研判引擎",
+    "generated_at": "2026-12-08T10:05:45"
+  },
+  "daily_summary": [
+    {
+      "title": "主编研判：微流控迈向“玻璃基量产 + 原位感知 + 物理约束 AI”三线融合",
+      "text": "剔除无关泛科技噪音后，本期呈现三条高度一致的工程与商业化主线：硬件端从科研 PDMS 跨越至玻璃基芯片与原位在线监测；算法端以 PINN 物理神经网络与深度学习液滴分选压低试错成本；资本与临床端则通过亿元级融资与 FDA / ClinicalTrials 加速验证闭环商业价值。"
+    },
+    {
+      "title": "本期 3 个最值得关注的关键变化",
+      "text": "硬件基材升级与原位在线监测并行突破：艾玮得生物联合沃格光电发布的“全球首款玻璃基器官芯片——第三代 AWA-HT 系列产品”成功入选，以从材料体系到制造工艺的跨领域创新，展现器官芯片技术的产业化新路径；同时，华南理工大学刘大渔&暨南大学王丽辉团队开发了一种基于微流控芯片的单细胞来源肿瘤类器官阵列技术（STO），该技术通过创建大规模单细胞类器官阵列。两项进展共同指向微流控工业化的核心痛点——摆脱实验室 PDMS 手工瓶颈，实现规模化制造与过程实时感知。 物理约束 AI 与智能液滴分选走向高精度闭环：前沿顶刊聚焦“算法+微通道”深度耦合：我们开发了一种智能可编程液滴微流控平台（ProgDrop-Met），该平台集成了介电泳（DEP）辅助的细胞封装、深度学习（DL）辅助的无标记液滴分类和分选以及用于定量单细胞葡萄糖分析的化学发光…。相比传统试错与纯黑盒拟合，将物理守恒或深度学习直接嵌入微流控分选与仿真环节，正成为降本提速的主流路径。 资本密集押注“微流控 + AI 数据平台”，监管合规加速落地：全球领先的 “AI+器官芯片”驱动的科技平台企业耀速科技（Xellar Biosystems）宣布完成超 2 亿元人民币 A 轮融资；同时 晶泰生态赋能项目剂泰科技成功IPO 也迎来重要资本进展；监管与临床侧，器官芯片“上海方案”为FDA定标准 释放出明确的合规替代信号。行业商业模式正从单一科研设备向“高通量平台 + 标准化数据服务”跃迁。"
+    },
+    {
+      "title": "企业新品、投融资与核心专利拆解",
+      "text": "融资动态 · 晶泰生态赋能项目剂泰科技成功IPO：2026 年 5 月 13 日，由晶泰科技（XtalPi，2228.HK）参与早期投资与生态赋能的“全球 AI 药物递送第一股”剂泰科技（METiS TechBio，7666.HK）正式挂牌港交所，IPO 募资超 21 亿港元。 融资动态 · 以微流控与单细胞技术赋能生命科学研究：其中，系统创新性地引入激光诱导向前转移（LIFT）技术，实现可视化、非接触式单细胞分离，单细胞得率与纯度超过99%，分选后培养成功率超过95%。 工艺突破 · 单个芯片总通量提升至百万微球级别：作为微流控生产型芯片领域的创新企业，2022年成立的毫厘科技致力于解决产能问题，将微流控技术打造成为微球材料的通用型生产平台，为微球产品的性能提升和功能创新提供解决方案。"
+    },
+    {
+      "title": "顶刊算法突破、重点团队与临床转化",
+      "text": "顶刊突破 · arXiv Fluid Dynamics：《微通道声流控中的强波-液滴耦合》：在这项理论研究中，我们表明，一旦液滴尺寸和声学对比度的乘积变得显着，这种单向（弱）耦合假设就会崩溃，这种情况以无量纲耦合数 Γ 为特征。 顶刊突破 · Green Chemical Engineering：《人工智能集成微流控平台》：使用经过实验验证的计算流体动力学（CFD）数据集开发了特定形状的机器学习模型，以预测受限圆形和矩形微通道中子弹形和盘形液滴的尺寸。 重点团队 · 川大褚良银/潘大伟 & 清华骆广生：两大国内微流控标杆团队持续推进高通量微液滴生成与微分散强化研究（代表文献《微流控高通量可控微滴生成研究进展》），其多通道并行放大与液滴防聚并机理，对均一功能微球规模化量产具备直接工程参考价值。"
+    },
+    {
+      "title": "可复用开源工具与下一步行动建议",
+      "text": "可直接复用的 GitHub 开源工具：研发团队可直接评估复现：CIDARLAB/3DuF（87★/TypeScript，交互式微流控设计编辑器）；PINA-org/PINA（804★/Python，用于高级建模的物理信息神经网络）；SciML/NeuralPDE.jl（1244★/Julia，用于科学机器学习 (SciML) 加…），完整覆盖微流控芯片 CAD 设计、多相流仿真与自动化实验控制。 硬件与工艺对标建议：建议重点拆解两条高确定性工程路线：① 以玻璃基精密芯片 + 原位光散射/显微视觉监测打通“实时粒径与形貌采集 → 压控闭环调节”；② 对标毫厘科技与 Dolomite Telos 的并行多通道架构，评估均一微球产线放大中的压降均衡与防堵管方案。 AI 算法与竞品调研建议：在微流控工艺寻优场景下，建议优先采用“少量实验/CFD 数据 + 物理约束代理模型（PINN / 贝叶斯优化）”实现逆向参数求解；可通过右下角“AI 副驾”直接跨全库追问任意竞品或论文细节。"
+    }
+  ],
+  "weekly_archive": [
+    {
+      "week": "2026-W50",
+      "span": "12-07 ~ 12-08",
+      "counts": {
+        "total": 48,
+        "company": 0,
+        "funding": 0,
+        "patent": 0,
+        "clinical": 0,
+        "paper": 23,
+        "tool": 1,
+        "ai": 24
+      },
+      "overview": "本周（12-07 ~ 12-08）高信号看点集中在 **微通道声流控中的强波-液滴耦合**、**具有确定性细胞控制的智能可编程液滴**、**awesome-pinns** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 0 项、顶刊与学者论文 23 篇及开源工具 1 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "highlights": [
+        {
+          "id": "item_203da6ed2d08",
+          "col": "paper",
+          "date": "2026-12-07",
+          "src": "arXiv Fluid Dynamics",
+          "title": "微通道声流控中的强波-液滴耦合：大高对比度液滴有效迁移的理论方法",
+          "summary": "**在这项理论研究中**，我们表明，一旦液滴尺寸和声学对比度的乘积变得显着，这种单向（弱）耦合假设就会崩溃，这种情况以无量纲耦合数 Γ 为特征。"
+        },
+        {
+          "id": "item_b2e4da2916fa",
+          "col": "paper",
+          "date": "2026-12-07",
+          "src": "Biosensors & bioelectronics",
+          "title": "具有确定性细胞控制的智能可编程液滴，用于定量单细胞代谢分析。",
+          "summary": "我们开发了一种智能可编程**液滴微流控**平台（ProgDrop-Met），该平台集成了介电泳（DEP）辅助的细胞封装、**深度学习**（DL）辅助的无标记液滴分类和分选以及用于定量**单细胞**葡萄糖分析的化学发光（CL）检测。"
+        },
+        {
+          "id": "item_7d05701cc581",
+          "col": "tool",
+          "date": "2026-12-07",
+          "src": "GitHub · JavaScript",
+          "title": "AI-in-Transportation-Lab/awesome-pinns（150★ · JavaScript）：精心策划的高质量库、项目、教程、研究论文和其他重要资源的集合，重点关注物理信息机器学",
+          "summary": "项目简介：精心策划的高质量库、项目、教程、研究论文和其他重要资源的集合，重点关注物理信息**机器学习** (PIML) 和**物理信息神经网络** (**PINN**)。"
+        },
+        {
+          "id": "item_5fb3341c1a0d",
+          "col": "ai",
+          "date": "2026-12-08",
+          "src": "量子位 QbitAI",
+          "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
+          "summary": "把长上下文推理的KV Cache存储成本砍掉了**约99.4%**。"
+        },
+        {
+          "id": "item_0df766f50b80",
+          "col": "ai",
+          "date": "2026-12-07",
+          "src": "量子位 QbitAI",
+          "title": "评测，正在成为端侧AI的“最后一公里”",
+          "summary": "2025年，中国AI手机、AI电脑等智能终端的年出货量首次突破1亿台。"
+        }
+      ]
+    },
+    {
+      "week": "2026-W49",
+      "span": "11-30 ~ 12-06",
+      "counts": {
+        "total": 60,
+        "company": 10,
+        "funding": 2,
+        "patent": 1,
+        "clinical": 8,
+        "paper": 21,
+        "tool": 3,
+        "ai": 18
+      },
+      "overview": "本周（11-30 ~ 12-06）高信号看点集中在 **资金流信息平台上线两周年 银行加快构…**、**共进微电子B轮融资**、**迈瑞新专利揭秘** 等实质突破。全周涵盖产业/融资/专利 10 条、临床试验 8 项、顶刊与学者论文 21 篇及开源工具 3 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "highlights": [
+        {
+          "id": "item_300f0a066487",
+          "col": "funding",
+          "date": "2026-12-05",
+          "src": "cj",
+          "title": "资金流信息平台上线两周年 银行加快构建数字化普惠金融体系",
+          "summary": "以上海银行为例，截至2026年10月末，该行依托资金流信息平台累计授权客户8230户，发放贷款**555.86亿元**，其中普惠金融贷款**194.4亿元**、科技金融贷款**137.4亿元**、养老金融贷款**1.38亿元**。"
+        },
+        {
+          "id": "item_2aadf2b70f77",
+          "col": "funding",
+          "date": "2026-12-05",
+          "src": "证券之星股票频道 on MSN",
+          "title": "共进微电子B轮融资，融资额2亿人民币，投资方为深创投、衢州工业集团等",
+          "summary": "聚焦《【投**融资**动态】共进微电子B轮融资，融资额2亿人民币，投资方为深创投、衢州工业集团等》，来自 证券之星股票频道 on MSN。"
+        },
+        {
+          "id": "item_3a8cb5b30864",
+          "col": "patent",
+          "date": "2026-12-04",
+          "src": "搜狐",
+          "title": "迈瑞新专利揭秘：化学发光分析仪如何照亮疾病诊断",
+          "summary": "其三，也是最隐蔽的突破：通过AI驱动的光子计数校准算法，在无需频繁人工标定的前提下，将重复性误差压至**0.8%**以内——相当于连续测100次甲状腺功能，结果波动小于一次呼吸的误差。"
+        },
+        {
+          "id": "item_13e6abfd6f7b",
+          "col": "company",
+          "date": "2026-12-04",
+          "src": "新浪财经",
+          "title": "艾玮得联合沃格光电首款玻璃基器官芯片入选“2026年度江北新区产业科技十大首创成果”",
+          "summary": "**艾玮得生物**联合**沃格光电**发布的“**全球首款玻璃基器官芯片**——第三代 AWA-HT 系列产品”成功入选，以从材料体系到制造工艺的跨领域创新，展现器官芯片技术的产业化新路径。"
+        },
+        {
+          "id": "item_21d8e0d8bc06",
+          "col": "company",
+          "date": "2026-12-04",
+          "src": "cj",
+          "title": "In-Line在线光散射技术 无需停流即可全程监控",
+          "summary": "12月9日， Cordouan Technologies 将举办线上技术研讨会，围绕 VASCO KIN 原位动态光散射（In-situ DLS）分析平台及其流通式检测头（In-Line Milli-Fluidic Head）。"
+        },
+        {
+          "id": "item_3d219afe1e40",
+          "col": "clinical",
+          "date": "2026-12-01",
+          "src": "ClinicalTrials · NA",
+          "title": "[NCT06005311] IVF 中的微流控芯片方法与密度梯度离心方法",
+          "summary": "实验室工作人员将在卵母细胞取出当天将其随机分配到以下两组之一：（1）**微流控芯片**组和（2）用于精子制备和随后在受精中使用的密度梯度组。"
+        },
+        {
+          "id": "item_32d273d654e8",
+          "col": "clinical",
+          "date": "2026-12-01",
+          "src": "ClinicalTrials · NA",
+          "title": "[NCT06023472] 微流控芯片与密度梯度离心对植入前基因检测整倍体率的影响",
+          "summary": "实验室工作人员将在取卵当天将其按 1:1 的比例随机分配到以下两组中：(1) **微流控芯片**组和 (2) 密度梯度离心组，用于精子制备和随后用于受精。"
+        },
+        {
+          "id": "item_41d4afed434e",
+          "col": "paper",
+          "date": "2026-12-05",
+          "src": "npj Computational Materials",
+          "title": "用于脂质纳米粒子结构阐明的可微机器学习小角度 X 射线散射分析框架",
+          "summary": "**脂质纳米颗粒** (**LNP**) 广泛用于递送核酸，但其内部结构很难通过小角 X 射线散射 (SAXS) 确定，因为颗粒尺寸、壳结构和内部组织会以重叠的方式影响散射剖面。"
+        },
+        {
+          "id": "item_27fde6218eb0",
+          "col": "paper",
+          "date": "2026-12-04",
+          "src": "bioRxiv (Cold Spring Harbor Laboratory)",
+          "title": "化学物质的抵制揭示了人工智能引导的 LNP 发现的普遍性有限",
+          "summary": "在三个实验数据集中，我们发现，当对看不见的脂质成分和文库进行评估时，已建立的用于 **LNP** 转染预测和虚拟筛选的 ML 方法通常分别接近或低于简单的平均预测和随机选择基线。"
+        },
+        {
+          "id": "item_48f87ba9408b",
+          "col": "tool",
+          "date": "2026-12-03",
+          "src": "GitHub · Python",
+          "title": "PINA-org/PINA（804★ · Python）：用于高级建模的物理信息神经网络",
+          "summary": "【**开源**项目】PINA-org/PINA（GitHub 804 Stars · 115 Forks · 主要语言：Python · 开源协议：MIT）。"
+        }
+      ]
+    },
+    {
+      "week": "2026-W48",
+      "span": "11-23 ~ 11-29",
+      "counts": {
+        "total": 12,
+        "company": 3,
+        "funding": 0,
+        "patent": 0,
+        "clinical": 0,
+        "paper": 5,
+        "tool": 0,
+        "ai": 4
+      },
+      "overview": "本周（11-23 ~ 11-29）高信号看点集中在 **The Innovation…**、**物理引导神经网络模拟移动微流体液滴中…**、**错误问题的正确数字** 等实质突破。全周涵盖产业/融资/专利 3 条、临床试验 0 项、顶刊与学者论文 5 篇及开源工具 0 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "highlights": [
+        {
+          "id": "item_99680cf32f6f",
+          "col": "company",
+          "date": "2026-11-25",
+          "src": "腾讯网",
+          "title": "The Innovation Reviews | 类器官/器官芯片走向临床，还要跨过哪两道门槛？",
+          "summary": "**类器官**/**器官芯片**技术发展迅速，为疾病研究、药物筛选和个体化医疗提供了新工具。"
+        },
+        {
+          "id": "item_9abe117d4752",
+          "col": "company",
+          "date": "2026-11-25",
+          "src": "BIOENGINEER",
+          "title": "物理引导神经网络模拟移动微流体液滴中的瞬态溶质传输",
+          "summary": "在《医学前沿》上发表的一项研究中，工程研究人员 Waleed A. Dirbas、Hasan H. Hijji 和 Nidal H. Abu-Hamdeh 介绍了一种物理引导的**机器学习**替代框架，旨在预测移动微流体液滴内的瞬态溶质浓度场。"
+        },
+        {
+          "id": "item_dadf514bb3ab",
+          "col": "paper",
+          "date": "2026-11-23",
+          "src": "Zenodo (CERN European Organization for Nuclear Research)",
+          "title": "错误问题的正确数字：两篇 Degrader 论文和一篇 mRNA-LNP 综述如何评价药物开发中的默认读数",
+          "summary": "**2026 年** 10 月 7 日至 9 日发表的三篇论文表明，新模式药物开发中的默认读数可能是准确的，但仍然具有误导性。"
+        },
+        {
+          "id": "item_60f1900671c1",
+          "col": "paper",
+          "date": "2026-11-27",
+          "src": "OpenAlex · 自驱动流体实验室 / LNP",
+          "title": "人体组织工程：从自动驾驶实验室到可扩展的药物发现",
+          "summary": "**在疾病模型中**，连接肝脏、心脏和肿瘤区室的微流体平台表明，心肌细胞条件培养基通过上调肿瘤抑制因子 ADAMTS9 来抑制癌细胞迁移。"
+        },
+        {
+          "id": "item_3d31b4f9164e",
+          "col": "ai",
+          "date": "2026-11-27",
+          "src": "HuggingFace Daily Papers（▲5）",
+          "title": "原位识别注意力头的投影转向改进了视觉语言模型中的方向关系预测",
+          "summary": "通过将激活补丁与忠实度分析相结合，我们发现语言模型解码器中 **1%** 的注意力头驱动方向关系预测。"
+        },
+        {
+          "id": "item_8349151324a9",
+          "col": "ai",
+          "date": "2026-11-26",
+          "src": "HuggingFace Daily Papers（▲5）",
+          "title": "学习分解可见性以有效主动探索杂乱场景",
+          "summary": "**我们提出了 DiVE（分解可见性估计器）**，这是一种学习模型，可以预测两个分解的可见性图：一个视图可解析图和一个推可解析图，明确每个动作模式可以揭示的内容。"
+        }
+      ]
+    },
+    {
+      "week": "2026-W47",
+      "span": "11-18 ~ 11-19",
+      "counts": {
+        "total": 4,
+        "company": 1,
+        "funding": 0,
+        "patent": 0,
+        "clinical": 0,
+        "paper": 1,
+        "tool": 2,
+        "ai": 0
+      },
+      "overview": "本周（11-18 ~ 11-19）高信号看点集中在 **微流控梯度芯片用于三维细胞球活性氧的…**、**用于 Pd 氢化相分辨光学跟踪的等离…**、**CIDARLAB/3DuF** 等实质突破。全周涵盖产业/融资/专利 1 条、临床试验 0 项、顶刊与学者论文 1 篇及开源工具 2 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "highlights": [
+        {
+          "id": "item_a482f94d2491",
+          "col": "company",
+          "date": "2026-11-18",
+          "src": "生物通",
+          "title": "微流控梯度芯片用于三维细胞球活性氧的定量分析",
+          "summary": "**《Talanta Open》**：Microfluidic Gradient-Based Quantification of Reactive Oxygen Species in Three-Dimensional Cell Spheroi…"
+        },
+        {
+          "id": "item_d9c50934b510",
+          "col": "paper",
+          "date": "2026-11-19",
+          "src": "Microsystems & Nanoengineering",
+          "title": "用于 Pd 氢化相分辨光学跟踪的等离激元纳米蜡烛平台，具有结构敏感读数",
+          "summary": "采用 Pd/Au 的优化传感平台实现了快速响应（<5 s）和 **0.05%** H2 的低检测限，并且具有高可逆性，优于相应的纯 Pd 设计。"
+        },
+        {
+          "id": "item_45a85a72176b",
+          "col": "tool",
+          "date": "2026-11-18",
+          "src": "GitHub · TypeScript",
+          "title": "CIDARLAB/3DuF（87★ · TypeScript）：交互式微流控设计编辑器",
+          "summary": "【**开源**项目】CIDARLAB/3DuF（GitHub 87 Stars · 70 Forks · 主要语言：TypeScript · 开源协议：BSD-2-Clause）。"
+        },
+        {
+          "id": "item_1e76432c5a08",
+          "col": "tool",
+          "date": "2026-11-18",
+          "src": "GitHub · Python",
+          "title": "dgretton/pyhamilton（195★ · Python）：用于 Hamilton 液体处理机器人的 Python",
+          "summary": "【**开源**项目】dgretton/pyhamilton（GitHub 195 Stars · 42 Forks · 主要语言：Python · 开源协议：MIT）。"
+        }
+      ]
+    },
+    {
+      "week": "2026-W46",
+      "span": "11-10 ~ 11-13",
+      "counts": {
+        "total": 2,
+        "company": 0,
+        "funding": 0,
+        "patent": 0,
+        "clinical": 0,
+        "paper": 2,
+        "tool": 0,
+        "ai": 0
+      },
+      "overview": "本周（11-10 ~ 11-13）高信号看点集中在 **用于高通量、无标记单细胞检测的多重节…**、**用于功能生物传感、疾病建模和再生医学…** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 0 项、顶刊与学者论文 2 篇及开源工具 0 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "highlights": [
+        {
+          "id": "item_bdf8a44494ee",
+          "col": "paper",
+          "date": "2026-11-13",
+          "src": "Microsystems & Nanoengineering",
+          "title": "用于高通量、无标记单细胞检测的多重节点孔传感",
+          "summary": "基于每个 Gold 码序列的节点孔结构的结构分类器在 1480 个标记的实验凌日事件上实现了 **99.3%** 的单通道识别精度，无需模板对齐或速度校正。"
+        },
+        {
+          "id": "item_eb43adbdf83a",
+          "col": "paper",
+          "date": "2026-11-10",
+          "src": "Microsystems & Nanoengineering",
+          "title": "用于功能生物传感、疾病建模和再生医学的工程 3D 心脏组织的进展",
+          "summary": "最后，讨论了预测性、可扩展性和转化性心脏微生理系统的主要挑战和未来方向。"
+        }
+      ]
+    },
+    {
+      "week": "2026-W45",
+      "span": "11-03 ~ 11-06",
+      "counts": {
+        "total": 8,
+        "company": 2,
+        "funding": 1,
+        "patent": 0,
+        "clinical": 0,
+        "paper": 5,
+        "tool": 0,
+        "ai": 1
+      },
+      "overview": "本周（11-03 ~ 11-06）高信号看点集中在 **以微流控与单细胞技术赋能生命科学研究**、**《自然·纳米技术》**、**微流控液滴的形成机制** 等实质突破。全周涵盖产业/融资/专利 2 条、临床试验 0 项、顶刊与学者论文 5 篇及开源工具 0 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "highlights": [
+        {
+          "id": "item_912eaecf2ec2",
+          "col": "funding",
+          "date": "2026-11-04",
+          "src": "电子工程专辑",
+          "title": "以微流控与单细胞技术赋能生命科学研究，长光辰英完成数千万元融资",
+          "summary": "其中，系统创新性地引入激光诱导向前转移（LIFT）技术，实现可视化、非接触式**单细胞**分离，单细胞得率与纯度超过**99%**，分选后培养成功率超过**95%**。"
+        },
+        {
+          "id": "item_20338c7377cd",
+          "col": "company",
+          "date": "2026-11-03",
+          "src": "新浪网",
+          "title": "《自然·纳米技术》：抗过敏老药变身“入脑导航”！董一洲团队改造羟嗪打造新型脂质纳米颗粒，成功突破血脑屏障实现精准基因编辑",
+          "summary": "他们从100余种具有中枢神经系统作用的已获批药物中寻找设计灵感，利用抗组胺药羟嗪的结构开发出HX1**脂质纳米颗粒**。"
+        },
+        {
+          "id": "item_ccffeba19a72",
+          "col": "topic",
+          "date": "2026-11-06",
+          "src": "Elsevier eBooks",
+          "title": "微流控液滴的形成机制",
+          "summary": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。"
+        },
+        {
+          "id": "item_6d8dfbce472e",
+          "col": "topic",
+          "date": "2026-11-06",
+          "src": "Elsevier eBooks",
+          "title": "用于高通量液滴生产的微流体装置的放大",
+          "summary": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。"
+        },
+        {
+          "id": "item_4c4eb326f16b",
+          "col": "ai",
+          "date": "2026-11-03",
+          "src": "HuggingFace Daily Papers（▲7）",
+          "title": "细节级别的关注：分配分辨率而不是稀疏性",
+          "summary": "**我们引入了细节级别（LoD）注意力**，这是一种无需训练的密集 softmax 注意力近似，它以降低的分辨率表示不太重要的键和值，而不是丢弃它们。"
+        }
+      ]
+    },
+    {
+      "week": "2026-W44",
+      "span": "11-01 ~ 11-01",
+      "counts": {
+        "total": 1,
+        "company": 0,
+        "funding": 0,
+        "patent": 0,
+        "clinical": 0,
+        "paper": 1,
+        "tool": 0,
+        "ai": 0
+      },
+      "overview": "本周（11-01 ~ 11-01）高信号看点集中在 **人工智能集成微流控平台** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 0 项、顶刊与学者论文 1 篇及开源工具 0 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "highlights": [
+        {
+          "id": "item_e2ecda598792",
+          "col": "paper",
+          "date": "2026-11-01",
+          "src": "Green Chemical Engineering",
+          "title": "人工智能集成微流控平台，用于精密制造子弹形和盘形生物相容性微粒",
+          "summary": "使用经过实验验证的计算流体动力学（**CFD**）数据集开发了特定形状的**机器学习**模型，以预测受限圆形和矩形**微通道**中子弹形和盘形液滴的尺寸。"
+        }
+      ]
+    },
+    {
+      "week": "2026-W43",
+      "span": "10-21 ~ 10-25",
+      "counts": {
+        "total": 2,
+        "company": 0,
+        "funding": 0,
+        "patent": 0,
+        "clinical": 0,
+        "paper": 1,
+        "tool": 1,
+        "ai": 0
+      },
+      "overview": "本周（10-21 ~ 10-25）高信号看点集中在 **mmft-openSLAice**、**分级氨洗涤可有效纯化微反应系统中的湿…** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 0 项、顶刊与学者论文 1 篇及开源工具 1 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "highlights": [
+        {
+          "id": "item_f0f7b76680f8",
+          "col": "tool",
+          "date": "2026-10-21",
+          "src": "GitHub · Jupyter Notebook",
+          "title": "cda-tum/mmft-openSLAice（18★ · Jupyter Notebook）：用于微流控器件掩模立体光刻 (mSLA) 3D 打印的专用切片机。",
+          "summary": "项目简介：用于**微流控**器件掩模立体光刻 (mSLA) 3D 打印的专用切片机。"
+        },
+        {
+          "id": "item_bb5051f10843",
+          "col": "topic",
+          "date": "2026-10-25",
+          "src": "Separation and Purification Technology",
+          "title": "分级氨洗涤可有效纯化微反应系统中的湿法磷酸",
+          "summary": "发表于 Separation and Purification Technology（2026），作者：Xukun Zhang, Yu Chang, Jian Deng, Kai Wang, Guangsheng Luo。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "顶刊追踪: Lab on a Chip (RSC 顶刊)",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "顶刊追踪: Microsystems & Nanoengineering (Nature)",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "PubMed",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "HuggingFace Daily Papers",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "OpenAlex: AI + 微流控核心研究",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source": "OpenAlex: 微粒逆向设计与智能制备",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "OpenAlex: 自驱动流体实验室 / LNP",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "学者追踪: 褚良银团队（四川大学）",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "学者追踪: 潘大伟（四川大学）",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "学者追踪: 骆广生团队（清华大学）",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "GitHub 开源: 微流控仿真与芯片开源工具",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "GitHub 开源: PINN 与流体 AI 开源框架",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "GitHub 开源: 自驱动实验室与自动化移液",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "RSS: 器官芯片与微球产业动态（中文）",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "RSS: 微球制备与高通量微流控动态",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "RSS: LNP 递送与连续微流控动态",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: 单细胞与数字微流控动态",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: 微流控行业与公司报道（中文）",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source": "RSS: 微流控与微球投融资动态",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "RSS: 器官芯片与 FDA/NMPA 监管动态",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: Fluigent 官方动态与产品",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: 微流控芯片与工艺专利动态",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "RSS: AI 制药与自动化实验公司动态",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: Chemical Engineering Journal",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "RSS: 全球微流控产业报道（国际）",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "RSS: Green Chemical Engineering",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: arXiv Fluid Dynamics",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: arXiv AI for Science",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: 量子位 QbitAI",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "RSS: Nature 综合科研动态",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "ClinicalTrials.gov 临床试验",
+      "status": "ok",
+      "count": 8
+    }
+  ],
+  "push_results": []
+}
