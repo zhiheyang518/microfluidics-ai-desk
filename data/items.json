@@ -1,45 +1,5 @@
 [
   {
-    "id": "item_782094c067e1",
-    "date": "2026-12-08",
-    "fetched_date": "2026-12-08",
-    "col": "paper",
-    "title": "Injectable alginate composite microspheres with an interpenetrating polymer network structure for active dermal regeneration via macrophage polarization modulation",
-    "sum": "该论文近期在线发表于《Chemical Engineering Journal》（2026年），作者包括 Qiulu Zhu, Xiling Yang, Zhenzhen Cao, Peng Zhang, Xue Pan, Guanhua Du, Qian Lu。",
-    "full_text": "Publication date: 1 January 2027\n\nSource: Chemical Engineering Journal, Volume 551\n\nAuthor(s): Qiulu Zhu, Xiling Yang, Zhenzhen Cao, Peng Zhang, Xue Pan, Guanhua Du, Qian Lu",
-    "nature": "事实",
-    "verify": "ok",
-    "src": "Chemical Engineering Journal",
-    "url": "https://www.sciencedirect.com/science/article/pii/S1385894726122931?dgcid=rss_sd_all",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "微流控与化工期刊",
-    "tags": [
-      "CEJ",
-      "期刊RSS"
-    ],
-    "star": false,
-    "read": false,
-    "done": false,
-    "notes": "",
-    "paper": {
-      "authors": "Qiulu Zhu, Xiling Yang, Zhenzhen Cao, Peng Zhang, Xue Pan, Guanhua Du, Qian Lu",
-      "journal": "Chemical Engineering Journal",
-      "year": "2026",
-      "doi": ""
-    },
-    "ai": {
-      "title_zh": "具有互穿聚合物网络结构的可注射藻酸盐复合微球，通过巨噬细胞偏振调节实现主动真皮再生",
-      "abstract_zh": "该论文近期在线发表于《Chemical Engineering Journal》（2026年），作者包括 Qiulu Zhu, Xiling Yang, Zhenzhen Cao, Peng Zhang, Xue Pan, Guanhua Du, Qian Lu。点击右上角原文链接可查阅全文细节。",
-      "tldr": "该论文近期在线发表于《Chemical Engineering Journal》（2026年），作者包括 Qiulu Zhu, Xiling Yang, Zhenzhen Cao, Peng Zhang, Xue Pan, Guanhua Du, Qian Lu。",
-      "card_summary": "该论文近期在线发表于**《Chemical Engineering Journal》**（2026年），作者包括 Qiulu Zhu, Xiling Yang, Zhenzhen Cao, Peng Zhang, Xue Pan, Guanhua Du, Qian Lu。",
-      "model": "自动中文编译"
-    },
-    "source_type": "rss",
-    "created": 1796695516494,
-    "updated": 1796695516494
-  },
-  {
     "id": "item_5fb3341c1a0d",
     "date": "2026-12-08",
     "fetched_date": "2026-12-08",
@@ -1119,286 +1079,6 @@
     "updated": 1796634677613
   },
   {
-    "id": "item_fed13b8a4289",
-    "date": "2026-12-07",
-    "col": "paper",
-    "title": "Droplet-scale visualization and mechanistic insights into dynamic liquid-liquid phase separation in biphasic CO 2 capture solvents",
-    "sum": "该论文近期在线发表于《Chemical Engineering Journal》（2026年），作者包括 Zhengda Yang, Shengxiang Ma, Keqi Wang, Pengyu Chen, Tingwei Fang, Lingyu Shao, Chenghang Zheng。",
-    "full_text": "Publication date: 1 January 2027\n\nSource: Chemical Engineering Journal, Volume 551\n\nAuthor(s): Zhengda Yang, Shengxiang Ma, Keqi Wang, Pengyu Chen, Tingwei Fang, Lingyu Shao, Chenghang Zheng",
-    "src": "Chemical Engineering Journal",
-    "url": "https://www.sciencedirect.com/science/article/pii/S1385894726122694?dgcid=rss_sd_all",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "微流控与化工期刊",
-    "tags": [
-      "CEJ",
-      "期刊RSS"
-    ],
-    "star": false,
-    "read": false,
-    "notes": "",
-    "paper": {
-      "authors": "Zhengda Yang, Shengxiang Ma, Keqi Wang, Pengyu Chen, Tingwei Fang, Lingyu Shao, Chenghang Zheng",
-      "journal": "Chemical Engineering Journal",
-      "year": "2026",
-      "doi": ""
-    },
-    "ai": {
-      "title_zh": "双相 CO₂ 捕获溶剂中动态液-液相分离的液滴尺度可视化和机理见解",
-      "abstract_zh": "该论文近期在线发表于《Chemical Engineering Journal》（2026年），作者包括 Zhengda Yang, Shengxiang Ma, Keqi Wang, Pengyu Chen, Tingwei Fang, Lingyu Shao, Chenghang Zheng。点击“打开原文网页”可查阅全文细节。",
-      "tldr": "该论文近期在线发表于《Chemical Engineering Journal》（2026年），作者包括 Zhengda Yang, Shengxiang Ma, Keqi Wang, Pengyu Chen, Tingwei Fang, Lingyu Shao, Chenghang Zheng。",
-      "card_summary": "该论文近期在线发表于**《Chemical Engineering Journal》**（2026年），作者包括 Zhengda Yang, Shengxiang Ma, Keqi Wang, Pengyu Chen, Tingwei Fang, Lingyu Shao, Cheng…",
-      "model": "自动中文编译"
-    },
-    "created": 1796631946061,
-    "updated": 1796634677613
-  },
-  {
-    "id": "item_54dc7d17cafd",
-    "date": "2026-12-07",
-    "col": "paper",
-    "title": "Multifunctional bioactive microspheres regulating hemoglobin expression and iron ion homeostasis alleviate osteoarthritis",
-    "sum": "该论文近期在线发表于《Chemical Engineering Journal》（2026年），作者包括 Zhihua Liu, Yuqi Han, Hao Chen, Zhen Ding, Xiang Li, Jianyang Shan, Haomin Cui, Gen Wen, Yaling Yu。",
-    "full_text": "Publication date: 1 January 2027\n\nSource: Chemical Engineering Journal, Volume 551\n\nAuthor(s): Zhihua Liu, Yuqi Han, Hao Chen, Zhen Ding, Xiang Li, Jianyang Shan, Haomin Cui, Gen Wen, Yaling Yu",
-    "src": "Chemical Engineering Journal",
-    "url": "https://www.sciencedirect.com/science/article/pii/S1385894726123419?dgcid=rss_sd_all",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "微流控与化工期刊",
-    "tags": [
-      "CEJ",
-      "期刊RSS"
-    ],
-    "star": false,
-    "read": false,
-    "notes": "",
-    "paper": {
-      "authors": "Zhihua Liu, Yuqi Han, Hao Chen, Zhen Ding, Xiang Li, Jianyang Shan, Haomin Cui, Gen Wen, Yaling Yu",
-      "journal": "Chemical Engineering Journal",
-      "year": "2026",
-      "doi": ""
-    },
-    "ai": {
-      "title_zh": "调节血红蛋白表达和铁离子稳态的多功能生物活性微球减轻骨关节炎",
-      "abstract_zh": "该论文近期在线发表于《Chemical Engineering Journal》（2026年），作者包括 Zhihua Liu, Yuqi Han, Hao Chen, Zhen Ding, Xiang Li, Jianyang Shan, Haomin Cui, Gen Wen, Yaling Yu。点击“打开原文网页”可查阅全文细节。",
-      "tldr": "该论文近期在线发表于《Chemical Engineering Journal》（2026年），作者包括 Zhihua Liu, Yuqi Han, Hao Chen, Zhen Ding, Xiang Li, Jianyang Shan, Haomin Cui, Gen Wen, Yaling Yu。",
-      "card_summary": "该论文近期在线发表于**《Chemical Engineering Journal》**（2026年），作者包括 Zhihua Liu, Yuqi Han, Hao Chen, Zhen Ding, Xiang Li, Jianyang Shan, Haomin Cui, Gen W…",
-      "model": "自动中文编译"
-    },
-    "created": 1796631946061,
-    "updated": 1796634677613
-  },
-  {
-    "id": "item_813e14968db3",
-    "date": "2026-12-07",
-    "col": "paper",
-    "title": "Size-controlled flexible ionic polymer catalysts with enhanced mass transfer for sustainable ethyl methyl carbonate production",
-    "sum": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Rongkai Cui, Miaomiao Cui, Fuying Zhang, Xiaoyan Chen, Ting Qiu, Jie Chen。",
-    "full_text": "Publication date: April 2027\n\nSource: Green Chemical Engineering, Volume 8, Issue 2\n\nAuthor(s): Rongkai Cui, Miaomiao Cui, Fuying Zhang, Xiaoyan Chen, Ting Qiu, Jie Chen",
-    "src": "Green Chemical Engineering",
-    "url": "https://www.sciencedirect.com/science/article/pii/S2666952825000986?dgcid=rss_sd_all",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "微流控与化工期刊",
-    "tags": [
-      "GreenChE",
-      "期刊RSS"
-    ],
-    "star": false,
-    "read": false,
-    "notes": "",
-    "paper": {
-      "authors": "Rongkai Cui, Miaomiao Cui, Fuying Zhang, Xiaoyan Chen, Ting Qiu, Jie Chen",
-      "journal": "Green Chemical Engineering",
-      "year": "2026",
-      "doi": ""
-    },
-    "ai": {
-      "title_zh": "尺寸控制的柔性离子聚合物催化剂，具有增强的传质能力，可实现碳酸甲乙酯的可持续生产",
-      "abstract_zh": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Rongkai Cui, Miaomiao Cui, Fuying Zhang, Xiaoyan Chen, Ting Qiu, Jie Chen。点击“打开原文网页”可查阅全文细节。",
-      "tldr": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Rongkai Cui, Miaomiao Cui, Fuying Zhang, Xiaoyan Chen, Ting Qiu, Jie Chen。",
-      "card_summary": "该论文近期在线发表于**《Green Chemical Engineering》**（2026年），作者包括 Rongkai Cui, Miaomiao Cui, Fuying Zhang, Xiaoyan Chen, Ting Qiu, Jie Chen。",
-      "model": "自动中文编译"
-    },
-    "created": 1796631945402,
-    "updated": 1796634677613
-  },
-  {
-    "id": "item_99851bdda782",
-    "date": "2026-12-07",
-    "col": "paper",
-    "title": "Study on core-shell ionic liquid@metal-organic framework composites for direct oxidative carboxylation of CO 2 and olefins under cocatalyst and solvent-free conditions",
-    "sum": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Huidong Wang, Jiaxing Wen, Jianmin Sun。",
-    "full_text": "Publication date: April 2027\n\nSource: Green Chemical Engineering, Volume 8, Issue 2\n\nAuthor(s): Huidong Wang, Jiaxing Wen, Jianmin Sun",
-    "src": "Green Chemical Engineering",
-    "url": "https://www.sciencedirect.com/science/article/pii/S2666952825000950?dgcid=rss_sd_all",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "微流控与化工期刊",
-    "tags": [
-      "GreenChE",
-      "期刊RSS"
-    ],
-    "star": false,
-    "read": false,
-    "notes": "",
-    "paper": {
-      "authors": "Huidong Wang, Jiaxing Wen, Jianmin Sun",
-      "journal": "Green Chemical Engineering",
-      "year": "2026",
-      "doi": ""
-    },
-    "ai": {
-      "title_zh": "无溶剂条件下CO 2 与烯烃直接氧化羧化的核壳离子液体@金属有机骨架复合材料研究",
-      "abstract_zh": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Huidong Wang, Jiaxing Wen, Jianmin Sun。点击“打开原文网页”可查阅全文细节。",
-      "tldr": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Huidong Wang, Jiaxing Wen, Jianmin Sun。",
-      "card_summary": "该论文近期在线发表于**《Green Chemical Engineering》**（2026年），作者包括 Huidong Wang, Jiaxing Wen, Jianmin Sun。",
-      "model": "自动中文编译"
-    },
-    "created": 1796631945402,
-    "updated": 1796634677613
-  },
-  {
-    "id": "item_6e81b88e6bd3",
-    "date": "2026-12-07",
-    "col": "paper",
-    "title": "Precise capacity fade modeling of NCA/graphite lithium-ion batteries across a wide-temperature range using a pseudo-two-dimensional approach",
-    "sum": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Xuecheng Qian, Shiyi Wang, Xiaoyun Zhan, Jilei Ye, Lijun Fu, Lili Liu, Zhaogen Wang, Yuhui Chen, Tao Wang, Yu",
-    "full_text": "Publication date: April 2027\n\nSource: Green Chemical Engineering, Volume 8, Issue 2\n\nAuthor(s): Xuecheng Qian, Shiyi Wang, Xiaoyun Zhan, Jilei Ye, Lijun Fu, Lili Liu, Zhaogen Wang, Yuhui Chen, Tao Wang, Yuping Wu",
-    "src": "Green Chemical Engineering",
-    "url": "https://www.sciencedirect.com/science/article/pii/S2666952825000949?dgcid=rss_sd_all",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "微流控与化工期刊",
-    "tags": [
-      "GreenChE",
-      "期刊RSS"
-    ],
-    "star": false,
-    "read": false,
-    "notes": "",
-    "paper": {
-      "authors": "Xuecheng Qian, Shiyi Wang, Xiaoyun Zhan, Jilei Ye, Lijun Fu, Lili Liu, Zhaogen Wang, Yuhui Chen, Tao Wang, Yuping Wu",
-      "journal": "Green Chemical Engineering",
-      "year": "2026",
-      "doi": ""
-    },
-    "ai": {
-      "title_zh": "使用伪二维方法对宽温度范围内的 NCA/石墨锂离子电池进行精确的容量衰减建模",
-      "abstract_zh": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Xuecheng Qian, Shiyi Wang, Xiaoyun Zhan, Jilei Ye, Lijun Fu, Lili Liu, Zhaogen Wang, Yuhui Chen, Tao Wang, Yuping Wu。点击“打开原文网页”可查阅全文细节。",
-      "tldr": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Xuecheng Qian, Shiyi Wang, Xiaoyun Zhan, Jilei Ye, Lijun Fu, Lili Liu, Zhaogen Wang, Yuhui Chen, Tao Wang, Yu",
-      "card_summary": "该论文近期在线发表于**《Green Chemical Engineering》**（2026年），作者包括 Xuecheng Qian, Shiyi Wang, Xiaoyun Zhan, Jilei Ye, Lijun Fu, Lili Liu, Zhaogen Wang, Yu…",
-      "model": "自动中文编译"
-    },
-    "created": 1796631945402,
-    "updated": 1796634677613
-  },
-  {
-    "id": "item_a93c3d88805b",
-    "date": "2026-12-07",
-    "col": "paper",
-    "title": "Unsustainability of intercalation modification strategy for lithium aluminum layered hydroxide in long-term salt lake lithium extraction",
-    "sum": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Yujiao Cao, Jun Chen, Jianguo Yu, Sen Lin。",
-    "full_text": "Publication date: April 2027\n\nSource: Green Chemical Engineering, Volume 8, Issue 2\n\nAuthor(s): Yujiao Cao, Jun Chen, Jianguo Yu, Sen Lin",
-    "src": "Green Chemical Engineering",
-    "url": "https://www.sciencedirect.com/science/article/pii/S2666952825000937?dgcid=rss_sd_all",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "微流控与化工期刊",
-    "tags": [
-      "GreenChE",
-      "期刊RSS"
-    ],
-    "star": false,
-    "read": false,
-    "notes": "",
-    "paper": {
-      "authors": "Yujiao Cao, Jun Chen, Jianguo Yu, Sen Lin",
-      "journal": "Green Chemical Engineering",
-      "year": "2026",
-      "doi": ""
-    },
-    "ai": {
-      "title_zh": "长期盐湖提锂锂铝层状氢氧化物插层改性策略的不可持续性",
-      "abstract_zh": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Yujiao Cao, Jun Chen, Jianguo Yu, Sen Lin。点击“打开原文网页”可查阅全文细节。",
-      "tldr": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Yujiao Cao, Jun Chen, Jianguo Yu, Sen Lin。",
-      "card_summary": "该论文近期在线发表于**《Green Chemical Engineering》**（2026年），作者包括 Yujiao Cao, Jun Chen, Jianguo Yu, Sen Lin。",
-      "model": "自动中文编译"
-    },
-    "created": 1796631945402,
-    "updated": 1796634677613
-  },
-  {
-    "id": "item_748bfabdb3c1",
-    "date": "2026-12-07",
-    "col": "paper",
-    "title": "Enhanced peroxymonosulfate activation by oxalic acid-activated lignin-derived carbon to degrade sulfamethoxazole: performance and mechanism",
-    "sum": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Wenkai Huang, Pere Llopart-Roca, Julia Nieto-Sandoval, Bernardí Bayarri, Carmen Sans。",
-    "full_text": "Publication date: April 2027\n\nSource: Green Chemical Engineering, Volume 8, Issue 2\n\nAuthor(s): Wenkai Huang, Pere Llopart-Roca, Julia Nieto-Sandoval, Bernardí Bayarri, Carmen Sans",
-    "src": "Green Chemical Engineering",
-    "url": "https://www.sciencedirect.com/science/article/pii/S2666952825000913?dgcid=rss_sd_all",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "微流控与化工期刊",
-    "tags": [
-      "GreenChE",
-      "期刊RSS"
-    ],
-    "star": false,
-    "read": false,
-    "notes": "",
-    "paper": {
-      "authors": "Wenkai Huang, Pere Llopart-Roca, Julia Nieto-Sandoval, Bernardí Bayarri, Carmen Sans",
-      "journal": "Green Chemical Engineering",
-      "year": "2026",
-      "doi": ""
-    },
-    "ai": {
-      "title_zh": "草酸活化木质素衍生碳增强过一硫酸盐活化降解磺胺甲恶唑：性能和机制",
-      "abstract_zh": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Wenkai Huang, Pere Llopart-Roca, Julia Nieto-Sandoval, Bernardí Bayarri, Carmen Sans。点击“打开原文网页”可查阅全文细节。",
-      "tldr": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Wenkai Huang, Pere Llopart-Roca, Julia Nieto-Sandoval, Bernardí Bayarri, Carmen Sans。",
-      "card_summary": "该论文近期在线发表于**《Green Chemical Engineering》**（2026年），作者包括 Wenkai Huang, Pere Llopart-Roca, Julia Nieto-Sandoval, Bernardí Bayarri, Carmen Sans。",
-      "model": "自动中文编译"
-    },
-    "created": 1796631945402,
-    "updated": 1796634677613
-  },
-  {
-    "id": "item_0a8713d4343f",
-    "date": "2026-12-07",
-    "col": "paper",
-    "title": "Kinetic modeling of sulfate inhibition effects on growth dynamics of novel Thioalkalivibrio sp. isolates from Soap Lake, Washington",
-    "sum": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Oluwatunmise Israel Dada, Shalini Abeysinghe, S.M. Hasan Shahriar Rahat, Teshan Udayanga Habarakada Liyanage,",
-    "full_text": "Publication date: April 2027\n\nSource: Green Chemical Engineering, Volume 8, Issue 2\n\nAuthor(s): Oluwatunmise Israel Dada, Shalini Abeysinghe, S.M. Hasan Shahriar Rahat, Teshan Udayanga Habarakada Liyanage, Xiaochao Xiong, Kuang Zhu, Liang Yu, Shannon Neibergs, Shulin Chen",
-    "src": "Green Chemical Engineering",
-    "url": "https://www.sciencedirect.com/science/article/pii/S2666952825000780?dgcid=rss_sd_all",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "微流控与化工期刊",
-    "tags": [
-      "GreenChE",
-      "期刊RSS"
-    ],
-    "star": false,
-    "read": false,
-    "notes": "",
-    "paper": {
-      "authors": "Oluwatunmise Israel Dada, Shalini Abeysinghe, S.M. Hasan Shahriar Rahat, Teshan Udayanga Habarakada Liyanage, Xiaochao Xiong, Kuang Zhu, Liang Yu, Shannon Neibergs, Shulin Chen",
-      "journal": "Green Chemical Engineering",
-      "year": "2026",
-      "doi": ""
-    },
-    "ai": {
-      "title_zh": "硫酸盐抑制对新型硫碱弧菌生长动力学影响的动力学模型。分离自华盛顿州肥皂湖",
-      "abstract_zh": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Oluwatunmise Israel Dada, Shalini Abeysinghe, S.M. Hasan Shahriar Rahat, Teshan Udayanga Habarakada Liyanage, Xiaochao Xiong, Kuang Zhu, Liang Yu, Shannon Neibergs, Shulin Chen。点击“打开原文网页”可查阅全文细节。",
-      "tldr": "该论文近期在线发表于《Green Chemical Engineering》（2026年），作者包括 Oluwatunmise Israel Dada, Shalini Abeysinghe, S.M. Hasan Shahriar Rahat, Teshan Udayanga Habarakada Liyanage,",
-      "card_summary": "该论文近期在线发表于**《Green Chemical Engineering》**（2026年），作者包括 Oluwatunmise Israel Dada, Shalini Abeysinghe, S.M. Hasan Shahriar Rahat, Teshan Udayang…",
-      "model": "自动中文编译"
-    },
-    "created": 1796631945402,
-    "updated": 1796634677613
-  },
-  {
     "id": "item_88a19b5fa4bf",
     "date": "2026-12-07",
     "col": "paper",
@@ -1811,6 +1491,96 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_12a2b24faff9",
+    "date": "2026-12-05",
+    "fetched_date": "2026-12-08",
+    "col": "paper",
+    "title": "Micromachines, Vol. 17, Pages 1418: Effects of Bridge Area on Anti-Static Integrated Semiconductor Bridges Under Constant Geometric Proportions",
+    "sum": "Micromachines doi: 10.3390/mi17121418 作者：韩章辉 李伟 任哲 孔祥雄 楼晓辉 梁春阳 冯 对于具有集成静电放电 (ESD) 保护功能的半导体桥 (SCB) 芯片来说，平衡静电安全和快速点火仍然是一个严峻的挑战。",
+    "full_text": "Micromachines doi: 10.3390/mi17121418\n\nAuthors: Han Zhang Hui Li Wei Ren Zhe Kong Xiangxiong Lou Xiaohui Liang Chunyang Feng\n\nBalancing electrostatic safety and rapid ignition remains a critical challenge for semiconductor bridge (SCB) chips featuring integrated electrostatic discharge (ESD) protection. In this study, two chip layouts and five geometrically similar bridge configurations were designed under a constant bridge length-to-width ratio and a nominal resistance of 3 &Omega;. The effects of bridge area and chip layout were evaluated via an ESD test (25 kV/500 pF/5000 &Omega;) and an ignition test (33 &mu;F/12.5 V). As the bridge dimensions increased from 40 &mu;m &times; 100 &mu;m to 60 &mu;m &times; 150 &mu;m, the mean absolute resistance change after ESD decreased from 14% to 1%, with further area enlargement yielding only marginal improvement. In contrast, the mean ignition time increased from approximately 3.2 &mu;s to 18.2 &mu;s across the investigated bridge sizes. The chip layout exerted a comparatively minor influence on both metrics. Taking ESD-induced resistance stability and ignition response into account, a bridge size near 60 &mu;m &times; 150 &mu;m represents a practical design window for the present device architecture and test conditions. These results provide guidance for bridge sizing, chip layout, and miniaturized SCB design and fabrication.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Micromachines",
+    "url": "https://www.mdpi.com/2072-666X/17/12/1418",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "开放获取微流控期刊",
+    "tags": [
+      "OA全文",
+      "Micromachines"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Han Zhang",
+      "journal": "Micromachines",
+      "year": "2026",
+      "doi": "10.3390/mi17121418"
+    },
+    "ai": {
+      "title_zh": "微型机械，卷。 17，第 1418 页：恒定几何比例下桥面积对防静电集成半导体桥的影响",
+      "abstract_zh": "Micromachines doi: 10.3390/mi17121418 作者：韩章辉 李伟 任哲 孔祥雄 楼晓辉 梁春阳 冯 对于具有集成静电放电 (ESD) 保护功能的半导体桥 (SCB) 芯片来说，平衡静电安全和快速点火仍然是一个严峻的挑战。在这项研究中，在恒定的电桥长宽比和 3 Ω 的标称电阻下设计了两种芯片布局和五种几何相似的电桥配置。通过 ESD 测试 (25 kV/500 pF/5000 Ω) 和点火测试 (33 μF/12.5 V) 评估桥面积和芯片布局的影响。\n\n随着桥尺寸从 40 μm × 100 μm 增加到 60 μm × 150 μm，ESD 后的平均绝对电阻变化从 14% 下降到 1%，进一步扩大面积仅产生边际改善。相比之下，在所研究的桥尺寸上，平均点火时间从大约 3.2 μs 增加到 18.2 μs。芯片布局对这两个指标的影响相对较小。考虑到 ESD 引起的电阻稳定性和点火响应，接近 60 μm × 150 μm 的电桥尺寸代表了当前器件架构和测试条件的实用设计窗口。\n\n这些结果为桥尺寸、芯片布局以及小型化 SCB 设计和制造提供了指导。",
+      "tldr": "Micromachines doi: 10.3390/mi17121418 作者：韩章辉 李伟 任哲 孔祥雄 楼晓辉 梁春阳 冯 对于具有集成静电放电 (ESD) 保护功能的半导体桥 (SCB) 芯片来说，平衡静电安全和快速点火仍然是一个严峻的挑战。",
+      "card_summary": "Micromachines doi: 10.3390/mi17121418 作者：韩章辉 李伟 任哲 孔祥雄 楼晓辉 梁春阳 冯 对于具有集成静电放电 (ESD) 保护功能的半导体桥 (SCB) 芯片来说，平衡静电安全和快速点火仍然是一个严峻的挑战。",
+      "problem": "Micromachines doi: 10.3390/mi17121418 作者：韩章辉 李伟 任哲 孔祥雄 楼晓辉 梁春阳 冯 对于具有集成静电放电 (ESD) 保护功能的半导体桥 (SCB) 芯片来说，平衡静电安全和快速点火仍然是一个严峻的挑战。",
+      "method": "在这项研究中，在恒定的电桥长宽比和 3 Ω 的标称电阻下设计了两种芯片布局和五种几何相似的电桥配置。 通过 ESD 测试 (25 kV/500 pF/5000 Ω) 和点火测试 (33 μF/12.5 V) 评估桥面积和芯片布局的影响。",
+      "result": "这些结果为桥尺寸、芯片布局以及小型化 SCB 设计和制造提供了指导。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-08T14:40:39"
+    },
+    "source_type": "rss",
+    "created": 1796712034634,
+    "updated": 1796712034634
+  },
+  {
+    "id": "item_39a7534a98c5",
+    "date": "2026-12-05",
+    "fetched_date": "2026-12-08",
+    "col": "paper",
+    "title": "Rational Design and Machine Learning-Guided Engineering of a Hypercompact, PAM-Independent TIGR-Tas For Versatile Genome Engineering and Gene Regulation",
+    "sum": "可编程基因组工程仍然受到靶向限制、递送限制和有限的功能多样性的限制。 总之，这些进步使 TIGR-ParTasR 成为一个高度通用且具有治疗相关性的平台，扩展了可编程基因组工程的靶向范围和功能能力。",
+    "full_text": "Programmable genome engineering remains constrained by targeting restrictions, delivery constraints, and limited functional versatility. To overcome these constraints, we engineered TIGR-ParTasR, a PAM-independent DNA-targeting system consisting of a 331-amino-acid protein and a 36-nucleotide guide RNA, into a multifunctional platform for genome editing and transcriptional control. Integrating structure-guided design with machine learning-assisted evolution, we developed engineered TasR (eTasR), engineered TIGR-mediated transcriptional interference (eTIGRi), and engineered TIGR-mediated transcriptional activation (eTIGRa), with over twofold average improvements in indel frequency and transcriptional activation for eTasR and eTIGRa, respectively, alongside enhanced transcriptional repression with eTIGRi. High-throughput screening of ~12,000 guide-target pairs identified position-specific nucleotide preferences and combinatorial sequence interactions associated with TIGR-ParTasR indel efficiency. Biochemical characterization demonstrated improved DNA binding and cleavage kinetics, while the compact architecture enables adeno-associated viral (AAV) delivery and robust transcriptional regulation in mammalian cells. Together, these advances establish TIGR-ParTasR as a highly versatile and therapeutically relevant platform that expands the targeting landscape and functional capabilities of programmable genome engineering.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "bioRxiv Bioengineering（免费预印本）",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770881v1?rss=1",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "免费预印本",
+    "tags": [
+      "bioRxiv",
+      "OA全文"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Nguyen, L. T., Issa, E., Cao, Q., Gillmann, K. M., Jing, Y., Gao, X., Solley, S. C., Adamson, B., Toettcher, J. E., Myhrvold, C.",
+      "journal": "bioRxiv Bioengineering（免费预印本）",
+      "year": "2026",
+      "doi": "10.64898/2026.12.02.770881v1?rss=1"
+    },
+    "ai": {
+      "title_zh": "用于多功能基因组工程和基因调控的超紧凑、独立于 PAM 的 TIGR-Ta 的合理设计和机器学习引导工程",
+      "abstract_zh": "可编程基因组工程仍然受到靶向限制、递送限制和有限的功能多样性的限制。为了克服这些限制，我们将 TIGR-ParTasR（一种独立于 PAM 的 DNA 靶向系统，由 331 个氨基酸蛋白和 36 个核苷酸引导 RNA 组成）设计成用于基因组编辑和转录控制的多功能平台。\n\n将结构引导设计与机器学习辅助进化相结合，我们开发了工程化 TasR (eTasR)、工程化 TIGR 介导的转录干扰 (eTIGRi) 和工程化 TIGR 介导的转录激活 (eTIGRa)，eTasR 和 eTIGRa 的插入缺失频率和转录激活分别平均提高两倍以上，同时 eTIGRi 增强了转录抑制。对约 12,000 个引导-靶标对进行高通量筛选，确定了与 TIGR-ParTasR 插入缺失效率相关的位置特异性核苷酸偏好和组合序列相互作用。\n\n生化表征表明 DNA 结合和切割动力学得到改善，而紧凑的结构能够在哺乳动物细胞中实现腺相关病毒 (AAV) 的传递和强大的转录调节。总之，这些进步使 TIGR-ParTasR 成为一个高度通用且具有治疗相关性的平台，扩展了可编程基因组工程的靶向范围和功能能力。",
+      "tldr": "可编程基因组工程仍然受到靶向限制、递送限制和有限的功能多样性的限制。 总之，这些进步使 TIGR-ParTasR 成为一个高度通用且具有治疗相关性的平台，扩展了可编程基因组工程的靶向范围和功能能力。",
+      "card_summary": "可编程基因组工程仍然受到靶向限制、递送限制和有限的功能多样性的限制。 总之，这些进步使 TIGR-ParTasR 成为一个高度通用且具有治疗相关性的平台，扩展了可编程基因组工程的靶向范围和功能能力。",
+      "problem": "可编程基因组工程仍然受到靶向限制、递送限制和有限的功能多样性的限制。",
+      "method": "为了克服这些限制，我们将 TIGR-ParTasR（一种独立于 PAM 的 DNA 靶向系统，由 331 个氨基酸蛋白和 36 个核苷酸引导 RNA 组成）设计成用于基因组编辑和转录控制的多功能平台。 将结构引导设计与机器学习辅助进化相结合，我们开发了工程化 TasR (eTasR)、工程化 TIGR 介导的转录干扰 (eTIGRi) 和工程化 TIGR 介导的转录激活 (eTIGRa)，eTasR 和 eTIGRa 的插入缺失频率和转录激活分别平均提高两倍以上，同时 eTIGRi 增强了转录抑制。",
+      "result": "总之，这些进步使 TIGR-ParTasR 成为一个高度通用且具有治疗相关性的平台，扩展了可编程基因组工程的靶向范围和功能能力。",
+      "insight": "涉及方向：机器学习 / 代理模型。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-08T14:40:41"
+    },
+    "source_type": "rss",
+    "created": 1796712031363,
+    "updated": 1796712031363
+  },
+  {
     "id": "item_300f0a066487",
     "date": "2026-12-05",
     "fetched_date": "2026-12-08",
@@ -1952,6 +1722,96 @@
     },
     "created": 1796631942497,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_da7cbae41ea7",
+    "date": "2026-12-04",
+    "fetched_date": "2026-12-08",
+    "col": "paper",
+    "title": "Multi-modular human-derived assembloids as a scalable platform for modelling inter-regional network dynamics",
+    "sum": "大脑被组织成相互连接的神经元网络，其通信对于大脑功能至关重要，并且经常在神经系统疾病中发生改变。 这些发现共同建立了一个多功能、无支架的人类神经元平台，并为网络组织和细胞组成如何形成提供了新的见解",
+    "full_text": "The brain is organized into interconnected neuronal networks, whose communication is essential for brain function and is often altered in neurological disorders. How these neuronal networks organize their activity and communicate depends on multiple interacting factors, including their architecture and cellular composition. Human in vitro models, particularly brain organoid-based assembloids, offer opportunities to investigate communication between interconnected neuronal populations. However, disentangling the contributions of these factors remains challenging due to limitations in experimental control and restricted electrophysiological accessibility. Here, we developed and characterized a scaffold-free modular platform that enables human iPSC-derived neurospheroids to spontaneously establish inter-module functional connections, while providing direct electrophysiological access using high-density micro-electrode arrays (HD-MEAs). By independently varying inter-module connection type, module number, spatial arrangement, and cellular composition, we investigated how these features shape the functional organization of interconnected neuronal networks. We found that inter-module signal propagation was distance-dependent, with direct 3D coupling supporting faster and more reliable communication than 2D connections. Beyond physical connectivity, interconnected modules developed an intrinsic leader-follower organization, with one module preferentially initiating spontaneous synchronous events. This hierarchy was not fixed: targeted electrical stimulation reversed propagation direction and modified the subsequent balance of spontaneous inter-module leadership. Increasing module number revealed a non-linear relationship with functional complexity, which peaked in three-module configurations and was influenced by spatial geometry. Finally, we showed that cellular composition influences spontaneous network dynamics, with the impact of inhibition depending on how it is integrated within the assembloid. Together, these findings establish a versatile, scaffold-free human neuronal platform and provide new insights into how network organization and cellular composition shape functional dynamics, offering new opportunities to study inter-regional communication in health and disease.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "bioRxiv Bioengineering（免费预印本）",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770733v1?rss=1",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "免费预印本",
+    "tags": [
+      "bioRxiv",
+      "OA全文"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Parodi, G., Galeazzo, B., Della Mea, L., Falleroni, F., Zanini, G., Martinoia, S., Frega, M.",
+      "journal": "bioRxiv Bioengineering（免费预印本）",
+      "year": "2026",
+      "doi": "10.64898/2026.12.02.770733v1?rss=1"
+    },
+    "ai": {
+      "title_zh": "多模块化人源组合体作为可扩展平台，用于建模区域间网络动态",
+      "abstract_zh": "大脑被组织成相互连接的神经元网络，其通信对于大脑功能至关重要，并且经常在神经系统疾病中发生改变。这些神经元网络如何组织其活动和通信取决于多种相互作用的因素，包括其结构和细胞组成。人类体外模型，特别是基于大脑类器官的组合体，为研究互连神经元群体之间的通信提供了机会。然而，由于实验控制的限制和电生理学可及性的限制，理清这些因素的贡献仍然具有挑战性。\n\n在这里，我们开发并表征了一种无支架模块化平台，该平台使人类 iPSC 衍生的神经球能够自发地建立模块间功能连接，同时使用高密度微电极阵列（HD-MEA）提供直接的电生理通路。通过独立改变模块间连接类型、模块数量、空间排列和细胞组成，我们研究了这些特征如何塑造互连神经元网络的功能组织。我们发现模块间信号传播与距离相关，直接 3D 耦合支持比 2D 连接更快、更可靠的通信。\n\n除了物理连接之外，互连的模块还开发了一种内在的领导者-跟随者组织，其中一个模块优先启动自发同步事件。这种层次结构不是固定的：有针对性的电刺激逆转了传播方向，并修改了自发模块间领导力的后续平衡。模块数量的增加揭示了与功能复杂性的非线性关系，这种关系在三模块配置中达到顶峰，并受到空间几何的影响。\n\n最后，我们表明细胞组成会影响自发网络动力学，抑制的影响取决于它在组合体中的整合方式。这些发现共同建立了一个多功能、无支架的人类神经元平台，并为网络组织和细胞组成如何形成提供了新的见解",
+      "tldr": "大脑被组织成相互连接的神经元网络，其通信对于大脑功能至关重要，并且经常在神经系统疾病中发生改变。 这些发现共同建立了一个多功能、无支架的人类神经元平台，并为网络组织和细胞组成如何形成提供了新的见解",
+      "card_summary": "**大脑被组织成相互连接的神经元网络**，其通信对于大脑功能至关重要，并且经常在神经系统疾病中发生改变。 这些发现共同建立了一个多功能、无支架的人类神经元平台，并为网络组织和细胞组成如何形成提供了新的见解",
+      "problem": "大脑被组织成相互连接的神经元网络，其通信对于大脑功能至关重要，并且经常在神经系统疾病中发生改变。",
+      "method": "这些神经元网络如何组织其活动和通信取决于多种相互作用的因素，包括其结构和细胞组成。 人类体外模型，特别是基于大脑类器官的组合体，为研究互连神经元群体之间的通信提供了机会。",
+      "result": "这些发现共同建立了一个多功能、无支架的人类神经元平台，并为网络组织和细胞组成如何形成提供了新的见解",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-08T14:40:41"
+    },
+    "source_type": "rss",
+    "created": 1796712031363,
+    "updated": 1796712031363
+  },
+  {
+    "id": "item_81e4f4d723a8",
+    "date": "2026-12-04",
+    "fetched_date": "2026-12-08",
+    "col": "paper",
+    "title": "Impact of Nanoscale Mechanics of Liquid-Liquid Interfaces on the Forward Programming of Induced Pluripotent Stem Cells",
+    "sum": "诱导多能干细胞 (iPSC) 迅速改变了再生医学和先进体外模型领域，允许衍生出广泛的细胞和类器官，同时保留患者细胞的遗传背景。 因此，显示受控纳米级力学的微滴是通过以下方式生产分化细胞的有希望的候选者：",
+    "full_text": "Induced pluripotent stem cells (iPSCs) have rapidly transformed the fields of regenerative medicine and advanced in vitro models, allowing the derivation of a broad range of cells and organoids whilst preserving the genetic background of patient cells. Whilst differentiation of iPSCs is typically associated with long protocols and relatively low yields, direct reprogramming induced through the expression of transcription factors and master regulators of differentiation into defined lineages such as skeletal myocytes and glutamatergic neurons has recently been proposed, with particularly high success rates. The scale up of production of associated cells requires the control of direct reprogramming on defined microcarriers. For such applications, microdroplets recently attracted attention owing to their simple formulation and processing of resulting cell cultures and microtissues, for example for the expansion of iPSCs and differentiation into cardiomyocytes. However, the impact of the cell microenvironment and microcarrier formulation on direct reprogramming has not yet been explored. In this report, we investigate the differentiation of iPSCs programmed to differentiate into skeletal myocytes and glutamatergic neurons at oil-water interfaces. We show that the selection of protein nanosheets with strong nanoscale mechanical properties enables the maintenance of programmed skeletal myocytes phenotypes at oil interfaces, to comparable levels to tissue culture plastic. We evidence that the toughness of protein nanosheets allows corresponding interfaces to resist fracture during myocyte contractility. In contrast, programmed glutamatergic neurons are found to spread and maintain comparable expression of {beta}3-tubulin on the range of protein nanosheet-stabilised oil interfaces tested, in agreement with the weaker contractile behaviour of these cells. In turn, we demonstrate that the protein nanosheets identified to support directly reprogrammed skeletal myocytes and glutamatergic neurons enable their maintenance on microdroplets. Therefore, microdroplets displaying controlled nanoscale mechanics are promising candidates for the production of differentiated cells by cell programming from engineered iPSCs.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "bioRxiv Bioengineering（免费预印本）",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771012v1?rss=1",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "免费预印本",
+    "tags": [
+      "bioRxiv",
+      "OA全文"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Hayler, D., Lee, J., Danovi, D., Gautrot, J.",
+      "journal": "bioRxiv Bioengineering（免费预印本）",
+      "year": "2026",
+      "doi": "10.64898/2026.12.03.771012v1?rss=1"
+    },
+    "ai": {
+      "title_zh": "液-液界面纳米力学对诱导多能干细胞正向编程的影响",
+      "abstract_zh": "诱导多能干细胞 (iPSC) 迅速改变了再生医学和先进体外模型领域，允许衍生出广泛的细胞和类器官，同时保留患者细胞的遗传背景。虽然 iPSC 的分化通常与较长的方案和相对较低的产量相关，但最近提出了通过转录因子和分化为特定谱系（如骨骼肌细胞和谷氨酸能神经元）的主调节因子的表达诱导的直接重编程，且成功率特别高。\n\n相关细胞生产规模的扩大需要控制特定微载体上的直接重编程。对于此类应用，微滴最近因其简单的配制和对所得细胞培养物和微组织的处理而引起关注，例如用于 iPSC 的扩增和分化为心肌细胞。然而，细胞微环境和微载体配方对直接重编程的影响尚未被探索。在本报告中，我们研究了 iPSC 在油水界面分化为骨骼肌细胞和谷氨酸能神经元的分化情况。\n\n我们表明，选择具有强大纳米级机械性能的蛋白质纳米片能够将油界面处的编程骨骼肌细胞表型维持在与组织培养塑料相当的水平。我们证明蛋白质纳米片的韧性允许相应的界面在心肌细胞收缩过程中抵抗断裂。相比之下，程序化的谷氨酸能神经元被发现在测试的蛋白质纳米片稳定的油界面范围内传播并维持相当的{β}3-微管蛋白表达，这与这些细胞较弱的收缩行为一致。\n\n反过来，我们证明，被鉴定为支持直接重编程的骨骼肌细胞和谷氨酸神经元的蛋白质纳米片能够使其维持在微滴上。因此，显示受控纳米级力学的微滴是通过以下方式生产分化细胞的有希望的候选者：",
+      "tldr": "诱导多能干细胞 (iPSC) 迅速改变了再生医学和先进体外模型领域，允许衍生出广泛的细胞和类器官，同时保留患者细胞的遗传背景。 因此，显示受控纳米级力学的微滴是通过以下方式生产分化细胞的有希望的候选者：",
+      "card_summary": "诱导多能干细胞 (iPSC) 迅速改变了再生医学和先进体外模型领域，允许衍生出广泛的细胞和**类器官**，同时保留患者细胞的遗传背景。 因此，显示受控纳米级力学的微滴是通过以下方式生产分化细胞的有希望的候选者：",
+      "problem": "诱导多能干细胞 (iPSC) 迅速改变了再生医学和先进体外模型领域，允许衍生出广泛的细胞和类器官，同时保留患者细胞的遗传背景。",
+      "method": "虽然 iPSC 的分化通常与较长的方案和相对较低的产量相关，但最近提出了通过转录因子和分化为特定谱系（如骨骼肌细胞和谷氨酸能神经元）的主调节因子的表达诱导的直接重编程，且成功率特别高。 相关细胞生产规模的扩大需要控制特定微载体上的直接重编程。",
+      "result": "因此，显示受控纳米级力学的微滴是通过以下方式生产分化细胞的有希望的候选者：",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-08T14:40:42"
+    },
+    "source_type": "rss",
+    "created": 1796712031363,
+    "updated": 1796712031363
   },
   {
     "id": "item_3a8cb5b30864",
@@ -2517,6 +2377,96 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_f666d9597909",
+    "date": "2026-12-03",
+    "fetched_date": "2026-12-08",
+    "col": "paper",
+    "title": "Micromachines, Vol. 17, Pages 1410: SwinWIR: A Wavelet-Enhanced Swin Transformer Framework for Microscopic Image Super-Resolution",
+    "sum": "Micromachines doi：10.3390/mi17121410 作者：Tingjian Dai Bojin Chen Hong Yan 海洋微藻的显微成像对于生态监测和环境评估至关重要，但准确的分析仍然很困难，因为微流体显微镜通常会产生边界模糊且丢失精细形态细节的低分辨率（LR）图像。",
+    "full_text": "Micromachines doi: 10.3390/mi17121410\n\nAuthors: Tingjian Dai Bojin Chen Hong Yan\n\nMicroscopic imaging of marine microalgae is essential for ecological monitoring and environmental assessment, yet accurate analysis remains difficult because microfluidic microscopy often produces low-resolution (LR) images with blurred boundaries and loss of fine morphological details. To overcome these limitations, we propose SwinWIR, a wavelet-enhanced Swin Transformer framework for microscopic image super-resolution. The Wavelet Transform Block (WTB) employs frequency-aware decomposition through wavelet convolutions to restore both global shape priors (e.g., cell contours) and local high-frequency details (e.g., surface textures), which are critical for distinguishing morphologically similar species. A semantic consistency module inspired by adversarial optimization enforces structural fidelity using CLIP-based embeddings in synergy with pixel- and wavelet-level constraints, preventing adversarial hallucination while ensuring biologically coherent reconstructions. Experiments on 1123 microscopy images show that SwinWIR achieves 38.85 dB PSNR and 0.9024 SSIM with only 6.9 M parameters, achieving superior pixel-level reconstruction accuracy, composite fidelity&ndash;perceptual performance (PSNR&times;SSIM), and parameter efficiency compared with representative CNN- and Transformer-based super-resolution models. The reconstructed images enhance structural visibility for downstream analysis, demonstrating an efficient and generalizable computational approach for microscopic image enhancement with potential benefits in ecological monitoring and microalgae-based biotechnologies.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Micromachines",
+    "url": "https://www.mdpi.com/2072-666X/17/12/1410",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "开放获取微流控期刊",
+    "tags": [
+      "OA全文",
+      "Micromachines"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Tingjian Dai",
+      "journal": "Micromachines",
+      "year": "2026",
+      "doi": "10.3390/mi17121410"
+    },
+    "ai": {
+      "title_zh": "微型机械，卷。 17，第 1410 页：SwinWIR：用于显微图像超分辨率的小波增强型 Swin 变压器框架",
+      "abstract_zh": "Micromachines doi：10.3390/mi17121410 作者：Tingjian Dai Bojin Chen Hong Yan 海洋微藻的显微成像对于生态监测和环境评估至关重要，但准确的分析仍然很困难，因为微流体显微镜通常会产生边界模糊且丢失精细形态细节的低分辨率（LR）图像。为了克服这些限制，我们提出了 SwinWIR，一种用于显微图像超分辨率的小波增强 Swin Transformer 框架。\n\n小波变换模块 (WTB) 通过小波卷积采用频率感知分解来恢复全局形状先验（例如细胞轮廓）和局部高频细节（例如表面纹理），这对于区分形态相似的物种至关重要。受对抗性优化启发的语义一致性模块使用基于 CLIP 的嵌入与像素级和小波级约束协同增强结构保真度，防止对抗性幻觉，同时确保生物相干的重建。\n\n对 1123 张显微镜图像的实验表明，SwinWIR 仅用 6.9 M 个参数即可实现 38.85 dB PSNR 和 0.9024 SSIM，与代表性的基于 CNN 和 Transformer 的超分辨率模型相比，实现了卓越的像素级重建精度、复合保真度-感知性能 (PSNR×SSIM) 和参数效率。重建的图像增强了下游分析的结构可视性，展示了一种有效且可推广的显微图像增强计算方法，在生态监测和基于微藻的生物技术方面具有潜在优势。",
+      "tldr": "Micromachines doi：10.3390/mi17121410 作者：Tingjian Dai Bojin Chen Hong Yan 海洋微藻的显微成像对于生态监测和环境评估至关重要，但准确的分析仍然很困难，因为微流体显微镜通常会产生边界模糊且丢失精细形态细节的低分辨率（LR）图像。",
+      "card_summary": "Micromachines doi：10.3390/mi17121410 作者：Tingjian Dai Bojin Chen Hong Yan 海洋微藻的显微成像对于生态监测和环境评估至关重要，但准确的分析仍然很困难，因为微流体显微镜通常会产生边界模糊且丢失精细形态细节的低…",
+      "problem": "Micromachines doi：10.3390/mi17121410 作者：Tingjian Dai Bojin Chen Hong Yan 海洋微藻的显微成像对于生态监测和环境评估至关重要，但准确的分析仍然很困难，因为微流体显微镜通常会产生边界模糊且丢失精细形态细节的低分辨率（LR）图像。",
+      "method": "为了克服这些限制，我们提出了 SwinWIR，一种用于显微图像超分辨率的小波增强 Swin Transformer 框架。 小波变换模块 (WTB) 通过小波卷积采用频率感知分解来恢复全局形状先验（例如细胞轮廓）和局部高频细节（例如表面纹理），这对于区分形态相似的物种至关重要。",
+      "result": "重建的图像增强了下游分析的结构可视性，展示了一种有效且可推广的显微图像增强计算方法，在生态监测和基于微藻的生物技术方面具有潜在优势。",
+      "insight": "涉及方向：深度学习 / CNN / 神经网络。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-08T14:40:42"
+    },
+    "source_type": "rss",
+    "created": 1796712034634,
+    "updated": 1796712034634
+  },
+  {
+    "id": "item_cc333410733b",
+    "date": "2026-12-03",
+    "fetched_date": "2026-12-08",
+    "col": "paper",
+    "title": "Denoising magnetic resonance spectroscopy data using anisotropic diffusion",
+    "sum": "信号去噪已成为提高体内磁共振波谱（MRS）灵敏度的潜在策略。 这些发现支持 PM 作为常规 MRS 处理流程的潜在补充。",
+    "full_text": "Signal denoising has emerged as a potential strategy to improve the sensitivity of in vivo magnetic resonance spectroscopy (MRS). Among existing denoising approaches, machine learning methods are widely used but can require lengthy training and introduce bias into metabolite measurements. To address this, we evaluate Perona-Malik (PM) anisotropic diffusion for denoising magnetic resonance spectroscopy datasets and compare its performance with a UNet model. PM and UNet were evaluated using simulated and in vivo non-edited MRS acquisitions at two different echo times (TEs). Simulations included additive, multiplicative, and combined additive-multiplicative noise, while in vivo spectra were obtained from healthy participants and glioma patients. Bias in estimated metabolite concentrations, normalized root-mean-square error (NRMSE), and apparent signal-to-noise ratio (SNR) were calculated to assess performance. In simulations, both methods yielded median biases below 6% and reductions in point-wise spectral NRMSE greater than 30% in short echo time simulations, with larger reductions for UNet. In vivo, the performance of PM was superior to that of UNet. PM reduced transient-wise NRMSE and increased apparent SNR by over 35%. UNet's apparent SNR gains of over 55%, however, were accompanied by greater spectral error and bias. In the tumor short-TE spectra, bias was minimal for PM at 1% and moderate for UNet at 18%; PM also reduced NRMSE by 16.5%, whereas UNet increased it by 9.1%. Overall, PM showed more consistent agreement with reference spectra than UNet, particularly for tumor spectra acquired in vivo. These findings support PM as a potential addition to routine MRS processing pipelines.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "bioRxiv Bioengineering（免费预印本）",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770539v1?rss=1",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "免费预印本",
+    "tags": [
+      "bioRxiv",
+      "OA全文"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Chaturvedi, S., Roy, S., Singer, J. R., Henning, A., Chan, K.",
+      "journal": "bioRxiv Bioengineering（免费预印本）",
+      "year": "2026",
+      "doi": "10.64898/2026.12.01.770539v1?rss=1"
+    },
+    "ai": {
+      "title_zh": "使用各向异性扩散对磁共振波谱数据进行去噪",
+      "abstract_zh": "信号去噪已成为提高体内磁共振波谱（MRS）灵敏度的潜在策略。在现有的去噪方法中，机器学习方法被广泛使用，但可能需要长时间的训练，并且会给代谢物测量带来偏差。为了解决这个问题，我们评估了用于去噪磁共振波谱数据集的 Perona-Malik (PM) 各向异性扩散，并将其性能与 UNet 模型进行了比较。 PM 和 UNet 使用模拟和体内未经编辑的 MRS 采集在两个不同的回波时间 (TE) 进行评估。\n\n模拟包括加法、乘法和组合加法-乘法噪声，而体内光谱是从健康参与者和神经胶质瘤患者获得的。计算估计代谢物浓度、标准化均方根误差 (NRMSE) 和表观信噪比 (SNR) 的偏差来评估性能。在模拟中，两种方法在短回波时间模拟中产生的中值偏差均低于 6%，逐点频谱 NRMSE 的降低幅度大于 30%，其中 UNet 的降低幅度更大。在vivo中，PM的性能优于UNet。 PM 降低了瞬态 NRMSE，并将表观 SNR 提高了 35% 以上。\n\n然而，UNet 的 SNR 明显提高了 55% 以上，同时也伴随着更大的光谱误差和偏差。在肿瘤短 TE 光谱中，PM 的偏差最小，为 1%，UNet 的偏差中等，为 18%； PM 还将 NRMSE 降低了 16.5%，而 UNet 将其提高了 9.1%。总体而言，PM 与参考光谱的一致性比 UNet 更一致，特别是对于体内获得的肿瘤光谱。这些发现支持 PM 作为常规 MRS 处理流程的潜在补充。",
+      "tldr": "信号去噪已成为提高体内磁共振波谱（MRS）灵敏度的潜在策略。 这些发现支持 PM 作为常规 MRS 处理流程的潜在补充。",
+      "card_summary": "信号去噪已成为提高体内磁共振波谱（MRS）灵敏度的潜在策略。 这些发现支持 PM 作为常规 MRS 处理流程的潜在补充。",
+      "problem": "信号去噪已成为提高体内磁共振波谱（MRS）灵敏度的潜在策略。",
+      "method": "在现有的去噪方法中，机器学习方法被广泛使用，但可能需要长时间的训练，并且会给代谢物测量带来偏差。 为了解决这个问题，我们评估了用于去噪磁共振波谱数据集的 Perona-Malik (PM) 各向异性扩散，并将其性能与 UNet 模型进行了比较。",
+      "result": "这些发现支持 PM 作为常规 MRS 处理流程的潜在补充。",
+      "insight": "涉及方向：机器学习 / 代理模型。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-08T14:40:40"
+    },
+    "source_type": "rss",
+    "created": 1796712031363,
+    "updated": 1796712031363
+  },
+  {
     "id": "item_cd3529f44338",
     "date": "2026-12-03",
     "fetched_date": "2026-12-08",
@@ -2798,6 +2748,141 @@
     },
     "created": 1796631938671,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_fab8206dd299",
+    "date": "2026-12-02",
+    "fetched_date": "2026-12-08",
+    "col": "paper",
+    "title": "Micromachines, Vol. 17, Pages 1408: Window-Mounted Organic Photovoltaic Glass-Break Sensor with Energy Harvesting and Wireless Alarm Communication",
+    "sum": "Micromachines doi: 10.3390/mi17121408 作者：Leonardo Sollazzo Valentina Diolaiti Nazim Aslam Diego Bernardoni Fabio Rossi Pietro Gangarella Marinela Gjestila Donato Vin…",
+    "full_text": "Micromachines doi: 10.3390/mi17121408\n\nAuthors: Leonardo Sollazzo Valentina Diolaiti Nazim Aslam Diego Bernardoni Fabio Rossi Pietro Gangarella Marinela Gjestila Donato Vincenzi\n\nWe developed and experimentally characterized a lightweight, window-mounted glass-break sensor integrating a 60 cm2 semitransparent organic photovoltaic (OPV) module, two lithium-polymer cells, continuously operating MEMS acoustic and inertial sensing, and Bluetooth Low Energy (BLE) communication. Two OPV modules produced 2.50&ndash;2.70 mW at 25 W m&minus;2 and 123.74&ndash;136.60 mW at 1000 W m&minus;2 under simulated sunlight. Mean measured converter efficiency was 75.9%. The reference energy model assumes 720 mAh usable storage and a calculated 172 &micro;A average current. Hourly simulations using the Photovoltaic Geographical Information System (PVGIS) evaluated the OPV current at a fixed 4.7 V converter input-regulation setpoint, with zero generation below 25 W m&minus;2. For the module-A north-facing facade, minimum usable state of charge (SOC) after the first full-charge event was 98.82% in 2023 and 97.05% over the continuous 2005&ndash;2023 record; the longest uninterrupted net-discharge intervals were 44 h and 69 h, respectively. Both inertial and acoustic BLE alarm indications were received in all ten instrumented glass-impact trials. In 40 controlled tennis-ball drops, received BLE alarm messages confirmed acoustic triggering in every trial and inertial triggering from 0/10 at 2.0 m to 8/10 at 11.8 m. These findings demonstrate impact-event detection and alarm reporting, including activations without glass fracture; they do not establish fracture-specific discrimination, an operational false-alarm rate, or guaranteed field autonomy.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Micromachines",
+    "url": "https://www.mdpi.com/2072-666X/17/12/1408",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "开放获取微流控期刊",
+    "tags": [
+      "OA全文",
+      "Micromachines"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Leonardo Sollazzo",
+      "journal": "Micromachines",
+      "year": "2026",
+      "doi": "10.3390/mi17121408"
+    },
+    "ai": {
+      "title_zh": "微型机械，卷。 17，第 1408 页：具有能量收集和无线报警通信功能的窗式有机光伏玻璃破碎传感器",
+      "abstract_zh": "Micromachines doi: 10.3390/mi17121408 作者：Leonardo Sollazzo Valentina Diolaiti Nazim Aslam Diego Bernardoni Fabio Rossi Pietro Gangarella Marinela Gjestila Donato Vincenzi 我们开发并实验表征了一种轻型、安装在窗户上的玻璃破碎传感器，集成了 60 cm2 半透明有机光伏 (OPV) 模块、两个锂聚合物电池、连续运行 MEMS 声学和惯性传感和蓝牙低功耗 (BLE) 通信。在模拟阳光下，两个 OPV 模块在 25 W m−2 下产生 2.50–2.70 mW，在 1000 W m−2 下产生 123.74–136.60 mW。测量的平均转换器效率为 75.9%。\n\n参考能量模型假设可用存储容量为 720 mAh，计算得出的平均电流为 172 µA。使用光伏地理信息系统 (PVGIS) 进行每小时模拟，评估固定 4.7 V 转换器输入调节设定点下的 OPV 电流，零发电量低于 25 W m−2。对于A模块朝北立面，2023年首次充满电后的最低可用充电状态（SOC）为98.82%，比2005-2023年的连续记录为97.05%；最长不间断净放电间隔分别为44小时和69小时。\n\n所有 10 项仪表化玻璃碰撞试验均收到了惯性和声学 BLE 警报指示。在 40 次受控网球落下中，收到的 BLE 警报消息确认每次试验中都有声学触发，并且从 2.0 m 处的 0/10 到 11.8 m 处的 8/10 都有惯性触发。这些发现证明了撞击事件检测和警报报告，包括在没有玻璃破裂的情况下激活；它们没有建立针对骨折的歧视、操作误报率或保证现场自主权。",
+      "tldr": "Micromachines doi: 10.3390/mi17121408 作者：Leonardo Sollazzo Valentina Diolaiti Nazim Aslam Diego Bernardoni Fabio Rossi Pietro Gangarella Marinela Gjestila Donato Vin…",
+      "card_summary": "Micromachines doi: 10.3390/mi17121408 作者：Leonardo Sollazzo Valentina Diolaiti Nazim Aslam Diego Bernardoni Fabio Rossi Pietro Gangarella M…",
+      "problem": "Micromachines doi: 10.3390/mi17121408 作者：Leonardo Sollazzo Valentina Diolaiti Nazim Aslam Diego Bernardoni Fabio Rossi Pietro Gangarella Marinela Gjestila Donato Vincenzi 我们开发并实验表征了一种轻型、安装在窗户上的玻璃破碎传感器，集成了 60 cm2 半透明有机光伏 (OPV) 模块、两个锂聚合物电池、连续运行 MEMS 声学和惯性传感和蓝牙低功耗 (BLE) 通信。",
+      "method": "在模拟阳光下，两个 OPV 模块在 25 W m−2 下产生 2.50–2.70 mW，在 1000 W m−2 下产生 123.74–136.60 mW。 参考能量模型假设可用存储容量为 720 mAh，计算得出的平均电流为 172 µA。",
+      "result": "它们没有建立针对骨折的歧视、操作误报率或保证现场自主权。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-08T14:40:43"
+    },
+    "source_type": "rss",
+    "created": 1796712034634,
+    "updated": 1796712034634
+  },
+  {
+    "id": "item_dba0bd10404f",
+    "date": "2026-12-02",
+    "fetched_date": "2026-12-08",
+    "col": "paper",
+    "title": "Micromachines, Vol. 17, Pages 1406: Directional Decision-Making of Motile Sperm Under Thermal Gradients in a Biomimetic T-Shaped Microchip",
+    "sum": "Micromachines doi：10.3390/mi17121406 作者：Faezeh Rezaei Ali Abouei Mehrizi Amirhossein Khazaei Zahra Zandieh Majid Ebrahimi Warkiani 微流体技术可以通过模仿女性生殖道内的自然引导线索来分离高度活动、DN…",
+    "full_text": "Micromachines doi: 10.3390/mi17121406\n\nAuthors: Faezeh Rezaei Ali Abouei Mehrizi Amirhossein Khazaei Zahra Zandieh Majid Ebrahimi Warkiani\n\nMicrofluidic technology can isolate highly motile, DNA-intact sperm by mimicking natural guidance cues within the female reproductive tract. Yet, most thermotaxis-based platforms rely on a single gradient and lack quantitative insight into sperm decision-making. Here, we present a low-cost, fully integrated biomimetic microfluidic microchip that probes sperm navigation in response to bifurcating thermal cues. The device, fabricated from polymethyl methacrylate (PMMA) and a medical-grade adhesive layer, incorporates 1 mm-wide T-shaped microchannels connected to an external temperature-gradient controller that can generate stable, dual thermal gradients within 6 min. Finite-element simulations guided the thermal design and confirmed accurate, uniform heat transfer. Using optimized inlet volumes (2 &micro;L) and channel dimensions, we systematically evaluated separation time and gradient strength to maximize motility and viability. Motile sperm consistently migrated toward warmer outlets, with the optimal gradient (35 &deg;C inlet; 38 and 38.5 &deg;C outlets) yielding 97.7 &plusmn; 1.2% motility and 37.9 &plusmn; 1.8% recovery at the warmer outlet within 15 min. Excessive gradients (&gt;39 &deg;C) reduced motility and morphology, underscoring the thermal tolerance threshold of functional sperm. This platform provides a robust, scalable approach to thermotaxis-driven sperm selection, enabling rapid enrichment of fertilization-competent sperm for assisted reproductive technologies.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Micromachines",
+    "url": "https://www.mdpi.com/2072-666X/17/12/1406",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "开放获取微流控期刊",
+    "tags": [
+      "OA全文",
+      "Micromachines"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Faezeh Rezaei",
+      "journal": "Micromachines",
+      "year": "2026",
+      "doi": "10.3390/mi17121406"
+    },
+    "ai": {
+      "title_zh": "微型机械，卷。 17，第 1406 页：仿生 T 形微芯片中热梯度下活动精子的定向决策",
+      "abstract_zh": "Micromachines doi：10.3390/mi17121406 作者：Faezeh Rezaei Ali Abouei Mehrizi Amirhossein Khazaei Zahra Zandieh Majid Ebrahimi Warkiani 微流体技术可以通过模仿女性生殖道内的自然引导线索来分离高度活动、DNA 完整的精子。然而，大多数基于趋热性的平台依赖于单一梯度，并且缺乏对精子决策的定量洞察。在这里，我们提出了一种低成本、完全集成的仿生微流体微芯片，可探测精子对分叉热线索的导航。\n\n该设备由聚甲基丙烯酸甲酯 (PMMA) 和医用级粘合层制成，包含 1 毫米宽的 T 形微通道，连接到外部温度梯度控制器，可在 6 分钟内产生稳定的双热梯度。有限元模拟指导热设计并确认准确、均匀的热传递。使用优化的入口体积 (2 µL) 和通道尺寸，我们系统地评估了分离时间和梯度强度，以最大限度地提高迁移率和活力。\n\n活动精子始终向较温暖的出口迁移，最佳梯度（35 °C 入口；38 和 38.5 °C 出口）在 15 分钟内在较温暖的出口处产生 97.7 ± 1.2% 的活动性和 37.9 ± 1.8% 的恢复率。过高的梯度（>39°C）会降低活力和形态，强调功能性精子的热耐受阈值。该平台提供了一种稳健、可扩展的趋热驱动精子选择方法，能够快速富集具有受精能力的精子，用于辅助生殖技术。",
+      "tldr": "Micromachines doi：10.3390/mi17121406 作者：Faezeh Rezaei Ali Abouei Mehrizi Amirhossein Khazaei Zahra Zandieh Majid Ebrahimi Warkiani 微流体技术可以通过模仿女性生殖道内的自然引导线索来分离高度活动、DN…",
+      "card_summary": "Micromachines doi：10.3390/mi17121406 作者：Faezeh Rezaei Ali Abouei Mehrizi Amirhossein Khazaei Zahra Zandieh Majid Ebrahimi Warkiani 微流体技术可以…",
+      "problem": "Micromachines doi：10.3390/mi17121406 作者：Faezeh Rezaei Ali Abouei Mehrizi Amirhossein Khazaei Zahra Zandieh Majid Ebrahimi Warkiani 微流体技术可以通过模仿女性生殖道内的自然引导线索来分离高度活动、DNA 完整的精子。",
+      "method": "然而，大多数基于趋热性的平台依赖于单一梯度，并且缺乏对精子决策的定量洞察。 在这里，我们提出了一种低成本、完全集成的仿生微流体微芯片，可探测精子对分叉热线索的导航。",
+      "result": "该平台提供了一种稳健、可扩展的趋热驱动精子选择方法，能够快速富集具有受精能力的精子，用于辅助生殖技术。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-08T14:40:44"
+    },
+    "source_type": "rss",
+    "created": 1796712034634,
+    "updated": 1796712034634
+  },
+  {
+    "id": "item_ccd20e1eabeb",
+    "date": "2026-12-02",
+    "fetched_date": "2026-12-08",
+    "col": "paper",
+    "title": "Associations Between Genomic DNA dynamics and Chromatin Density Features in Living Cells",
+    "sum": "活细胞中 3 维 (3D) 基因组 DNA 的动态编码了有关染色质组织和细胞状态的丰富信息。 我们的工作共同建立了一个可扩展的自动化框架，用于染色质动力学的定量分析，并证明活细胞 DNA 轨迹可能编码有关染色质组织的具有生物学意义的信息，为未来的 3D 染色质动力学机器学习和表示学习方法奠定了基础。",
+    "full_text": "The dynamics of 3-dimensional (3D) genomic DNA in living cells encodes rich information about the organization of chromatin and the cellular state. At the molecular level, the motion of individual chromatin loci is shaped by both the biophysical properties of chromatin and the organization of the surrounding nuclear environment. Recent advances in live-cell imaging technologies, including Oligo-LiveFISH, now enable high-resolution tracking of both repetitive and non-repetitive genomic loci across diverse cell types and cellular contexts. However, current image analysis pipelines remain low-throughput and require substantial manual effort, limiting large-scale computational analyses of chromatin dynamics. Here, we developed an automated image analysis pipeline, CrisprTrack (CRISPR-mediated Chromatin Dynamics Tracking), for extracting chromatin trajectories from live-cell microscopy datasets and uncovering novel biological information encoded in genomic DNA motion. Using engineered trajectory features together with Random Forest and deep learning models, we found that genomic DNA movement measured in 2-dimension (2D) predicts global and local Hoechst intensity more reliably than the spatial position of the locus within its nucleus when training and test data came from different nuclei. This pattern was also supported by repeated train-test splits, although prediction of absolute Hoechst intensity was less reliable across experimental batches. Together, our work establishes a scalable automated framework for quantitative analysis of chromatin dynamics and demonstrates that live-cell DNA trajectories may encode biologically meaningful information about chromatin organization, providing a foundation for future machine learning and representation learning approaches for 3D chromatin dynamics.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "bioRxiv Bioengineering（免费预印本）",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770378v1?rss=1",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "免费预印本",
+    "tags": [
+      "bioRxiv",
+      "OA全文"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Chen, X., Zhu, Y., Washington, K., Chan, T.-K., Shamsher, N., Zhang, Z., Qi, L. S.",
+      "journal": "bioRxiv Bioengineering（免费预印本）",
+      "year": "2026",
+      "doi": "10.64898/2026.11.30.770378v1?rss=1"
+    },
+    "ai": {
+      "title_zh": "活细胞中基因组 DNA 动力学与染色质密度特征之间的关联",
+      "abstract_zh": "活细胞中 3 维 (3D) 基因组 DNA 的动态编码了有关染色质组织和细胞状态的丰富信息。在分子水平上，单个染色质位点的运动是由染色质的生物物理特性和周围核环境的组织决定的。包括 Oligo-LiveFISH 在内的活细胞成像技术的最新进展，现在能够对不同细胞类型和细胞环境中的重复和非重复基因组位点进行高分辨率跟踪。\n\n然而，当前的图像分析流程仍然是低通量的，并且需要大量的手动工作，限制了染色质动力学的大规模计算分析。在这里，我们开发了一种自动化图像分析流程 CrisprTrack（CRISPR 介导的染色质动态跟踪），用于从活细胞显微镜数据集中提取染色质轨迹，并揭示基因组 DNA 运动中编码的新生物信息。\n\n使用工程轨迹特征以及随机森林和深度学习模型，我们发现当训练和测试数据来自不同的细胞核时，以二维 (2D) 测量的基因组 DNA 运动比其细胞核内基因座的空间位置更可靠地预测全局和局部 Hoechst 强度。尽管在实验批次中绝对赫斯特强度的预测不太可靠，但重复的训练测试分割也支持了这种模式。\n\n我们的工作共同建立了一个可扩展的自动化框架，用于染色质动力学的定量分析，并证明活细胞 DNA 轨迹可能编码有关染色质组织的具有生物学意义的信息，为未来的 3D 染色质动力学机器学习和表示学习方法奠定了基础。",
+      "tldr": "活细胞中 3 维 (3D) 基因组 DNA 的动态编码了有关染色质组织和细胞状态的丰富信息。 我们的工作共同建立了一个可扩展的自动化框架，用于染色质动力学的定量分析，并证明活细胞 DNA 轨迹可能编码有关染色质组织的具有生物学意义的信息，为未来的 3D 染色质动力学机器学习和表示学习方法奠定了基础。",
+      "card_summary": "活细胞中 3 维 (3D) 基因组 DNA 的动态编码了有关染色质组织和细胞状态的丰富信息。 我们的工作共同建立了一个可扩展的自动化框架，用于染色质动力学的定量分析，并证明活细胞 DNA 轨迹可能编码有关染色质组织的具有生物学意义的信息，为未来的 3D 染色质动力学**机器学习**和…",
+      "problem": "活细胞中 3 维 (3D) 基因组 DNA 的动态编码了有关染色质组织和细胞状态的丰富信息。",
+      "method": "在分子水平上，单个染色质位点的运动是由染色质的生物物理特性和周围核环境的组织决定的。 包括 Oligo-LiveFISH 在内的活细胞成像技术的最新进展，现在能够对不同细胞类型和细胞环境中的重复和非重复基因组位点进行高分辨率跟踪。",
+      "result": "我们的工作共同建立了一个可扩展的自动化框架，用于染色质动力学的定量分析，并证明活细胞 DNA 轨迹可能编码有关染色质组织的具有生物学意义的信息，为未来的 3D 染色质动力学机器学习和表示学习方法奠定了基础。",
+      "insight": "涉及方向：深度学习 / CNN / 神经网络、机器学习 / 代理模型。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-08T14:40:46"
+    },
+    "source_type": "rss",
+    "created": 1796712031363,
+    "updated": 1796712031363
   },
   {
     "id": "item_c253cc85e6e8",
@@ -3175,6 +3260,51 @@
     },
     "created": 1796631938671,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_729baf5cf27e",
+    "date": "2026-12-01",
+    "fetched_date": "2026-12-08",
+    "col": "paper",
+    "title": "Micromachines, Vol. 17, Pages 1403: Cell Membranes as Smart Biosensing Interfaces: Emerging Platforms for Pathogen Detection",
+    "sum": "Micromachines doi：10.3390/mi17121403 作者：Pankaj Kumar Huisoo Jang Sun Min Kim Tae-Joon Jeon 快速可靠的病原体检测对于临床诊断、抗菌管理以及环境和食品安全监测至关重要。",
+    "full_text": "Micromachines doi: 10.3390/mi17121403\n\nAuthors: Pankaj Kumar Huisoo Jang Sun Min Kim Tae-Joon Jeon\n\nRapid and reliable pathogen detection is essential for clinical diagnosis, antimicrobial stewardship, and environmental and food safety monitoring. However, conventional diagnostic approaches may involve lengthy processing, complex sample preparation, specialized instrumentation, or limitations in sensitivity and performance within complex biological matrices. Cell membranes offer a promising alternative because their diverse receptors, glycans, lipids, and membrane-associated proteins can facilitate biologically relevant pathogen recognition and sequestration. This review examines cell membranes as multifunctional biosensing interfaces, covering membrane sources, preparation and immobilization, recognition mechanisms, and integration with engineered materials. Recent advances in membrane-coated nanoparticles, supported membrane interfaces, microfluidics, nanochannels, and microelectrode systems are discussed alongside colorimetric, fluorescence, electrochemical, and CRISPR-based detection. Particular attention is given to how membrane composition, receptor accessibility, fluidity, and integrity influence recognition and signal transduction. Key challenges include membrane heterogeneity, batch variability, functional stability, scalability, matrix interference, and limited clinical validation. Emerging opportunities in engineered hybrid membranes, multimodal sensing, and programmable recognition-to-signal architectures are explored. By integrating biological recognition, interfacial engineering, signal transduction, and analytical validation, this review critically compares membrane-based biosensing platforms, highlights the factors governing their performance, and identifies priorities for reproducible and application-ready pathogen detection.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Micromachines",
+    "url": "https://www.mdpi.com/2072-666X/17/12/1403",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "开放获取微流控期刊",
+    "tags": [
+      "OA全文",
+      "Micromachines"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Pankaj Kumar",
+      "journal": "Micromachines",
+      "year": "2026",
+      "doi": "10.3390/mi17121403"
+    },
+    "ai": {
+      "title_zh": "微型机械，卷。 17，第 1403 页：细胞膜作为智能生物传感接口：用于病原体检测的新兴平台",
+      "abstract_zh": "Micromachines doi：10.3390/mi17121403 作者：Pankaj Kumar Huisoo Jang Sun Min Kim Tae-Joon Jeon 快速可靠的病原体检测对于临床诊断、抗菌管理以及环境和食品安全监测至关重要。然而，传统的诊断方法可能涉及冗长的处理、复杂的样品制备、专用仪器或复杂生物基质中灵敏度和性能的限制。细胞膜提供了一种有前途的替代方案，因为它们的不同受体、聚糖、脂质和膜相关蛋白可以促进生物学相关的病原体识别和隔离。\n\n这篇综述研究了细胞膜作为多功能生物传感界面，涵盖膜来源、制备和固定、识别机制以及与工程材料的集成。讨论了膜包覆纳米粒子、支持膜界面、微流体、纳米通道和微电极系统的最新进展，以及比色、荧光、电化学和基于 CRISPR 的检测。特别关注膜组成、受体可及性、流动性和完整性如何影响识别和信号转导。\n\n主要挑战包括膜异质性、批次变异性、功能稳定性、可扩展性、基质干扰和有限的临床验证。探索了工程混合膜、多模式传感和可编程信号识别架构中的新兴机会。通过整合生物识别、界面工程、信号转导和分析验证，本综述批判性地比较了基于膜的生物传感平台，强调了控制其性能的因素，并确定了可重复和可立即应用的病原体检测的优先事项。",
+      "tldr": "Micromachines doi：10.3390/mi17121403 作者：Pankaj Kumar Huisoo Jang Sun Min Kim Tae-Joon Jeon 快速可靠的病原体检测对于临床诊断、抗菌管理以及环境和食品安全监测至关重要。",
+      "card_summary": "Micromachines doi：10.3390/mi17121403 作者：Pankaj Kumar Huisoo Jang Sun Min Kim Tae-Joon Jeon 快速可靠的病原体检测对于临床诊断、抗菌管理以及环境和食品安全监测至关重要。",
+      "problem": "Micromachines doi：10.3390/mi17121403 作者：Pankaj Kumar Huisoo Jang Sun Min Kim Tae-Joon Jeon 快速可靠的病原体检测对于临床诊断、抗菌管理以及环境和食品安全监测至关重要。",
+      "method": "然而，传统的诊断方法可能涉及冗长的处理、复杂的样品制备、专用仪器或复杂生物基质中灵敏度和性能的限制。 细胞膜提供了一种有前途的替代方案，因为它们的不同受体、聚糖、脂质和膜相关蛋白可以促进生物学相关的病原体识别和隔离。",
+      "result": "通过整合生物识别、界面工程、信号转导和分析验证，本综述批判性地比较了基于膜的生物传感平台，强调了控制其性能的因素，并确定了可重复和可立即应用的病原体检测的优先事项。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-08T14:40:46"
+    },
+    "source_type": "rss",
+    "created": 1796712034634,
+    "updated": 1796712034634
   },
   {
     "id": "item_a085ea32c285",
@@ -3825,43 +3955,6 @@
     "updated": 1796634677613
   },
   {
-    "id": "item_49d7fa00e7d8",
-    "date": "2026-12-01",
-    "col": "paper",
-    "title": "Pressure-based machine learning modeling and predictive analysis of microfluidic droplet process parameters",
-    "sum": "化学工程与加工-过程强化（2026），吕雄涛，李雨涵，栾成宇，冯振宇，艾兴友，张润，薛平，陈科。",
-    "full_text": "",
-    "src": "Chemical Engineering and Processing - Process Intensification",
-    "url": "https://doi.org/10.1016/j.cep.2026.111157",
-    "pdf_url": "https://doi.org/10.2139/ssrn.6990686",
-    "code_url": "",
-    "rel": "OpenAlex · AI + 微流控核心研究",
-    "tags": [
-      "AI+微流控",
-      "液滴"
-    ],
-    "star": false,
-    "read": false,
-    "notes": "",
-    "paper": {
-      "authors": "Xiongtao Lv, Yuhan Li, Yucheng Luan, Zhenyu Feng, Xingyou Ai, Run Zhang, Ping Xue, Ke Chen",
-      "journal": "Chemical Engineering and Processing - Process Intensification",
-      "year": "2026",
-      "doi": "10.1016/j.cep.2026.111157",
-      "cited_by": 0,
-      "is_oa": true
-    },
-    "ai": {
-      "title_zh": "基于压力的机器学习建模和微流体液滴过程参数的预测分析",
-      "abstract_zh": "化学工程与加工-过程强化（2026），吕雄涛，李雨涵，栾成宇，冯振宇，艾兴友，张润，薛平，陈科。",
-      "tldr": "化学工程与加工-过程强化（2026），吕雄涛，李雨涵，栾成宇，冯振宇，艾兴友，张润，薛平，陈科。",
-      "card_summary": "**化学工程与加工-过程强化（2026）**，吕雄涛，李雨涵，栾成宇，冯振宇，艾兴友，张润，薛平，陈科。",
-      "model": "自动中文编译"
-    },
-    "created": 1796631939341,
-    "updated": 1796634677613
-  },
-  {
     "id": "item_1968e192bd9d",
     "date": "2026-12-01",
     "col": "paper",
@@ -3987,6 +4080,51 @@
     },
     "created": 1796631939341,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_ed2d8cac9c79",
+    "date": "2026-11-30",
+    "fetched_date": "2026-12-08",
+    "col": "paper",
+    "title": "Micromachines, Vol. 17, Pages 1401: Magnetron-Sputtered MEMS Bi-Planar Coils for Chip-Scale SERF Magnetometry and Ultra-Low-Field NMR Relaxometry",
+    "sum": "Micromachines doi: 10.3390/mi17121401 作者：姚晨志鹏孙银涛马艳杰张伦邹明志余彦斌王立波赵对于传统的3D线绕线圈来说，原子自旋传感器的微型化磁场补偿具有挑战性。",
+    "full_text": "Micromachines doi: 10.3390/mi17121401\n\nAuthors: Yao Chen Zhipeng Sun Yintao Ma Yanjie Zhang Lun Zou Mingzhi Yu Yanbin Wang Libo Zhao\n\nMiniaturizing magnetic-field compensation for atomic spin sensors is challenging with conventional 3D wire-wound coils. We report the MEMS design, fabrication and system-level validation of bi-planar coils for a chip-scale spin-exchange relaxation-free (SERF) atomic magnetometer. Confining conductors to two parallel planes provides a planar architecture for three-axis field generation. For an 8mm&times;8mm footprint with 7.5 mm plane separation, finite-element analysis predicts coil constants of 81.3nT/mA (in-plane) and 438.6nT/mA (normal), with 1.6% and 0.3% non-uniformity over the diagonal line of a 2&times;2&times;2mm3 target volume. Coils are patterned with 50 &micro;m traces and integrated into a 12&times;15&times;43 mm packaged head. The coil constants are calibrated by a reference-coil substitution method (giving 68.2 and 396.0 nT/mA; 16.1% and 9.7% below simulation). With 1 kHz modulation, the integrated noise floor reached 38fT/Hz1/2 and enabled ULF-NMR at 100 nT, resolving water-proton precession and linear CuSO4 relaxometry down to 50 &micro;M.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Micromachines",
+    "url": "https://www.mdpi.com/2072-666X/17/12/1401",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "开放获取微流控期刊",
+    "tags": [
+      "OA全文",
+      "Micromachines"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Yao Chen",
+      "journal": "Micromachines",
+      "year": "2026",
+      "doi": "10.3390/mi17121401"
+    },
+    "ai": {
+      "title_zh": "微型机械，卷。 17，第 1401 页：用于芯片级 SERF 磁力测量和超低场 NMR 弛豫测量的磁控溅射 MEMS 双平面线圈",
+      "abstract_zh": "Micromachines doi: 10.3390/mi17121401 作者：姚晨志鹏孙银涛马艳杰张伦邹明志余彦斌王立波赵对于传统的3D线绕线圈来说，原子自旋传感器的微型化磁场补偿具有挑战性。我们报告了芯片级自旋交换无弛豫 (SERF) 原子磁力计双平面线圈的 MEMS 设计、制造和系统级验证。将导体限制在两个平行平面上为三轴场生成提供了平面架构。\n\n对于平面间距为 7.5 mm 的 8mm×8mm 封装，有限元分析预测线圈常数为 81.3nT/mA（面内）和 438.6nT/mA（正常），2×2×2mm3 目标体积对角线上的不均匀性为 1.6% 和 0.3%。线圈采用 50 µm 迹线进行图案化，并集成到 12×15×43 mm 封装头中。线圈常数通过参考线圈替代方法进行校准（给出 68.2 和 396.0 nT/mA；比模拟低 16.1% 和 9.7%）。\n\n在 1 kHz 调制下，集成本底噪声达到 38fT/Hz1/2，并启用 100 nT 的 ULF-NMR，解析低至 50 µM 的水质子进动和线性 CuSO4 弛豫测量。",
+      "tldr": "Micromachines doi: 10.3390/mi17121401 作者：姚晨志鹏孙银涛马艳杰张伦邹明志余彦斌王立波赵对于传统的3D线绕线圈来说，原子自旋传感器的微型化磁场补偿具有挑战性。",
+      "card_summary": "Micromachines doi: 10.3390/mi17121401 作者：姚晨志鹏孙银涛马艳杰张伦邹明志余彦斌王立波赵对于传统的3D线绕线圈来说，原子自旋传感器的微型化磁场补偿具有挑战性。",
+      "problem": "Micromachines doi: 10.3390/mi17121401 作者：姚晨志鹏孙银涛马艳杰张伦邹明志余彦斌王立波赵对于传统的3D线绕线圈来说，原子自旋传感器的微型化磁场补偿具有挑战性。",
+      "method": "我们报告了芯片级自旋交换无弛豫 (SERF) 原子磁力计双平面线圈的 MEMS 设计、制造和系统级验证。 将导体限制在两个平行平面上为三轴场生成提供了平面架构。",
+      "result": "在 1 kHz 调制下，集成本底噪声达到 38fT/Hz1/2，并启用 100 nT 的 ULF-NMR，解析低至 50 µM 的水质子进动和线性 CuSO4 弛豫测量。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-08T14:40:46"
+    },
+    "source_type": "rss",
+    "created": 1796712034634,
+    "updated": 1796712034634
   },
   {
     "id": "item_b076bb4d93d8",
@@ -4920,196 +5058,6 @@
     "updated": 1796635479604
   },
   {
-    "id": "item_6d8dfbce472e",
-    "date": "2026-11-06",
-    "col": "topic",
-    "title": "Scale-up of microfluidic devices for high-throughput droplet production",
-    "sum": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。",
-    "full_text": "",
-    "src": "Elsevier eBooks",
-    "url": "https://doi.org/10.1016/b978-0-443-27306-3.00015-0",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "学者追踪 · 潘大伟（四川大学）",
-    "tags": [
-      "潘大伟",
-      "学者追踪",
-      "Elsevier eBooks"
-    ],
-    "star": false,
-    "read": true,
-    "notes": "",
-    "paper": {
-      "authors": "Dawei Pan",
-      "journal": "Elsevier eBooks",
-      "year": "2026",
-      "doi": "10.1016/b978-0-443-27306-3.00015-0",
-      "cited_by": 0,
-      "is_oa": false
-    },
-    "ai": {
-      "title_zh": "用于高通量液滴生产的微流体装置的放大",
-      "abstract_zh": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。",
-      "tldr": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。",
-      "card_summary": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。",
-      "model": "自动中文编译"
-    },
-    "created": 1796631941645,
-    "updated": 1796634677613
-  },
-  {
-    "id": "item_353194293cf0",
-    "date": "2026-11-06",
-    "col": "topic",
-    "title": "Controllable microfluidic dispersion of microscale fluids",
-    "sum": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。",
-    "full_text": "",
-    "src": "Elsevier eBooks",
-    "url": "https://doi.org/10.1016/b978-0-443-27306-3.00009-5",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "学者追踪 · 潘大伟（四川大学）",
-    "tags": [
-      "潘大伟",
-      "学者追踪",
-      "Elsevier eBooks"
-    ],
-    "star": false,
-    "read": true,
-    "notes": "",
-    "paper": {
-      "authors": "Dawei Pan",
-      "journal": "Elsevier eBooks",
-      "year": "2026",
-      "doi": "10.1016/b978-0-443-27306-3.00009-5",
-      "cited_by": 0,
-      "is_oa": false
-    },
-    "ai": {
-      "title_zh": "微尺度流体的可控微流体分散",
-      "abstract_zh": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。",
-      "tldr": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。",
-      "card_summary": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。",
-      "model": "自动中文编译"
-    },
-    "created": 1796631941645,
-    "updated": 1796634677613
-  },
-  {
-    "id": "item_ccffeba19a72",
-    "date": "2026-11-06",
-    "col": "topic",
-    "title": "Formation mechanisms of microfluidic droplets",
-    "sum": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。",
-    "full_text": "",
-    "src": "Elsevier eBooks",
-    "url": "https://doi.org/10.1016/b978-0-443-27306-3.00014-9",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "学者追踪 · 潘大伟（四川大学）",
-    "tags": [
-      "潘大伟",
-      "学者追踪",
-      "Elsevier eBooks"
-    ],
-    "star": false,
-    "read": true,
-    "notes": "",
-    "paper": {
-      "authors": "Dawei Pan",
-      "journal": "Elsevier eBooks",
-      "year": "2026",
-      "doi": "10.1016/b978-0-443-27306-3.00014-9",
-      "cited_by": 0,
-      "is_oa": false
-    },
-    "ai": {
-      "title_zh": "微流控液滴的形成机制",
-      "abstract_zh": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。",
-      "tldr": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。",
-      "card_summary": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。",
-      "model": "自动中文编译"
-    },
-    "created": 1796631941645,
-    "updated": 1796634677613
-  },
-  {
-    "id": "item_0bb3f9676197",
-    "date": "2026-11-06",
-    "col": "topic",
-    "title": "Hydrodynamics of multiphase flows in microfluidics",
-    "sum": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。",
-    "full_text": "",
-    "src": "Elsevier eBooks",
-    "url": "https://doi.org/10.1016/b978-0-443-27306-3.00007-1",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "学者追踪 · 潘大伟（四川大学）",
-    "tags": [
-      "潘大伟",
-      "学者追踪",
-      "Elsevier eBooks"
-    ],
-    "star": false,
-    "read": false,
-    "notes": "",
-    "paper": {
-      "authors": "Dawei Pan",
-      "journal": "Elsevier eBooks",
-      "year": "2026",
-      "doi": "10.1016/b978-0-443-27306-3.00007-1",
-      "cited_by": 0,
-      "is_oa": false
-    },
-    "ai": {
-      "title_zh": "微流体中多相流的流体动力学",
-      "abstract_zh": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。",
-      "tldr": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。",
-      "card_summary": "发表于 Elsevier eBooks（2026），作者：Dawei Pan。",
-      "model": "自动中文编译"
-    },
-    "created": 1796631941645,
-    "updated": 1796634677613
-  },
-  {
-    "id": "item_d4647ea5faee",
-    "date": "2026-11-06",
-    "col": "topic",
-    "title": "Smart microfluidic devices equipped with responsive nanocatalysts for tunable microreaction",
-    "sum": "发表于 Elsevier eBooks（2026），作者：Liang‐Yin Chu。",
-    "full_text": "",
-    "src": "Elsevier eBooks",
-    "url": "https://doi.org/10.1016/b978-0-443-27306-3.00005-8",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "学者追踪 · 褚良银团队（四川大学）",
-    "tags": [
-      "褚良银",
-      "学者追踪",
-      "Elsevier eBooks"
-    ],
-    "star": false,
-    "read": true,
-    "notes": "",
-    "paper": {
-      "authors": "Liang‐Yin Chu",
-      "journal": "Elsevier eBooks",
-      "year": "2026",
-      "doi": "10.1016/b978-0-443-27306-3.00005-8",
-      "cited_by": 0,
-      "is_oa": false
-    },
-    "ai": {
-      "title_zh": "配备响应纳米催化剂的智能微流体装置，用于可调微反应",
-      "abstract_zh": "发表于 Elsevier eBooks（2026），作者：Liang‐Yin Chu。",
-      "tldr": "发表于 Elsevier eBooks（2026），作者：Liang‐Yin Chu。",
-      "card_summary": "发表于 Elsevier eBooks（2026），作者：Liang‐Yin Chu。",
-      "model": "自动中文编译"
-    },
-    "created": 1796631939603,
-    "updated": 1796634677613
-  },
-  {
     "id": "item_912eaecf2ec2",
     "date": "2026-11-04",
     "fetched_date": "2026-12-07",
@@ -5268,43 +5216,6 @@
     "updated": 1796634677613
   },
   {
-    "id": "item_bb5051f10843",
-    "date": "2026-10-25",
-    "col": "topic",
-    "title": "Staged ammonia scrubbing for efficient purification of wet-process phosphoric acid in a microreaction system",
-    "sum": "发表于 Separation and Purification Technology（2026），作者：Xukun Zhang, Yu Chang, Jian Deng, Kai Wang, Guangsheng Luo。",
-    "full_text": "",
-    "src": "Separation and Purification Technology",
-    "url": "https://doi.org/10.1016/j.seppur.2026.140615",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "学者追踪 · 骆广生团队（清华大学）",
-    "tags": [
-      "骆广生",
-      "学者追踪"
-    ],
-    "star": false,
-    "read": true,
-    "notes": "",
-    "paper": {
-      "authors": "Xukun Zhang, Yu Chang, Jian Deng, Kai Wang, Guangsheng Luo",
-      "journal": "Separation and Purification Technology",
-      "year": "2026",
-      "doi": "10.1016/j.seppur.2026.140615",
-      "cited_by": 0,
-      "is_oa": false
-    },
-    "ai": {
-      "title_zh": "分级氨洗涤可有效纯化微反应系统中的湿法磷酸",
-      "abstract_zh": "发表于 Separation and Purification Technology（2026），作者：Xukun Zhang, Yu Chang, Jian Deng, Kai Wang, Guangsheng Luo。",
-      "tldr": "发表于 Separation and Purification Technology（2026），作者：Xukun Zhang, Yu Chang, Jian Deng, Kai Wang, Guangsheng Luo。",
-      "card_summary": "发表于 Separation and Purification Technology（2026），作者：Xukun Zhang, Yu Chang, Jian Deng, Kai Wang, Guangsheng Luo。",
-      "model": "自动中文编译"
-    },
-    "created": 1796631944948,
-    "updated": 1796634677613
-  },
-  {
     "id": "item_f0f7b76680f8",
     "date": "2026-10-21",
     "fetched_date": "2026-12-07",
@@ -5397,43 +5308,6 @@
       "generated_at": "2026-12-07T16:26:02"
     },
     "created": 1796631941436,
-    "updated": 1796634677613
-  },
-  {
-    "id": "item_757949880270",
-    "date": "2026-09-19",
-    "col": "topic",
-    "title": "A buffer microzone for controllable formation of viscous droplets in a T-junction microchannel",
-    "sum": "发表于 Chemical Engineering Science（2026），作者：郭增科, Jian Deng, Lin Sheng, Guangsheng Luo。",
-    "full_text": "",
-    "src": "Chemical Engineering Science",
-    "url": "https://doi.org/10.1016/j.ces.2026.125190",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "学者追踪 · 骆广生团队（清华大学）",
-    "tags": [
-      "骆广生",
-      "学者追踪"
-    ],
-    "star": false,
-    "read": true,
-    "notes": "",
-    "paper": {
-      "authors": "郭增科, Jian Deng, Lin Sheng, Guangsheng Luo",
-      "journal": "Chemical Engineering Science",
-      "year": "2026",
-      "doi": "10.1016/j.ces.2026.125190",
-      "cited_by": 0,
-      "is_oa": false
-    },
-    "ai": {
-      "title_zh": "用于在 T 形连接微通道中可控形成粘性液滴的缓冲微区",
-      "abstract_zh": "发表于 Chemical Engineering Science（2026），作者：郭增科, Jian Deng, Lin Sheng, Guangsheng Luo。",
-      "tldr": "发表于 Chemical Engineering Science（2026），作者：郭增科, Jian Deng, Lin Sheng, Guangsheng Luo。",
-      "card_summary": "发表于 Chemical Engineering Science（2026），作者：郭增科, Jian Deng, Lin Sheng, Guangsheng Luo。",
-      "model": "自动中文编译"
-    },
-    "created": 1796631944948,
     "updated": 1796634677613
   },
   {
@@ -5552,43 +5426,6 @@
       "method": "在此，使用正辛烷/苯甲酸/水和 MIBK/磷酸/水系统系统地研究了传质对微分散和聚结的影响。 这项工作阐明了传质在流型转变、微分散和液滴聚结中的不同作用。",
       "result": "这些结果提供了对微毛细管喷射流中传质效应的深入了解，并为在传质条件下调节微分散和液滴稳定性提供了指导。",
       "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。"
-    },
-    "created": 1796631944948,
-    "updated": 1796634677613
-  },
-  {
-    "id": "item_ae68247249e7",
-    "date": "2026-08-22",
-    "col": "topic",
-    "title": "Gas–liquid microchemical systems and their applications: A review",
-    "sum": "发表于 Chinese Journal of Chemical Engineering（2026），作者：Lin Sheng, Kai Wang, Jian Deng, Guangsheng Luo。",
-    "full_text": "",
-    "src": "Chinese Journal of Chemical Engineering",
-    "url": "https://doi.org/10.1016/j.cjche.2026.06.032",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "学者追踪 · 骆广生团队（清华大学）",
-    "tags": [
-      "骆广生",
-      "学者追踪"
-    ],
-    "star": false,
-    "read": false,
-    "notes": "",
-    "paper": {
-      "authors": "Lin Sheng, Kai Wang, Jian Deng, Guangsheng Luo",
-      "journal": "Chinese Journal of Chemical Engineering",
-      "year": "2026",
-      "doi": "10.1016/j.cjche.2026.06.032",
-      "cited_by": 0,
-      "is_oa": false
-    },
-    "ai": {
-      "title_zh": "气液微化学系统及其应用：综述",
-      "abstract_zh": "发表于 Chinese Journal of Chemical Engineering（2026），作者：Lin Sheng, Kai Wang, Jian Deng, Guangsheng Luo。",
-      "tldr": "发表于 Chinese Journal of Chemical Engineering（2026），作者：Lin Sheng, Kai Wang, Jian Deng, Guangsheng Luo。",
-      "card_summary": "发表于 Chinese Journal of Chemical Engineering（2026），作者：Lin Sheng, Kai Wang, Jian Deng, Guangsheng Luo。",
-      "model": "自动中文编译"
     },
     "created": 1796631944948,
     "updated": 1796634677613
@@ -5715,43 +5552,6 @@
     },
     "created": 1796635625711,
     "updated": 1796635625711
-  },
-  {
-    "id": "item_231549807739",
-    "date": "2026-08-05",
-    "col": "topic",
-    "title": "Decoupling dissolution and reaction for low-impurity synthesis of TDA through solvent-controlled activation and microreactor intensification",
-    "sum": "发表于 Chemical Engineering Journal（2026），作者：Ruobing Xin, Yongqi Pan, Libin Zhang, Yunlong Zhao, Yujun Wang, Qiang Chen, Guangsheng Luo。",
-    "full_text": "",
-    "src": "Chemical Engineering Journal",
-    "url": "https://doi.org/10.1016/j.cej.2026.180360",
-    "pdf_url": "https://doi.org/10.2139/ssrn.6932540",
-    "code_url": "",
-    "rel": "学者追踪 · 骆广生团队（清华大学）",
-    "tags": [
-      "骆广生",
-      "学者追踪"
-    ],
-    "star": false,
-    "read": false,
-    "notes": "",
-    "paper": {
-      "authors": "Ruobing Xin, Yongqi Pan, Libin Zhang, Yunlong Zhao, Yujun Wang, Qiang Chen, Guangsheng Luo",
-      "journal": "Chemical Engineering Journal",
-      "year": "2026",
-      "doi": "10.1016/j.cej.2026.180360",
-      "cited_by": 0,
-      "is_oa": true
-    },
-    "ai": {
-      "title_zh": "通过溶剂控制活化和微反应器强化解偶联溶解和反应低杂质合成 TDA",
-      "abstract_zh": "发表于 Chemical Engineering Journal（2026），作者：Ruobing Xin, Yongqi Pan, Libin Zhang, Yunlong Zhao, Yujun Wang, Qiang Chen, Guangsheng Luo。",
-      "tldr": "发表于 Chemical Engineering Journal（2026），作者：Ruobing Xin, Yongqi Pan, Libin Zhang, Yunlong Zhao, Yujun Wang, Qiang Chen, Guangsheng Luo。",
-      "card_summary": "发表于 Chemical Engineering Journal（2026），作者：Ruobing Xin, Yongqi Pan, Libin Zhang, Yunlong Zhao, Yujun Wang, Qiang Chen, Guangsheng Luo。",
-      "model": "自动中文编译"
-    },
-    "created": 1796631944948,
-    "updated": 1796634677613
   },
   {
     "id": "item_06272470beb0",
@@ -6074,43 +5874,6 @@
       "insight": "涉及方向：机器学习 / 代理模型、逆向设计、液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。"
     },
     "created": 1796631941436,
-    "updated": 1796634677613
-  },
-  {
-    "id": "item_61609232aa53",
-    "date": "2026-06-22",
-    "col": "topic",
-    "title": "Coalescence behavior of rising monodisperse microdroplets with rear-end collision",
-    "sum": "发表于 Chemical Engineering Science（2026），作者：Qichen Shang, Wenle Xu, Yu Chang, Jian Deng, Tong Qiu, Guangsheng Luo。",
-    "full_text": "",
-    "src": "Chemical Engineering Science",
-    "url": "https://doi.org/10.1016/j.ces.2026.124497",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "学者追踪 · 骆广生团队（清华大学）",
-    "tags": [
-      "骆广生",
-      "学者追踪"
-    ],
-    "star": false,
-    "read": false,
-    "notes": "",
-    "paper": {
-      "authors": "Qichen Shang, Wenle Xu, Yu Chang, Jian Deng, Tong Qiu, Guangsheng Luo",
-      "journal": "Chemical Engineering Science",
-      "year": "2026",
-      "doi": "10.1016/j.ces.2026.124497",
-      "cited_by": 1,
-      "is_oa": false
-    },
-    "ai": {
-      "title_zh": "后端碰撞时上升的单分散微滴的聚结行为",
-      "abstract_zh": "发表于 Chemical Engineering Science（2026），作者：Qichen Shang, Wenle Xu, Yu Chang, Jian Deng, Tong Qiu, Guangsheng Luo。",
-      "tldr": "发表于 Chemical Engineering Science（2026），作者：Qichen Shang, Wenle Xu, Yu Chang, Jian Deng, Tong Qiu, Guangsheng Luo。",
-      "card_summary": "发表于 Chemical Engineering Science（2026），作者：Qichen Shang, Wenle Xu, Yu Chang, Jian Deng, Tong Qiu, Guangsheng Luo。",
-      "model": "自动中文编译"
-    },
-    "created": 1796631944948,
     "updated": 1796634677613
   },
   {
