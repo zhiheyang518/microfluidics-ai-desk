@@ -352,6 +352,12 @@ body.ai-open .lg-dock{opacity:0;pointer-events:none;transform:translate(-50%,16p
 .art-byline{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:12.8px;color:var(--muted);padding-bottom:22px;border-bottom:1px solid var(--hairline);margin-bottom:26px}
 .doi-chip{display:inline-flex;align-items:center;padding:1.5px 8px;border-radius:6px;background:var(--page-bg);font-family:var(--mono);font-size:11.5px;color:var(--muted);transition:all .15s}
 .doi-chip:hover{color:var(--accent);text-decoration:none;background:var(--accent-soft)}
+.paper-links-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 18px;padding:9px 11px;border-radius:12px;background:var(--page-bg);border:1px solid var(--hairline-soft)}
+.paper-links-bar .pl-lbl{font-size:11.2px;font-weight:650;color:var(--muted);margin-right:2px}
+.pl-btn{display:inline-flex;align-items:center;gap:4px;height:26px;padding:0 10px;border-radius:99px;border:1px solid var(--hairline);background:var(--glass-strong);color:var(--ink-2);font-size:11.5px;font-weight:600;text-decoration:none;cursor:pointer;transition:all .16s}
+.pl-btn:hover{border-color:var(--accent-border);background:var(--accent-soft);color:var(--accent);transform:translateY(-1px)}
+.pl-btn.pdf{border-color:rgba(220,38,38,.25);background:var(--red-soft);color:var(--red)}
+.pl-btn.pdf:hover{background:rgba(220,38,38,.16);border-color:rgba(220,38,38,.45);color:var(--red)}
 
 /* 杂志感 AI 摘要与四维精读卡片（含 Magic UI 指针微光） */
 .ai-summary{position:relative;overflow:hidden;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 6%,var(--card-bg)) 0%,color-mix(in srgb,var(--accent) 3%,var(--page-bg)) 100%);border:1px solid var(--accent-border);border-left:3.5px solid var(--accent);border-radius:16px;padding:20px 24px;margin-bottom:30px;transition:box-shadow .22s var(--ease-spring)}
@@ -789,6 +795,8 @@ const $=s=>document.querySelector(s);
 const $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'';
+const isRealPdf=u=>!!(u&&/(\.pdf(\?|$|#)|arxiv\.org\/pdf|biorxiv\.org|medrxiv\.org|pmc\.ncbi|zenodo\.org|frontiersin\.org)/i.test(u));
+const doiHref=d=>'https://doi.org/'+String(d||'').trim().replace(/^https?:\/\/(dx\.)?doi\.org\//i,'').split('/').map(encodeURIComponent).join('/');
 const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;};
 const uid=()=>'item_'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 
@@ -1099,7 +1107,7 @@ function renderReader(){
           <button class="ibtn" data-act="cite" data-id="${cur.id}" title="复制引用格式">${icon('quote')}</button>
           ${cur.repo?`<a class="btn btn-sm btn-soft" href="${esc(cur.url)}" target="_blank" rel="noopener">${icon('code')} GitHub ★${cur.repo.stars}</a>`:''}
           ${cur.trial?`<a class="btn btn-sm btn-soft" href="${esc(cur.url)}" target="_blank" rel="noopener">${icon('heart')} ${esc(cur.trial.nct_id)}</a>`:''}
-          ${cur.pdf_url?`<a class="btn btn-sm btn-soft" href="${esc(cur.pdf_url)}" target="_blank" rel="noopener">${icon('file')} PDF</a>`:''}
+          ${isRealPdf(cur.pdf_url)?`<a class="btn btn-sm btn-soft" href="${esc(cur.pdf_url)}" target="_blank" rel="noopener">${icon('file')} PDF</a>`:''}
           ${cur.url?`<a class="ibtn" href="${esc(cur.url)}" target="_blank" rel="noopener" title="打开原网页">${icon('ext')}</a>`:''}
           <button class="ibtn" data-act="edit-item" data-id="${cur.id}" title="编辑">${icon('edit')}</button>
           <button class="ibtn ${S.showAside?'on':''}" data-act="toggle-aside" title="显示/隐藏右侧情报助手栏">${icon('panelRight')}</button>
@@ -1116,17 +1124,26 @@ function renderReader(){
             ${cur.repo?`<span class="meta-pill ok">★ ${cur.repo.stars} Stars · ${cur.repo.forks} Forks · ${esc(cur.repo.language)}</span>`:''}
             ${cur.trial?`<span class="meta-pill" style="background:var(--rose-soft);color:var(--rose);font-weight:600">${esc(cur.trial.nct_id)} · ${esc(cur.trial.status)}</span>`:''}
             ${!paper&&!cur.repo&&!cur.trial&&origBody.length>=200?`<span class="meta-pill ok">● 纯净原文 · ${origBody.length} 字</span>`:''}
-            ${paper&&cur.pdf_url?`<span class="meta-pill" style="background:var(--red-soft);color:var(--red);font-weight:600">PDF 可直达</span>`:''}
+            ${paper&&isRealPdf(cur.pdf_url)?`<span class="meta-pill" style="background:var(--red-soft);color:var(--red);font-weight:600">PDF 可直达</span>`:''}
           </div>
 
           <h1 class="art-title">${renderMath(zhTitle(cur))}</h1>
           ${ai.title_zh&&ai.title_zh!==cur.title?`<p class="art-en-title">${renderMath(cur.title)}</p>`:''}
           <div class="art-byline">
             ${p.authors?`<span>作者：${esc(p.authors)}</span>`:`<span>来源：${esc(cur.src)}</span>`}
-            ${p.doi?`<a class="doi-chip" href="https://doi.org/${encodeURIComponent(p.doi)}" target="_blank" rel="noopener">DOI: ${esc(p.doi)} ↗</a>`:''}
+            ${p.doi?`<a class="doi-chip" href="${esc(doiHref(p.doi))}" target="_blank" rel="noopener">DOI: ${esc(p.doi)} ↗</a>`:''}
             ${p.cited_by?`<span>被引 ${p.cited_by} 次</span>`:''}
             ${cur.repo&&cur.repo.license?`<span class="doi-chip">License: ${esc(cur.repo.license)}</span>`:''}
           </div>
+          ${paper?`<div class="paper-links-bar">
+            <span class="pl-lbl">多渠道直达：</span>
+            ${isRealPdf(cur.pdf_url)?`<a class="pl-btn pdf" href="${esc(cur.pdf_url)}" target="_blank" rel="noopener">📄 PDF 直达 ↗</a>`:''}
+            ${cur.url?`<a class="pl-btn" href="${esc(cur.url)}" target="_blank" rel="noopener">🌐 出版社原文 ↗</a>`:''}
+            <a class="pl-btn" href="https://xueshu.baidu.com/s?wd=${encodeURIComponent(cur.title||zhTitle(cur))}" target="_blank" rel="noopener">🔍 百度学术（国内直连）↗</a>
+            <a class="pl-btn" href="https://www.semanticscholar.org/search?q=${encodeURIComponent(p.doi||cur.title)}" target="_blank" rel="noopener">🎓 Semantic Scholar ↗</a>
+            <a class="pl-btn" href="https://scholar.google.com/scholar?q=${encodeURIComponent(p.doi||cur.title)}" target="_blank" rel="noopener">📚 Google 学术 ↗</a>
+            <button class="pl-btn" data-act="copy-paper-ref" data-v="${esc(p.doi||cur.title)}">📋 复制 ${p.doi?'DOI':'标题'}</button>
+          </div>`:''}
 
           <section class="ai-summary spotlight">
             <div class="ai-sum-head">${icon('spark')}<span>${has4D?'AI 论文精读速览':'AI 核心提炼'}</span><span class="ai-sum-badge">${esc(ai.model||'自动简体编译')}</span></div>
@@ -1140,7 +1157,9 @@ function renderReader(){
 
           <div class="art-sec-div"><span>${cur.repo?'开源仓库详情':(paper?'中文摘要译文':'完整正文')}</span></div>
           <div class="art-content" id="art-body-live">
-            ${zhBody.split(/\n{2,}/).filter(Boolean).map(para=>`<p>${renderMath(para).replace(/\n/g,'<br>')}</p>`).join('')||'<p class="muted">暂无正文内容</p>'}
+            ${(paper&&(/该论文近期在线发表于|发表于.*作者[：:]/.test(zhBody)&&zhBody.length<220))
+              ?'<p class="muted">该论文发表于闭源期刊（如 Elsevier / ScienceDirect），出版社未向 RSS 与开放索引库公开全文摘要。请直接点击上方 <strong>「🔍 百度学术（国内直连）」</strong>、<strong>「🎓 Semantic Scholar」</strong> 或 <strong>「🌐 出版社原文」</strong> 查看完整摘要与 PDF，或点击右下角 <strong>「AI 副驾」</strong> 围绕标题与同主题文献进行解读。</p>'
+              :(zhBody.split(/\n{2,}/).filter(Boolean).map(para=>`<p>${renderMath(para).replace(/\n/g,'<br>')}</p>`).join('')||(paper?'<p class="muted">该出版社暂未向开放索引库公开全文摘要，建议直接点击上方「百度学术（国内直连）」或「Semantic Scholar」查看摘要与免费 PDF，或点击右下角「AI 副驾」解读相关技术背景。</p>':'<p class="muted">暂无正文内容</p>'))}
           </div>
 
           ${showOrig&&!cur.repo?`<details class="art-orig-fold"><summary>展开查看英文原文（${origBody.length} 字符）</summary><div class="art-content" style="font-size:14.2px;line-height:1.82;color:var(--muted);text-align:left">${origBody.split(/\n{2,}/).filter(Boolean).map(para=>`<p>${renderMath(para)}</p>`).join('')}</div></details>`:''}
@@ -2211,6 +2230,7 @@ document.addEventListener('click',async e=>{
     }
     case 'sel-search':{const t=AI_STATE.selText;hideSelPill();if(t){S.mode='reader';S.ch='all';S.q=t;$('#q').value=t;S.activeId=null;S._animFeed=true;render();toast(`已全库搜索「${t}」`);}break;}
     case 'sel-copy':{const t=AI_STATE.selText;hideSelPill();if(t)copyText(t).then(()=>toast('已复制选中内容'));break;}
+    case 'copy-paper-ref':{if(v)copyText(v).then(()=>toast('已复制：'+v.slice(0,48)));break;}
     case 'ai-open':{AI_STATE.open=true;renderAiDrawer();setTimeout(()=>$('#ai-input')?.focus(),120);break;}
     case 'ai-close':{AI_STATE.open=false;renderAiDrawer();break;}
     case 'ai-toggle-cfg':{AI_STATE.showCfg=!AI_STATE.showCfg;renderAiDrawer();break;}
