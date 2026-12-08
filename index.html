@@ -989,7 +989,7 @@ function renderSidebar(){
   st.textContent=S.live?lf:(isWebHost?`云端 ${lf}`:'离线模式');
   st.title=S.live?`本地服务在线 · 最近同步 ${lf}`:(isWebHost?`GitHub Pages 云端托管 · 每日 08:15 自动更新（上次 ${lf}）`:'离线静态浏览模式');
 
-  const modes=[['morning','早报','spark'],['digest','简报','news'],['reader','订阅','inbox'],['companies','企业','building']];
+  const modes=[['morning','早报','spark'],['reader','订阅','inbox'],['companies','企业','building'],['digest','简报','news']];
   const mIdx=Math.max(0,modes.findIndex(m=>m[0]===S.mode));
   const ms=$('#mode-strip');
   if(!ms.querySelector('.glass-lens')){
