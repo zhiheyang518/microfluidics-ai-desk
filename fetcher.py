@@ -1281,29 +1281,33 @@ def fetch_openalex_scholars(cfg: dict) -> tuple[list[dict], list[dict]]:
     for sc in cfg.get("sources", {}).get("openalex_scholars", []):
         name = sc.get("name", "学者追踪")
         author_q = sc.get("author_query", "")
+        inst_hint = (sc.get("institution_hint") or "").lower()
         topic_f = (sc.get("topic_filter") or "").lower()
-        per_page = int(sc.get("per_page", 5))
+        per_page = int(sc.get("per_page", 8))
         try:
-            # 1) 搜索匹配该学者的 OpenAlex ID
+            # 1) 搜索匹配该学者的 OpenAlex ID（按所属机构精准消歧，避免重名误匹配）
             aq = urllib.parse.quote(author_q)
-            adata = http_get_json(f"https://api.openalex.org/authors?search={aq}&per-page=5", timeout=15)
+            adata = http_get_json(f"https://api.openalex.org/authors?search={aq}&per-page=12", timeout=15)
             authors = adata.get("results") or []
             author_id = ""
+            hints = [inst_hint] if inst_hint else ["sichuan", "tsinghua", "harvard", "eth"]
             for a in authors:
                 insts = " ".join(
                     (i.get("display_name") or "") for i in (a.get("affiliations") or []) for i in [i.get("institution") or {}]
                 ).lower()
-                if any(k in insts for k in ("sichuan", "tsinghua")):
+                last_insts = " ".join((x.get("display_name") or "") for x in (a.get("last_known_institutions") or [])).lower()
+                all_inst = f"{insts} {last_insts}"
+                if any(k and k in all_inst for k in hints):
                     author_id = (a.get("id") or "").rsplit("/", 1)[-1]
                     break
             if not author_id and authors:
                 author_id = (authors[0].get("id") or "").rsplit("/", 1)[-1]
 
             if author_id:
-                wurl = f"https://api.openalex.org/works?filter=author.id:{author_id},has_abstract:true&sort=publication_date:desc&per-page={per_page * 2}"
+                wurl = f"https://api.openalex.org/works?filter=author.id:{author_id},has_abstract:true&sort=publication_date:desc&per-page={min(per_page * 3, 35)}"
             else:
                 q_str = urllib.parse.quote(f"{author_q} {topic_f}".strip())
-                wurl = f"https://api.openalex.org/works?search={q_str}&filter=has_abstract:true&sort=publication_date:desc&per-page={per_page * 2}"
+                wurl = f"https://api.openalex.org/works?search={q_str}&filter=has_abstract:true&sort=publication_date:desc&per-page={min(per_page * 3, 35)}"
 
             results = http_get_json(wurl, timeout=16).get("results") or []
             cnt = 0

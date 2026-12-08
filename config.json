@@ -35,27 +35,75 @@
     ],
     "openalex_scholars": [
       {
-        "name": "褚良银团队（四川大学）",
+        "name": "褚良银教授团队（四川大学）",
         "author_query": "Liang-Yin Chu",
+        "institution_hint": "sichuan",
         "topic_filter": "microfluid",
         "col": "topic",
-        "tags": ["褚良银", "学者追踪"],
-        "per_page": 6
+        "tags": ["褚良银", "川大团队", "学者追踪"],
+        "per_page": 12
       },
       {
-        "name": "潘大伟（四川大学）",
+        "name": "潘大伟博士/教授（四川大学）",
         "author_query": "Da-Wei Pan",
-        "topic_filter": "microfluid",
-        "col": "topic",
-        "tags": ["潘大伟", "学者追踪"],
-        "per_page": 4
-      },
-      {
-        "name": "骆广生团队（清华大学）",
-        "author_query": "Guangsheng Luo",
+        "institution_hint": "sichuan",
         "topic_filter": "micro",
         "col": "topic",
-        "tags": ["骆广生", "学者追踪"],
+        "tags": ["潘大伟", "川大团队", "学者追踪"],
+        "per_page": 10
+      },
+      {
+        "name": "谢锐教授（四川大学褚良银团队）",
+        "author_query": "Rui Xie",
+        "institution_hint": "sichuan",
+        "topic_filter": "microfluid",
+        "col": "topic",
+        "tags": ["谢锐", "川大团队", "学者追踪"],
+        "per_page": 8
+      },
+      {
+        "name": "骆广生教授团队（清华大学）",
+        "author_query": "Guangsheng Luo",
+        "institution_hint": "tsinghua",
+        "topic_filter": "micro",
+        "col": "topic",
+        "tags": ["骆广生", "清华团队", "学者追踪"],
+        "per_page": 12
+      },
+      {
+        "name": "王凯教授/博士（清华大学微化工AI）",
+        "author_query": "Kai Wang",
+        "institution_hint": "tsinghua",
+        "topic_filter": "micro",
+        "col": "topic",
+        "tags": ["王凯", "清华团队", "学者追踪"],
+        "per_page": 10
+      },
+      {
+        "name": "徐建鸿教授（清华大学液滴微流控）",
+        "author_query": "Jianhong Xu",
+        "institution_hint": "tsinghua",
+        "topic_filter": "microfluid",
+        "col": "topic",
+        "tags": ["徐建鸿", "清华团队", "学者追踪"],
+        "per_page": 8
+      },
+      {
+        "name": "David A. Weitz 教授（哈佛液滴微流控）",
+        "author_query": "David A. Weitz",
+        "institution_hint": "harvard",
+        "topic_filter": "microfluid",
+        "col": "topic",
+        "tags": ["David Weitz", "国际泰斗", "学者追踪"],
+        "per_page": 8
+      },
+      {
+        "name": "Andrew J. deMello 教授（ETH 微流控AI）",
+        "author_query": "Andrew J. deMello",
+        "institution_hint": "eth",
+        "topic_filter": "microfluid",
+        "col": "topic",
+        "tags": ["Andrew deMello", "国际泰斗", "学者追踪"],
         "per_page": 6
       }
     ],
