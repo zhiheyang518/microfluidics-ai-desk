@@ -592,6 +592,27 @@ body.ai-open .lg-dock{opacity:0;pointer-events:none;transform:translate(-50%,16p
 .aid-scope button.active{color:var(--accent)}
 .aid-ctx{margin:9px 16px 0;padding:8px 11px;border-radius:11px;background:var(--page-bg);border:1px solid var(--hairline-soft);font-size:11.8px;color:var(--muted);display:flex;align-items:center;gap:7px}
 .aid-ctx strong{color:var(--ink-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.ai-cfg-box{margin:10px 16px 0;padding:12px 13px;border-radius:14px;background:var(--page-bg);border:1px solid var(--accent-border);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:8px;font-size:12px}
+.ai-cfg-presets{display:flex;flex-wrap:wrap;gap:5px}
+.ai-cfg-presets button{border:1px solid var(--hairline);background:var(--glass-strong);color:var(--ink-2);border-radius:99px;padding:3px 9px;font-size:11px;font-weight:600;transition:all .15s}
+.ai-cfg-presets button.on,.ai-cfg-presets button:hover{border-color:var(--accent-border);background:var(--accent-soft);color:var(--accent)}
+.ai-cfg-row{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.ai-cfg-box input{width:100%;padding:6px 9px;border-radius:8px;border:1px solid var(--hairline);background:var(--glass-strong);color:var(--ink);font-size:11.8px;outline:none}
+.ai-cfg-box input:focus{border-color:var(--accent)}
+.ai-ans-body h4{margin:10px 0 5px;font-size:13px;font-weight:720;color:var(--ink)}
+.ai-ans-body h4:first-child{margin-top:0}
+.ai-ans-body ul{margin:4px 0 8px;padding-left:18px;display:flex;flex-direction:column;gap:4px}
+.ai-ans-body li{line-height:1.68;color:var(--ink-2)}
+.ai-ans-body code{padding:1px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent);font-size:11.5px;font-family:ui-monospace,Consolas,monospace}
+.ai-tbl-wrap{overflow-x:auto;margin:8px 0;border-radius:10px;border:1px solid var(--hairline)}
+.ai-tbl{width:100%;border-collapse:collapse;font-size:11.6px;line-height:1.5}
+.ai-tbl th{background:var(--page-bg);color:var(--ink);font-weight:700;text-align:left;padding:6px 8px;border-bottom:1px solid var(--hairline)}
+.ai-tbl td{padding:6px 8px;border-bottom:1px solid var(--hairline-soft);color:var(--ink-2);vertical-align:top}
+.ai-tbl tr:last-child td{border-bottom:0}
+.ai-followups{margin-top:10px;padding-top:9px;border-top:1px dashed var(--hairline);display:flex;flex-direction:column;gap:5px}
+.ai-fup{text-align:left;border:1px solid var(--hairline);background:var(--page-bg);color:var(--ink-2);border-radius:9px;padding:6px 10px;font-size:11.8px;font-weight:550;display:flex;align-items:center;gap:6px;transition:all .16s}
+.ai-fup:hover{border-color:var(--accent-border);background:var(--accent-soft);color:var(--accent);transform:translateX(2px)}
+.ai-cursor{display:inline-block;width:6px;height:13px;margin-left:3px;border-radius:2px;background:var(--accent);vertical-align:middle;animation:dotBounce 1s infinite}
 .aid-msgs{flex:1;overflow:auto;padding:14px 16px 18px;display:flex;flex-direction:column;gap:12px;scroll-behavior:smooth}
 .aid-empty{padding:12px 4px;display:flex;flex-direction:column;gap:12px}
 .aid-hero{font-size:13.3px;line-height:1.7;color:var(--ink-2);margin:0}
@@ -1687,6 +1708,53 @@ document.addEventListener('mouseup',e=>{
 });
 document.addEventListener('mousedown',e=>{if(!e.target.closest('#sel-pill'))hideSelPill();});
 
+const BYOK_PRESETS={
+  deepseek:{name:'DeepSeek',base_url:'https://api.deepseek.com/v1',model:'deepseek-chat'},
+  qwen:{name:'通义千问',base_url:'https://dashscope.aliyuncs.com/compatible-mode/v1',model:'qwen-plus'},
+  zhipu:{name:'智谱 GLM',base_url:'https://open.bigmodel.cn/api/paas/v4',model:'glm-4-flash'},
+  kimi:{name:'Kimi',base_url:'https://api.moonshot.cn/v1',model:'moonshot-v1-8k'},
+  gemini:{name:'Gemini',base_url:'https://generativelanguage.googleapis.com/v1beta/openai',model:'gemini-2.5-flash'},
+  openai:{name:'OpenAI',base_url:'https://api.openai.com/v1',model:'gpt-4o-mini'}
+};
+function loadByokLlm(){
+  try{return JSON.parse(localStorage.getItem('aimf_byok_llm')||'null')||{provider:'deepseek',base_url:BYOK_PRESETS.deepseek.base_url,model:BYOK_PRESETS.deepseek.model,api_key:''};}
+  catch(e){return {provider:'deepseek',base_url:BYOK_PRESETS.deepseek.base_url,model:BYOK_PRESETS.deepseek.model,api_key:''};}
+}
+function saveByokLlm(cfg){try{localStorage.setItem('aimf_byok_llm',JSON.stringify(cfg));}catch(e){}}
+function byokReady(){const c=loadByokLlm();return !!(c.api_key&&c.api_key.trim()&&c.base_url&&c.model);}
+
+function renderAiMd(md){
+  const lines=String(md||'').replace(/\r\n/g,'\n').split('\n');
+  let html='',inUl=false,tblRows=[];
+  const flushUl=()=>{if(inUl){html+='</ul>';inUl=false;}};
+  const inlineFmt=s=>renderBold(s).replace(/`([^`]+)`/g,'<code>$1</code>');
+  const flushTbl=()=>{
+    if(!tblRows.length)return;
+    const rows=tblRows.filter(r=>!/^\|?[\s:-]+\|[\s|:-]*$/.test(r.trim()));
+    if(rows.length){
+      const parseR=r=>r.trim().replace(/^\||\|$/g,'').split('|').map(c=>inlineFmt(c.trim()));
+      const head=parseR(rows[0]);
+      const body=rows.slice(1).map(parseR);
+      html+=`<div class="ai-tbl-wrap"><table class="ai-tbl"><thead><tr>${head.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${body.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+    }
+    tblRows=[];
+  };
+  for(const raw of lines){
+    const line=raw.trim();
+    if(line.startsWith('|')&&line.endsWith('|')){flushUl();tblRows.push(line);continue;}
+    flushTbl();
+    if(!line){flushUl();continue;}
+    const hm=line.match(/^#{1,4}\s+(.+)$/);
+    if(hm){flushUl();html+=`<h4>${inlineFmt(hm[1])}</h4>`;continue;}
+    const lm=line.match(/^(?:[-•*]|\d+\.)\s+(.+)$/);
+    if(lm){if(!inUl){html+='<ul>';inUl=true;}html+=`<li>${inlineFmt(lm[1])}</li>`;continue;}
+    flushUl();
+    html+=`<p>${inlineFmt(line)}</p>`;
+  }
+  flushUl();flushTbl();
+  return html||'<p></p>';
+}
+
 function renderAiDrawer(){
   const d=$('#ai-drawer'),fab=$('#ai-fab');if(!d)return;
   d.classList.toggle('open',AI_STATE.open);
@@ -1696,40 +1764,61 @@ function renderAiDrawer(){
   if(!AI_STATE.open)return;
 
   const cur=S.items.find(x=>x.id===S.activeId)||null;
-  const llmOn=!!(S.config&&S.config.llm&&S.config.llm.ready);
+  const byok=loadByokLlm();
+  const srvLlmOn=!!(S.config&&S.config.llm&&S.config.llm.ready);
+  const byokOn=byokReady();
+  const llmLabel=byokOn?`已直连 ${byok.model}（流式）`:(srvLlmOn?`本地服务大模型 · ${S.config.llm.model}`:'智能研判引擎 · 点右侧可直连大模型');
   const prompts=AI_STATE.scope==='article'&&cur?[
     '这篇文章的核心创新点与方法亮点是什么？',
     '提取原文中的关键量化指标与实验数据',
     '结合本库 20 家微流控企业，有哪些同类竞品或借鉴点？',
     '帮我整理一段 100 字以内、可直接用于汇报的精炼摘要'
   ]:[
-    '近期哪些微流控或微球公司拿了融资？',
+    '总结本期微流控与 AI 最值得关注的 3 个趋势',
     '对比毫厘科技、Dolomite 与澎赞生物的微球路线',
-    '器官芯片与 FDA 监管最近有哪些关键进展？',
-    '推荐几个值得研发团队参考的微流控与 PINN 开源工具'
+    '近期哪些微流控或器官芯片公司拿了融资？',
+    '推荐几个可直接复用的微流控与 PINN 开源工具'
   ];
+
+  const cfgHTML=AI_STATE.showCfg?`<div class="ai-cfg-box">
+    <div style="display:flex;align-items:center;justify-content:space-between">
+      <strong>⚡ 浏览器直连大模型（公网可用）</strong>
+      <span class="muted" style="font-size:10.5px">Key 仅存本机浏览器，不上传云端</span>
+    </div>
+    <div class="ai-cfg-presets">${Object.entries(BYOK_PRESETS).map(([k,p])=>`<button class="${byok.provider===k?'on':''}" data-act="byok-preset" data-v="${k}">${p.name}</button>`).join('')}</div>
+    <div class="ai-cfg-row">
+      <input id="byok-url" placeholder="Base URL（OpenAI 兼容）" value="${esc(byok.base_url||'')}">
+      <input id="byok-model" placeholder="模型名（如 deepseek-chat）" value="${esc(byok.model||'')}">
+    </div>
+    <input id="byok-key" type="password" placeholder="粘贴你的 API Key（如 sk-...，留空则使用免 Key 智能引擎）" value="${esc(byok.api_key||'')}">
+    <div style="display:flex;gap:6px;justify-content:flex-end">
+      ${byokOn?`<button class="btn" style="height:28px;font-size:11.5px" data-act="byok-clear">清除 Key</button>`:''}
+      <button class="btn primary" style="height:28px;font-size:11.5px" data-act="byok-save">保存并启用</button>
+    </div>
+  </div>`:'';
 
   const msgsHTML=AI_STATE.msgs.length?AI_STATE.msgs.map((m,idx)=>{
     if(m.role==='user'){
       return `<div class="msg-u">${m.sel?`<span class="q-sel">「${esc(m.sel.slice(0,72))}${m.sel.length>72?'…':''}」</span>`:''}${esc(m.content)}</div>`;
     }
-    if(m.loading){
-      return `<div class="msg-a"><div class="ai-dots"><i></i><i></i><i></i><span class="muted small" style="margin-left:6px">正在检索情报库并组织回答…</span></div></div>`;
+    if(m.loading&&!m.content){
+      return `<div class="msg-a"><div class="ai-dots"><i></i><i></i><i></i><span class="muted small" style="margin-left:6px">正在检索情报库并深度研判…</span></div></div>`;
     }
-    const bodyHTML=String(m.content||'').split(/\n{2,}/).filter(Boolean).map(p=>`<p>${renderBold(p).replace(/\n/g,'<br>')}</p>`).join('');
-    const cites=m.citations||[],cos=m.companies||[];
+    const bodyHTML=renderAiMd(m.content||'')+(m.streaming?'<span class="ai-cursor"></span>':'');
+    const cites=m.citations||[],cos=m.companies||[],fups=m.followups||[];
     return `<div class="msg-a">
       <div class="ai-ans-body" id="ai-ans-${idx}">${bodyHTML}</div>
       ${cites.length?`<div class="msg-cites"><div class="cite-lbl">参考来源（点击直达正文）</div>${cites.map(c=>`<button class="cite-card" data-act="jump-read" data-id="${esc(c.id)}"><span class="cat-pill ${esc(c.col)}" style="padding:1px 7px;font-size:10.5px">${COL_LABEL[c.col]||'情报'}</span><span class="t">${esc(c.title)}</span><span class="muted" style="font-size:10.5px;flex:none">${esc((c.date||'').slice(5))}</span></button>`).join('')}</div>`:''}
-      ${cos.length?`<div class="msg-cites"><div class="cite-lbl">关联企业档案</div><div class="kw-wrap">${cos.map(c=>`<button class="kw-chip" data-act="open-company" data-id="${esc(c.id)}">${esc(c.name)} · ${esc(c.top_product||'详情')} ↗</button>`).join('')}</div></div>`:''}
+      ${cos.length?`<div class="msg-cites"><div class="cite-lbl">关联企业档案</div><div class="kw-wrap">${cos.map(c=>`<button class="kw-chip" data-act="open-company" data-id="${esc(c.id)}">${esc(c.name)} · ${esc(c.top_product||'档案')} ↗</button>`).join('')}</div></div>`:''}
+      ${(!m.streaming&&fups.length&&idx===AI_STATE.msgs.length-1)?`<div class="ai-followups"><div class="cite-lbl">猜你想继续追问</div>${fups.map(q=>`<button class="ai-fup" data-act="ai-prompt" data-v="${esc(q)}"><span>↳</span><span>${esc(q)}</span></button>`).join('')}</div>`:''}
       <div class="msg-acts">
-        <span>${esc(m.model||'本地检索引擎')}</span>
+        <span>${esc(m.model||'智能研判引擎')}</span>
         <button style="margin-left:auto" data-act="ai-to-note" data-v="${idx}">${icon('edit')} 存入批注</button>
         <button data-act="ai-copy" data-v="${idx}">${icon('copy')} 复制</button>
       </div>
     </div>`;
   }).join(''):`<div class="aid-empty">
-    <p class="aid-hero">${AI_STATE.scope==='article'&&cur?`你可以直接针对当前文章追问技术细节、指标或竞品对照；在正文中<strong>鼠标划词</strong>也能随时唤起液态玻璃胶囊提问。`:`已挂载全库 <strong>${S.items.length} 条</strong>微流控/AI 情报（含融资、专利、临床、顶刊、开源）与 <strong>${S.companies.length} 家</strong>企业档案，回答自动附可点击出处。`}</p>
+    <p class="aid-hero">${AI_STATE.scope==='article'&&cur?`你可以直接针对当前文章追问技术细节、指标或竞品对照；在正文中<strong>鼠标划词</strong>也能随时唤起液态玻璃胶囊提问。`:`已挂载全库 <strong>${S.items.length} 条</strong>微流控/AI 情报（含融资、专利、临床、顶刊、开源）与 <strong>${S.companies.length} 家</strong>企业档案，支持对比表格、趋势研判与可点击出处；右上角 <strong>⚡模型</strong> 可在公网直连 DeepSeek / 通义千问等真大模型。`}</p>
     <div class="aid-chips">${prompts.map(q=>`<button class="aid-chip" data-act="ai-prompt" data-v="${esc(q)}">${icon('spark')}<span>${esc(q)}</span></button>`).join('')}</div>
   </div>`;
 
@@ -1738,13 +1827,15 @@ function renderAiDrawer(){
       <span class="ai-orb-ic">${icon('spark')}</span>
       <div>
         <div class="aid-title">AI 情报副驾</div>
-        <div class="muted" style="font-size:11px;cursor:pointer" data-act="settings">${llmOn?`大模型已连接 · ${esc(S.config.llm.model)}`:'免 Key 本地智能检索 · 点此配大模型 Key'}</div>
+        <div class="muted" style="font-size:11px;cursor:pointer" data-act="ai-toggle-cfg">${esc(llmLabel)}</div>
       </div>
-      <div style="margin-left:auto;display:flex;gap:2px">
+      <div style="margin-left:auto;display:flex;gap:4px;align-items:center">
+        <button class="btn" style="height:26px;padding:0 9px;font-size:11.5px;border-radius:99px;${byokOn?'border-color:var(--accent-border);color:var(--accent);background:var(--accent-soft)':''}" data-act="ai-toggle-cfg" title="在浏览器直连 DeepSeek/千问/Gemini 等大模型">⚡ ${byokOn?'已连模型':'接模型'}</button>
         ${AI_STATE.msgs.length?`<button class="ibtn" data-act="ai-clear" title="清空对话">${icon('trash')}</button>`:''}
         <button class="ibtn" data-act="ai-close" title="收起副驾（Esc）">${icon('x')}</button>
       </div>
     </div>
+    ${cfgHTML}
     <div class="aid-scope">
       <div class="aid-lens" style="transform:translateX(${AI_STATE.scope==='library'?'100%':'0'})"></div>
       <button class="${AI_STATE.scope==='article'?'active':''}" data-act="ai-scope" data-v="article">问本文</button>
@@ -1756,10 +1847,269 @@ function renderAiDrawer(){
     </div>
     <div class="aid-msgs" id="aid-msgs">${msgsHTML}</div>
     <div class="aid-foot">
-      <textarea id="ai-input" rows="1" placeholder="${AI_STATE.scope==='article'?'追问本文创新点、实验指标或术语…':'问全库：如“近期微流控融资”或“对比毫厘与 Dolomite”…'}"></textarea>
+      <textarea id="ai-input" rows="1" placeholder="${AI_STATE.scope==='article'?'追问本文创新点、实验指标或术语…':'问全库：如“对比毫厘与 Dolomite”或“总结本期 3 个趋势”…'}"></textarea>
       <button class="aid-send" data-act="ai-send" title="发送（Enter）">${icon('send')}</button>
     </div>`;
   const box=$('#aid-msgs');if(box)box.scrollTop=box.scrollHeight;
+}
+
+const AI_SYNONYMS=[
+  [/防堵|堵管|堵塞|压降|放大|并行|通量/i,['微球','液滴','多通道','通量','压降','玻璃基','毫厘','Dolomite']],
+  [/微球|微粒|微胶囊|乳液|液滴/i,['微球','液滴','单分散','微粒','毫厘','Dolomite','澎赞','达普']],
+  [/器官芯片|类器官|代替动物|药筛/i,['器官芯片','类器官','耀速','艾玮得','Emulate','FDA','玻璃基']],
+  [/ai|算法|仿真|模型|神经网络|pinn|流体/i,['PINN','神经网络','深度学习','算子','CFD','代理模型','微通道','声流控']],
+  [/lnp|脂质|纳米颗粒|mrna|递送/i,['LNP','脂质','纳米','mRNA','递送','剂泰','FluidicLab']],
+  [/融资|投资|钱|ipo|上市|估值/i,['融资','IPO','亿元','千万','投资','领投']],
+  [/专利|知识产权|授权|发明/i,['专利','授权','发明','CN']],
+  [/临床|fda|监管|试验|药监/i,['临床','NCT','FDA','监管','标准','试验']],
+  [/开源|代码|github|工具|软件|复现/i,['GitHub','开源','3DuF','PINA','NeuralPDE','Python','Julia']]
+];
+
+function retrieveRagContext(rawQ, cur, scope){
+  const stopRe=/^(请问|帮我|一下|有哪些|什么|怎么|如何|最近|本期|今天|关于|以及|或者|为什么|能否|可以|对比|比较|分析|总结|解释|推荐|几个|值得|看看|说说|介绍|怎么样|的|了|吗|呢|和|与|在|是)$/;
+  const baseToks=Array.from(new Set(
+    (rawQ.match(/[A-Za-z0-9][A-Za-z0-9._+-]{1,}|[\u4e00-\u9fff]{2,4}/g)||[])
+      .map(t=>t.toLowerCase()).filter(t=>!stopRe.test(t))
+  ));
+  const synToks=[];
+  for(const [re,words] of AI_SYNONYMS){if(re.test(rawQ))words.forEach(w=>synToks.push(w.toLowerCase()));}
+  const wantCol=/融资|投资|ipo|上市/i.test(rawQ)?'funding':/专利|授权|发明/i.test(rawQ)?'patent':/临床|nct|试验/i.test(rawQ)?'clinical':/开源|github|代码|工具/i.test(rawQ)?'tool':'';
+  const scoreTxt=(txt,isTitle)=>{
+    const lo=(txt||'').toLowerCase();let sc=0;
+    if(rawQ.length>=2&&rawQ.length<=24&&lo.includes(rawQ.toLowerCase()))sc+=isTitle?12:6;
+    for(const k of baseToks){if(lo.includes(k))sc+=(k.length>=3?5:3)*(isTitle?2:1);}
+    for(const k of synToks){if(lo.includes(k))sc+=(isTitle?2:1);}
+    return sc;
+  };
+  const pool=(scope==='article'&&cur)?[cur]:S.items;
+  const hits=pool.map(x=>{
+    let sc=scoreTxt(zhTitle(x)+' '+x.title,true)+scoreTxt(zhCard(x)+' '+(x.full_text||'').slice(0,900)+' '+(x.tags||[]).join(' '),false);
+    if(wantCol&&x.col===wantCol)sc+=8;
+    return {x,sc};
+  }).filter(o=>o.sc>0).sort((a,b)=>b.sc-a.sc||(b.x.date||'').localeCompare(a.x.date||'')).slice(0,6).map(o=>o.x);
+  const coHits=S.companies.map(c=>{
+    const sc=scoreTxt(c.name+' '+(c.en_name||'')+' '+(c.keywords||[]).join(' '),true)+scoreTxt((c.tagline||'')+' '+(c.strengths||'')+' '+(c.category||'')+' '+(c.products||[]).join(' '),false);
+    return {c,sc};
+  }).filter(o=>o.sc>0).sort((a,b)=>b.sc-a.sc).slice(0,4).map(o=>o.c);
+  return {hits,coHits,baseToks,wantCol};
+}
+
+function packCoRef(c){return {id:c.id,name:c.name,top_product:(c.products&&c.products[0])||c.category||'企业档案'};}
+function packCite(x){return {id:x.id,col:x.col,date:x.date,src:x.src,title:zhTitle(x)};}
+
+function smartLocalCopilot(userTxt, sel, cur, scope){
+  const q=(sel||userTxt||'').trim();
+  const {hits,coHits}=retrieveRagContext(q,cur,scope);
+
+  // 1) 当前文章深度精读
+  if(scope==='article'&&cur){
+    const ai=cur.ai||{};
+    const ft=zhFull(cur)||zhCard(cur);
+    const {terms,nums}=extractArticleInsights(cur);
+    const relCos=matchRelatedCompanies(cur);
+    let ans='';
+    if(sel){
+      const para=(ft.split(/\n+/).find(p=>p.toLowerCase().includes(sel.toLowerCase()))||'').slice(0,260);
+      ans=`### 术语 / 片段精读：「${sel}」\n\n`;
+      if(para)ans+=`- **原文语境**：${para}${para.length>=260?'…':''}\n`;
+      if(ai.method)ans+=`- **技术机制**：${ai.method}\n`;
+      if(ai.takeaway)ans+=`- **工程价值**：${ai.takeaway}\n`;
+      if(hits.length>1)ans+=`\n全库另有 **${hits.length-1} 篇**相关文献提及同类技术，可点击下方出处延伸阅读。`;
+    }else if(/指标|数据|量化|实验|结果/.test(userTxt)){
+      ans=`### 原文关键量化指标与结论\n\n`;
+      ans+=nums.length?`- **提取指标**：${nums.map(n=>'`'+n+'`').join(' · ')}\n`:`- **核心结论**：${ai.key_result||zhCard(cur)}\n`;
+      if(ai.key_result)ans+=`- **实验验证**：${ai.key_result}\n`;
+      if(ai.method)ans+=`- **实现方法**：${ai.method}\n`;
+    }else if(/汇报|摘要|100字|精炼/.test(userTxt)){
+      ans=`### 可直接用于汇报的精炼摘要\n\n**【${COL_LABEL[cur.col]||'前沿动态'}】《${zhTitle(cur)}》**：${(ai.tldr||zhCard(cur)).replace(/\*\*/g,'')} ${ai.takeaway?`核心价值在于${ai.takeaway.replace(/^建议/,'')}`:''}`;
+    }else if(/竞品|企业|对标|借鉴/.test(userTxt)){
+      ans=`### 关联竞品与对标企业分析\n\n| 企业 | 定位与方向 | 核心优势 |\n| --- | --- | --- |\n`+relCos.map(c=>`| **${c.name}** | ${c.tagline||c.category} | ${(c.strengths||'').slice(0,55)} |`).join('\n')+`\n\n- **技术借鉴点**：${ai.takeaway||zhCard(cur)}`;
+    }else{
+      ans=`### 《${zhTitle(cur)}》结构化精读\n\n`;
+      if(ai.core_problem)ans+=`- **解决痛点**：${ai.core_problem}\n`;
+      if(ai.method)ans+=`- **核心方法**：${ai.method}\n`;
+      if(ai.key_result)ans+=`- **关键成果**：${ai.key_result}\n`;
+      if(ai.takeaway)ans+=`- **落地启示**：${ai.takeaway}\n`;
+      if(!ai.core_problem&&!ai.method)ans+=`${zhCard(cur)}\n\n${ft.slice(0,320)}${ft.length>320?'…':''}`;
+      if(terms.length)ans+=`\n**关键技术词**：${terms.slice(0,6).map(t=>'`'+t+'`').join(' ')}`;
+    }
+    return {
+      answer:ans,
+      citations:[packCite(cur),...matchRelatedItems(cur).slice(0,2).map(packCite)],
+      companies:relCos.map(packCoRef),
+      followups:[
+        '提取本文中的关键量化指标与实验数据',
+        '结合本库 20 家微流控企业，有哪些同类竞品？',
+        '帮我整理一段 100 字以内的汇报摘要'
+      ],
+      model:'本地文章深度精读引擎'
+    };
+  }
+
+  // 2) 企业/技术路线对比模式（输出 Markdown 对比表格）
+  if(/对比|比较|区别|差异|pk|优劣|谁强|路线/i.test(userTxt)&&coHits.length>=2){
+    const pick=coHits.slice(0,3);
+    const tbl=`| 对比维度 | ${pick.map(c=>`**${c.name}**`).join(' | ')} |\n| --- | ${pick.map(()=>'---').join(' | ')} |\n`
+      +`| 地区/类别 | ${pick.map(c=>`${c.region||'-'} · ${c.category||'-'}`).join(' | ')} |\n`
+      +`| 核心定位 | ${pick.map(c=>c.tagline||'-').join(' | ')} |\n`
+      +`| 代表产品 | ${pick.map(c=>(c.products||[]).slice(0,2).join('、')||'-').join(' | ')} |\n`
+      +`| 核心壁垒 | ${pick.map(c=>(c.strengths||'-').slice(0,64)).join(' | ')} |`;
+    const ans=`### ${pick.map(c=>c.name).join(' vs ')} 核心路线对比\n\n${tbl}\n\n- **研判建议**：${pick[0].name} 侧重「${pick[0].tagline}」，而 ${pick[1].name} 聚焦「${pick[1].tagline}」。点击下方企业卡片可查看完整产品与最新动态。`;
+    return {
+      answer:ans,
+      citations:hits.slice(0,3).map(packCite),
+      companies:pick.map(packCoRef),
+      followups:[
+        `${pick[0].name} 最近有哪些最新动态或融资？`,
+        `微球高通量量产如何解决压降均衡与防堵管？`,
+        `还有哪些国产微流控芯片企业值得关注？`
+      ],
+      model:'智能对比研判引擎'
+    };
+  }
+
+  // 3) 全景趋势 / 本期早报总结模式
+  if(/今天|本期|本周|趋势|亮点|总结|最值得|概览|早报|简报/.test(userTxt)&&S.meta&&S.meta.briefing){
+    const br=S.meta.briefing;
+    const sec0=(br.sections||[])[0];
+    const pts=(sec0&&sec0.points||[]).slice(0,3);
+    const refIds=new Set(pts.flatMap(p=>(p.refs||[]).map(r=>r.id)));
+    const refItems=S.items.filter(x=>refIds.has(x.id)).slice(0,4);
+    const ans=`### ${br.headline||'本期微流控与 AI 核心研判'}\n\n${br.lead||''}\n\n`
+      +pts.map((p,i)=>`- **${i+1}. ${p.lead}**：${p.text}`).join('\n');
+    return {
+      answer:ans,
+      citations:(refItems.length?refItems:hits.slice(0,4)).map(packCite),
+      companies:coHits.slice(0,3).map(packCoRef),
+      followups:[
+        '近期哪些微流控或器官芯片公司拿了融资？',
+        '推荐几个可直接复用的微流控与 PINN 开源工具',
+        '对比毫厘科技、Dolomite 与澎赞生物的微球路线'
+      ],
+      model:'主编研判综合引擎'
+    };
+  }
+
+  // 4) 单家企业深度画像
+  if(coHits.length>=1&&coHits[0].name&&userTxt.toLowerCase().includes(coHits[0].name.slice(0,2).toLowerCase())){
+    const c=coHits[0];
+    const relNews=companyNews(c).slice(0,4);
+    let ans=`### 企业深度档案：${c.name}${c.en_name?`（${c.en_name}）`:''}\n\n`
+      +`- **赛道定位**：${c.region||''} · ${c.category||''} —— ${c.tagline||''}\n`
+      +`- **核心产品**：${(c.products||[]).join('、')||'见企业档案'}\n`
+      +`- **核心壁垒**：${c.strengths||''}\n`;
+    if(relNews.length){
+      ans+=`\n#### 本库最新关联动态（${relNews.length} 条）\n`+relNews.map(x=>`- **《${zhTitle(x)}》**（${x.date}）：${zhCard(x)}`).join('\n');
+    }
+    return {
+      answer:ans,
+      citations:relNews.map(packCite),
+      companies:coHits.slice(0,3).map(packCoRef),
+      followups:[
+        `对比 ${c.name} 与海外龙头的技术路线`,
+        `${c.category||'微流控'} 赛道近期还有哪些融资与专利？`,
+        `总结本期微流控与 AI 最值得关注的 3 个趋势`
+      ],
+      model:'企业情报画像引擎'
+    };
+  }
+
+  // 5) 通用主题深度综合
+  if(hits.length){
+    const lead=`围绕「**${userTxt.slice(0,24)}**」，从全库 ${S.items.length} 条情报中提炼出 **${hits.length} 条**核心依据（覆盖 ${Array.from(new Set(hits.map(x=>COL_LABEL[x.col]||'情报'))).join('、')}）：`;
+    const body=hits.slice(0,5).map((x,i)=>`- **[${i+1}]《${zhTitle(x)}》**（${x.src} · ${x.date}）：${zhCard(x)}`).join('\n');
+    const coSec=coHits.length?`\n\n**关联重点企业**：${coHits.slice(0,3).map(c=>`**${c.name}**（${c.tagline||c.category}）`).join('；')}`:'';
+    return {
+      answer:`${lead}\n\n${body}${coSec}`,
+      citations:hits.slice(0,5).map(packCite),
+      companies:coHits.slice(0,3).map(packCoRef),
+      followups:[
+        coHits.length>=2?`对比 ${coHits[0].name} 与 ${coHits[1].name} 的核心技术路线`:'总结本期微流控与 AI 最值得关注的 3 个趋势',
+        '这些方向上有哪些可直接复用的 GitHub 开源工具？',
+        '近期相关的专利授权与临床转化进展有哪些？'
+      ],
+      model:'语义扩充研判引擎'
+    };
+  }
+  return {
+    answer:`暂未在当前 ${S.items.length} 条情报中匹配到直接条目。你可以尝试：\n- 换用领域核心词（如 \`器官芯片\`、\`PINN\`、\`LNP\`、\`毫厘科技\`、\`耀速科技\`、\`融资\`、\`专利\`）；\n- 或点击右上角 **⚡ 接模型**，填入 DeepSeek / 通义千问等 API Key 开启开放域深度对话。`,
+    citations:[],
+    companies:coHits.slice(0,3).map(packCoRef),
+    followups:['总结本期微流控与 AI 最值得关注的 3 个趋势','近期哪些微流控或器官芯片公司拿了融资？','对比毫厘科技、Dolomite 与澎赞生物的微球路线'],
+    model:'智能研判引擎'
+  };
+}
+
+async function streamByokLlm(userTxt, sel, cur, scope, hist, msgObj){
+  const byok=loadByokLlm();
+  const {hits,coHits}=retrieveRagContext(sel||userTxt,cur,scope);
+  const ctxItems=(scope==='article'&&cur)?[cur,...hits.filter(x=>x.id!==cur.id).slice(0,3)]:hits.slice(0,6);
+  const ctxText=ctxItems.map((x,i)=>`[${i+1}] (${COL_LABEL[x.col]||x.col} | ${x.date} | ${x.src}) 《${zhTitle(x)}》\n摘要：${zhCard(x)}\n正文节选：${(zhFull(x)||'').slice(0,600)}`).join('\n\n');
+  const coText=coHits.slice(0,4).map(c=>`- ${c.name}（${c.region}/${c.category}）：${c.tagline}；产品：${(c.products||[]).join('、')}；壁垒：${c.strengths}`).join('\n');
+  const sysPrompt=`你是顶级微流控与 AI4S 产业及科研情报副驾，全部使用大陆简体中文回答。
+要求：
+1. 优先严格依据下方真实情报库与企业档案作答，引用时标注 [1]、[2] 等编号；严禁臆造数据或论文。
+2. 回答结构清晰、干货密度高：善于用 **重点加粗**、分点列表、对比场景直接输出 Markdown 表格。
+3. 回答末尾单独另起一行以 "FOLLOWUPS:" 开头，用 "|" 分隔给出 3 个简短的下一轮追问建议（每条不超过 18 字）。
+
+【检索到的真实情报】
+${ctxText||'（无直接命中条目，请结合专业领域知识回答并注明）'}
+
+【关联企业档案】
+${coText||'（无）'}`;
+  const messages=[
+    {role:'system',content:sysPrompt},
+    ...hist.slice(-6),
+    {role:'user',content:sel?`针对选中片段「${sel}」：${userTxt}`:userTxt}
+  ];
+  const url=byok.base_url.replace(/\/+$/,'')+'/chat/completions';
+  const r=await fetch(url,{
+    method:'POST',
+    headers:{'Content-Type':'application/json','Authorization':'Bearer '+byok.api_key.trim()},
+    body:JSON.stringify({model:byok.model,messages,temperature:0.35,stream:true})
+  });
+  if(!r.ok){
+    const errTxt=await r.text().catch(()=>'');
+    throw new Error(`模型接口返回 ${r.status}：${errTxt.slice(0,120)}`);
+  }
+  msgObj.loading=false;
+  msgObj.streaming=true;
+  msgObj.content='';
+  msgObj.citations=ctxItems.map(packCite);
+  msgObj.companies=coHits.slice(0,3).map(packCoRef);
+  msgObj.model=`${byok.model} · 实时流式`;
+  renderAiDrawer();
+
+  const reader=r.body.getReader(),dec=new TextDecoder('utf-8');
+  let buf='',full='';
+  while(true){
+    const {done,value}=await reader.read();
+    if(done)break;
+    buf+=dec.decode(value,{stream:true});
+    const parts=buf.split('\n');
+    buf=parts.pop()||'';
+    for(const line of parts){
+      const l=line.trim();
+      if(!l.startsWith('data:'))continue;
+      const data=l.slice(5).trim();
+      if(data==='[DONE]')break;
+      try{
+        const j=JSON.parse(data);
+        const delta=j.choices&&j.choices[0]&&j.choices[0].delta&&j.choices[0].delta.content;
+        if(delta){
+          full+=delta;
+          msgObj.content=full.replace(/\n*FOLLOWUPS:[\s\S]*$/,'').trim();
+          const ansEl=$(`#ai-ans-${AI_STATE.msgs.length-1}`);
+          if(ansEl){ansEl.innerHTML=renderAiMd(msgObj.content)+'<span class="ai-cursor"></span>';}
+          const box=$('#aid-msgs');if(box)box.scrollTop=box.scrollHeight;
+        }
+      }catch(e){}
+    }
+  }
+  const fm=full.match(/FOLLOWUPS:\s*(.+)$/m);
+  msgObj.content=full.replace(/\n*FOLLOWUPS:[\s\S]*$/,'').trim();
+  msgObj.followups=fm?fm[1].split('|').map(s=>s.trim()).filter(Boolean).slice(0,3):[];
+  msgObj.streaming=false;
 }
 
 async function askAiCopilot(question, opts={}){
@@ -1770,44 +2120,35 @@ async function askAiCopilot(question, opts={}){
   AI_STATE.busy=true;
   const userTxt=q||`请解释「${sel}」`;
   AI_STATE.msgs.push({role:'user',content:userTxt,sel});
-  AI_STATE.msgs.push({role:'assistant',loading:true});
+  const msgObj={role:'assistant',loading:true,content:'',citations:[],companies:[],followups:[]};
+  AI_STATE.msgs.push(msgObj);
   renderAiDrawer();
 
   const cur=S.items.find(x=>x.id===S.activeId)||null;
-  const hist=AI_STATE.msgs.filter(m=>!m.loading&&m.content).slice(-5,-1).map(m=>({role:m.role,content:m.content}));
+  const hist=AI_STATE.msgs.filter(m=>!m.loading&&m.content).slice(-6,-1).map(m=>({role:m.role,content:m.content}));
   try{
-    let res=null;
+    if(byokReady()){
+      try{
+        await streamByokLlm(userTxt,sel,cur,AI_STATE.scope,hist,msgObj);
+        return;
+      }catch(byokErr){
+        const fallback=smartLocalCopilot(userTxt,sel,cur,AI_STATE.scope);
+        Object.assign(msgObj,fallback,{loading:false,streaming:false,content:`> ⚠️ 大模型直连失败（${byokErr.message}），已自动切换至智能研判引擎：\n\n`+fallback.answer});
+        return;
+      }
+    }
     if(S.live){
       const r=await fetch('/api/ai/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:userTxt,scope:AI_STATE.scope,item_id:cur?cur.id:'',selected_text:sel,history:hist})});
       const d=await r.json();
-      if(r.ok&&d.ok)res=d;
-    }
-    if(!res){
-      // 纯前端语义关键词检索引擎（在 GitHub Pages 公网模式下也能直接对话和引用原文）
-      const rawQ=(sel||q||'').trim();
-      const stopRe=/^(请问|帮我|一下|有哪些|什么|怎么|如何|最近|本期|今天|关于|以及|或者|为什么|能否|可以|对比|分析|总结|解释|一下吧|的|了|吗|呢|和|与|在|是)$/;
-      const toks=Array.from(new Set(
-        (rawQ.match(/[A-Za-z0-9][A-Za-z0-9._+-]{1,}|[\u4e00-\u9fff]{2,4}/g)||[])
-          .map(t=>t.toLowerCase()).filter(t=>!stopRe.test(t))
-      ));
-      const scoreText=txt=>{const lo=(txt||'').toLowerCase();let sc=0;if(rawQ.length>=2&&lo.includes(rawQ.toLowerCase()))sc+=8;for(const k of toks){if(lo.includes(k))sc+=(k.length>=3?3:2);}return sc;};
-      const pool=(AI_STATE.scope==='article'&&cur)?[cur]:S.items;
-      const hits=pool.map(x=>({x,sc:scoreText(zhTitle(x)+' '+zhCard(x)+' '+(x.full_text||'').slice(0,500)+' '+(x.tags||[]).join(' '))})).filter(o=>o.sc>0).sort((a,b)=>b.sc-a.sc||(b.x.date||'').localeCompare(a.x.date||'')).slice(0,5).map(o=>o.x);
-      const coHits=S.companies.map(c=>({c,sc:scoreText(c.name+' '+(c.en_name||'')+' '+(c.tagline||'')+' '+(c.strengths||'')+' '+(c.category||'')+' '+(c.keywords||[]).join(' '))})).filter(o=>o.sc>0).sort((a,b)=>b.sc-a.sc).slice(0,3).map(o=>o.c);
-      let ans='';
-      if(hits.length){
-        ans=`已为你从全库 **${S.items.length} 条**情报中检索到 **${hits.length} 条**高相关依据：\n\n`+hits.map((x,i)=>`**[${i+1}]《${zhTitle(x)}》**（${x.src} · ${x.date}）\n${zhCard(x)}`).join('\n\n');
-        if(coHits.length)ans+='\n\n**相关重点企业档案：** '+coHits.map(c=>`**${c.name}**（${c.tagline||c.category||''}）`).join('；');
-      }else if(coHits.length){
-        ans=`为你匹配到 **${coHits.length} 家**相关企业档案：\n\n`+coHits.map(c=>`- **${c.name}**（${c.region||''}）：${c.tagline||''}。核心优势：${c.strengths||''}`).join('\n');
-      }else{
-        ans='未在当前已收录情报中检索到直接匹配词，建议换用核心实体词（如 `器官芯片`、`PINN`、`LNP`、`毫厘科技`、`耀速科技`、`融资`、`专利`）再试。';
+      if(r.ok&&d.ok){
+        Object.assign(msgObj,{loading:false,content:d.answer,citations:d.citations||[],companies:d.companies||[],followups:['总结本期最值得关注的 3 个趋势','对比毫厘科技与 Dolomite 的微球路线','近期有哪些新的融资与专利？'],model:d.model||'本地智能检索'});
+        return;
       }
-      res={answer:ans,citations:hits.map(x=>({id:x.id,col:x.col,date:x.date,src:x.src,title:zhTitle(x)})),companies:coHits.map(c=>c.name),model:'云端前端智能检索'};
     }
-    AI_STATE.msgs[AI_STATE.msgs.length-1]={role:'assistant',content:res.answer,citations:res.citations||[],companies:res.companies||[],model:res.model||'本地智能检索'};
+    const localRes=smartLocalCopilot(userTxt,sel,cur,AI_STATE.scope);
+    Object.assign(msgObj,{loading:false,streaming:false},localRes);
   }catch(err){
-    AI_STATE.msgs[AI_STATE.msgs.length-1]={role:'assistant',content:'暂时未能完成问答：'+err.message,citations:[],companies:[],model:'提示'};
+    Object.assign(msgObj,{loading:false,streaming:false,content:'暂时未能完成问答：'+err.message,citations:[],companies:[],model:'提示'});
   }finally{
     AI_STATE.busy=false;
     renderAiDrawer();
@@ -1872,6 +2213,17 @@ document.addEventListener('click',async e=>{
     case 'sel-copy':{const t=AI_STATE.selText;hideSelPill();if(t)copyText(t).then(()=>toast('已复制选中内容'));break;}
     case 'ai-open':{AI_STATE.open=true;renderAiDrawer();setTimeout(()=>$('#ai-input')?.focus(),120);break;}
     case 'ai-close':{AI_STATE.open=false;renderAiDrawer();break;}
+    case 'ai-toggle-cfg':{AI_STATE.showCfg=!AI_STATE.showCfg;renderAiDrawer();break;}
+    case 'byok-preset':{const p=BYOK_PRESETS[v];if(p){const curC=loadByokLlm();saveByokLlm({...curC,provider:v,base_url:p.base_url,model:p.model});renderAiDrawer();}break;}
+    case 'byok-save':{
+      const curC=loadByokLlm();
+      const base_url=($('#byok-url')?.value||'').trim(),model=($('#byok-model')?.value||'').trim(),api_key=($('#byok-key')?.value||'').trim();
+      saveByokLlm({...curC,base_url,model,api_key});
+      AI_STATE.showCfg=false;renderAiDrawer();
+      toast(api_key?`已保存并直连 ${model}（仅存本机浏览器）`:'已切换回免 Key 智能研判引擎');
+      break;
+    }
+    case 'byok-clear':{const curC=loadByokLlm();saveByokLlm({...curC,api_key:''});AI_STATE.showCfg=false;renderAiDrawer();toast('已清除本机 API Key');break;}
     case 'ai-scope':{AI_STATE.scope=v;renderAiDrawer();break;}
     case 'ai-clear':{AI_STATE.msgs=[];renderAiDrawer();break;}
     case 'ai-prompt':{askAiCopilot(v);break;}
