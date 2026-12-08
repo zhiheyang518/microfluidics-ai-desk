@@ -448,9 +448,15 @@ body.ai-open .lg-dock{opacity:0;pointer-events:none;transform:translate(-50%,16p
 .brief-ref{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:99px;border:1px solid var(--hairline);background:var(--glass-strong);font-size:11px;font-weight:550;color:var(--muted);cursor:pointer;transition:all .15s}
 .brief-ref:hover{border-color:var(--accent-border);background:var(--accent-soft);color:var(--accent)}
 .dg-kpi-row{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:22px}
-.dg-kpi{padding:10px 10px;border-radius:12px;background:var(--page-bg);border:1px solid var(--hairline-soft);text-align:center}
+.dg-kpi{position:relative;padding:11px 10px;border-radius:12px;background:var(--page-bg);border:1px solid var(--hairline-soft);text-align:center;cursor:pointer;transition:transform .22s var(--ease-spring),border-color .18s,box-shadow .22s,background .18s;user-select:none}
+.dg-kpi::after{content:'↗';position:absolute;top:6px;right:8px;font-size:10px;color:var(--muted-2);opacity:0;transform:translate(-2px,2px);transition:opacity .18s,transform .18s,color .18s}
+.dg-kpi:hover{transform:translateY(-2px);border-color:var(--accent-border);background:var(--glass-strong);box-shadow:var(--shadow-sm)}
+.dg-kpi:hover::after{opacity:1;transform:translate(0,0);color:var(--accent)}
+.dg-kpi:active{transform:scale(.97)}
 .dg-kpi strong{display:block;font-size:18px;font-weight:750;color:var(--ink);line-height:1.15}
 .dg-kpi span{font-size:11px;color:var(--muted)}
+.kpi-num[data-act]{cursor:pointer;padding:6px 10px;border-radius:10px;transition:background .16s,transform .18s var(--ease-spring)}
+.kpi-num[data-act]:hover{background:var(--glass-strong);transform:translateY(-1px)}
 .ed-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 32px}
 .ed-para{margin:0;font-size:14.4px;line-height:1.86;color:var(--ink-2)}
 .ed-para strong{color:var(--ink);font-weight:700}
@@ -788,7 +794,7 @@ const LLM_PRESETS={
 };
 
 const S={
-  mode:'reader',     // reader (Folo 3-pane default!) | morning | companies | digest
+  mode:'morning',    // morning (早报默认首屏) | digest (简报) | reader (订阅) | companies (企业)
   ch:'all',
   onlyUnread:false,
   showAside:true,
@@ -887,8 +893,9 @@ function channelItems(ch){
     if(ch==='today'&&it.date!==today())return false;
     if(ch==='star'&&!it.star)return false;
     if(ch==='biz'&&!(it.col==='funding'||it.col==='patent'))return false;
+    if(ch==='papers_all'&&!(it.col==='paper'||it.col==='topic'))return false;
     if(ch==='ai'&&!(it.col==='ai'||it.col==='industry'))return false;
-    if(['company','paper','topic','tool','clinical'].includes(ch)&&it.col!==ch)return false;
+    if(['company','funding','patent','paper','topic','tool','clinical'].includes(ch)&&it.col!==ch)return false;
     if(S.onlyUnread&&it.read)return false;
     return matchQ(it,S.q);
   }).sort((a,b)=>(b.date||'').localeCompare(a.date||'')||(b.updated||0)-(a.updated||0));
@@ -982,7 +989,7 @@ function renderSidebar(){
   st.textContent=S.live?lf:(isWebHost?`云端 ${lf}`:'离线模式');
   st.title=S.live?`本地服务在线 · 最近同步 ${lf}`:(isWebHost?`GitHub Pages 云端托管 · 每日 08:15 自动更新（上次 ${lf}）`:'离线静态浏览模式');
 
-  const modes=[['reader','订阅','inbox'],['morning','早报','spark'],['companies','企业','building'],['digest','简报','news']];
+  const modes=[['morning','早报','spark'],['digest','简报','news'],['reader','订阅','inbox'],['companies','企业','building']];
   const mIdx=Math.max(0,modes.findIndex(m=>m[0]===S.mode));
   const ms=$('#mode-strip');
   if(!ms.querySelector('.glass-lens')){
@@ -1005,7 +1012,8 @@ function renderReader(){
   const list=channelItems(S.ch);
   if(!S.activeId||!list.some(i=>i.id===S.activeId))S.activeId=list[0]?list[0].id:null;
   const cur=S.items.find(i=>i.id===S.activeId)||null;
-  const chObj=CHANNELS.find(c=>c.key===S.ch)||CHANNELS[0];
+  const EXTRA_CH={funding:{key:'funding',name:'投融资动态'},patent:{key:'patent',name:'专利授权'},papers_all:{key:'papers_all',name:'顶刊与学者'}};
+  const chObj=CHANNELS.find(c=>c.key===S.ch)||EXTRA_CH[S.ch]||CHANNELS[0];
 
   const animFeed=!!S._animFeed;S._animFeed=false;
   const feedHTML=list.map((it,idx)=>{
@@ -1242,10 +1250,10 @@ function renderMorning(){
         <h1 class="morning-title">微流控与 AI 今日早报</h1>
       </div>
       <div class="kpi-strip">
-        <div class="kpi-num"><strong data-count="${S.items.filter(i=>i.date===today()).length}">${S.items.filter(i=>i.date===today()).length}</strong><span>今日新发</span></div>
-        <div class="kpi-num"><strong data-count="${S.items.filter(i=>i.col==='tool').length}">${S.items.filter(i=>i.col==='tool').length}</strong><span>开源项目</span></div>
-        <div class="kpi-num"><strong data-count="${S.companies.length}">${S.companies.length}</strong><span>企业档案</span></div>
-        <div class="kpi-num"><strong data-count="${S.items.length}">${S.items.length}</strong><span>收录动态</span></div>
+        <div class="kpi-num" data-act="ch" data-v="today" title="点击查看今日新发"><strong data-count="${S.items.filter(i=>i.date===today()).length}">${S.items.filter(i=>i.date===today()).length}</strong><span>今日新发</span></div>
+        <div class="kpi-num" data-act="ch" data-v="tool" title="点击查看 GitHub 开源项目"><strong data-count="${S.items.filter(i=>i.col==='tool').length}">${S.items.filter(i=>i.col==='tool').length}</strong><span>开源项目</span></div>
+        <div class="kpi-num" data-act="mode" data-v="companies" title="点击查看企业档案雷达"><strong data-count="${S.companies.length}">${S.companies.length}</strong><span>企业档案</span></div>
+        <div class="kpi-num" data-act="ch" data-v="all" title="点击浏览全部收录动态"><strong data-count="${S.items.length}">${S.items.length}</strong><span>收录动态</span></div>
       </div>
     </header>
     <section class="editorial-card">${renderBriefingBlock(false)}</section>
@@ -1407,12 +1415,12 @@ function renderDigest(){
       <h1 class="morning-title" style="margin-bottom:8px">${d} 每日情报内参简报</h1>
       <div class="muted small" style="margin-bottom:20px">可直接复制 Markdown 或打印为 PDF 归档汇报 · 当日新发 ${dayItems.length} 条 · 全库累计 ${S.items.length} 条</div>
       <div class="dg-kpi-row">
-        <div class="dg-kpi"><strong>${cCnt('company')}</strong><span>企业动态</span></div>
-        <div class="dg-kpi"><strong style="color:var(--amber)">${cCnt('funding')}</strong><span>投融资</span></div>
-        <div class="dg-kpi"><strong style="color:var(--cyan)">${cCnt('patent')}</strong><span>专利授权</span></div>
-        <div class="dg-kpi"><strong style="color:var(--rose)">${cCnt('clinical')}</strong><span>临床试验</span></div>
-        <div class="dg-kpi"><strong style="color:var(--blue)">${cCnt('paper')+cCnt('topic')}</strong><span>顶刊与学者</span></div>
-        <div class="dg-kpi"><strong style="color:var(--green)">${cCnt('tool')}</strong><span>GitHub开源</span></div>
+        <div class="dg-kpi" data-act="ch" data-v="company" title="点击查看全部企业动态"><strong>${cCnt('company')}</strong><span>企业动态</span></div>
+        <div class="dg-kpi" data-act="ch" data-v="funding" title="点击查看全部投融资动态"><strong style="color:var(--amber)">${cCnt('funding')}</strong><span>投融资</span></div>
+        <div class="dg-kpi" data-act="ch" data-v="patent" title="点击查看全部专利授权"><strong style="color:var(--cyan)">${cCnt('patent')}</strong><span>专利授权</span></div>
+        <div class="dg-kpi" data-act="ch" data-v="clinical" title="点击查看全部临床试验"><strong style="color:var(--rose)">${cCnt('clinical')}</strong><span>临床试验</span></div>
+        <div class="dg-kpi" data-act="ch" data-v="papers_all" title="点击查看全部顶刊与学者论文"><strong style="color:var(--blue)">${cCnt('paper')+cCnt('topic')}</strong><span>顶刊与学者</span></div>
+        <div class="dg-kpi" data-act="ch" data-v="tool" title="点击查看全部 GitHub 开源工具"><strong style="color:var(--green)">${cCnt('tool')}</strong><span>GitHub开源</span></div>
       </div>
       ${renderBriefingBlock(true)}
       <div class="art-sec-div" style="margin-top:30px"><span>${d} 当日收录明细（已按微流控相关度排序）</span></div>
@@ -1826,7 +1834,7 @@ document.addEventListener('click',async e=>{
   if(el.closest('.menu'))$('#menu-more').classList.remove('show');
   switch(act){
     case 'mode':S.mode=v;if(v==='morning')S._animKpi=true;if(v==='reader')S._animFeed=true;render();break;
-    case 'ch':S.mode='reader';S.ch=v;S.activeId=null;S._animFeed=true;render();break;
+    case 'ch':S.mode='reader';S.ch=v;S.q='';const qi=$('#q');if(qi)qi.value='';S.activeId=null;S._animFeed=true;render();break;
     case 'pick':{if(e.target.tagName==='INPUT')return;S.activeId=id;const it=S.items.find(x=>x.id===id);if(it&&!it.read){it.read=true;persist();}render();const sc=$('#read-scroll');if(sc)sc.scrollTop=0;if(it)autoEnsureFulltext(it);break;}
     case 'jump-read':{closeModal();S.mode='reader';S.ch='all';S.activeId=id;S._animFeed=true;const it=S.items.find(x=>x.id===id);if(it&&!it.read){it.read=true;persist();}render();if(it)autoEnsureFulltext(it);break;}
     case 'toggle-typo':{TYPO_OPEN=!TYPO_OPEN;$('#typo-pop')?.classList.toggle('show',TYPO_OPEN);el.classList.toggle('on',TYPO_OPEN);break;}
