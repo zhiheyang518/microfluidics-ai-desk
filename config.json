@@ -250,22 +250,22 @@
         "fetch_fulltext": true
       },
       {
-        "name": "Chemical Engineering Journal",
-        "url": "https://rss.sciencedirect.com/publication/science/13858947",
+        "name": "Micromachines（开放获取微流控期刊）",
+        "url": "https://www.mdpi.com/rss/journal/micromachines",
         "col": "paper",
-        "category": "微流控与化工期刊",
-        "keywords": ["microfluid", "droplet", "microparticle", "microsphere", "microreactor", "machine learning", "neural network", "artificial intelligence", "deep learning"],
-        "tags": ["CEJ", "期刊RSS"],
+        "category": "开放获取微流控期刊",
+        "keywords": ["microfluid", "droplet", "microparticle", "microsphere", "organ", "chip", "machine learning", "neural", "lnp", "single-cell"],
+        "tags": ["OA全文", "Micromachines"],
         "max_items": 6,
         "fetch_fulltext": false
       },
       {
-        "name": "Green Chemical Engineering",
-        "url": "https://rss.sciencedirect.com/publication/science/26669528",
+        "name": "bioRxiv Bioengineering（免费预印本）",
+        "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=bioengineering",
         "col": "paper",
-        "category": "微流控与化工期刊",
-        "keywords": [],
-        "tags": ["GreenChE", "期刊RSS"],
+        "category": "免费预印本",
+        "keywords": ["microfluid", "droplet", "organ-on", "organoid", "microsphere", "lnp", "nanoparticle", "single-cell", "deep learning", "machine learning"],
+        "tags": ["bioRxiv", "OA全文"],
         "max_items": 6,
         "fetch_fulltext": false
       },

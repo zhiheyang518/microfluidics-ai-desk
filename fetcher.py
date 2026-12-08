@@ -1186,6 +1186,8 @@ def _openalex_work_to_item(w: dict, col: str, tags: list[str], source_label: str
         pub_date = today_str()
     year = str(w.get("publication_year") or pub_date[:4])
     abstract = reconstruct_openalex_abstract(w.get("abstract_inverted_index"))
+    if len(abstract.strip()) < 80:
+        return None
     cited = int(w.get("cited_by_count") or 0)
     sum_short = (abstract[:280] + "…") if len(abstract) > 280 else abstract
     if not sum_short:
@@ -1240,7 +1242,7 @@ def fetch_openalex_queries(cfg: dict) -> tuple[list[dict], list[dict]]:
         q_val = urllib.parse.quote(q.get("query", ""))
         url = (
             f"https://api.openalex.org/works?"
-            f"filter=title_and_abstract.search:{q_val},from_publication_date:{since},to_publication_date:{today}"
+            f"filter=title_and_abstract.search:{q_val},has_abstract:true,from_publication_date:{since},to_publication_date:{today}"
             f"&sort=publication_date:desc&per-page={per_page * 2}"
         )
         try:
@@ -1250,7 +1252,7 @@ def fetch_openalex_queries(cfg: dict) -> tuple[list[dict], list[dict]]:
                 since_wide = (dt.date.today() - dt.timedelta(days=365)).isoformat()
                 url2 = (
                     f"https://api.openalex.org/works?"
-                    f"filter=title_and_abstract.search:{q_val},from_publication_date:{since_wide},to_publication_date:{today}"
+                    f"filter=title_and_abstract.search:{q_val},has_abstract:true,from_publication_date:{since_wide},to_publication_date:{today}"
                     f"&sort=publication_date:desc&per-page={per_page * 2}"
                 )
                 results = http_get_json(url2, timeout=16).get("results") or []
@@ -1298,10 +1300,10 @@ def fetch_openalex_scholars(cfg: dict) -> tuple[list[dict], list[dict]]:
                 author_id = (authors[0].get("id") or "").rsplit("/", 1)[-1]
 
             if author_id:
-                wurl = f"https://api.openalex.org/works?filter=author.id:{author_id}&sort=publication_date:desc&per-page={per_page * 2}"
+                wurl = f"https://api.openalex.org/works?filter=author.id:{author_id},has_abstract:true&sort=publication_date:desc&per-page={per_page * 2}"
             else:
                 q_str = urllib.parse.quote(f"{author_q} {topic_f}".strip())
-                wurl = f"https://api.openalex.org/works?search={q_str}&sort=publication_date:desc&per-page={per_page * 2}"
+                wurl = f"https://api.openalex.org/works?search={q_str}&filter=has_abstract:true&sort=publication_date:desc&per-page={per_page * 2}"
 
             results = http_get_json(wurl, timeout=16).get("results") or []
             cnt = 0
@@ -1340,7 +1342,7 @@ def fetch_openalex_journals(cfg: dict) -> tuple[list[dict], list[dict]]:
         url = (
             f"https://api.openalex.org/works?"
             f"filter=primary_location.source.issn:{urllib.parse.quote(issn)},"
-            f"from_publication_date:{from_date},to_publication_date:{to_date}"
+            f"has_abstract:true,from_publication_date:{from_date},to_publication_date:{to_date}"
             f"&sort=publication_date:desc&per-page={per_page}"
         )
         try:
