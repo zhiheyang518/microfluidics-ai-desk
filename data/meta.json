@@ -1,13 +1,13 @@
 {
-  "last_fetch": "2026-12-08T10:05:45",
-  "total_items": 260,
-  "new_items": 25,
+  "last_fetch": "2026-12-09T11:35:15",
+  "total_items": 308,
+  "new_items": 48,
   "ai_summarized": 0,
-  "zh_translated": 25,
+  "zh_translated": 48,
   "ai_errors": [],
   "llm_ready": false,
   "briefing": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "headline": "微流控迈向“玻璃基量产 + 原位感知 + 物理约束 AI”三线融合",
     "lead": "剔除无关泛科技噪音后，本期呈现三条高度一致的工程与商业化主线：硬件端从科研 PDMS 跨越至**玻璃基芯片**与**原位在线监测**；算法端以 **PINN 物理神经网络**与深度学习液滴分选压低试错成本；资本与临床端则通过**亿元级融资**与 **FDA / ClinicalTrials** 加速验证闭环商业价值。",
     "sections": [
@@ -284,7 +284,7 @@
     ],
     "mode": "structured_synthesis",
     "model": "本地事实提炼与研判引擎",
-    "generated_at": "2026-12-08T14:52:26"
+    "generated_at": "2026-12-09T11:35:15"
   },
   "daily_summary": [
     {
@@ -311,18 +311,18 @@
   "weekly_archive": [
     {
       "week": "2026-W50",
-      "span": "12-07 ~ 12-08",
+      "span": "12-07 ~ 12-09",
       "counts": {
-        "total": 39,
+        "total": 80,
         "company": 0,
         "funding": 0,
         "patent": 0,
         "clinical": 0,
-        "paper": 14,
+        "paper": 32,
         "tool": 1,
-        "ai": 24
+        "ai": 47
       },
-      "overview": "本周（12-07 ~ 12-08）高信号看点集中在 **微通道声流控中的强波-液滴耦合**、**具有确定性细胞控制的智能可编程液滴**、**awesome-pinns** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 0 项、顶刊与学者论文 14 篇及开源工具 1 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "overview": "本周（12-07 ~ 12-09）高信号看点集中在 **微通道声流控中的强波-液滴耦合**、**具有确定性细胞控制的智能可编程液滴**、**awesome-pinns** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 0 项、顶刊与学者论文 32 篇及开源工具 1 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
         {
           "id": "item_203da6ed2d08",
@@ -349,20 +349,28 @@
           "summary": "项目简介：精心策划的高质量库、项目、教程、研究论文和其他重要资源的集合，重点关注物理信息**机器学习** (PIML) 和**物理信息神经网络** (**PINN**)。"
         },
         {
-          "id": "item_5fb3341c1a0d",
-          "col": "ai",
-          "date": "2026-12-08",
-          "src": "量子位 QbitAI",
-          "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
-          "summary": "把长上下文推理的KV Cache存储成本砍掉了**约99.4%**。"
+          "id": "item_88dc77acddb1",
+          "col": "topic",
+          "date": "2026-12-07",
+          "src": "Proceedings of the National Academy of Sciences",
+          "title": "Microfluidic probe for drug response analysis in intact patient-derived brain-tumor slices",
+          "summary": "The heterogeneity in drug responses among cancer patients necessitates personalized therapeutic strategies to optimize…"
         },
         {
-          "id": "item_0df766f50b80",
+          "id": "item_bb96d857b9d4",
           "col": "ai",
-          "date": "2026-12-07",
+          "date": "2026-12-09",
           "src": "量子位 QbitAI",
-          "title": "评测，正在成为端侧AI的“最后一公里”",
-          "summary": "2025年，中国AI手机、AI电脑等智能终端的年出货量首次突破1亿台。"
+          "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+          "summary": "值得一提的是，由于AI带来的论文通胀，今年的获奖率仅为**0.013%**。"
+        },
+        {
+          "id": "item_e3b2acd81bcb",
+          "col": "ai",
+          "date": "2026-12-09",
+          "src": "量子位 QbitAI",
+          "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+          "summary": "结果显示，2026年**大模型**综合能力提升超过**30%**，前沿模型在复杂学科推理、代码编程和智能体任务中持续进步。"
         }
       ]
     },
@@ -370,16 +378,16 @@
       "week": "2026-W49",
       "span": "11-30 ~ 12-06",
       "counts": {
-        "total": 70,
+        "total": 73,
         "company": 10,
         "funding": 2,
         "patent": 1,
         "clinical": 8,
-        "paper": 31,
+        "paper": 32,
         "tool": 3,
-        "ai": 18
+        "ai": 20
       },
-      "overview": "本周（11-30 ~ 12-06）高信号看点集中在 **资金流信息平台上线两周年 银行加快构…**、**共进微电子B轮融资**、**迈瑞新专利揭秘** 等实质突破。全周涵盖产业/融资/专利 10 条、临床试验 8 项、顶刊与学者论文 31 篇及开源工具 3 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "overview": "本周（11-30 ~ 12-06）高信号看点集中在 **资金流信息平台上线两周年 银行加快构…**、**共进微电子B轮融资**、**迈瑞新专利揭秘** 等实质突破。全周涵盖产业/融资/专利 10 条、临床试验 8 项、顶刊与学者论文 32 篇及开源工具 3 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
         {
           "id": "item_300f0a066487",
@@ -467,14 +475,14 @@
       "week": "2026-W48",
       "span": "11-23 ~ 11-29",
       "counts": {
-        "total": 12,
+        "total": 13,
         "company": 3,
         "funding": 0,
         "patent": 0,
         "clinical": 0,
         "paper": 5,
         "tool": 0,
-        "ai": 4
+        "ai": 5
       },
       "overview": "本周（11-23 ~ 11-29）高信号看点集中在 **The Innovation…**、**物理引导神经网络模拟移动微流体液滴中…**、**错误问题的正确数字** 等实质突破。全周涵盖产业/融资/专利 3 条、临床试验 0 项、顶刊与学者论文 5 篇及开源工具 0 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
@@ -728,12 +736,7 @@
   ],
   "sources": [
     {
-      "source": "顶刊追踪: Lab on a Chip (RSC 顶刊)",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "顶刊追踪: Microsystems & Nanoengineering (Nature)",
+      "source": "HuggingFace Daily Papers",
       "status": "ok",
       "count": 6
     },
@@ -743,7 +746,12 @@
       "count": 8
     },
     {
-      "source": "HuggingFace Daily Papers",
+      "source": "顶刊追踪: Lab on a Chip (RSC 顶刊)",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "顶刊追踪: Microsystems & Nanoengineering (Nature)",
       "status": "ok",
       "count": 6
     },
@@ -763,17 +771,127 @@
       "count": 8
     },
     {
-      "source": "学者追踪: 褚良银团队（四川大学）",
+      "source": "RSS: 器官芯片与微球产业动态（中文）",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 微球制备与高通量微流控动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: LNP 递送与连续微流控动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 微流控行业与公司报道（中文）",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 单细胞与数字微流控动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 微流控与微球投融资动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 器官芯片与 FDA/NMPA 监管动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 微流控芯片与工艺专利动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: AI 制药与自动化实验公司动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: Micromachines（开放获取微流控期刊）",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: 全球微流控产业报道（国际）",
       "status": "ok",
       "count": 5
     },
     {
-      "source": "学者追踪: 潘大伟（四川大学）",
+      "source": "RSS: bioRxiv Bioengineering（免费预印本）",
       "status": "ok",
-      "count": 4
+      "count": 6
     },
     {
-      "source": "学者追踪: 骆广生团队（清华大学）",
+      "source": "RSS: arXiv AI for Science",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: arXiv Fluid Dynamics",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: Fluigent 官方动态与产品",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: Nature 综合科研动态",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: 量子位 QbitAI",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "学者追踪: 褚良银教授团队（四川大学）",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "source": "学者追踪: 潘大伟博士/教授（四川大学）",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source": "学者追踪: 谢锐教授（四川大学褚良银团队）",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "学者追踪: 骆广生教授团队（清华大学）",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "source": "学者追踪: 王凯教授/博士（清华大学微化工AI）",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "学者追踪: 徐建鸿教授（清华大学液滴微流控）",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "学者追踪: David A. Weitz 教授（哈佛液滴微流控）",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "学者追踪: Andrew J. deMello 教授（ETH 微流控AI）",
       "status": "ok",
       "count": 6
     },
@@ -791,91 +909,6 @@
       "source": "GitHub 开源: 自驱动实验室与自动化移液",
       "status": "ok",
       "count": 4
-    },
-    {
-      "source": "RSS: 器官芯片与微球产业动态（中文）",
-      "status": "ok",
-      "count": 8
-    },
-    {
-      "source": "RSS: 微球制备与高通量微流控动态",
-      "status": "ok",
-      "count": 8
-    },
-    {
-      "source": "RSS: LNP 递送与连续微流控动态",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "RSS: 单细胞与数字微流控动态",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "RSS: 微流控行业与公司报道（中文）",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "source": "RSS: 微流控与微球投融资动态",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "RSS: 器官芯片与 FDA/NMPA 监管动态",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "RSS: Fluigent 官方动态与产品",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "RSS: 微流控芯片与工艺专利动态",
-      "status": "ok",
-      "count": 8
-    },
-    {
-      "source": "RSS: AI 制药与自动化实验公司动态",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "RSS: Chemical Engineering Journal",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "RSS: 全球微流控产业报道（国际）",
-      "status": "ok",
-      "count": 8
-    },
-    {
-      "source": "RSS: Green Chemical Engineering",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "RSS: arXiv Fluid Dynamics",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "RSS: arXiv AI for Science",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "RSS: 量子位 QbitAI",
-      "status": "ok",
-      "count": 8
-    },
-    {
-      "source": "RSS: Nature 综合科研动态",
-      "status": "ok",
-      "count": 6
     },
     {
       "source": "ClinicalTrials.gov 临床试验",

@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>AI + 微流控 信息咨询台订阅源</title>
-    <dateCreated>Tue, 08 Dec 2026 02:05:45 GMT</dateCreated>
+    <dateCreated>Wed, 09 Dec 2026 11:35:15 GMT</dateCreated>
   </head>
   <body>
     <outline text="微流控企业与产品动态" title="微流控企业与产品动态">
@@ -31,9 +31,11 @@
     <outline text="综合科研动态" title="综合科研动态">
       <outline type="rss" text="Nature 综合科研动态" title="Nature 综合科研动态" xmlUrl="https://www.nature.com/nature.rss"/>
     </outline>
-    <outline text="微流控与化工期刊" title="微流控与化工期刊">
-      <outline type="rss" text="Chemical Engineering Journal" title="Chemical Engineering Journal" xmlUrl="https://rss.sciencedirect.com/publication/science/13858947"/>
-      <outline type="rss" text="Green Chemical Engineering" title="Green Chemical Engineering" xmlUrl="https://rss.sciencedirect.com/publication/science/26669528"/>
+    <outline text="开放获取微流控期刊" title="开放获取微流控期刊">
+      <outline type="rss" text="Micromachines（开放获取微流控期刊）" title="Micromachines（开放获取微流控期刊）" xmlUrl="https://www.mdpi.com/rss/journal/micromachines"/>
+    </outline>
+    <outline text="免费预印本" title="免费预印本">
+      <outline type="rss" text="bioRxiv Bioengineering（免费预印本）" title="bioRxiv Bioengineering（免费预印本）" xmlUrl="https://connect.biorxiv.org/biorxiv_xml.php?subject=bioengineering"/>
     </outline>
     <outline text="预印本" title="预印本">
       <outline type="rss" text="arXiv Fluid Dynamics" title="arXiv Fluid Dynamics" xmlUrl="https://rss.arxiv.org/rss/physics.flu-dyn"/>
