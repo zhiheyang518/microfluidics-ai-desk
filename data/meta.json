@@ -1,15 +1,15 @@
 {
-  "last_fetch": "2026-12-10T14:35:32",
-  "total_items": 348,
-  "new_items": 40,
+  "last_fetch": "2026-12-11T09:48:41",
+  "total_items": 370,
+  "new_items": 22,
   "ai_summarized": 0,
-  "zh_translated": 38,
+  "zh_translated": 22,
   "ai_errors": [],
   "llm_ready": false,
   "briefing": {
-    "date": "2026-12-10",
-    "headline": "微流控迈向“玻璃基量产 + 原位感知 + 物理约束 AI”三线融合",
-    "lead": "剔除无关泛科技噪音后，本期呈现三条高度一致的工程与商业化主线：硬件端从科研 PDMS 跨越至**玻璃基芯片**与**原位在线监测**；算法端以 **PINN 物理神经网络**与深度学习液滴分选压低试错成本；资本与临床端则通过**亿元级融资**与 **FDA / ClinicalTrials** 加速验证闭环商业价值。",
+    "date": "2026-12-11",
+    "headline": "12-10 焦点：Universal… × 从计算机到体外（当日新发 30 条）",
+    "lead": "截至 2026-12-11 已累计沉淀 **370 条**高信号微流控与 AI 情报（最近更新日期 **2026-12-10**，当日收录 **30 条**）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向**玻璃基芯片**与**原位在线监测**演进；算法端以 **PINN 物理神经网络**与深度学习液滴分选压低试错成本；资本与临床端则通过**亿元级融资**与 **FDA / ClinicalTrials** 加速验证闭环商业价值。",
     "sections": [
       {
         "key": "signals",
@@ -284,12 +284,12 @@
     ],
     "mode": "structured_synthesis",
     "model": "本地事实提炼与研判引擎",
-    "generated_at": "2026-12-10T14:35:32"
+    "generated_at": "2026-12-11T09:48:40"
   },
   "daily_summary": [
     {
-      "title": "主编研判：微流控迈向“玻璃基量产 + 原位感知 + 物理约束 AI”三线融合",
-      "text": "剔除无关泛科技噪音后，本期呈现三条高度一致的工程与商业化主线：硬件端从科研 PDMS 跨越至玻璃基芯片与原位在线监测；算法端以 PINN 物理神经网络与深度学习液滴分选压低试错成本；资本与临床端则通过亿元级融资与 FDA / ClinicalTrials 加速验证闭环商业价值。"
+      "title": "主编研判：12-10 焦点：Universal… × 从计算机到体外（当日新发 30 条）",
+      "text": "截至 2026-12-11 已累计沉淀 370 条高信号微流控与 AI 情报（最近更新日期 2026-12-10，当日收录 30 条）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向玻璃基芯片与原位在线监测演进；算法端以 PINN 物理神经网络与深度学习液滴分选压低试错成本；资本与临床端则通过亿元级融资与 FDA / ClinicalTrials 加速验证闭环商业价值。"
     },
     {
       "title": "本期 3 个最值得关注的关键变化",
@@ -313,16 +313,16 @@
       "week": "2026-W50",
       "span": "12-07 ~ 12-10",
       "counts": {
-        "total": 115,
+        "total": 135,
         "company": 0,
         "funding": 0,
         "patent": 0,
         "clinical": 2,
-        "paper": 47,
+        "paper": 51,
         "tool": 1,
-        "ai": 65
+        "ai": 81
       },
-      "overview": "本周（12-07 ~ 12-10）高信号看点集中在 **Patisiran-Lipid…**、**A Multi-dimensiona…**、**微通道声流控中的强波-液滴耦合** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 2 项、顶刊与学者论文 47 篇及开源工具 1 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "overview": "本周（12-07 ~ 12-10）高信号看点集中在 **Patisiran-Lipid…**、**A Multi-dimensiona…**、**微通道声流控中的强波-液滴耦合** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 2 项、顶刊与学者论文 51 篇及开源工具 1 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
         {
           "id": "item_abca1adf8db4",
@@ -373,20 +373,20 @@
           "summary": "The heterogeneity in drug responses among cancer patients necessitates personalized therapeutic strategies to optimize…"
         },
         {
-          "id": "item_bb96d857b9d4",
+          "id": "item_fd74f962158c",
           "col": "ai",
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "src": "量子位 QbitAI",
-          "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
-          "summary": "值得一提的是，由于AI带来的论文通胀，今年的获奖率仅为**0.013%**。"
+          "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+          "summary": "今日，破晓智能（PHANES AI）与哈尔滨工业大学（深圳）杨朔教授团队，正式联合发布并全栈**开源**触觉灵巧操作模型TouchWAM。"
         },
         {
-          "id": "item_e3b2acd81bcb",
+          "id": "item_534425dbad4f",
           "col": "ai",
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "src": "量子位 QbitAI",
-          "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
-          "summary": "结果显示，2026年**大模型**综合能力提升超过**30%**，前沿模型在复杂学科推理、代码编程和智能体任务中持续进步。"
+          "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+          "summary": "而就在一周前，千诀的PoliAct1-Preview才以**75.7%**的成功率，拿下了**英伟达**与INSAIT联合推出的机器人长程操作评测LADDER-Lite最高公开成绩。"
         }
       ]
     },
@@ -394,14 +394,14 @@
       "week": "2026-W49",
       "span": "11-30 ~ 12-06",
       "counts": {
-        "total": 74,
+        "total": 75,
         "company": 10,
         "funding": 2,
         "patent": 1,
         "clinical": 8,
         "paper": 32,
         "tool": 3,
-        "ai": 21
+        "ai": 22
       },
       "overview": "本周（11-30 ~ 12-06）高信号看点集中在 **资金流信息平台上线两周年 银行加快构…**、**共进微电子B轮融资**、**迈瑞新专利揭秘** 等实质突破。全周涵盖产业/融资/专利 10 条、临床试验 8 项、顶刊与学者论文 32 篇及开源工具 3 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
@@ -491,14 +491,14 @@
       "week": "2026-W48",
       "span": "11-23 ~ 11-29",
       "counts": {
-        "total": 14,
+        "total": 15,
         "company": 3,
         "funding": 0,
         "patent": 0,
         "clinical": 0,
         "paper": 5,
         "tool": 0,
-        "ai": 6
+        "ai": 7
       },
       "overview": "本周（11-23 ~ 11-29）高信号看点集中在 **The Innovation…**、**物理引导神经网络模拟移动微流体液滴中…**、**错误问题的正确数字** 等实质突破。全周涵盖产业/融资/专利 3 条、临床试验 0 项、顶刊与学者论文 5 篇及开源工具 0 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
@@ -535,20 +535,20 @@
           "summary": "**在疾病模型中**，连接肝脏、心脏和肿瘤区室的微流体平台表明，心肌细胞条件培养基通过上调肿瘤抑制因子 ADAMTS9 来抑制癌细胞迁移。"
         },
         {
+          "id": "item_b2b3565ad07a",
+          "col": "ai",
+          "date": "2026-11-29",
+          "src": "HuggingFace Daily Papers（▲2）",
+          "title": "重写本：通过自我进化代理提高空间信念",
+          "summary": "这相当于允许所有问题触发恢复时获得的收益的 **87%**。"
+        },
+        {
           "id": "item_3d31b4f9164e",
           "col": "ai",
           "date": "2026-11-27",
           "src": "HuggingFace Daily Papers（▲5）",
           "title": "原位识别注意力头的投影转向改进了视觉语言模型中的方向关系预测",
           "summary": "通过将激活补丁与忠实度分析相结合，我们发现语言模型解码器中 **1%** 的注意力头驱动方向关系预测。"
-        },
-        {
-          "id": "item_8349151324a9",
-          "col": "ai",
-          "date": "2026-11-26",
-          "src": "HuggingFace Daily Papers（▲5）",
-          "title": "学习分解可见性以有效主动探索杂乱场景",
-          "summary": "**我们提出了 DiVE（分解可见性估计器）**，这是一种学习模型，可以预测两个分解的可见性图：一个视图可解析图和一个推可解析图，明确每个动作模式可以揭示的内容。"
         }
       ]
     },
@@ -827,12 +827,27 @@
       "count": 6
     },
     {
+      "source": "GitHub 开源: 微流控仿真与芯片开源工具",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "GitHub 开源: PINN 与流体 AI 开源框架",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "source": "GitHub 开源: 自驱动实验室与自动化移液",
+      "status": "ok",
+      "count": 4
+    },
+    {
       "source": "RSS: 微球制备与高通量微流控动态",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "RSS: LNP 递送与连续微流控动态",
+      "source": "RSS: 单细胞与数字微流控动态",
       "status": "ok",
       "count": 0
     },
@@ -847,7 +862,12 @@
       "count": 0
     },
     {
-      "source": "RSS: 单细胞与数字微流控动态",
+      "source": "RSS: LNP 递送与连续微流控动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 微流控芯片与工艺专利动态",
       "status": "ok",
       "count": 0
     },
@@ -863,11 +883,6 @@
     },
     {
       "source": "RSS: AI 制药与自动化实验公司动态",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "RSS: 微流控芯片与工艺专利动态",
       "status": "ok",
       "count": 0
     },
@@ -892,19 +907,14 @@
       "count": 6
     },
     {
-      "source": "RSS: Nature 综合科研动态",
-      "status": "ok",
-      "count": 6
-    },
-    {
       "source": "RSS: Fluigent 官方动态与产品",
       "status": "ok",
       "count": 6
     },
     {
-      "source": "RSS: 量子位 QbitAI",
+      "source": "RSS: Nature 综合科研动态",
       "status": "ok",
-      "count": 8
+      "count": 6
     },
     {
       "source": "RSS: Micromachines（开放获取微流控期刊）",
@@ -912,19 +922,9 @@
       "count": 6
     },
     {
-      "source": "GitHub 开源: 微流控仿真与芯片开源工具",
+      "source": "RSS: 量子位 QbitAI",
       "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "GitHub 开源: PINN 与流体 AI 开源框架",
-      "status": "ok",
-      "count": 5
-    },
-    {
-      "source": "GitHub 开源: 自驱动实验室与自动化移液",
-      "status": "ok",
-      "count": 4
+      "count": 8
     },
     {
       "source": "ClinicalTrials.gov 临床试验",
