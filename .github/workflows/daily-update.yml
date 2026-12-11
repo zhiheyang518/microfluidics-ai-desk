@@ -4,8 +4,9 @@ on:
   push:
     branches: [ main ]
   schedule:
-    # 每天北京时间 08:15（UTC 00:15）自动抓取更新
-    - cron: '15 0 * * *'
+    # 避开 UTC 00:00 全球队列拥堵高峰：北京时间 06:37 主抓取 + 08:43 兜底补抓
+    - cron: '37 22 * * *'
+    - cron: '43 0 * * *'
   workflow_dispatch:
 
 concurrency:
@@ -37,6 +38,7 @@ jobs:
       - name: Run multi-source fetcher (OpenAlex / PubMed / HF / RSS + AI + Push)
         if: github.event_name != 'push'
         env:
+          TZ: Asia/Shanghai
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
