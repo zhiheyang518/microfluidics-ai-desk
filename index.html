@@ -991,7 +991,12 @@ async function boot(){
       if(r.ok){const d=await r.json();if(d.ok){S.live=true;S.items=(d.items||[]).map(normItem);S.meta=d.meta||{};S.companies=d.companies||[];S.config=d.config||{};return;}}
     }catch(e){}
     try{
-      const [ri,rm,rc]=await Promise.all([fetch('data/items.json'),fetch('data/meta.json'),fetch('data/companies.json')]);
+      const cb='?_t='+Date.now();
+      const [ri,rm,rc]=await Promise.all([
+        fetch('data/items.json'+cb,{cache:'no-store'}),
+        fetch('data/meta.json'+cb,{cache:'no-store'}),
+        fetch('data/companies.json'+cb,{cache:'no-store'})
+      ]);
       if(ri.ok)S.items=(await ri.json()).map(normItem);
       if(rm.ok)S.meta=await rm.json();
       if(rc.ok)S.companies=await rc.json();

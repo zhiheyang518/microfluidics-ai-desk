@@ -858,10 +858,27 @@ def build_executive_briefing(items: list[dict], cfg: dict, use_llm: bool = False
         ai_sci[:1],
     ))
 
-    headline = "微流控迈向“玻璃基量产 + 原位感知 + 物理约束 AI”三线融合"
+    # 动态生成反映本期最新高信号焦点的主标题，避免每天标题雷同
+    newest_dt = max((x.get("date", "") for x in items if x.get("date")), default=today)
+    newest_cnt = sum(1 for x in items if x.get("date") == newest_dt)
+    fresh_pool = sorted(
+        [x for x in items if x.get("date") == newest_dt and _briefing_relevance(x)[0] >= 5],
+        key=lambda x: _briefing_relevance(x),
+        reverse=True,
+    )
+    if len(fresh_pool) >= 2:
+        t_a = _short_topic((fresh_pool[0].get("ai") or {}).get("title_zh") or fresh_pool[0].get("title", ""), 14)
+        t_b = _short_topic((fresh_pool[1].get("ai") or {}).get("title_zh") or fresh_pool[1].get("title", ""), 14)
+        headline = f"{newest_dt[5:]} 焦点：{t_a} × {t_b}（当日新发 {newest_cnt} 条）"
+    elif fresh_pool:
+        t_a = _short_topic((fresh_pool[0].get("ai") or {}).get("title_zh") or fresh_pool[0].get("title", ""), 20)
+        headline = f"{newest_dt[5:]} 焦点：{t_a}（当日新发 {newest_cnt} 条）"
+    else:
+        headline = f"{today[5:]} 微流控与 AI 前沿研判：玻璃基量产、原位感知与物理约束 AI"
     lead = (
-        "剔除无关泛科技噪音后，本期呈现三条高度一致的工程与商业化主线："
-        "硬件端从科研 PDMS 跨越至**玻璃基芯片**与**原位在线监测**；"
+        f"截至 {today} 已累计沉淀 **{len(items)} 条**高信号微流控与 AI 情报（最近更新日期 **{newest_dt}**，当日收录 **{newest_cnt} 条**）。"
+        "剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向："
+        "硬件端向**玻璃基芯片**与**原位在线监测**演进；"
         "算法端以 **PINN 物理神经网络**与深度学习液滴分选压低试错成本；"
         "资本与临床端则通过**亿元级融资**与 **FDA / ClinicalTrials** 加速验证闭环商业价值。"
     )
