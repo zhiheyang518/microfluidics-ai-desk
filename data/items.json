@@ -1,5 +1,90 @@
 [
   {
+    "id": "item_a161321765a0",
+    "date": "2026-12-12",
+    "fetched_date": "2026-12-12",
+    "col": "paper",
+    "title": "Micromachines, Vol. 17, Pages 1437: Design and Performance Study of MEMS Microhotplate Chips with High Heating Efficiency",
+    "sum": "Micromachines doi: 10.3390/mi17121437 Authors: Xin Tian Jifang Tao Fuyong Qin To address the common problems of low heating efficiency and high operating power consu…",
+    "full_text": "Micromachines doi: 10.3390/mi17121437\n\nAuthors: Xin Tian Jifang Tao Fuyong Qin\n\nTo address the common problems of low heating efficiency and high operating power consumption of microhotplates in traditional micro-electro-mechanical system (MEMS) gas sensors, a MEMS microhotplate chip with high heating efficiency is designed in this work. The device employs a SiO2/Si3N4 composite insulating film thermal isolation structure combined with a spiral silver heating resistor layout, which optimizes the heat conduction path and effectively improves the thermal utilization efficiency and surface temperature field uniformity. The structural parameters are iteratively optimized through a thermoelectric Cauer equivalent circuit model and temperature field finite element simulations. The chip is fabricated based on standard MEMS processes, and systematic thermal performance tests are carried out. Experimental results show that the steady-state heating power consumption of the proposed microhotplate is only 90 mW at a rated operating temperature of 300 &#8728;C, with a power consumption per unit area as low as 2.34 &times; 10&minus;4 mW/&mu;m2. The designed microhotplate can effectively reduce the power consumption and improve the operating stability of MEMS gas sensors, making it suitable for portable low-power gas detection equipment and providing reliable technical support for the miniaturization, integrated design and engineering application of high-performance MEMS gas sensors.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Micromachines",
+    "url": "https://www.mdpi.com/2072-666X/17/12/1437",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "开放获取微流控期刊",
+    "tags": [
+      "OA全文",
+      "Micromachines"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Xin Tian",
+      "journal": "Micromachines",
+      "year": "2026",
+      "doi": "10.3390/mi17121437"
+    },
+    "ai": {
+      "title_zh": "Micromachines, Vol. 17, Pages 1437: Design and Performance Study of MEMS Microhotplate Chips with High Heating Efficiency",
+      "abstract_zh": "Micromachines doi: 10.3390/mi17121437 Authors: Xin Tian Jifang Tao Fuyong Qin To address the common problems of low heating efficiency and high operating power consumption of microhotplates in traditional micro-electro-mechanical system (MEMS) gas sensors, a MEMS microhotplate chip with high heating efficiency is designed in this work. The device employs a SiO2/Si3N4 composite insulating film thermal isolation structure combined with a spiral silver heating resistor layout, which optimizes the heat conduction path and effectively improves the thermal utilization efficiency and surface temperature field uniformity.\n\nThe structural parameters are iteratively optimized through a thermoelectric Cauer equivalent circuit model and temperature field finite element simulations. The chip is fabricated based on standard MEMS processes, and systematic thermal performance tests are carried out. Experimental results show that the steady-state heating power consumption of the proposed microhotplate is only 90 mW at a rated operating temperature of 300 &#8728;C, with a power consumption per unit area as low as 2.34 &times; 10&minus;4 mW/&mu;m2.\n\nThe designed microhotplate can effectively reduce the power consumption and improve the operating stability of MEMS gas sensors, making it suitable for portable low-power gas detection equipment and providing reliable technical support for the miniaturization, integrated design and engineering application of high-performance MEMS gas sensors.",
+      "tldr": "Micromachines doi: 10.3390/mi17121437 Authors: Xin Tian Jifang Tao Fuyong Qin To address the common problems of low heating efficiency and high operating power consu…",
+      "card_summary": "Micromachines doi: 10.3390/mi17121437 Authors: Xin Tian Jifang Tao Fuyong Qin To address the common problems of low heating efficiency and…",
+      "problem": "Micromachines doi: 10.3390/mi17121437 Authors: Xin Tian Jifang Tao Fuyong Qin To address the common problems of low heating efficiency and high operating power consumption of microhotplates in traditional micro-electro-mechanical system (MEMS) gas sensors, a MEMS microhotplate chip with high heating efficiency is designed in this work. The device employs a SiO2/Si3N4 composite insulating film thermal isolation structure combined with a spiral silver heating resistor layout, which optimizes the heat conduction path and effectively improves the thermal utilization efficiency and surface temperature field uniformity.",
+      "method": "The structural parameters are iteratively optimized through a thermoelectric Cauer equivalent circuit model and temperature field finite element simulations. The chip is fabricated based on standard MEMS processes, and systematic thermal performance tests are carried out. Experimental results show that the steady-state heating power consumption of the proposed microhotplate is only 90 mW at a rated operating temperature of 300 &#8728;C, with a power consumption per unit area as low as 2.34 &times; 10&minus;4 mW/&mu;m2.",
+      "result": "The designed microhotplate can effectively reduce the power consumption and improve the operating stability of MEMS gas sensors, making it suitable for portable low-power gas detection equipment and providing reliable technical support for the miniaturization, integrated design and engineering application of high-performance MEMS gas sensors.",
+      "insight": "涉及方向：CFD / 多相流仿真。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-12T23:06:24"
+    },
+    "source_type": "rss",
+    "created": 1797087861727,
+    "updated": 1797087861727
+  },
+  {
+    "id": "item_6e9cb3e99a53",
+    "date": "2026-12-12",
+    "fetched_date": "2026-12-12",
+    "col": "paper",
+    "title": "Micromachines, Vol. 17, Pages 1436: Compact 27 GHz Filtering Low-Noise Amplifier Using Coupling Zero Between Interstage and Output Matching Transformers",
+    "sum": "Micromachines doi: 10.3390/mi17121436 Authors: Yuxia Wu Yijing Chen Jincai Wen This paper presents a compact 27 GHz filtering low-noise amplifier (LNA) using a coupl…",
+    "full_text": "Micromachines doi: 10.3390/mi17121436\n\nAuthors: Yuxia Wu Yijing Chen Jincai Wen\n\nThis paper presents a compact 27 GHz filtering low-noise amplifier (LNA) using a coupling zero between interstage and output matching transformers. In conventional differential LNAs, transformer baluns are commonly employed for input, interstage, and output impedance matching. By introducing magnetic coupling between matching networks, a transmission zero can be generated to suppress out-of-band signals while reducing chip area. To validate the proposed concept, a compact filtering LNA is designed and fabricated in a 65 nm bulk CMOS process. Magnetic coupling is introduced between the primary coil of the interstage matching transformer and the secondary coil of the output matching transformer, creating a transmission zero at the upper out-of-band. The measurement results show that the proposed LNA achieves a peak gain of 21.6 dB and a maximum out-of-band rejection (OBR) of 65.6 dB at 42.8 GHz. A minimum measured noise figure (NF) of 3.2 dB is obtained at 27 GHz. The LNA occupies a core area of 0.074 mm2, demonstrating high OBR with a compact footprint.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Micromachines",
+    "url": "https://www.mdpi.com/2072-666X/17/12/1436",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "开放获取微流控期刊",
+    "tags": [
+      "OA全文",
+      "Micromachines"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Yuxia Wu",
+      "journal": "Micromachines",
+      "year": "2026",
+      "doi": "10.3390/mi17121436"
+    },
+    "ai": {
+      "title_zh": "Micromachines, Vol. 17, Pages 1436: Compact 27 GHz Filtering Low-Noise Amplifier Using Coupling Zero Between Interstage and Output Matching Transformers",
+      "abstract_zh": "Micromachines doi: 10.3390/mi17121436 Authors: Yuxia Wu Yijing Chen Jincai Wen This paper presents a compact 27 GHz filtering low-noise amplifier (LNA) using a coupling zero between interstage and output matching transformers. In conventional differential LNAs, transformer baluns are commonly employed for input, interstage, and output impedance matching. By introducing magnetic coupling between matching networks, a transmission zero can be generated to suppress out-of-band signals while reducing chip area. To validate the proposed concept, a compact filtering LNA is designed and fabricated in a 65 nm bulk CMOS process.\n\nMagnetic coupling is introduced between the primary coil of the interstage matching transformer and the secondary coil of the output matching transformer, creating a transmission zero at the upper out-of-band. The measurement results show that the proposed LNA achieves a peak gain of 21.6 dB and a maximum out-of-band rejection (OBR) of 65.6 dB at 42.8 GHz. A minimum measured noise figure (NF) of 3.2 dB is obtained at 27 GHz. The LNA occupies a core area of 0.074 mm2, demonstrating high OBR with a compact footprint.",
+      "tldr": "Micromachines doi: 10.3390/mi17121436 Authors: Yuxia Wu Yijing Chen Jincai Wen This paper presents a compact 27 GHz filtering low-noise amplifier (LNA) using a coupl…",
+      "card_summary": "Micromachines doi: 10.3390/mi17121436 Authors: Yuxia Wu Yijing Chen Jincai Wen This paper presents a compact 27 GHz filtering low-noise am…",
+      "model": "自动中文编译"
+    },
+    "source_type": "rss",
+    "created": 1797087861727,
+    "updated": 1797087861727
+  },
+  {
     "id": "item_8b483920e327",
     "date": "2026-12-12",
     "fetched_date": "2026-12-12",
