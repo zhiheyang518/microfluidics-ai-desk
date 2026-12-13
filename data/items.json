@@ -72,7 +72,8 @@
       "journal": "Methods in molecular biology (Clifton, N.J.)",
       "year": "2027",
       "doi": "10.1007/978-1-0716-5614-3_24",
-      "pmid": "43179423"
+      "pmid": "43179423",
+      "is_oa": true
     },
     "ai": {
       "title_zh": "Engineering and Analysis of Human Microvascular Networks in Microfluidic Devices: A Protocol Combining Live Imaging, Permeability Assays, and Machine Learning-Based Vascular Quantification.",
@@ -604,6 +605,102 @@
     "source_type": "rss",
     "created": 1797076696244,
     "updated": 1797076696244
+  },
+  {
+    "id": "item_6df19abfda39",
+    "date": "2026-12-11",
+    "fetched_date": "2026-12-13",
+    "col": "paper",
+    "title": "Raman Spectroscopy: A Developing Platform for Rapid Phenotypic Characterisation of Clinical Bacterial Isolates",
+    "sum": "Raman spectroscopy is re-emerging as a powerful analytical tool in microbiology, offering rich, label-free molecular fingerprints at single-cell resolution. Despite…",
+    "full_text": "Raman spectroscopy is re-emerging as a powerful analytical tool in microbiology, offering rich, label-free molecular fingerprints at single-cell resolution. Despite early demonstrations of its diagnostic potential, clinical adoption has lagged behind mass spectrometry (MS) techniques such as matrix-assisted laser desorption/ionisation time-of-flight mass spectrometry (MALDI-TOF MS). This disparity reflects not technological inferiority, but historical caution towards novel analytical platforms. Like MALDI-TOF, Raman spectroscopy provides reproducible phenotypic fingerprints, capturing the biochemical composition and physiological state of microorganisms without culture or labels. Advances in laser optics, detector sensitivity and machine-learning-driven spectral analysis have transformed Raman spectroscopy into a viable high-throughput diagnostic modality. Crucially, its ability to resolve microbial heterogeneity, detect viable but non-culturable cells, and probe antimicrobial responses at the single-cell level extends beyond the capabilities of conventional methods. When integrated with artificial intelligence and microfluidic sample preparation, Raman spectroscopy has the potential to enable rapid, direct-from-sample pathogen identification in complex clinical matrices. These developments position Raman spectroscopy not as an interesting novelty, but as a logical successor in the continuum of diagnostic microbiological innovation.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Wiley eBooks",
+    "url": "https://doi.org/10.1002/9781394358168.ch15",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "OpenAlex · AI + 微流控核心研究",
+    "tags": [
+      "AI+微流控",
+      "液滴",
+      "Wiley eBooks"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Jeff Liu, Elaheh Ebrahimi, Jayakrupakar Nallala, Haroun N. Shah",
+      "journal": "Wiley eBooks",
+      "year": "2026",
+      "doi": "10.1002/9781394358168.ch15",
+      "cited_by": 0,
+      "is_oa": false
+    },
+    "ai": {
+      "title_zh": "Raman Spectroscopy: A Developing Platform for Rapid Phenotypic Characterisation of Clinical Bacterial Isolates",
+      "abstract_zh": "Raman spectroscopy is re-emerging as a powerful analytical tool in microbiology, offering rich, label-free molecular fingerprints at single-cell resolution. Despite early demonstrations of its diagnostic potential, clinical adoption has lagged behind mass spectrometry (MS) techniques such as matrix-assisted laser desorption/ionisation time-of-flight mass spectrometry (MALDI-TOF MS). This disparity reflects not technological inferiority, but historical caution towards novel analytical platforms.\n\nLike MALDI-TOF, Raman spectroscopy provides reproducible phenotypic fingerprints, capturing the biochemical composition and physiological state of microorganisms without culture or labels. Advances in laser optics, detector sensitivity and machine-learning-driven spectral analysis have transformed Raman spectroscopy into a viable high-throughput diagnostic modality. Crucially, its ability to resolve microbial heterogeneity, detect viable but non-culturable cells, and probe antimicrobial responses at the single-cell level extends beyond the capabilities of conventional methods.\n\nWhen integrated with artificial intelligence and microfluidic sample preparation, Raman spectroscopy has the potential to enable rapid, direct-from-sample pathogen identification in complex clinical matrices. These developments position Raman spectroscopy not as an interesting novelty, but as a logical successor in the continuum of diagnostic microbiological innovation.",
+      "tldr": "Raman spectroscopy is re-emerging as a powerful analytical tool in microbiology, offering rich, label-free molecular fingerprints at single-cell resolution. Despite…",
+      "card_summary": "Raman spectroscopy is re-emerging as a powerful analytical tool in microbiology, offering rich, label-free molecular fingerprints at singl…",
+      "problem": "Raman spectroscopy is re-emerging as a powerful analytical tool in microbiology, offering rich, label-free molecular fingerprints at single-cell resolution. Despite early demonstrations of its diagnostic potential, clinical adoption has lagged behind mass spectrometry (MS) techniques such as matrix-assisted laser desorption/ionisation time-of-flight mass spectrometry (MALDI-TOF MS). This disparity reflects not technological inferiority, but historical caution towards novel analytical platforms.",
+      "method": "Like MALDI-TOF, Raman spectroscopy provides reproducible phenotypic fingerprints, capturing the biochemical composition and physiological state of microorganisms without culture or labels. Advances in laser optics, detector sensitivity and machine-learning-driven spectral analysis have transformed Raman spectroscopy into a viable high-throughput diagnostic modality. Crucially, its ability to resolve microbial heterogeneity, detect viable but non-culturable cells, and probe antimicrobial responses at the single-cell level extends beyond the capabilities of conventional methods.",
+      "result": "When integrated with artificial intelligence and microfluidic sample preparation, Raman spectroscopy has the potential to enable rapid, direct-from-sample pathogen identification in complex clinical matrices. These developments position Raman spectroscopy not as an interesting novelty, but as a logical successor in the continuum of diagnostic microbiological innovation.",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-13T21:52:59"
+    },
+    "source_type": "openalex",
+    "created": 1797169858031,
+    "updated": 1797169858031
+  },
+  {
+    "id": "item_1c60fe01f430",
+    "date": "2026-12-11",
+    "fetched_date": "2026-12-13",
+    "col": "paper",
+    "title": "Advancing Antibiotic Susceptibility Testing: The Role of Raman Spectroscopy in Phenotypic Bacterial Analysis",
+    "sum": "Antimicrobial resistance (AMR) is an escalating global health challenge, exacerbated by delays in identifying effective antibiotic therapies. Antibiotic susceptibili…",
+    "full_text": "Antimicrobial resistance (AMR) is an escalating global health challenge, exacerbated by delays in identifying effective antibiotic therapies. Antibiotic susceptibility testing (AST) is therefore central to clinical diagnostics, yet conventional culture-based methods are often too slow for timely decision-making. This chapter explores Raman spectroscopy as a rapid, largely label-free approach for phenotypic AST, capable of probing bacterial responses to antibiotics within hours. After introducing the physical principles of Raman spectroscopy and characteristic bacterial spectral features, we outline key microbiological concepts, such as growth dynamics, phenotypic heterogeneity and mechanisms of antibiotic action, that are essential for interpreting Raman-based AST. We then review major Raman-AST strategies, including phenotypic fingerprinting, metabolic readouts and surface-enhanced Raman spectroscopy (SERS). Representative studies demonstrate how Raman spectroscopy captures antibiotic-induced biochemical and metabolic changes and resolves heterogeneous subpopulations. Finally, current challenges and future perspectives are discussed, including standardisation, integration with microfluidics and automation and the application of machine learning for spectral analysis.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Wiley eBooks",
+    "url": "https://doi.org/10.1002/9781394358168.ch16",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "OpenAlex · AI + 微流控核心研究",
+    "tags": [
+      "AI+微流控",
+      "液滴",
+      "Wiley eBooks"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Marie-Luise Enghardt, Anja Silge, Richard Grohs, Andreea Winterfeld, Markus Salbreiter, Susanne Pahlow, Jürgen Popp",
+      "journal": "Wiley eBooks",
+      "year": "2026",
+      "doi": "10.1002/9781394358168.ch16",
+      "cited_by": 0,
+      "is_oa": false
+    },
+    "ai": {
+      "title_zh": "Advancing Antibiotic Susceptibility Testing: The Role of Raman Spectroscopy in Phenotypic Bacterial Analysis",
+      "abstract_zh": "Antimicrobial resistance (AMR) is an escalating global health challenge, exacerbated by delays in identifying effective antibiotic therapies. Antibiotic susceptibility testing (AST) is therefore central to clinical diagnostics, yet conventional culture-based methods are often too slow for timely decision-making. This chapter explores Raman spectroscopy as a rapid, largely label-free approach for phenotypic AST, capable of probing bacterial responses to antibiotics within hours.\n\nAfter introducing the physical principles of Raman spectroscopy and characteristic bacterial spectral features, we outline key microbiological concepts, such as growth dynamics, phenotypic heterogeneity and mechanisms of antibiotic action, that are essential for interpreting Raman-based AST. We then review major Raman-AST strategies, including phenotypic fingerprinting, metabolic readouts and surface-enhanced Raman spectroscopy (SERS). Representative studies demonstrate how Raman spectroscopy captures antibiotic-induced biochemical and metabolic changes and resolves heterogeneous subpopulations.\n\nFinally, current challenges and future perspectives are discussed, including standardisation, integration with microfluidics and automation and the application of machine learning for spectral analysis.",
+      "tldr": "Antimicrobial resistance (AMR) is an escalating global health challenge, exacerbated by delays in identifying effective antibiotic therapies. Antibiotic susceptibili…",
+      "card_summary": "Antimicrobial resistance (AMR) is an escalating global health challenge, exacerbated by delays in identifying effective antibiotic therapi…",
+      "problem": "Antimicrobial resistance (AMR) is an escalating global health challenge, exacerbated by delays in identifying effective antibiotic therapies. Antibiotic susceptibility testing (AST) is therefore central to clinical diagnostics, yet conventional culture-based methods are often too slow for timely decision-making. This chapter explores Raman spectroscopy as a rapid, largely label-free approach for phenotypic AST, capable of probing bacterial responses to antibiotics within hours.",
+      "method": "After introducing the physical principles of Raman spectroscopy and characteristic bacterial spectral features, we outline key microbiological concepts, such as growth dynamics, phenotypic heterogeneity and mechanisms of antibiotic action, that are essential for interpreting Raman-based AST. We then review major Raman-AST strategies, including phenotypic fingerprinting, metabolic readouts and surface-enhanced Raman spectroscopy (SERS). Representative studies demonstrate how Raman spectroscopy captures antibiotic-induced biochemical and metabolic changes and resolves heterogeneous subpopulations.",
+      "result": "Finally, current challenges and future perspectives are discussed, including standardisation, integration with microfluidics and automation and the application of machine learning for spectral analysis.",
+      "insight": "涉及方向：机器学习 / 代理模型。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-13T21:52:58"
+    },
+    "source_type": "openalex",
+    "created": 1797169858031,
+    "updated": 1797169858031
   },
   {
     "id": "item_82110838d745",

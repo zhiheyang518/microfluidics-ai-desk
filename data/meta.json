@@ -1,15 +1,15 @@
 {
-  "last_fetch": "2026-12-13T17:47:45",
-  "total_items": 423,
-  "new_items": 7,
+  "last_fetch": "2026-12-13T21:52:59",
+  "total_items": 425,
+  "new_items": 2,
   "ai_summarized": 0,
-  "zh_translated": 7,
+  "zh_translated": 2,
   "ai_errors": [],
   "llm_ready": false,
   "briefing": {
     "date": "2026-12-13",
     "headline": "12-13 焦点：Micromachines × Engineering…（当日新发 2 条）",
-    "lead": "截至 2026-12-13 已累计沉淀 **423 条**高信号微流控与 AI 情报（最近更新日期 **2026-12-13**，当日收录 **2 条**）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向**玻璃基芯片**与**原位在线监测**演进；算法端以 **PINN 物理神经网络**与深度学习液滴分选压低试错成本；资本与临床端则通过**亿元级融资**与 **FDA / ClinicalTrials** 加速验证闭环商业价值。",
+    "lead": "截至 2026-12-13 已累计沉淀 **425 条**高信号微流控与 AI 情报（最近更新日期 **2026-12-13**，当日收录 **2 条**）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向**玻璃基芯片**与**原位在线监测**演进；算法端以 **PINN 物理神经网络**与深度学习液滴分选压低试错成本；资本与临床端则通过**亿元级融资**与 **FDA / ClinicalTrials** 加速验证闭环商业价值。",
     "sections": [
       {
         "key": "signals",
@@ -284,12 +284,12 @@
     ],
     "mode": "structured_synthesis",
     "model": "本地事实提炼与研判引擎",
-    "generated_at": "2026-12-13T17:47:45"
+    "generated_at": "2026-12-13T21:52:59"
   },
   "daily_summary": [
     {
       "title": "主编研判：12-13 焦点：Micromachines × Engineering…（当日新发 2 条）",
-      "text": "截至 2026-12-13 已累计沉淀 423 条高信号微流控与 AI 情报（最近更新日期 2026-12-13，当日收录 2 条）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向玻璃基芯片与原位在线监测演进；算法端以 PINN 物理神经网络与深度学习液滴分选压低试错成本；资本与临床端则通过亿元级融资与 FDA / ClinicalTrials 加速验证闭环商业价值。"
+      "text": "截至 2026-12-13 已累计沉淀 425 条高信号微流控与 AI 情报（最近更新日期 2026-12-13，当日收录 2 条）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向玻璃基芯片与原位在线监测演进；算法端以 PINN 物理神经网络与深度学习液滴分选压低试错成本；资本与临床端则通过亿元级融资与 FDA / ClinicalTrials 加速验证闭环商业价值。"
     },
     {
       "title": "本期 3 个最值得关注的关键变化",
@@ -313,16 +313,16 @@
       "week": "2026-W50",
       "span": "12-07 ~ 12-13",
       "counts": {
-        "total": 184,
+        "total": 186,
         "company": 0,
         "funding": 0,
         "patent": 0,
         "clinical": 4,
-        "paper": 71,
+        "paper": 73,
         "tool": 1,
         "ai": 108
       },
-      "overview": "本周（12-07 ~ 12-13）高信号看点集中在 **Patisiran-Lipid…**、**Comparing tVNS to…**、**微通道声流控中的强波-液滴耦合** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 4 项、顶刊与学者论文 71 篇及开源工具 1 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "overview": "本周（12-07 ~ 12-13）高信号看点集中在 **Patisiran-Lipid…**、**Comparing tVNS to…**、**微通道声流控中的强波-液滴耦合** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 4 项、顶刊与学者论文 73 篇及开源工具 1 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
         {
           "id": "item_abca1adf8db4",
@@ -781,13 +781,13 @@
     },
     {
       "source": "OpenAlex: AI + 微流控核心研究",
-      "status": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count": 10
     },
     {
       "source": "OpenAlex: 微粒逆向设计与智能制备",
-      "status": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count": 8
     },
     {
       "source": "OpenAlex: 自驱动流体实验室 / LNP",
@@ -800,27 +800,12 @@
       "count": 0
     },
     {
-      "source": "RSS: 微流控行业与公司报道（中文）",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "RSS: 单细胞与数字微流控动态",
-      "status": "ok",
-      "count": 0
-    },
-    {
       "source": "RSS: 微球制备与高通量微流控动态",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "RSS: 微流控与微球投融资动态",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "RSS: 微流控芯片与工艺专利动态",
+      "source": "RSS: 微流控行业与公司报道（中文）",
       "status": "ok",
       "count": 0
     },
@@ -835,7 +820,22 @@
       "count": 0
     },
     {
+      "source": "RSS: 微流控芯片与工艺专利动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 单细胞与数字微流控动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
       "source": "RSS: AI 制药与自动化实验公司动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 微流控与微球投融资动态",
       "status": "ok",
       "count": 0
     },
@@ -850,6 +850,11 @@
       "count": 5
     },
     {
+      "source": "RSS: bioRxiv Bioengineering（免费预印本）",
+      "status": "ok",
+      "count": 6
+    },
+    {
       "source": "RSS: arXiv Fluid Dynamics",
       "status": "ok",
       "count": 0
@@ -858,11 +863,6 @@
       "source": "RSS: arXiv AI for Science",
       "status": "ok",
       "count": 0
-    },
-    {
-      "source": "RSS: bioRxiv Bioengineering（免费预印本）",
-      "status": "ok",
-      "count": 6
     },
     {
       "source": "RSS: Nature 综合科研动态",
