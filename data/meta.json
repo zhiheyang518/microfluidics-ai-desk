@@ -1,15 +1,15 @@
 {
-  "last_fetch": "2026-12-12T23:06:24",
-  "total_items": 416,
-  "new_items": 2,
+  "last_fetch": "2026-12-13T17:47:45",
+  "total_items": 423,
+  "new_items": 7,
   "ai_summarized": 0,
-  "zh_translated": 2,
+  "zh_translated": 7,
   "ai_errors": [],
   "llm_ready": false,
   "briefing": {
-    "date": "2026-12-12",
-    "headline": "12-12 焦点：Micromachines × Micromachines（当日新发 9 条）",
-    "lead": "截至 2026-12-12 已累计沉淀 **416 条**高信号微流控与 AI 情报（最近更新日期 **2026-12-12**，当日收录 **9 条**）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向**玻璃基芯片**与**原位在线监测**演进；算法端以 **PINN 物理神经网络**与深度学习液滴分选压低试错成本；资本与临床端则通过**亿元级融资**与 **FDA / ClinicalTrials** 加速验证闭环商业价值。",
+    "date": "2026-12-13",
+    "headline": "12-13 焦点：Micromachines × Engineering…（当日新发 2 条）",
+    "lead": "截至 2026-12-13 已累计沉淀 **423 条**高信号微流控与 AI 情报（最近更新日期 **2026-12-13**，当日收录 **2 条**）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向**玻璃基芯片**与**原位在线监测**演进；算法端以 **PINN 物理神经网络**与深度学习液滴分选压低试错成本；资本与临床端则通过**亿元级融资**与 **FDA / ClinicalTrials** 加速验证闭环商业价值。",
     "sections": [
       {
         "key": "signals",
@@ -284,12 +284,12 @@
     ],
     "mode": "structured_synthesis",
     "model": "本地事实提炼与研判引擎",
-    "generated_at": "2026-12-12T23:06:24"
+    "generated_at": "2026-12-13T17:47:45"
   },
   "daily_summary": [
     {
-      "title": "主编研判：12-12 焦点：Micromachines × Micromachines（当日新发 9 条）",
-      "text": "截至 2026-12-12 已累计沉淀 416 条高信号微流控与 AI 情报（最近更新日期 2026-12-12，当日收录 9 条）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向玻璃基芯片与原位在线监测演进；算法端以 PINN 物理神经网络与深度学习液滴分选压低试错成本；资本与临床端则通过亿元级融资与 FDA / ClinicalTrials 加速验证闭环商业价值。"
+      "title": "主编研判：12-13 焦点：Micromachines × Engineering…（当日新发 2 条）",
+      "text": "截至 2026-12-13 已累计沉淀 423 条高信号微流控与 AI 情报（最近更新日期 2026-12-13，当日收录 2 条）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向玻璃基芯片与原位在线监测演进；算法端以 PINN 物理神经网络与深度学习液滴分选压低试错成本；资本与临床端则通过亿元级融资与 FDA / ClinicalTrials 加速验证闭环商业价值。"
     },
     {
       "title": "本期 3 个最值得关注的关键变化",
@@ -311,18 +311,18 @@
   "weekly_archive": [
     {
       "week": "2026-W50",
-      "span": "12-07 ~ 12-12",
+      "span": "12-07 ~ 12-13",
       "counts": {
-        "total": 177,
+        "total": 184,
         "company": 0,
         "funding": 0,
         "patent": 0,
         "clinical": 4,
-        "paper": 68,
+        "paper": 71,
         "tool": 1,
-        "ai": 104
+        "ai": 108
       },
-      "overview": "本周（12-07 ~ 12-12）高信号看点集中在 **Patisiran-Lipid…**、**Comparing tVNS to…**、**微通道声流控中的强波-液滴耦合** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 4 项、顶刊与学者论文 68 篇及开源工具 1 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "overview": "本周（12-07 ~ 12-13）高信号看点集中在 **Patisiran-Lipid…**、**Comparing tVNS to…**、**微通道声流控中的强波-液滴耦合** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 4 项、顶刊与学者论文 71 篇及开源工具 1 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
         {
           "id": "item_abca1adf8db4",
@@ -381,20 +381,20 @@
           "summary": "The heterogeneity in drug responses among cancer patients necessitates personalized therapeutic strategies to optimize…"
         },
         {
+          "id": "item_9615094b8e14",
+          "col": "ai",
+          "date": "2026-12-12",
+          "src": "量子位 QbitAI",
+          "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+          "summary": "据国家数据局数据，2024到2026年，中国日均Token调用量两年增长**1400倍**，推理取代训练成为主战场。"
+        },
+        {
           "id": "item_d857315e05b9",
           "col": "ai",
           "date": "2026-12-11",
           "src": "量子位 QbitAI",
           "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
           "summary": "不仅比上一代便宜了**近37%**、速度还快了**30%**。"
-        },
-        {
-          "id": "item_a6b30094c941",
-          "col": "ai",
-          "date": "2026-12-11",
-          "src": "量子位 QbitAI",
-          "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-          "summary": "无问芯穹成功中标2026年广东产互中试基地深圳AI+PC新建工程，中标金额**约1234万元**（不含税）。"
         }
       ]
     },
@@ -781,13 +781,13 @@
     },
     {
       "source": "OpenAlex: AI + 微流控核心研究",
-      "status": "ok",
-      "count": 10
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "OpenAlex: 微粒逆向设计与智能制备",
-      "status": "ok",
-      "count": 8
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "OpenAlex: 自驱动流体实验室 / LNP",
@@ -795,14 +795,9 @@
       "count": 8
     },
     {
-      "source": "RSS: 微球制备与高通量微流控动态",
-      "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 41"
-    },
-    {
-      "source": "RSS: LNP 递送与连续微流控动态",
-      "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 41"
+      "source": "RSS: 器官芯片与微球产业动态（中文）",
+      "status": "ok",
+      "count": 0
     },
     {
       "source": "RSS: 微流控行业与公司报道（中文）",
@@ -815,7 +810,7 @@
       "count": 0
     },
     {
-      "source": "RSS: 器官芯片与微球产业动态（中文）",
+      "source": "RSS: 微球制备与高通量微流控动态",
       "status": "ok",
       "count": 0
     },
@@ -825,12 +820,17 @@
       "count": 0
     },
     {
-      "source": "RSS: 器官芯片与 FDA/NMPA 监管动态",
+      "source": "RSS: 微流控芯片与工艺专利动态",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "RSS: 微流控芯片与工艺专利动态",
+      "source": "RSS: LNP 递送与连续微流控动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 器官芯片与 FDA/NMPA 监管动态",
       "status": "ok",
       "count": 0
     },
@@ -840,14 +840,14 @@
       "count": 0
     },
     {
+      "source": "RSS: Micromachines（开放获取微流控期刊）",
+      "status": "ok",
+      "count": 6
+    },
+    {
       "source": "RSS: 全球微流控产业报道（国际）",
       "status": "ok",
       "count": 5
-    },
-    {
-      "source": "RSS: bioRxiv Bioengineering（免费预印本）",
-      "status": "ok",
-      "count": 6
     },
     {
       "source": "RSS: arXiv Fluid Dynamics",
@@ -855,12 +855,12 @@
       "count": 0
     },
     {
-      "source": "RSS: Micromachines（开放获取微流控期刊）",
+      "source": "RSS: arXiv AI for Science",
       "status": "ok",
-      "count": 6
+      "count": 0
     },
     {
-      "source": "RSS: arXiv AI for Science",
+      "source": "RSS: bioRxiv Bioengineering（免费预印本）",
       "status": "ok",
       "count": 6
     },
