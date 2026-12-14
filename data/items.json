@@ -1,5 +1,249 @@
 [
   {
+    "id": "item_7f38c75b23c3",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Circulating immune cells from anti-PD-L1-treated tumor-bearing mice show altered engagement with tumor spheroids in a perfused ex vivo microfluidic system",
+    "sum": "免疫检查点抑制剂（ICIs）现在正在引起癌症治疗的范式转变。 我们的结论是，从接受ICI治疗的荷瘤小鼠体内采集的循环免疫细胞在体外对肿瘤细胞表现出可测量的行为改变，并且在芯片上跟踪这种行为可能提供基于血液的免疫检查点阻断功能读数。",
+    "full_text": "Immune checkpoint inhibitors (ICIs) are now causing a paradigm shift in cancer treatment. However, therapy resistance and immunity-related adverse events have hindered their further applications. To address these problems, further studies on the underlying mechanisms of immune checkpoint blockade is greatly needed. With regard to gathering information on the interactions between immune and tumor cells, the development of a platform for the real-time imaging of such interactions would be very useful. Here, we describe a microfluid-based ex vivo platform for monitoring these cell interactions. For the recapitulation of engagement between immune and tumor cells, tumor cell (MC38) engraftment into mice, anti-PD-L1 antibody (PL110) administration, and the generation of a polydimethylsiloxane (PDMS)-based microfluidic device containing the MC38-spheroid-derived tumor niche were sequentially carried out. After peripheral blood mononuclear cells (PBMCs) collected from tumor-bearing mice had been applied to the PDMS chip, the anti-cancer efficacy and duration of immune and tumor cell engagement were assessed over time. We observed significantly reduced tumor size and intensity on the TUNEL assay, confirming the inhibition of tumor growth in the PL110-administered group compared with that in the control. We also observed significant increases of the duration of engagement between immune and tumor cells and the moving distances of immune cells in the PL110-administered group. We conclude that circulating immune cells recovered from ICI-treated tumor-bearing mice retain measurably altered behavior toward tumor cells ex vivo, and that tracking this behavior on chip may offer a blood-based functional readout of checkpoint blockade.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "bioRxiv Bioengineering（免费预印本）",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772401v1?rss=1",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "免费预印本",
+    "tags": [
+      "bioRxiv",
+      "OA全文"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Heo, H., Chae, Y. J., Kim, D. H., Woo, D.-C., Kim, K. W., Choi, Y.",
+      "journal": "bioRxiv Bioengineering（免费预印本）",
+      "year": "2026",
+      "doi": "10.64898/2026.12.08.772401v1?rss=1"
+    },
+    "ai": {
+      "title_zh": "来自抗 PD-L1 治疗的荷瘤小鼠的循环免疫细胞在灌注的离体微流体系统中显示出与肿瘤球体的结合发生改变",
+      "abstract_zh": "免疫检查点抑制剂（ICIs）现在正在引起癌症治疗的范式转变。然而，治疗耐药性和免疫相关的不良事件阻碍了其进一步应用。为了解决这些问题，非常需要对免疫检查点阻断的潜在机制进行进一步研究。关于收集免疫细胞和肿瘤细胞之间相互作用的信息，开发一种对这种相互作用进行实时成像的平台将非常有用。在这里，我们描述了一个基于微流体的离体平台，用于监测这些细胞相互作用。为了重现免疫细胞和肿瘤细胞之间的相互作用，依次进行了肿瘤细胞（MC38）植入小鼠、抗PD-L1抗体（PL110）给药以及基于聚二甲基硅氧烷（PDMS）的微流体装置的生成，该微流体装置含有MC38球体衍生的肿瘤生态位。从荷瘤小鼠收集的外周血单核细胞 (PBMC) 应用于 PDMS 芯片后，随着时间的推移，评估抗癌功效以及免疫和肿瘤细胞接触的持续时间。我们在 TUNEL 测定中观察到肿瘤大小和强度显着减小，证实了与对照组相比，PL110 给药组对肿瘤生长的抑制。我们还观察到 PL110 给药组中免疫细胞和肿瘤细胞之间的接触持续时间以及免疫细胞的移动距离显着增加。\n\n我们的结论是，从接受ICI治疗的荷瘤小鼠体内采集的循环免疫细胞在体外对肿瘤细胞表现出可测量的行为改变，并且在芯片上跟踪这种行为可能提供基于血液的免疫检查点阻断功能读数。",
+      "tldr": "免疫检查点抑制剂（ICIs）现在正在引起癌症治疗的范式转变。 我们的结论是，从接受ICI治疗的荷瘤小鼠体内采集的循环免疫细胞在体外对肿瘤细胞表现出可测量的行为改变，并且在芯片上跟踪这种行为可能提供基于血液的免疫检查点阻断功能读数。",
+      "card_summary": "免疫检查点抑制剂（ICIs）现在正在引起癌症治疗的范式转变。 我们的结论是，从接受ICI治疗的荷瘤小鼠体内采集的循环免疫细胞在体外对肿瘤细胞表现出可测量的行为改变，并且在芯片上跟踪这种行为可能提供基于血液的免疫检查点阻断功能读数。",
+      "problem": "免疫检查点抑制剂（ICIs）现在正在引起癌症治疗的范式转变。",
+      "method": "然而，治疗耐药性和免疫相关的不良事件阻碍了其进一步应用。 为了解决这些问题，非常需要对免疫检查点阻断的潜在机制进行进一步研究。",
+      "result": "我们的结论是，从接受ICI治疗的荷瘤小鼠体内采集的循环免疫细胞在体外对肿瘤细胞表现出可测量的行为改变，并且在芯片上跟踪这种行为可能提供基于血液的免疫检查点阻断功能读数。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-14T22:53:05"
+    },
+    "source_type": "rss",
+    "created": 1797259942322,
+    "updated": 1797259942322
+  },
+  {
+    "id": "item_dcc0669a362c",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-14",
+    "col": "industry",
+    "title": "The best science images of 2026 — Nature ’s picks",
+    "sum": "2026 年 12 月 14 日，猛禽号起飞。 5 月 22 日，在 SpaceX 星舰运载火箭第十二次飞行测试期间，摄影师安德鲁·麦卡锡 (Andrew McCarthy) 冒着昂贵相机镜头的风险，拍摄了这张令人毛骨悚然的猛禽 3 火箭发动机全油门特写镜头。",
+    "full_text": "14 December 2026\n\nRaptor takes flight. Photographer Andrew McCarthy risked an expensive camera lens to get this hair-raisingly close shot of the Raptor 3 rocket engines at full throttle during the twelfth flight test of SpaceX’s Starship launch vehicle on 22 May.\n\nAndrew McCarthy/cosmicbackgroud\n\nNeon neurons. This super-resolution shot of human neurons growing inside a microfluidic chamber won seventh place in the 2026 Nikon Small World competition. The researchers who captured it — Bruno Cisterna and Eric Vitriol at Augusta University in Georgia — use neurons derived from reprogrammed skin cells to investigate the cellular mechanisms underlying neurodegenerative diseases.\n\nBruno Cisterna & Eric Vitriol\n\nMoon selfie. In April, four NASA astronauts (above) made history during their fly-by around the Moon as part of Artemis II — the first human-led lunar mission since 1972. The Orion spacecraft launched from Florida and travelled some 400,000 kilometres from Earth. During the fly-by, the crew witnessed a solar eclipse (below) that lasted nearly one hour.\n\nSizing up cells. This colony of green algae (Stephanosphaera pluvialis) was captured using a technique called expansion microscopy, which involves physically enlarging biological samples by embedding them in a polymer gel that swells. The algae normally live in rainwater puddles and rock pools. Here, their microtubules have been labelled in green, and areas of high protein density in magenta.\n\nFelix Mikus, Dudin & Dey Labs\n\nHands up! These googly eyed hatchings are critically endangered red handfish (Thymichthys politus). The newborns still carry their yolk sacs, which provide food during their first days. The fish were bred as part of a conservation project at the University of Tasmania in Hobart, Australia.\n\nArmando Ochoa Aguilar\n\nBush armour. This armoured cricket (Enyaliopsis sp. nov.) is one of dozens of newly described creatures found during a scientific survey of the remote Lisima Plateau in Angola.\n\nNicky Bay/Courtesy of The Wilderness Project\n\nFlower crown. A field of lupines in bloom appears to enclose the Milky Way in this fish-eye perspective from New Zealand. The surreal shot, by Alvin Wu, was one of 25 selected images in the ninth Milky Way Photographer of the Year contest.\n\nA personal view of the news\n\nIn compiling this year’s collection of striking science images, Nature’s media editors each identified a photograph that said something special to them. Here is their take on the past 12 months.\n\nResting place. Jessica Hallett (Media Editor). Once again, I have been charmed by the beautiful images selected for this year’s Ocean Photographer of the Year competition. My favourite this time is a photograph of a prawn carrying a clutch of eggs while sheltering inside the branches of a coral, photographed by Andrea Michelutti. He used a clever lighting technique — concentrating light behind the coral to create an ethereal glow from behind, while using front lighting to ensure the prawn is evenly lit. This gives the image an other-worldly feel. For me, the image conveys a lovely message — that something so small and seemingly insignificant can be given a spotlight and portrayed in the most beautiful way.\n\nAndrea Michelutti/OPY 2026\n\nWorld view. Tom Houghton (Locum Managing Media Editor). I was very moved by this image of NASA astronaut Christina Koch in silhouette looking back at Earth from a window aboard the Orion spacecraft as crew of the Artemis II mission travelled towards the Moon. It has a wistful majesty and reminds me of the famous Blue Marble photograph taken during the Apollo 17 mission in 1972. That Apollo mission was the last time humans set foot on the Moon, so the comparison feels particularly poignant at a time when brave astronauts such as Koch are striving to get us back there.\n\nNASA via Getty Images\n\nProtective pine. Amelia Hennighausen (Media Editor). Soil erosion is one of Malawi’s most severe environmental challenges. Driven by deforestation, intense seasonal rainfall, population pressures and decades of land degradation, millions of tonnes of fertile topsoil are lost every year. This phenomenon reduces agricultural productivity and threatens food security in a nation where most people depend on small-scale farming. As climate change intensifies rainfall extremes, erosion continues to undermine livelihoods and ecosystems across rural Malawi.\n\nThis photo depicts one solution: community members spread non-native pine branches over native saplings across an eroded hillside to protect exposed soil. This layer slows run-off, reduces the impact of heavy rainfall and helps the ground to retain moisture as the trees take root. “Small communities are the modern factories of other possible futures,” notes photographer Pablo Albarenga.\n\nWhale rescue. Michael Szebor (Locum Media Editor). In a year that saw the fictional whale drama Whalefall hit cinemas, I was captivated by a real-life saga unfolding in the Baltic Sea. In March, a 12-tonne humpback whale became stranded on a sandbank off Germany’s coast. Amid mounting media attention and public pressure, a privately funded €2 million (US$2.2 million) rescue operation was launched. One month after the whale’s initial stranding, ‘Timmy’ (who turned out to be a female), was towed some 500 kilometres towards the open sea on a specially adapted barge. But the extraordinary effort was ultimately in vain. Timmy died days later, raising ethical questions about when to intervene in cetacean rescues.\n\nPhilip Dulian/dpa/Alamy Live News\n\nFiery future. Agnese Abrusci (Senior Media Editor). Beachgoers sit on the shores of Lake Lacanau in southwestern France in July, as a wildfire that forced more than 20,000 people to evacuate rages in the distance. To me, this photograph feels like a dystopian postcard. Its narrative power is in the juxtaposition of the familiar summer holiday scene in the foreground and the apocalyptic landscape unfolding in the background. Somewhere between the beach umbrella and the burning horizon lies a stark portrait of our collective response to the climate crisis. The world is on fire, but perhaps the flames are not yet close enough for us to leave our deckchairs.\n\nMaximilien Lamy/AFP/Getty",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Nature, Published online: 2026-12-14; | doi:10.1038/d41586-026-03984-2",
+    "url": "https://www.nature.com/articles/d41586-026-03984-2",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "综合科研动态",
+    "tags": [
+      "Nature",
+      "科研热点"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "ai": {
+      "title_zh": "2026 年最佳科学图像——《Nature》精选",
+      "abstract_zh": "2026 年 12 月 14 日，猛禽号起飞。 5 月 22 日，在 SpaceX 星舰运载火箭第十二次飞行测试期间，摄影师安德鲁·麦卡锡 (Andrew McCarthy) 冒着昂贵相机镜头的风险，拍摄了这张令人毛骨悚然的猛禽 3 火箭发动机全油门特写镜头。安德鲁·麦卡锡/cosmicbackground 霓虹灯神经元。这张在微流体室内生长的人类神经元的超分辨率照片在 2026 年尼康小世界竞赛中获得了第七名。乔治亚州奥古斯塔大学的布鲁诺·西斯特纳（Bruno Cisterna）和埃里克·维特里奥（Eric Vitriol）捕捉到了这一现象，他们利用来自重新编程的皮肤细胞的神经元来研究神经退行性疾病背后的细胞机制。布鲁诺·西斯特纳 (Bruno Cisterna) 和埃里克·维特里奥·穆恩 (Eric Vitriol Moon) 的自拍照。今年 4 月，四名 NASA 宇航员（上图）在阿尔忒弥斯 II 号绕月飞行中创造了历史，这是自 1972 年以来首次由人类主导的月球任务。猎户座​​飞船从佛罗里达州发射，距离地球约 40 万公里。在飞越过程中，机组人员目睹了持续近一小时的日食（下图）。调整细胞大小。这种绿藻（Stephanosphaera pluvialis）菌落是使用一种称为膨胀显微镜的技术捕获的，该技术涉及通过将生物样本嵌入膨胀的聚合物凝胶中来物理放大它们。藻类通常生活在雨水坑和岩石池中。在这里，它们的微管被标记为绿色，高蛋白质密度区域被标记为洋红色。 Felix Mikus、Dudin 和 Dey Labs 举手！\n\n这些睁着眼睛的孵化鱼是极度濒危的红手鱼（Thymichthys politus）。新生儿仍然携带着卵黄囊，卵黄囊在出生后的第一天提供食物。这些鱼是澳大利亚霍巴特塔斯马尼亚大学保护项目的一部分饲养的。阿曼多·奥乔亚·阿吉拉尔·布什盔甲。这种甲蟋蟀（Enyaliopsis sp. nov.）是在对安哥拉偏远的利西马高原进行科学调查时发现的数十种新描述的生物之一。尼基湾/荒野计划花冠提供。在新西兰的这张鱼眼视角中，一片盛开的羽扇豆田似乎包围了银河系。这张由 Alvin Wu 拍摄的超现实照片是第九届银河年度摄影师大赛的 25 张入选照片之一。对新闻的个人看法在整理今年引人注目的科学图片集时，《自然》杂志的媒体编辑们各自挑选了一张对他们来说有特殊意义的照片。以下是他们对过去 12 个月的看法。 Resting place.杰西卡·哈利特（媒体编辑）。我再次被今年海洋摄影师大赛评选出的美丽照片所吸引。这次我最喜欢的是一张照片，一只虾背着一窝卵，躲在珊瑚的树枝里，由安德烈亚·米歇鲁蒂（Andrea Michelutti）拍摄。他使用了一种巧妙的照明技术——将光线集中在珊瑚后面，从后面产生飘逸的光芒，同时使用正面照明来确保虾被均匀照亮。\n\nThis gives the image an other-worldly feel.对我来说，这张图片传达了一个可爱的信息——如此微小、看似微不足道的东西可以被放在聚光灯下，并以最美丽的方式描绘出来。 Andrea Michelutti/OPY 2026 World view. Tom Houghton (Locum Managing Media Editor).当阿耳忒弥斯二号任务的船员前往月球时，美国宇航局宇航员克里斯蒂娜·科赫（Christina Koch）在猎户座飞船的窗户上回望地球的剪影照片让我深受感动。它有一种令人渴望的威严，让我想起了 1972 年阿波罗 17 号任务期间拍摄的著名的蓝色大理石照片。那次阿波罗任务是人类最后一次踏上月球，因此当像科赫这样勇敢的宇航员努力让我们重返月球时，这种比较感觉特别令人心酸。 NASA via Getty Images Protective pine. Amelia Hennighausen (Media Editor).土壤侵蚀是马拉维最严峻的环境挑战之一。由于森林砍伐、季节性降雨量大、人口压力和数十年的土地退化，每年有数百万吨肥沃的表土流失。这种现象降低了农业生产力并威胁到农业",
+      "tldr": "2026 年 12 月 14 日，猛禽号起飞。 5 月 22 日，在 SpaceX 星舰运载火箭第十二次飞行测试期间，摄影师安德鲁·麦卡锡 (Andrew McCarthy) 冒着昂贵相机镜头的风险，拍摄了这张令人毛骨悚然的猛禽 3 火箭发动机全油门特写镜头。",
+      "card_summary": "**2026 年** 12 月 14 日，猛禽号起飞。 5 月 22 日，在 SpaceX 星舰运载火箭第十二次飞行测试期间，摄影师安德鲁·麦卡锡 (Andrew McCarthy) 冒着昂贵相机镜头的风险，拍摄了这张令人毛骨悚然的猛禽 3 火箭发动机全油门特写镜头。",
+      "model": "自动中文编译"
+    },
+    "source_type": "rss",
+    "created": 1797259941063,
+    "updated": 1797259941063
+  },
+  {
+    "id": "item_fa9994296411",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-14",
+    "col": "industry",
+    "title": "Beyond Marie Skłodowska-Curie: women in science need more than one role model",
+    "sum": "为了获得最佳体验，我们建议您使用更新版本的浏览器（或关闭 Internet Explorer 中的兼容模式）。 与此同时，为了确保持续的支持，我们正在显示没有样式的网站。",
+    "full_text": "the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in\n\nInternet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles\n\nIf you ask people to name a female scientist, in many countries, the answer is often the same: Marie Skłodowska-Curie. More than a century after her greatest discoveries, she remains the default female avatar for science. Her name is even included in the European Union’s flagship funding programme for doctoral and postdoctoral researchers, the Marie Skłodowska-Curie Actions. That enduring recognition is a testament to her legacy, but it might also reveal a problem with the visibility of female scientists in society.\n\nOver the past ten years, studies conducted in dozens of nations have found that people tend to associate science with men1. And decades of ‘draw-a-scientist’ research show that, as they grow older, childrens’ mental image of a scientist is more likely to be male. These patterns suggest that stereotypes about who belongs in science remain deeply embedded in the public consciousness and shape young people’s aspirations long before they make career decisions.\n\nWe see this in our own work as geoscientists and educators (we are both Earth scientists who teach at the same institute). When school groups visit our laboratories, or when we run hands-on workshops at the Fête de la Science, France’s annual national science festival, many children still describe researchers as older men in white coats and are often surprised to see a woman handling field equipment or working with a microscope.\n\nIf Skłodowska-Curie remains the only woman in science that many young people can name, we should ask ourselves whether the role models that we celebrate are sufficiently diverse, contemporary and relatable enough to help the next generation imagine themselves in scientific careers.\n\nWhat moves the needle?\n\nFortunately, there is growing evidence for how best to promote a diverse public perception of scientists. Programmes that connect female scientists and students directly have been evaluated at scale, particularly for key educational decision points, such as selecting subjects to study during the final years of school and choosing a university degree.\n\nRole models should be relatable, not just well known. Students benefit from interacting with scientists whose careers seem accessible and contemporary rather than distant and exceptional. In our experience, meeting a doctoral student, engineer or mid-career researcher can have have a bigger influence on students’ aspirations than does learning about a celebrated scientific pioneer from the past. In one large, randomized study2 of French senior schools, a single one-hour visit from a young female scientist raised the share of girls in their final year of school who went on to enrol in a selective science-preparation programme required to get into the most prestigious universities by about one-third.\n\nWhat scientists can do\n\nScientists, universities and professional societies can address the lack of relatable scientific role models by ensuring that young people encounter a diverse range of researchers.\n\nIncreasing the visibility of contemporary female scientists through school visits, mentoring schemes, public-engagement activities and online platforms should be a priority. It’s also important to ensure that widely used resources, from educational materials to collaborative online databases such as Wikipedia, include women. Moreover, these tools can be implemented to improve the representation of other under-represented groups. An intersectional approach is essential, because women from under-represented groups often face extra barriers to visibility in science.\n\nEnjoying our latest content?\n\nLog in or create an account to continue\n\n- Access the most recent journalism from Nature's award-winning team\n\n- Explore the latest features & opinion covering groundbreaking research\n\nThis is an article from the Nature Careers Community, a place for Nature readers to share their professional experiences and advice. Guest posts are encouraged.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Nature, Published online: 2026-12-14; | doi:10.1038/d41586-026-03458-5",
+    "url": "https://www.nature.com/articles/d41586-026-03458-5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "综合科研动态",
+    "tags": [
+      "Nature",
+      "科研热点"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "ai": {
+      "title_zh": "超越玛丽·斯克沃多夫斯卡·居里：科学界的女性需要不止一个榜样",
+      "abstract_zh": "为了获得最佳体验，我们建议您使用更新版本的浏览器（或关闭 Internet Explorer 中的兼容模式）。与此同时，为了确保持续的支持，我们正在显示没有样式的网站。如果你要求人们说出一位女性科学家的名字，在许多国家，答案通常是相同的：玛丽·斯克沃多夫斯卡-居里。在她做出最伟大的发现一个多世纪后，她仍然是科学界默认的女性化身。她的名字甚至被列入欧盟针对博士和博士后研究人员的旗舰资助计划“玛丽·斯克沃多夫斯卡-居里行动”中。这种持久的认可证明了她的遗产，但也可能揭示了女性科学家在社会中的知名度问题。过去十年来，在数十个国家进行的研究发现，人们倾向于将科学与男性联系在一起1。数十年的“画科学家”研究表明，随着年龄的增长，儿童心目中科学家的形象更有可能是男性。这些模式表明，关于谁属于科学界的刻板印象仍然深深植根于公众意识中，并在年轻人做出职业决定之前就塑造了他们的抱负。我们在地球科学家和教育工作者的工作中看到了这一点（我们都是在同一所研究所任教的地球科学家）。\n\n当学校团体参观我们的实验室时，或者当我们在法国一年一度的国家科学节 Fête de la Science 举办实践研讨会时，许多孩子仍然将研究人员描述为穿着白大褂的年长男子，并且经常惊讶地看到一名妇女正在处理现场设备或使用显微镜。如果斯克沃多夫斯卡-居里仍然是许多年轻人能说出名字的科学界唯一的女性，那么我们应该问自己，我们所推崇的榜样是否足够多样化、当代性和相关性，足以帮助下一代想象自己从事科学事业。是什么让针移动？幸运的是，越来越多的证据表明如何最好地促进公众对科学家的多样化看法。将女性科学家和学生直接联系起来的项目已经过大规模评估，特别是关键的教育决策点，例如选择在学校最后几年学习的科目和选择大学学位。榜样应该是相关的，而不仅仅是众所周知的。学生们从与科学家的互动中受益匪浅，他们的职业生涯看起来平易近人、当代，而不是遥远和杰出。根据我们的经验，与了解过去著名的科学先驱相比，与博士生、工程师或职业中期研究人员会面对学生的抱负有更大的影响。\n\nIn one large, randomized study2 of French senior schools, a single one-hour visit from a young female scientist raised the share of girls in their final year of school who went on to enrol in a selective science-preparation programme required to get into the most prestigious universities by about one-third.科学家能做什么 科学家、大学和专业协会可以通过确保年轻人遇到各种各样的研究人员来解决缺乏相关科学榜样的问题。通过学校访问、辅导计划、公众参与活动和在线平台提高当代女科学家的知名度应成为优先事项。 It’s also important to ensure that widely used resources, from educational materials to collaborative online databases such as Wikipedia, include women.此外，这些工具可以用来提高其他代表性不足群体的代表性。跨部门方法至关重要，因为来自代表性不足群体的女性在科学领域的知名度常常面临额外障碍。喜欢我们的最新内容吗？ Log in or create an account to continue - Access the most recent journalism from Nature's award-winning team - Explore the latest features & opinion covering groundbreaking research This is an article from the Nature Careers Community, a place for Nature readers to share their professional experiences and advice.鼓励来宾发帖。",
+      "tldr": "为了获得最佳体验，我们建议您使用更新版本的浏览器（或关闭 Internet Explorer 中的兼容模式）。 与此同时，为了确保持续的支持，我们正在显示没有样式的网站。",
+      "card_summary": "**为了获得最佳体验**，我们建议您使用更新版本的浏览器（或关闭 Internet Explorer 中的兼容模式）。 与此同时，为了确保持续的支持，我们正在显示没有样式的网站。",
+      "model": "自动中文编译"
+    },
+    "source_type": "rss",
+    "created": 1797259941063,
+    "updated": 1797259941063
+  },
+  {
+    "id": "item_8ebe76b144ea",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-14",
+    "col": "clinical",
+    "title": "[NCT06067503] Biomarkers to Detect Endocrine Therapy Resistance",
+    "sum": "这项试点观察性研究旨在确定开始新内分泌治疗的 ER/PR+ 转移性小叶乳腺癌 (LBC) 患者对内分泌治疗有反应的可能生物标志物。将在基线时和治疗 4 周后进行 18F-氟呋喃基去甲孕酮正电子发射断层扫描/计算机断层扫描 (FFNP-PET/CT) 和液体活检。通过 FFNP-PET/CT 和循环肿瘤细胞 (CTC) 液体活检测量的雌激素信号的基线水平和动态治疗变化将与上述患者队列中内分泌治疗的临床反应和无进展生存期相关。",
+    "full_text": "【临床登记号】NCT06067503 · 状态：招募中 · 分期：PHASE2\n\n【申办方】University of Wisconsin, Madison · 适应症：Metastatic Cancer, Breast Cancer, Lobular Breast Carcinoma\n\n【研究方案简介】\n这项试点观察性研究旨在确定开始新内分泌治疗的 ER/PR+ 转移性小叶乳腺癌 (LBC) 患者对内分泌治疗有反应的可能生物标志物。将在基线时和治疗 4 周后进行 18F-氟呋喃基去甲孕酮正电子发射断层扫描/计算机断层扫描 (FFNP-PET/CT) 和液体活检。通过 FFNP-PET/CT 和循环肿瘤细胞 (CTC) 液体活检测量的雌激素信号的基线水平和动态治疗变化将与上述患者队列中内分泌治疗的临床反应和无进展生存期相关。",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "ClinicalTrials · PHASE2",
+    "url": "https://clinicaltrials.gov/study/NCT06067503",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "临床试验 · 招募中",
+    "tags": [
+      "临床试验",
+      "ClinicalTrials",
+      "招募中",
+      "PHASE2"
+    ],
+    "star": false,
+    "read": false,
+    "notes": "",
+    "source_type": "clinical",
+    "trial": {
+      "nct_id": "NCT06067503",
+      "status": "招募中",
+      "phase": "PHASE2",
+      "sponsor": "University of Wisconsin, Madison",
+      "conditions": "Metastatic Cancer, Breast Cancer, Lobular Breast Carcinoma"
+    },
+    "ai": {
+      "title_zh": "[NCT06067503] 检测内分泌治疗耐药性的生物标志物",
+      "card_summary": "**临床试验 NCT06067503（招募中**，PHASE2），由 University of Wisconsin, Madison 主导：这项试点观察性研究旨在确定开始新内分泌治疗的 ER/PR+ 转移性小叶乳腺癌 (LBC) 患者对内分泌治疗有反应的可能生物标志物。将在基线时和治疗 4 周后进行 18F-氟呋喃基去甲孕酮正电",
+      "tldr": "NCT06067503（招募中，PHASE2）：这项试点观察性研究旨在确定开始新内分泌治疗的 ER/PR+ 转移性小叶乳腺癌 (LBC) 患者对内分泌治疗有反应的可能生物标志物。将在基线时和治疗 4 周后进行 18F-氟呋喃基去甲孕酮正电子发射断层扫描/计算机断层扫描",
+      "abstract_zh": "【临床登记号】NCT06067503 · 状态：招募中 · 分期：PHASE2\n\n【申办方】University of Wisconsin, Madison · 适应症：Metastatic Cancer, Breast Cancer, Lobular Breast Carcinoma\n\n【研究方案简介】\n这项试点观察性研究旨在确定开始新内分泌治疗的 ER/PR+ 转移性小叶乳腺癌 (LBC) 患者对内分泌治疗有反应的可能生物标志物。将在基线时和治疗 4 周后进行 18F-氟呋喃基去甲孕酮正电子发射断层扫描/计算机断层扫描 (FFNP-PET/CT) 和液体活检。通过 FFNP-PET/CT 和循环肿瘤细胞 (CTC) 液体活检测量的雌激素信号的基线水平和动态治疗变化将与上述患者队列中内分泌治疗的临床反应和无进展生存期相关。",
+      "model": "ClinicalTrials.gov 实时追踪",
+      "generated_at": "2026-12-14T22:52:23"
+    },
+    "created": 1797259940134,
+    "updated": 1797259940134
+  },
+  {
+    "id": "item_88615d777f04",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-14",
+    "col": "clinical",
+    "title": "[NCT04372472] SQuISH-COVID: A Pilot Study",
+    "sum": "这是一项单中心前瞻性研究，旨在评估研究性 SeptiScan 系统对有迹象或怀疑患有 COVID-19 或其他传染性呼吸道疾病的患者的诊断性能。",
+    "full_text": "【临床登记号】NCT04372472 · 状态：已完成 · 分期：未分期 / 器械\n\n【申办方】Cytovale, Inc. · 适应症：Sepsis, COVID-19\n\n【研究方案简介】\n这是一项单中心前瞻性研究，旨在评估研究性 SeptiScan 系统对有迹象或怀疑患有 COVID-19 或其他传染性呼吸道疾病的患者的诊断性能。",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "ClinicalTrials · 未分期 / 器械",
+    "url": "https://clinicaltrials.gov/study/NCT04372472",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "临床试验 · 已完成",
+    "tags": [
+      "临床试验",
+      "ClinicalTrials",
+      "已完成",
+      "未分期 / 器械"
+    ],
+    "star": false,
+    "read": false,
+    "notes": "",
+    "source_type": "clinical",
+    "trial": {
+      "nct_id": "NCT04372472",
+      "status": "已完成",
+      "phase": "未分期 / 器械",
+      "sponsor": "Cytovale, Inc.",
+      "conditions": "Sepsis, COVID-19"
+    },
+    "ai": {
+      "title_zh": "[NCT04372472] SQuISH-COVID：一项试点研究",
+      "card_summary": "**临床试验 NCT04372472（已完成**，未分期 / 器械），由 Cytovale, Inc. 主导：这是一项单中心前瞻性研究，旨在评估研究性 SeptiScan 系统对有迹象或怀疑患有 COVID-19 或其他传染性呼吸道疾病的患者的诊断性能。",
+      "tldr": "NCT04372472（已完成，未分期 / 器械）：这是一项单中心前瞻性研究，旨在评估研究性 SeptiScan 系统对有迹象或怀疑患有 COVID-19 或其他传染性呼吸道疾病的患者的诊断性能。",
+      "abstract_zh": "【临床登记号】NCT04372472 · 状态：已完成 · 分期：未分期 / 器械\n\n【申办方】Cytovale, Inc. · 适应症：Sepsis, COVID-19\n\n【研究方案简介】\n这是一项单中心前瞻性研究，旨在评估研究性 SeptiScan 系统对有迹象或怀疑患有 COVID-19 或其他传染性呼吸道疾病的患者的诊断性能。",
+      "model": "ClinicalTrials.gov 实时追踪",
+      "generated_at": "2026-12-14T22:52:26"
+    },
+    "created": 1797259940134,
+    "updated": 1797259940134
+  },
+  {
+    "id": "item_b0ae231c0786",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-14",
+    "col": "clinical",
+    "title": "[NCT07992959] Epidemiology and Natural History Research in Children's Health for Sickle Cell Disease",
+    "sum": "这项研究不是治疗方案；因此，不涉及实验性治疗，也不需要针对研究的访问。研究参与者将根据需要接受常规临床护理或其他预定程序。拟议的研究将使我们能够在知情同意后检查参与者的医疗记录，以了解镰状细胞病（SCD）的自然史。不会专门出于研究目的进行访问。",
+    "full_text": "【临床登记号】NCT07992959 · 状态：招募中 · 分期：未分期 / 器械\n\n【申办方】University of Texas Southwestern Medical Center · 适应症：Sickle Cell Disease, SCD\n\n【研究方案简介】\n这项研究不是治疗方案；因此，不涉及实验性治疗，也不需要针对研究的访问。研究参与者将根据需要接受常规临床护理或其他预定程序。拟议的研究将使我们能够在知情同意后检查参与者的医疗记录，以了解镰状细胞病（SCD）的自然史。不会专门出于研究目的进行访问。",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "ClinicalTrials · 未分期 / 器械",
+    "url": "https://clinicaltrials.gov/study/NCT07992959",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "临床试验 · 招募中",
+    "tags": [
+      "临床试验",
+      "ClinicalTrials",
+      "招募中",
+      "未分期 / 器械"
+    ],
+    "star": false,
+    "read": false,
+    "notes": "",
+    "source_type": "clinical",
+    "trial": {
+      "nct_id": "NCT07992959",
+      "status": "招募中",
+      "phase": "未分期 / 器械",
+      "sponsor": "University of Texas Southwestern Medical Center",
+      "conditions": "Sickle Cell Disease, SCD"
+    },
+    "ai": {
+      "title_zh": "[NCT07992959] 镰状细胞病儿童健康的流行病学和自然史研究",
+      "card_summary": "**临床试验 NCT07992959（招募中**，未分期 / 器械），由 University of Texas Southwestern Medical Center 主导：这项研究不是治疗方案；因此，不涉及实验性治疗，也不需要针对研究的访问。研究参与者将根据需要接受常规临床护理或其他预定程序。拟议的研究将使我们能够在知情同意后检查参与者的医疗记录，以了解镰状细",
+      "tldr": "NCT07992959（招募中，未分期 / 器械）：这项研究不是治疗方案；因此，不涉及实验性治疗，也不需要针对研究的访问。研究参与者将根据需要接受常规临床护理或其他预定程序。拟议的研究将使我们能够在知情同意后检查参与者的医疗记录，以了解镰状细胞病（SCD）的自然史。不会专",
+      "abstract_zh": "【临床登记号】NCT07992959 · 状态：招募中 · 分期：未分期 / 器械\n\n【申办方】University of Texas Southwestern Medical Center · 适应症：Sickle Cell Disease, SCD\n\n【研究方案简介】\n这项研究不是治疗方案；因此，不涉及实验性治疗，也不需要针对研究的访问。研究参与者将根据需要接受常规临床护理或其他预定程序。拟议的研究将使我们能够在知情同意后检查参与者的医疗记录，以了解镰状细胞病（SCD）的自然史。不会专门出于研究目的进行访问。",
+      "model": "ClinicalTrials.gov 实时追踪",
+      "generated_at": "2026-12-14T22:52:29"
+    },
+    "created": 1797259940134,
+    "updated": 1797259940134
+  },
+  {
     "id": "item_2618ab9d2246",
     "date": "2026-12-14",
     "fetched_date": "2026-12-14",
@@ -2393,6 +2637,48 @@
     "updated": 1797076695315
   },
   {
+    "id": "item_2c6803ca9a8b",
+    "date": "2026-12-10",
+    "fetched_date": "2026-12-14",
+    "col": "ai",
+    "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+    "sum": "在三项本地 G1 任务中，添加人工演示和第二个远程操作源可将分配的平均成功率从 53.3% 提高到 83.3%，将初始远程操作池中未见的对象的平均成功率从 8.3% 提高到 61.7%。 完全经过公开演示训练的政策在五项评估任务中取得了 65-100% 的成功，其中包括较长排序序列的第一阶段。",
+    "full_text": "Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers, wearable human motion capture, and public online datasets. However, existing interfaces tie each demonstration to how it was collected: hardware-matched geometric interfaces such as UMI transfer across robots only when the capture gripper and wrist camera are replicated on the robot, while controller-native interfaces such as SONIC's motion tokens are tied to their source robot-controller configuration and require frequent re-adaptation as that configuration changes. This limits direct pooling of demonstrations across systems. To address this limitation, we present Σ-0, which learns from achieved geometry: head, root, and wrist poses and ten fingertip positions, computed from measured states by forward kinematics or from human motion tracking. Each source provides these labels without matching hardware or converting data into a controller's action space. To make such lossy labels sufficient, Σ-0 supervises fingertips where they act in the scene and executes predicted chunks continuously under inference and tracking delays, using one whole-body controller fixed across all tasks and sources. On three local G1 tasks, adding human demonstrations and a second teleoperation source raises mean success from 53.3% to 83.3% in distribution and from 8.3% to 61.7% on objects unseen in the initial teleoperation pool. Policies trained entirely on public demonstrations achieve 65-100% success across five evaluated tasks, including the first stage of a longer sorting sequence. These results show that dexterous whole-body demonstrations can be reused across collection systems without matching hardware or controllers.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "HuggingFace Daily Papers（▲3）",
+    "url": "https://huggingface.co/papers/2612.18396",
+    "pdf_url": "https://arxiv.org/pdf/2612.18396.pdf",
+    "code_url": "",
+    "rel": "AI 圈每日精选论文",
+    "tags": [
+      "HF精选",
+      "AI前沿"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Sheng Yin, Rui Li, Jiabao Tang, Yingzhu Wang, Hanfang Liang, Qingyao Xu, Zibo Zhou, Jiayue Du",
+      "journal": "arXiv / HF Daily",
+      "year": "2026",
+      "doi": "",
+      "arxiv_id": "2612.18396",
+      "upvotes": 3
+    },
+    "ai": {
+      "title_zh": "Σ-0：从任何演示中学习人形灵巧全身操作",
+      "abstract_zh": "人形演示现在来自不同的来源，包括通过不同的全身控制器进行远程操作、可穿戴人体动作捕捉和公共在线数据集。然而，现有的接口将每个演示与其收集方式联系起来：硬件匹配的几何接口（例如 UMI）仅当捕获夹具和手腕相机在机器人上复制时才在机器人之间传输，而控制器本机接口（例如 SONIC 的运动令牌）与其源机器人控制器配置相关联，并且随着配置的变化需要频繁地重新适应。这限制了跨系统演示的直接汇集。为了解决这个限制，我们提出了 Σ-0，它从已实现的几何形状中学习：头部、根部和手腕姿势以及十个指尖位置，这些位置是通过正向运动学或人体运动跟踪测量的状态计算出来的。每个源都提供这些标签，无需匹配硬件或将数据转换到控制器的操作空间中。为了使这种有损标签足够，Σ-0 监督指尖在场景中的动作，并使用跨所有任务和源固定的全身控制器在推理和跟踪延迟下连续执行预测块。在三项本地 G1 任务中，添加人工演示和第二个远程操作源可将分配的平均成功率从 53.3% 提高到 83.3%，将初始远程操作池中未见的对象的平均成功率从 8.3% 提高到 61.7%。\n\n完全经过公开演示训练的政策在五项评估任务中取得了 65-100% 的成功，其中包括较长排序序列的第一阶段。这些结果表明，灵巧的全身演示可以在收集系统中重复使用，而无需匹配的硬件或控制器。",
+      "tldr": "在三项本地 G1 任务中，添加人工演示和第二个远程操作源可将分配的平均成功率从 53.3% 提高到 83.3%，将初始远程操作池中未见的对象的平均成功率从 8.3% 提高到 61.7%。 完全经过公开演示训练的政策在五项评估任务中取得了 65-100% 的成功，其中包括较长排序序列的第一阶段。",
+      "card_summary": "在三项本地 G1 任务中，添加人工演示和第二个远程操作源可将分配的平均成功率从 **53.3%** 提高到 **83.3%**，将初始远程操作池中未见的对象的平均成功率从 **8.3%** 提高到 **61.7%**。",
+      "model": "自动中文编译"
+    },
+    "source_type": "huggingface",
+    "created": 1797259940040,
+    "updated": 1797259940040
+  },
+  {
     "id": "item_217afce490ab",
     "date": "2026-12-10",
     "fetched_date": "2026-12-14",
@@ -3830,6 +4116,51 @@
     "source_type": "rss",
     "created": 1796913137804,
     "updated": 1796913137804
+  },
+  {
+    "id": "item_367dd591d5fa",
+    "date": "2026-12-09",
+    "fetched_date": "2026-12-14",
+    "col": "ai",
+    "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+    "sum": "从图像重建完整的 3D 场景需要恢复可见内容并推断不可见内容。 Grog3D 仅在合成数据上进行训练，可推广到真实的室内和室外捕捉，在稀疏多视图重建中在 SCREAM、ScanNet++ 和 Tanks & Temples 上实现最佳 F1。",
+    "full_text": "Reconstructing a complete 3D scene from images requires recovering what is visible and inferring what is not. Feed-forward reconstructors recover visible parts but leave holes, whereas image-to-3D generators can infer missing geometry but mostly target single objects in single images. We bridge the two with Grog3D, which grounds a 3D generator in the points predicted by a feed-forward reconstructor, turning one or more unposed images into a complete, textured scene mesh. We build on voxel-based generation, introducing a point-to-voxel encoder that aggregates fine geometric details from the points in a voxel, at a cost linear in the number of voxels. We correct the generator's object-centric bias through reconstructor-aligned data preparation while training, eliminating the need for inference-time heuristics, and also improving generalizability. Trained only on synthetic data, Grog3D generalizes to real indoor and outdoor captures, achieving the best F1 on SCRREAM, ScanNet++, and Tanks & Temples in sparse multi-view reconstruction. Project page: https://chinmay0301.github.io/grog3d",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "HuggingFace Daily Papers",
+    "url": "https://huggingface.co/papers/2612.16782",
+    "pdf_url": "https://arxiv.org/pdf/2612.16782.pdf",
+    "code_url": "",
+    "rel": "AI 圈每日精选论文",
+    "tags": [
+      "HF精选",
+      "AI前沿",
+      "feed-forward reconstructors",
+      "image-to-3D generators",
+      "3D generator"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Chinmay Talegaonkar, Roman Shapovalov, Andrea Vedaldi, Tom Monnier",
+      "journal": "arXiv / HF Daily",
+      "year": "2026",
+      "doi": "",
+      "arxiv_id": "2612.16782",
+      "upvotes": 0
+    },
+    "ai": {
+      "tldr": "从图像重建完整的 3D 场景需要恢复可见内容并推断不可见内容。 Grog3D 仅在合成数据上进行训练，可推广到真实的室内和室外捕捉，在稀疏多视图重建中在 SCREAM、ScanNet++ 和 Tanks & Temples 上实现最佳 F1。",
+      "model": "HuggingFace Daily",
+      "title_zh": "Grog3D：从稀疏视图生成完整场景的 3D 基础",
+      "abstract_zh": "从图像重建完整的 3D 场景需要恢复可见内容并推断不可见内容。前馈重建器恢复可见部分但留下孔洞，而图像到 3D 生成器可以推断缺失的几何形状，但主要针对单个图像中的单个对象。我们用 Grog3D 将两者连接起来，它在前馈重建器预测的点上建立了 3D 生成器，将一幅或多幅未摆出的图像转换为完整的、有纹理的场景网格。我们以基于体素的生成为基础，引入了点到体素编码器，该编码器以体素数量线性的成本聚合来自体素中的点的精细几何细节。我们在训练时通过与重构器对齐的数据准备来纠正生成器以对象为中心的偏差，消除了对推理时间启发式的需要，并提高了泛化性。 Grog3D 仅在合成数据上进行训练，可推广到真实的室内和室外捕捉，在稀疏多视图重建中在 SCREAM、ScanNet++ 和 Tanks & Temples 上实现最佳 F1。项目页面：https://chinmay0301.github.io/grog3d",
+      "card_summary": "**从图像重建完整的** 3D 场景需要恢复可见内容并推断不可见内容。 Grog3D 仅在合成数据上进行训练，可推广到真实的室内和室外捕捉，在稀疏多视图重建中在 SCREAM、ScanNet++ 和 Tanks & Temples 上实现最佳 F1。"
+    },
+    "source_type": "huggingface",
+    "created": 1797259940040,
+    "updated": 1797259940040
   },
   {
     "id": "item_c1203eff5a77",
@@ -5746,6 +6077,51 @@
     "updated": 1796815895020
   },
   {
+    "id": "item_badf24164a03",
+    "date": "2026-12-08",
+    "fetched_date": "2026-12-14",
+    "col": "ai",
+    "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+    "sum": "两种广泛使用的自动摘要评估方法是基于预训练语言模型（PLM）的评估器和提示大型语言模型（LLM）判断器。 前者效率高，但灵活性往往有限，而后者虽然灵活，但成本高昂。",
+    "full_text": "Two widely used approaches to automatic summarization evaluation are pre-trained language model (PLM)-based evaluators and prompted large language model (LLM) judges. The former are efficient but often limited in flexibility, while the latter are flexible but costly. Recent decision models build on the language understanding and instruction-following capabilities of LLMs and are specifically post-trained for decision-making. They directly return answer probabilities without autoregressive generation. In this work, we introduce Decision-as-a-Judge, a new paradigm for summarization evaluation. Our framework, DecisionScore, explores decision models for faithfulness and coverage evaluation in zero-shot and fine-tuned settings. DecisionScore-ZS outperforms all baselines in overall faithfulness at an estimated API cost as low as 1/70 of G-Eval's. DecisionScore-FT provides a unified 2B local evaluator that requires only one forward pass per summary-level judgment and outperforms all local baselines in overall faithfulness and on both coverage benchmarks. On an independent benchmark featuring LLM-generated summaries, DecisionScore-FT achieves the strongest agreement with human faithfulness judgments among the evaluated methods. Our analysis further examines the roles of the underlying model and scoring mechanism, revealing how decision probabilities capture quality differences missed by generated ratings. We will release our code and fine-tuned model.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "HuggingFace Daily Papers（▲2）",
+    "url": "https://huggingface.co/papers/2612.15773",
+    "pdf_url": "https://arxiv.org/pdf/2612.15773.pdf",
+    "code_url": "https://github.com/HaohanYuan01/DecisionScore",
+    "rel": "AI 圈每日精选论文",
+    "tags": [
+      "HF精选",
+      "AI前沿",
+      "pre-trained language model (PLM)-based evaluators",
+      "prompted large language model (LLM) judges",
+      "decision models"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Haohan Yuan, Xi Niu, Zhen Tan, Depeng Xu, Haopeng Zhang",
+      "journal": "arXiv / HF Daily",
+      "year": "2026",
+      "doi": "",
+      "arxiv_id": "2612.15773",
+      "upvotes": 2
+    },
+    "ai": {
+      "tldr": "两种广泛使用的自动摘要评估方法是基于预训练语言模型（PLM）的评估器和提示大型语言模型（LLM）判断器。 前者效率高，但灵活性往往有限，而后者虽然灵活，但成本高昂。",
+      "model": "HuggingFace Daily",
+      "title_zh": "DecisionScore：探索摘要评估的决策模型",
+      "abstract_zh": "两种广泛使用的自动摘要评估方法是基于预训练语言模型（PLM）的评估器和提示大型语言模型（LLM）判断器。前者效率高，但灵活性往往有限，而后者虽然灵活，但成本高昂。最近的决策模型建立在法学硕士的语言理解和指令遵循能力的基础上，并且经过专门针对决策的后期培训。它们直接返回答案概率，无需自回归生成。在这项工作中，我们引入了“法官决策”，这是一种总结评估的新范式。我们的框架 DecisionScore 探索了零样本和微调设置中的忠实度和覆盖率评估的决策模型。 DecisionScore-ZS 在整体忠实度方面优于所有基线，估计 API 成本低至 G-Eval 的 1/70。 DecisionScore-FT 提供了一个统一的 2B 本地评估器，每个摘要级别判断仅需要一次前向传递，并且在整体忠实度和覆盖率基准方面优于所有本地基线。在以法学硕士生成的摘要为特色的独立基准上，DecisionScore-FT 在评估方法中与人类忠诚度判断达到了最强的一致性。我们的分析进一步检查了基础模型和评分机制的作用，揭示了决策概率如何捕获生成的评级所遗漏的质量差异。我们将发布我们的代码和微调模型。",
+      "card_summary": "两种广泛使用的自动摘要评估方法是基于预训练语言模型（PLM）的评估器和提示大型语言模型（LLM）判断器。 前者效率高，但灵活性往往有限，而后者虽然灵活，但成本高昂。"
+    },
+    "source_type": "huggingface",
+    "created": 1797259940040,
+    "updated": 1797259940040
+  },
+  {
     "id": "item_38626d9fca01",
     "date": "2026-12-08",
     "fetched_date": "2026-12-14",
@@ -6440,6 +6816,93 @@
     "source_type": "rss",
     "created": 1796695514982,
     "updated": 1796695514982
+  },
+  {
+    "id": "item_3d501d79f47f",
+    "date": "2026-12-07",
+    "fetched_date": "2026-12-14",
+    "col": "ai",
+    "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+    "sum": "当开源软件中的漏洞得到修复时，修复程序会在任何人宣布之前公开提交。 即使是最好的代理也会错过 59% 的修复，并且 89 个修复中的 31 个是没有代理在任何尝试中提出的。",
+    "full_text": "When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attackers can read the commit and work out the vulnerability, while the scanners defenders rely on wait for the advisory and stay silent. For recent high-severity fixes the window is almost always open, and most of their commit titles give no hint that the change is a security fix. PatchlessBench measures whether coding agents can find such fixes inside the window: each task gives an agent five repositories and 200 recent commits and asks it to raise the high-severity fixes among them, 89 in all. We evaluate eight agent configurations over three attempts each and report recall with precision beside it. Even the best agent misses 59% of the fixes, and 31 of the 89 are raised by no agent in any attempt. Reading the code is not what stops them: 22 of those 31 had at least 90% of their changed code displayed to an agent at least once.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "HuggingFace Daily Papers（▲1）",
+    "url": "https://huggingface.co/papers/2612.13924",
+    "pdf_url": "https://arxiv.org/pdf/2612.13924.pdf",
+    "code_url": "",
+    "rel": "AI 圈每日精选论文",
+    "tags": [
+      "HF精选",
+      "AI前沿"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Liav Eitan, Amit Berger, Lilach Saban, Roy Hajaj",
+      "journal": "arXiv / HF Daily",
+      "year": "2026",
+      "doi": "",
+      "arxiv_id": "2612.13924",
+      "upvotes": 1
+    },
+    "ai": {
+      "title_zh": "PatchlessBench：编码代理能否在无补丁窗口内发现高严重性修复程序？",
+      "abstract_zh": "当开源软件中的漏洞得到修复时，修复程序会在任何人宣布之前公开提交。在该通报出现之前，该修复对所有人都可见，并且不会向任何人标记。这是无补丁窗口：攻击者可以读取提交并找出漏洞，而扫描器防御者则只能等待建议并保持沉默。对于最近的高严重性修复，窗口几乎总是打开的，并且大多数提交标题都没有暗示该更改是安全修复。 PatchlessBench 衡量编码代理是否可以在窗口内找到此类修复：每个任务为代理提供 5 个存储库和 200 个最近提交，并要求其提出其中的高严重性修复，总共 89 个。我们通过三次尝试评估八种代理配置，并在旁边准确地报告召回率。即使是最好的代理也会错过 59% 的修复，并且 89 个修复中的 31 个是没有代理在任何尝试中提出的。阅读代码并不能阻止他们：这 31 名中的 22 名至少向客服人员展示过一次至少 90% 的更改代码。",
+      "tldr": "当开源软件中的漏洞得到修复时，修复程序会在任何人宣布之前公开提交。 即使是最好的代理也会错过 59% 的修复，并且 89 个修复中的 31 个是没有代理在任何尝试中提出的。",
+      "card_summary": "当**开源**软件中的漏洞得到修复时，修复程序会在任何人宣布之前公开提交。 即使是最好的代理也会错过 **59%** 的修复，并且 89 个修复中的 31 个是没有代理在任何尝试中提出的。",
+      "model": "自动中文编译"
+    },
+    "source_type": "huggingface",
+    "created": 1797259940040,
+    "updated": 1797259940040
+  },
+  {
+    "id": "item_e64f90f0d751",
+    "date": "2026-12-07",
+    "fetched_date": "2026-12-14",
+    "col": "ai",
+    "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
+    "sum": "在基准测试的 586 个案例的市场盲开发集上，最终的 ProbTraj-SFT 和 ProbTraj-RL 模型的准确率分别为 68.38% 和 72.12%，Brier 分数分别为 0.2037 和 0.1453。 SFT 与 RL 的比较显示，准确度提高了 3.74 个百分点，Brier 分数相对降低了 28.67%。",
+    "full_text": "We present ProbTraj for benchmarking and post-training probabilistic forecasters. ProbTraj-Bench pairs precisely defined events with forecast cutoffs, frozen evidence, and resolved outcomes, evaluating probability quality alongside valid-output coverage. A complementary trajectory-based method distills tool use and evidence analysis from a separate teacher corpus, then optimizes forecasts with an outcome-dominated reward. On the benchmark's 586-case market-blind development set, the final ProbTraj-SFT and ProbTraj-RL models achieve accuracies of 68.38% and 72.12%, with Brier scores of 0.2037 and 0.1453, respectively. The SFT-to-RL comparison shows a 3.74-percentage-point accuracy gain and a 28.67% relative reduction in Brier score. Together, our benchmark and post-training method provide a unified framework for developing and evaluating AI probabilistic forecasting systems.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "HuggingFace Daily Papers（▲4）",
+    "url": "https://huggingface.co/papers/2612.12443",
+    "pdf_url": "https://arxiv.org/pdf/2612.12443.pdf",
+    "code_url": "",
+    "rel": "AI 圈每日精选论文",
+    "tags": [
+      "HF精选",
+      "AI前沿",
+      "probabilistic forecasters",
+      "post-training",
+      "ProbTraj-Bench"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Yichen Guo, Haowen Wang, Yixuan Zhang, Hengshen Chen, Lin William Cong, Vincent, Bob",
+      "journal": "arXiv / HF Daily",
+      "year": "2026",
+      "doi": "",
+      "arxiv_id": "2612.12443",
+      "upvotes": 4
+    },
+    "ai": {
+      "tldr": "在基准测试的 586 个案例的市场盲开发集上，最终的 ProbTraj-SFT 和 ProbTraj-RL 模型的准确率分别为 68.38% 和 72.12%，Brier 分数分别为 0.2037 和 0.1453。 SFT 与 RL 的比较显示，准确度提高了 3.74 个百分点，Brier 分数相对降低了 28.67%。",
+      "model": "HuggingFace Daily",
+      "title_zh": "ProbTraj：概率预测的基准测试和训练后",
+      "abstract_zh": "我们推出了用于基准测试和训练后概率预测器的 ProbTraj。 ProbTraj-Bench 将精确定义的事件与预测截止值、冻结证据和已解决的结果配对，评估概率质量以及有效输出覆盖范围。基于轨迹的补充方法从单独的教师语料库中提取工具使用和证据分析，然后通过结果主导的奖励来优化预测。在基准测试的 586 个案例的市场盲开发集上，最终的 ProbTraj-SFT 和 ProbTraj-RL 模型的准确率分别为 68.38% 和 72.12%，Brier 分数分别为 0.2037 和 0.1453。 SFT 与 RL 的比较显示，准确度提高了 3.74 个百分点，Brier 分数相对降低了 28.67%。我们的基准和训练后方法共同为开发和评估人工智能概率预测系统提供了统一的框架。",
+      "card_summary": "在基准测试的 586 个案例的市场盲开发集上，最终的 ProbTraj-SFT 和 ProbTraj-RL 模型的准确率分别为 **68.38%** 和 **72.12%**，Brier 分数分别为 0.2037 和 0.1453。"
+    },
+    "source_type": "huggingface",
+    "created": 1797259940040,
+    "updated": 1797259940040
   },
   {
     "id": "item_9f94e491e40f",
@@ -10150,6 +10613,48 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_d897f68c9f53",
+    "date": "2026-12-02",
+    "fetched_date": "2026-12-14",
+    "col": "ai",
+    "title": "Async Attention",
+    "sum": "长上下文 LLM 解码速度缓慢且占用大量内存，因为各层需要等待注意力来读取不断增长的 KV 缓存，从而填充稀缺的 GPU 内存。 作为交换，在 128k-10M 的上下文长度上，异步注意力将注意力解码延迟减少了 1.9-4.9 倍（GPU 上密集）、3.3-7.5 倍（GPU 上稀疏）和至少 52-124 倍（CPU 上稀疏）。",
+    "full_text": "Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention outputs to later steps, taking attention off the critical path. During decode, async attention can run in parallel with subsequent layers, be batched across adjacent tokens to share KV-cache reads, or run as sparse attention/retrieval on CPU over an offloaded KV cache / vector database, hiding its latency while keeping GPU memory usage constant. Prefill and sequence-parallel training are not sped up. We run controlled ablations at a scale of ~12B-parameter MoEs and ~3.5T training tokens. Average accuracy drops by 0.3 percentage points. In exchange, across context lengths of 128k-10M, async attention reduces the attention decode latency by 1.9-4.9x (dense on GPU), 3.3-7.5x (sparse on GPU), and at least 52-124x (sparse on CPU).",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "HuggingFace Daily Papers（▲1）",
+    "url": "https://huggingface.co/papers/2612.13771",
+    "pdf_url": "https://arxiv.org/pdf/2612.13771.pdf",
+    "code_url": "",
+    "rel": "AI 圈每日精选论文",
+    "tags": [
+      "HF精选",
+      "AI前沿"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Jonas Knupp, Sohir Maskey, Philipp Scholl, Kristian Kersting",
+      "journal": "arXiv / HF Daily",
+      "year": "2026",
+      "doi": "",
+      "arxiv_id": "2612.13771",
+      "upvotes": 1
+    },
+    "ai": {
+      "title_zh": "Async Attention",
+      "abstract_zh": "长上下文 LLM 解码速度缓慢且占用大量内存，因为各层需要等待注意力来读取不断增长的 KV 缓存，从而填充稀缺的 GPU 内存。我们引入了异步注意力（async Attention），它将注意力输出的使用延迟到后面的步骤，将注意力从关键路径上移开。在解码期间，异步注意力可以与后续层并行运行，跨相邻令牌进行批处理以共享 KV 缓存读取，或者在卸载的 KV 缓存/向量数据库上作为 CPU 上的稀疏注意力/检索运行，隐藏其延迟，同时保持 GPU 内存使用恒定。 Prefill and sequence-parallel training are not sped up. We run controlled ablations at a scale of ~12B-parameter MoEs and ~3.5T training tokens.平均准确率下降 0.3 个百分点。作为交换，在 128k-10M 的上下文长度上，异步注意力将注意力解码延迟减少了 1.9-4.9 倍（GPU 上密集）、3.3-7.5 倍（GPU 上稀疏）和至少 52-124 倍（CPU 上稀疏）。",
+      "tldr": "长上下文 LLM 解码速度缓慢且占用大量内存，因为各层需要等待注意力来读取不断增长的 KV 缓存，从而填充稀缺的 GPU 内存。 作为交换，在 128k-10M 的上下文长度上，异步注意力将注意力解码延迟减少了 1.9-4.9 倍（GPU 上密集）、3.3-7.5 倍（GPU 上稀疏）和至少 52-124 倍（CPU 上稀疏）。",
+      "card_summary": "长上下文 LLM 解码速度缓慢且占用大量内存，因为各层需要等待注意力来读取不断增长的 KV 缓存，从而填充稀缺的 GPU 内存。",
+      "model": "自动中文编译"
+    },
+    "source_type": "huggingface",
+    "created": 1797259940040,
+    "updated": 1797259940040
+  },
+  {
     "id": "item_2123737857a3",
     "date": "2026-12-02",
     "fetched_date": "2026-12-14",
@@ -13578,7 +14083,7 @@
       "deadline": ""
     },
     "created": 1797214198988,
-    "updated": 1797243188129
+    "updated": 1797259966215
   },
   {
     "id": "item_912eaecf2ec2",
@@ -22954,7 +23459,7 @@
       "doi": "10.1007/s11705-022-2182-y"
     },
     "created": 1797215370133,
-    "updated": 1797243198401
+    "updated": 1797259972691
   },
   {
     "id": "item_ca50aff1a2c9",
@@ -23406,6 +23911,58 @@
     "updated": 1797226883966
   },
   {
+    "id": "item_3a161432d954",
+    "date": "2021-03-30",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Preparation of monodisperse polystyrene microspheres with different functional groups using soap-free emulsion polymerization",
+    "sum": "可作为基球表面差异的研究参考。导电性需要另查金属化后的数据。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Colloid and Polymer Science",
+    "url": "https://doi.org/10.1007/s00396-021-04830-9",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "导电微球",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Binbin Yang, Lu Xu, Yang Liu, Baijun Liu, Mingyao Zhang",
+      "doi": "10.1007/s00396-021-04830-9",
+      "journal": "Colloid & Polymer Science",
+      "year": "2021",
+      "cited_by": 32
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "不同官能团单分散聚苯乙烯微球的无皂乳液聚合研究",
+      "card_summary": "可作为基球表面差异的研究参考。导电性需要另查金属化后的数据。",
+      "abstract_zh": "可作为基球表面差异的研究参考。导电性需要另查金属化后的数据。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "ps",
+        "beads"
+      ],
+      "credit": "",
+      "doi": "10.1007/s00396-021-04830-9"
+    },
+    "created": 1797215370133,
+    "updated": 1797259972684
+  },
+  {
     "id": "item_24f5dcb40a51",
     "date": "2021-03-30",
     "fetched_date": "2026-12-14",
@@ -23456,59 +24013,7 @@
       "doi": "10.1007/s41981-021-00157-2"
     },
     "created": 1797215370133,
-    "updated": 1797243198382
-  },
-  {
-    "id": "item_3a161432d954",
-    "date": "2021-03-30",
-    "fetched_date": "2026-12-14",
-    "col": "paper",
-    "title": "Preparation of monodisperse polystyrene microspheres with different functional groups using soap-free emulsion polymerization",
-    "sum": "可作为基球表面差异的研究参考。导电性需要另查金属化后的数据。",
-    "full_text": "",
-    "nature": "线索",
-    "verify": "warn",
-    "src": "Colloid and Polymer Science",
-    "url": "https://doi.org/10.1007/s00396-021-04830-9",
-    "pdf_url": "",
-    "code_url": "",
-    "rel": "论文题录",
-    "tags": [
-      "项目追踪",
-      "论文",
-      "导电微球",
-      "微球材料"
-    ],
-    "star": false,
-    "read": false,
-    "done": false,
-    "notes": "",
-    "paper": {
-      "authors": "Binbin Yang, Lu Xu, Yang Liu, Baijun Liu, Mingyao Zhang",
-      "doi": "10.1007/s00396-021-04830-9",
-      "journal": "Colloid & Polymer Science",
-      "year": "2021",
-      "cited_by": 32
-    },
-    "source_type": "crossref",
-    "ai": {
-      "title_zh": "不同官能团单分散聚苯乙烯微球的无皂乳液聚合研究",
-      "card_summary": "可作为基球表面差异的研究参考。导电性需要另查金属化后的数据。",
-      "abstract_zh": "可作为基球表面差异的研究参考。导电性需要另查金属化后的数据。",
-      "model": "公开来源摘要"
-    },
-    "project": {
-      "kind": "paper",
-      "origin": "论文题录",
-      "topics": [
-        "ps",
-        "beads"
-      ],
-      "credit": "",
-      "doi": "10.1007/s00396-021-04830-9"
-    },
-    "created": 1797215370133,
-    "updated": 1797243198626
+    "updated": 1797259976649
   },
   {
     "id": "item_f75da4a6ee3d",
@@ -23711,7 +24216,7 @@
       "doi": "10.1007/s41981-020-00112-7"
     },
     "created": 1797215370133,
-    "updated": 1797243198587
+    "updated": 1797259972749
   },
   {
     "id": "item_c8ed63af34af",
@@ -23763,7 +24268,7 @@
       "doi": "10.1007/s41981-019-00071-8"
     },
     "created": 1797215370133,
-    "updated": 1797243198656
+    "updated": 1797259976649
   },
   {
     "id": "item_526f168cb63b",
