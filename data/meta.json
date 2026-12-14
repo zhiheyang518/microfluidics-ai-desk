@@ -1,15 +1,16 @@
 {
-  "last_fetch": "2026-12-13T21:52:59",
-  "total_items": 538,
-  "new_items": 2,
+  "last_fetch": "2026-12-14T18:14:02",
+  "project_fetch": "2026-12-14T18:14:02+08:00",
+  "total_items": 581,
+  "new_items": 43,
   "ai_summarized": 0,
-  "zh_translated": 2,
+  "zh_translated": 43,
   "ai_errors": [],
   "llm_ready": false,
   "briefing": {
     "date": "2026-12-14",
-    "headline": "12-13 焦点：等离激元生物医学生物传感器 × 微流体装置中人体微血管网络的…（当日新发 2 条）",
-    "lead": "截至 2026-12-14 已累计沉淀 **538 条**高信号微流控与 AI 情报（最近更新日期 **2026-12-13**，当日收录 **2 条**）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向**玻璃基芯片**与**原位在线监测**演进；算法端以 **PINN 物理神经网络**与深度学习液滴分选压低试错成本；资本与临床端则通过**亿元级融资**与 **FDA / ClinicalTrials** 加速验证闭环商业价值。",
+    "headline": "12-14 焦点：用于等熵纳维-斯托克斯流的物… × 从代理跟踪中学习可重用的偏序…（当日新发 10 条）",
+    "lead": "截至 2026-12-14 已累计沉淀 **581 条**高信号微流控与 AI 情报（最近更新日期 **2026-12-14**，当日收录 **10 条**）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向**玻璃基芯片**与**原位在线监测**演进；算法端以 **PINN 物理神经网络**与深度学习液滴分选压低试错成本；资本与临床端则通过**亿元级融资**与 **FDA / ClinicalTrials** 加速验证闭环商业价值。",
     "sections": [
       {
         "key": "signals",
@@ -166,15 +167,15 @@
             ]
           },
           {
-            "lead": "顶刊突破 · Green Chemical Engineering",
-            "text": "《人工智能集成**微流控**平台》：使用经过实验验证的计算流体动力学（**CFD**）数据集开发了特定形状的**机器学习**模型，以预测受限圆形和矩形**微通道**中子弹形和盘形液滴的尺寸。",
+            "lead": "顶刊突破 · Chemical Engineering Science",
+            "text": "《用于碳捕获的具有高单分散性的核/壳结构纳米片封装的微…》：开发了一种现成的基于针的微流体乳化系统，用于使用水包油包水（W/O/W）双乳液模板在多相系统中制造核/壳结构**微胶囊**。",
             "refs": [
               {
-                "id": "item_e2ecda598792",
+                "id": "item_550431f2ff88",
                 "col": "paper",
-                "date": "2026-11-01",
-                "src": "Green Chemical Engineering",
-                "label": "人工智能集成微流控平台"
+                "date": "2026-11-11",
+                "src": "Chemical Engineering Science",
+                "label": "用于碳捕获的具有高单分散性的核/壳结构纳…"
               }
             ]
           },
@@ -284,12 +285,12 @@
     ],
     "mode": "structured_synthesis",
     "model": "本地事实提炼与研判引擎",
-    "generated_at": "2026-12-14T14:04:07"
+    "generated_at": "2026-12-14T18:14:02"
   },
   "daily_summary": [
     {
-      "title": "主编研判：12-13 焦点：等离激元生物医学生物传感器 × 微流体装置中人体微血管网络的…（当日新发 2 条）",
-      "text": "截至 2026-12-14 已累计沉淀 538 条高信号微流控与 AI 情报（最近更新日期 2026-12-13，当日收录 2 条）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向玻璃基芯片与原位在线监测演进；算法端以 PINN 物理神经网络与深度学习液滴分选压低试错成本；资本与临床端则通过亿元级融资与 FDA / ClinicalTrials 加速验证闭环商业价值。"
+      "title": "主编研判：12-14 焦点：用于等熵纳维-斯托克斯流的物… × 从代理跟踪中学习可重用的偏序…（当日新发 10 条）",
+      "text": "截至 2026-12-14 已累计沉淀 581 条高信号微流控与 AI 情报（最近更新日期 2026-12-14，当日收录 10 条）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向玻璃基芯片与原位在线监测演进；算法端以 PINN 物理神经网络与深度学习液滴分选压低试错成本；资本与临床端则通过亿元级融资与 FDA / ClinicalTrials 加速验证闭环商业价值。"
     },
     {
       "title": "本期 3 个最值得关注的关键变化",
@@ -301,7 +302,7 @@
     },
     {
       "title": "顶刊算法突破、重点团队与临床转化",
-      "text": "顶刊突破 · arXiv Fluid Dynamics：《微通道声流控中的强波-液滴耦合》：在这项理论研究中，我们表明，一旦液滴尺寸和声学对比度的乘积变得显着，这种单向（弱）耦合假设就会崩溃，这种情况以无量纲耦合数 Γ 为特征。 顶刊突破 · Green Chemical Engineering：《人工智能集成微流控平台》：使用经过实验验证的计算流体动力学（CFD）数据集开发了特定形状的机器学习模型，以预测受限圆形和矩形微通道中子弹形和盘形液滴的尺寸。 重点团队 · 川大褚良银/潘大伟 & 清华骆广生：两大国内微流控标杆团队持续推进高通量微液滴生成与微分散强化研究（代表文献《微流控高通量可控微滴生成研究进展》），其多通道并行放大与液滴防聚并机理，对均一功能微球规模化量产具备直接工程参考价值。"
+      "text": "顶刊突破 · arXiv Fluid Dynamics：《微通道声流控中的强波-液滴耦合》：在这项理论研究中，我们表明，一旦液滴尺寸和声学对比度的乘积变得显着，这种单向（弱）耦合假设就会崩溃，这种情况以无量纲耦合数 Γ 为特征。 顶刊突破 · Chemical Engineering Science：《用于碳捕获的具有高单分散性的核/壳结构纳米片封装的微…》：开发了一种现成的基于针的微流体乳化系统，用于使用水包油包水（W/O/W）双乳液模板在多相系统中制造核/壳结构微胶囊。 重点团队 · 川大褚良银/潘大伟 & 清华骆广生：两大国内微流控标杆团队持续推进高通量微液滴生成与微分散强化研究（代表文献《微流控高通量可控微滴生成研究进展》），其多通道并行放大与液滴防聚并机理，对均一功能微球规模化量产具备直接工程参考价值。"
     },
     {
       "title": "可复用开源工具与下一步行动建议",
@@ -310,19 +311,68 @@
   ],
   "weekly_archive": [
     {
+      "week": "2026-W51",
+      "span": "12-14 ~ 12-14",
+      "counts": {
+        "total": 10,
+        "company": 0,
+        "funding": 0,
+        "patent": 0,
+        "clinical": 0,
+        "paper": 4,
+        "tool": 0,
+        "ai": 6
+      },
+      "overview": "本周（12-14 ~ 12-14）高信号看点集中在 **用于等熵纳维-斯托克斯流的物理信息神…**、**无限雷诺数湍流的随机后向锥闭合**、**从代理跟踪中学习可重用的偏序技能** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 0 项、顶刊与学者论文 4 篇及开源工具 0 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "highlights": [
+        {
+          "id": "item_83bec5ca8819",
+          "col": "paper",
+          "date": "2026-12-14",
+          "src": "arXiv Fluid Dynamics",
+          "title": "用于等熵纳维-斯托克斯流的物理信息神经网络求解器",
+          "summary": "本研究开发了一种 **PINN** 求解器，该求解器在归一化控制残差中保留了非线性压力-密度耦合。"
+        },
+        {
+          "id": "item_23afd37cf888",
+          "col": "paper",
+          "date": "2026-12-14",
+          "src": "arXiv Fluid Dynamics",
+          "title": "无限雷诺数湍流的随机后向锥闭合",
+          "summary": "将载波预测器与随机重建进行比较会产生基于能量的诊断，以动态更新耗散参数ε，而系综协方差则为子滤波器应力和局部能量通量\\Pi_ℓ 提供结构代理。"
+        },
+        {
+          "id": "item_b7a1a4f3c33b",
+          "col": "ai",
+          "date": "2026-12-14",
+          "src": "arXiv AI for Science",
+          "title": "从代理跟踪中学习可重用的偏序技能",
+          "summary": "**合成数据实验表明**，已完成运行的回收率和预测得到了改善。"
+        },
+        {
+          "id": "item_f9a93537a253",
+          "col": "ai",
+          "date": "2026-12-14",
+          "src": "arXiv AI for Science",
+          "title": "SpectraNet：用于材料识别的实验性多模态光谱基准",
+          "summary": "确定性峰匹配实现拉曼 Recall@1 为 **60.12%**，XRD 为 **63.67%**，拉曼+XRD 融合为 **66.53%**。"
+        }
+      ]
+    },
+    {
       "week": "2026-W50",
       "span": "12-07 ~ 12-13",
       "counts": {
-        "total": 186,
+        "total": 201,
         "company": 0,
         "funding": 0,
         "patent": 0,
         "clinical": 4,
-        "paper": 73,
+        "paper": 76,
         "tool": 1,
-        "ai": 108
+        "ai": 120
       },
-      "overview": "本周（12-07 ~ 12-13）高信号看点集中在 **Patisiran-脂质纳米颗粒 (…**、**SERP-01 在成人 Alpha…**、**微通道声流控中的强波-液滴耦合** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 4 项、顶刊与学者论文 73 篇及开源工具 1 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "overview": "本周（12-07 ~ 12-13）高信号看点集中在 **Patisiran-脂质纳米颗粒 (…**、**SERP-01 在成人 Alpha…**、**微通道声流控中的强波-液滴耦合** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 4 项、顶刊与学者论文 76 篇及开源工具 1 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
         {
           "id": "item_abca1adf8db4",
@@ -381,20 +431,20 @@
           "summary": "我们开发了一个基于**微流控**探针（MFP）的开放空间微流控平台，这是一种非接触式扫描微流控技术，用于直接量化癌症患者完整肿瘤切片上的药物反应。"
         },
         {
-          "id": "item_9615094b8e14",
+          "id": "item_65ef49363a6e",
           "col": "ai",
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "src": "量子位 QbitAI",
-          "title": "听懂，正在成为端侧智能的“第一瓶颈”",
-          "summary": "据国家数据局数据，2024到2026年，中国日均Token调用量两年增长**1400倍**，推理取代训练成为主战场。"
+          "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+          "summary": "**大模型**竞争的主战场上，算力供给的底层逻辑正在发生偏移。"
         },
         {
-          "id": "item_5989cd6d8ae5",
+          "id": "item_b8f90c705667",
           "col": "ai",
-          "date": "2026-12-12",
-          "src": "arXiv AI for Science",
-          "title": "通过因果图发现进行代理技能归因",
-          "summary": "在多个基准测试中，SACD 的事后诊断可以实现有害块删除，将成功率平均提高 **20.3%**，并实现中性块修剪，将技能文本压缩 **31.5%**，而性能损失可以忽略不计。"
+          "date": "2026-12-13",
+          "src": "量子位 QbitAI",
+          "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+          "summary": "他在现场透露，昆仑万维的短剧月产量已经从去年的20部左右提升至今年的200部以上，最新单月流水接**近1亿美元**，AI原生化率达到**95%**。"
         }
       ]
     },
@@ -402,16 +452,16 @@
       "week": "2026-W49",
       "span": "11-30 ~ 12-06",
       "counts": {
-        "total": 82,
+        "total": 87,
         "company": 14,
         "funding": 2,
         "patent": 1,
         "clinical": 8,
-        "paper": 33,
+        "paper": 37,
         "tool": 3,
-        "ai": 24
+        "ai": 25
       },
-      "overview": "本周（11-30 ~ 12-06）高信号看点集中在 **资金流信息平台上线两周年 银行加快构…**、**共进微电子B轮融资**、**迈瑞新专利揭秘** 等实质突破。全周涵盖产业/融资/专利 14 条、临床试验 8 项、顶刊与学者论文 33 篇及开源工具 3 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "overview": "本周（11-30 ~ 12-06）高信号看点集中在 **资金流信息平台上线两周年 银行加快构…**、**共进微电子B轮融资**、**迈瑞新专利揭秘** 等实质突破。全周涵盖产业/融资/专利 14 条、临床试验 8 项、顶刊与学者论文 37 篇及开源工具 3 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
         {
           "id": "item_300f0a066487",
@@ -499,16 +549,16 @@
       "week": "2026-W48",
       "span": "11-23 ~ 11-29",
       "counts": {
-        "total": 16,
+        "total": 17,
         "company": 3,
         "funding": 0,
         "patent": 0,
         "clinical": 0,
-        "paper": 5,
+        "paper": 6,
         "tool": 0,
         "ai": 8
       },
-      "overview": "本周（11-23 ~ 11-29）高信号看点集中在 **The Innovation…**、**物理引导神经网络模拟移动微流体液滴中…**、**错误问题的正确数字** 等实质突破。全周涵盖产业/融资/专利 3 条、临床试验 0 项、顶刊与学者论文 5 篇及开源工具 0 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "overview": "本周（11-23 ~ 11-29）高信号看点集中在 **The Innovation…**、**物理引导神经网络模拟移动微流体液滴中…**、**错误问题的正确数字** 等实质突破。全周涵盖产业/融资/专利 3 条、临床试验 0 项、顶刊与学者论文 6 篇及开源工具 0 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
         {
           "id": "item_99680cf32f6f",
@@ -535,12 +585,12 @@
           "summary": "**2026 年** 10 月 7 日至 9 日发表的三篇论文表明，新模式药物开发中的默认读数可能是准确的，但仍然具有误导性。"
         },
         {
-          "id": "item_60f1900671c1",
+          "id": "item_ef92e27e78e8",
           "col": "paper",
           "date": "2026-11-27",
-          "src": "OpenAlex · 自驱动流体实验室 / LNP",
-          "title": "人体组织工程：从自动驾驶实验室到可扩展的药物发现",
-          "summary": "**在疾病模型中**，连接肝脏、心脏和肿瘤区室的微流体平台表明，心肌细胞条件培养基通过上调肿瘤抑制因子 ADAMTS9 来抑制癌细胞迁移。"
+          "src": "Organic Process Research & Development",
+          "title": "西达本胺的多步间歇流混合合成：工艺开发和动力学分析",
+          "summary": "**由于最终的单酰化是限制整体合成效率的关键步骤**，因此通过筛选酰胺化试剂建立了一种新的高选择性单酰化路线，并随后转化为微反应器中的连续流动过程。"
         },
         {
           "id": "item_b2b3565ad07a",
@@ -564,16 +614,16 @@
       "week": "2026-W47",
       "span": "11-16 ~ 11-22",
       "counts": {
-        "total": 8,
+        "total": 9,
         "company": 5,
         "funding": 1,
         "patent": 0,
         "clinical": 0,
-        "paper": 1,
+        "paper": 2,
         "tool": 2,
         "ai": 0
       },
-      "overview": "本周（11-16 ~ 11-22）高信号看点集中在 **耀速科技获数千万元战略融资**、**齐鲁工业大学（山东省科学院）微流控组…**、**上海市病毒研究院微液滴高通量筛选系统…** 等实质突破。全周涵盖产业/融资/专利 5 条、临床试验 0 项、顶刊与学者论文 1 篇及开源工具 2 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "overview": "本周（11-16 ~ 11-22）高信号看点集中在 **耀速科技获数千万元战略融资**、**齐鲁工业大学（山东省科学院）微流控组…**、**上海市病毒研究院微液滴高通量筛选系统…** 等实质突破。全周涵盖产业/融资/专利 5 条、临床试验 0 项、顶刊与学者论文 2 篇及开源工具 2 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
         {
           "id": "item_407e114f1368",
@@ -598,6 +648,14 @@
           "src": "上海市病毒研究院",
           "title": "上海市病毒研究院微液滴高通量筛选系统第二次招标公告",
           "summary": "本项目拟采购微液滴**高通量筛选**系统一套，以**微流控**液滴操作为核心，将目标细胞、检测组分和反应试剂共包裹于微小反应单元，完成液滴内反应、荧光检测、目标分选及回收培养/分析，支持复杂样本中低丰度目标细胞富集和**单细胞**分离。"
+        },
+        {
+          "id": "item_9310113eb117",
+          "col": "paper",
+          "date": "2026-11-16",
+          "src": "Micromachines",
+          "title": "分步乳化中单液滴形成的研究",
+          "summary": "这些发现证明了所提出的策略调节液滴尺寸和生成高度单分散**微球**的能力。"
         },
         {
           "id": "item_d9c50934b510",
@@ -629,32 +687,32 @@
       "week": "2026-W46",
       "span": "11-09 ~ 11-15",
       "counts": {
-        "total": 5,
+        "total": 7,
         "company": 0,
         "funding": 0,
         "patent": 0,
         "clinical": 0,
-        "paper": 5,
+        "paper": 7,
         "tool": 0,
         "ai": 0
       },
-      "overview": "本周（11-09 ~ 11-15）高信号看点集中在 **用于高通量、无标记单细胞检测的多重节…**、**混沌微反应器三维等比例放大与数学模型**、**微流控辅助在几分钟内快速合成高分子量…** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 0 项、顶刊与学者论文 5 篇及开源工具 0 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "overview": "本周（11-09 ~ 11-15）高信号看点集中在 **用于碳捕获的具有高单分散性的核/壳结…**、**基于微反应器的流动聚合**、**微流控辅助在几分钟内快速合成高分子量…** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 0 项、顶刊与学者论文 7 篇及开源工具 0 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
         {
-          "id": "item_bdf8a44494ee",
+          "id": "item_550431f2ff88",
           "col": "paper",
-          "date": "2026-11-13",
-          "src": "Microsystems & Nanoengineering",
-          "title": "用于高通量、无标记单细胞检测的多重节点孔传感",
-          "summary": "基于每个 Gold 码序列的节点孔结构的结构分类器在 1480 个标记的实验凌日事件上实现了 **99.3%** 的单通道识别精度，无需模板对齐或速度校正。"
+          "date": "2026-11-11",
+          "src": "Chemical Engineering Science",
+          "title": "用于碳捕获的具有高单分散性的核/壳结构纳米片封装的微胶囊材料的微流控合成",
+          "summary": "开发了一种现成的基于针的微流体乳化系统，用于使用水包油包水（W/O/W）双乳液模板在多相系统中制造核/壳结构**微胶囊**。"
         },
         {
-          "id": "item_8264484cf49b",
+          "id": "item_b130124dd65c",
           "col": "paper",
-          "date": "2026-11-10",
-          "src": "AIChE Journal",
-          "title": "混沌微反应器三维等比例放大与数学模型",
-          "summary": "**核对模型适用范围**，以及实测结果与模型预测的差异。"
+          "date": "2026-11-09",
+          "src": "Wiley eBooks",
+          "title": "基于微反应器的流动聚合",
+          "summary": "基于微反应器的流动聚合系统地介绍了微反应器基础知识和连续流动中进行的聚合机制。"
         },
         {
           "id": "item_ebb2b8242620",
@@ -676,18 +734,18 @@
     },
     {
       "week": "2026-W45",
-      "span": "11-03 ~ 11-04",
+      "span": "11-03 ~ 11-05",
       "counts": {
-        "total": 7,
+        "total": 9,
         "company": 5,
         "funding": 1,
         "patent": 0,
         "clinical": 0,
-        "paper": 1,
+        "paper": 3,
         "tool": 0,
         "ai": 1
       },
-      "overview": "本周（11-03 ~ 11-04）高信号看点集中在 **以微流控与单细胞技术赋能生命科学研究**、**江南大学微流控器官芯片中标公告**、**天津中医药大学微流控芯片系统等仪器采…** 等实质突破。全周涵盖产业/融资/专利 5 条、临床试验 0 项、顶刊与学者论文 1 篇及开源工具 0 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "overview": "本周（11-03 ~ 11-05）高信号看点集中在 **以微流控与单细胞技术赋能生命科学研究**、**江南大学微流控器官芯片中标公告**、**天津中医药大学微流控芯片系统等仪器采…** 等实质突破。全周涵盖产业/融资/专利 5 条、临床试验 0 项、顶刊与学者论文 3 篇及开源工具 0 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
         {
           "id": "item_912eaecf2ec2",
@@ -712,6 +770,22 @@
           "src": "中国政府采购网",
           "title": "天津中医药大学微流控芯片系统等仪器采购项目中标公告",
           "summary": "总中标金额：￥**149.676000 万元**（人民币）。"
+        },
+        {
+          "id": "item_fa7b69b8d83b",
+          "col": "paper",
+          "date": "2026-11-05",
+          "src": "Langmuir",
+          "title": "滑膜蒸发器可快速、稳定地去除微流体乳液中的溶剂",
+          "summary": "总体而言，SFE 提供了一个动态、可扩展的下游处理平台，将微流体液滴生成与受控薄膜蒸发相结合，从而能够**高通量**生产具有保留形态和明确溶剂去除动力学的 PLGA 微粒和**微胶囊**。"
+        },
+        {
+          "id": "item_68027a19e190",
+          "col": "paper",
+          "date": "2026-11-05",
+          "src": "Journal of Applied Polymer Science",
+          "title": "使用高内相乳液制备多孔离心管芯进行尺寸选择性分离",
+          "summary": "使用单分散**微球** (**0.367–2.85 μm**) 的过滤测定证实了尖锐的尺寸选择性，显示完全排除 **2.85 μm** 颗粒，并且 **367 nm** 物质的透射率 > 86%。"
         },
         {
           "id": "item_dd95b8708306",
@@ -771,31 +845,6 @@
           "summary": "使用经过实验验证的计算流体动力学（**CFD**）数据集开发了特定形状的**机器学习**模型，以预测受限圆形和矩形**微通道**中子弹形和盘形液滴的尺寸。"
         }
       ]
-    },
-    {
-      "week": "2026-W43",
-      "span": "10-21 ~ 10-21",
-      "counts": {
-        "total": 1,
-        "company": 0,
-        "funding": 0,
-        "patent": 0,
-        "clinical": 0,
-        "paper": 0,
-        "tool": 1,
-        "ai": 0
-      },
-      "overview": "本周（10-21 ~ 10-21）高信号看点集中在 **mmft-openSLAice** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 0 项、顶刊与学者论文 0 篇及开源工具 1 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
-      "highlights": [
-        {
-          "id": "item_f0f7b76680f8",
-          "col": "tool",
-          "date": "2026-10-21",
-          "src": "GitHub · Jupyter Notebook",
-          "title": "cda-tum/mmft-openSLAice（18★ · Jupyter Notebook）：用于微流控器件掩模立体光刻 (mSLA) 3D 打印的专用切片机。",
-          "summary": "项目简介：用于**微流控**器件掩模立体光刻 (mSLA) 3D 打印的专用切片机。"
-        }
-      ]
     }
   ],
   "sources": [
@@ -820,6 +869,26 @@
       "count": 6
     },
     {
+      "source": "OpenAlex: 项目追踪 · 金属有机框架连续合成",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "source": "OpenAlex: 项目追踪 · 导电粒子与封装",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "source": "OpenAlex: 项目追踪 · 双乳液微胶囊",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "source": "OpenAlex: 项目追踪 · 二氧化硅微球",
+      "status": "ok",
+      "count": 3
+    },
+    {
       "source": "OpenAlex: AI + 微流控核心研究",
       "status": "ok",
       "count": 10
@@ -835,9 +904,19 @@
       "count": 8
     },
     {
-      "source": "RSS: 器官芯片与微球产业动态（中文）",
+      "source": "OpenAlex: 项目追踪 · 微球材料",
       "status": "ok",
-      "count": 0
+      "count": 2
+    },
+    {
+      "source": "OpenAlex: 项目追踪 · 工艺与设备",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "source": "OpenAlex: 项目追踪 · 聚苯乙烯微球",
+      "status": "ok",
+      "count": 1
     },
     {
       "source": "RSS: 微球制备与高通量微流控动态",
@@ -845,7 +924,7 @@
       "count": 0
     },
     {
-      "source": "RSS: 微流控行业与公司报道（中文）",
+      "source": "RSS: 器官芯片与微球产业动态（中文）",
       "status": "ok",
       "count": 0
     },
@@ -855,7 +934,12 @@
       "count": 0
     },
     {
-      "source": "RSS: 器官芯片与 FDA/NMPA 监管动态",
+      "source": "RSS: 单细胞与数字微流控动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 微流控行业与公司报道（中文）",
       "status": "ok",
       "count": 0
     },
@@ -865,7 +949,7 @@
       "count": 0
     },
     {
-      "source": "RSS: 单细胞与数字微流控动态",
+      "source": "RSS: 器官芯片与 FDA/NMPA 监管动态",
       "status": "ok",
       "count": 0
     },
@@ -880,29 +964,29 @@
       "count": 0
     },
     {
-      "source": "RSS: Micromachines（开放获取微流控期刊）",
-      "status": "ok",
-      "count": 6
-    },
-    {
       "source": "RSS: 全球微流控产业报道（国际）",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
-      "source": "RSS: bioRxiv Bioengineering（免费预印本）",
+      "source": "RSS: Micromachines（开放获取微流控期刊）",
       "status": "ok",
       "count": 6
     },
     {
       "source": "RSS: arXiv Fluid Dynamics",
       "status": "ok",
-      "count": 0
+      "count": 4
     },
     {
       "source": "RSS: arXiv AI for Science",
       "status": "ok",
-      "count": 0
+      "count": 6
+    },
+    {
+      "source": "RSS: Fluigent 官方动态与产品",
+      "status": "ok",
+      "count": 6
     },
     {
       "source": "RSS: Nature 综合科研动态",
@@ -910,7 +994,7 @@
       "count": 6
     },
     {
-      "source": "RSS: Fluigent 官方动态与产品",
+      "source": "RSS: bioRxiv Bioengineering（免费预印本）",
       "status": "ok",
       "count": 6
     },
@@ -975,30 +1059,25 @@
       "count": 4
     },
     {
-      "source": "ClinicalTrials.gov 临床试验",
-      "status": "ok",
-      "count": 8
-    },
-    {
       "source": "项目追踪 · 华东理工大学 · 采购意向",
       "url": "https://czzx.ecust.edu.cn/exposure1/index.chtml",
-      "status": "ok",
+      "status": "error",
       "count": 0,
-      "scanned": 15
+      "error": "请求未成功（483）"
     },
     {
       "source": "项目追踪 · 华东理工大学 · 货物招标",
       "url": "https://czzx.ecust.edu.cn/pgoods/index.chtml",
-      "status": "ok",
+      "status": "error",
       "count": 0,
-      "scanned": 15
+      "error": "请求未成功（483）"
     },
     {
       "source": "项目追踪 · 华东理工大学 · 货物结果",
       "url": "https://czzx.ecust.edu.cn/rgoods/index.chtml",
-      "status": "ok",
+      "status": "error",
       "count": 0,
-      "scanned": 15
+      "error": "请求未成功（483）"
     },
     {
       "source": "项目追踪 · 华北电力大学 · 中标结果",
@@ -1010,9 +1089,9 @@
     {
       "source": "项目追踪 · 华东理工大学 · 二级单位",
       "url": "https://czzx.ecust.edu.cn/ejdwcggg/index.chtml",
-      "status": "ok",
+      "status": "error",
       "count": 0,
-      "scanned": 15
+      "error": "请求未成功（483）"
     },
     {
       "source": "项目追踪 · 山东科技大学",
@@ -1061,28 +1140,28 @@
       "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E8%83%B6%E5%9B%8A+%E5%BA%94%E7%94%A8&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 1,
-      "scanned": 61
+      "scanned": 64
     },
     {
       "source": "项目追踪 · 产业应用 · 二氧化硅微球",
       "url": "https://news.google.com/rss/search?q=%E4%BA%8C%E6%B0%A7%E5%8C%96%E7%A1%85%E5%BE%AE%E7%90%83&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 42
+      "scanned": 43
     },
     {
       "source": "项目追踪 · 产业应用 · 导电微球",
       "url": "https://news.google.com/rss/search?q=%E5%AF%BC%E7%94%B5%E5%BE%AE%E7%90%83&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 4
+      "scanned": 5
     },
     {
       "source": "项目追踪 · 产业应用 · 微球 量产",
       "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E7%90%83+%E9%87%8F%E4%BA%A7&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 1,
-      "scanned": 67
+      "scanned": 66
     },
     {
       "source": "项目追踪 · 产业应用 · 各向异性导电膜 国产化",
@@ -1110,42 +1189,42 @@
       "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E5%8F%8D%E5%BA%94%E5%99%A8+%E4%BA%A7%E4%B8%9A%E5%8C%96&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 61
+      "scanned": 64
     },
     {
       "source": "项目追踪 · 融资 · 微流控 融资",
       "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E6%B5%81%E6%8E%A7+%E8%9E%8D%E8%B5%84&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 2,
-      "scanned": 63
+      "scanned": 62
     },
     {
       "source": "项目追踪 · 融资 · 单分散微球 融资",
       "url": "https://news.google.com/rss/search?q=%E5%8D%95%E5%88%86%E6%95%A3%E5%BE%AE%E7%90%83+%E8%9E%8D%E8%B5%84&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 4
+      "scanned": 3
     },
     {
       "source": "项目追踪 · 融资 · 微胶囊 融资",
       "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E8%83%B6%E5%9B%8A+%E8%9E%8D%E8%B5%84&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 13
+      "scanned": 14
     },
     {
       "source": "项目追踪 · 融资 · 微反应器 融资",
       "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E5%8F%8D%E5%BA%94%E5%99%A8+%E8%9E%8D%E8%B5%84&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
-      "status": "ok",
+      "status": "error",
       "count": 0,
-      "scanned": 12
+      "error": "请求未成功（429）"
     },
     {
       "source": "项目追踪 · 专利 · 微流控芯片 专利",
       "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E6%B5%81%E6%8E%A7%E8%8A%AF%E7%89%87+%E4%B8%93%E5%88%A9&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 62
+      "scanned": 64
     },
     {
       "source": "项目追踪 · 专利 · 导电微球 专利",
@@ -1166,10 +1245,13 @@
       "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E8%83%B6%E5%9B%8A+%E4%B8%93%E5%88%A9&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 37
+      "scanned": 39
+    },
+    {
+      "source": "ClinicalTrials.gov 临床试验",
+      "status": "ok",
+      "count": 8
     }
   ],
-  "push_results": [],
-  "project_fetch": "2026-12-14T10:28:11+08:00",
-  "project_added": 90
+  "push_results": []
 }
