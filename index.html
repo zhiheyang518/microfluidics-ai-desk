@@ -15,19 +15,16 @@
     document.documentElement.dataset.lh=lh;
   }catch(e){}
 </script>
-<!-- GitHub 开源精选 Webfont：Inter (rsms/inter) + MiSans + 思源宋体 (Noto Serif SC) + 霞鹜文楷屏显版 (lxgw/LxgwWenKai) -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Regular.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Medium.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Semibold.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Bold.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.7.0/lxgwwenkaigbscreen.css">
+<!-- 中国大陆直连友好 + 零阻塞异步加载 Webfont（首屏秒开，外链超时绝不白屏） -->
+<link rel="stylesheet" href="https://fonts.loli.net/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Regular.min.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Medium.min.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Semibold.min.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Bold.min.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.7.0/lxgwwenkaigbscreen.css" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="assets/katex/katex.min.css">
-<script src="assets/katex/katex.min.js"></script>
-<script src="data/items.js" onerror="window.__DESK_DATA__=null"></script>
+<script defer src="assets/katex/katex.min.js"></script>
+<script>if(location.protocol==='file:')document.write('<scr'+'ipt src="data/items.js" onerror="window.__DESK_DATA__=null"><\/scr'+'ipt>');</script>
 <style>
 /* ========== Apple iOS 26 Liquid Glass (液态玻璃) × Folo 极简设计令牌 ========== */
 :root{
