@@ -8,7 +8,7 @@
   "llm_ready": false,
   "briefing": {
     "date": "2026-12-14",
-    "headline": "12-13 焦点：Micromachines × Engineering…（当日新发 2 条）",
+    "headline": "12-13 焦点：等离激元生物医学生物传感器 × 微流体装置中人体微血管网络的…（当日新发 2 条）",
     "lead": "截至 2026-12-14 已累计沉淀 **538 条**高信号微流控与 AI 情报（最近更新日期 **2026-12-13**，当日收录 **2 条**）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向**玻璃基芯片**与**原位在线监测**演进；算法端以 **PINN 物理神经网络**与深度学习液滴分选压低试错成本；资本与临床端则通过**亿元级融资**与 **FDA / ClinicalTrials** 加速验证闭环商业价值。",
     "sections": [
       {
@@ -200,14 +200,14 @@
           },
           {
             "lead": "临床转化 · ClinicalTrials 追踪（12 项）",
-            "text": "最新同步 NCT05040373、NCT06005311、NCT06023472 等**微流控芯片**与 mRNA-**LNP** 临床研究。以 NCT05040373（招募中）为例：The purpose of this study is to collect and evaluate pregnancy outcomes, pregn…",
+            "text": "最新同步 NCT05040373、NCT06005311、NCT06023472 等**微流控芯片**与 mRNA-**LNP** 临床研究。以 NCT05040373（招募中）为例：【临床登记号】NCT05040373 · 状态：招募中 · 分期：未分期/器械【申办方】Alnylam Pharmaceuticals · 适应症。",
             "refs": [
               {
                 "id": "item_abca1adf8db4",
                 "col": "clinical",
                 "date": "2026-12-09",
                 "src": "ClinicalTrials · 未分期 / 器械",
-                "label": "Patisiran-Lipid…"
+                "label": "Patisiran-脂质纳米颗粒…"
               },
               {
                 "id": "item_3d219afe1e40",
@@ -284,11 +284,11 @@
     ],
     "mode": "structured_synthesis",
     "model": "本地事实提炼与研判引擎",
-    "generated_at": "2026-12-14T13:43:30"
+    "generated_at": "2026-12-14T14:04:07"
   },
   "daily_summary": [
     {
-      "title": "主编研判：12-13 焦点：Micromachines × Engineering…（当日新发 2 条）",
+      "title": "主编研判：12-13 焦点：等离激元生物医学生物传感器 × 微流体装置中人体微血管网络的…（当日新发 2 条）",
       "text": "截至 2026-12-14 已累计沉淀 538 条高信号微流控与 AI 情报（最近更新日期 2026-12-13，当日收录 2 条）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向玻璃基芯片与原位在线监测演进；算法端以 PINN 物理神经网络与深度学习液滴分选压低试错成本；资本与临床端则通过亿元级融资与 FDA / ClinicalTrials 加速验证闭环商业价值。"
     },
     {
@@ -322,23 +322,23 @@
         "tool": 1,
         "ai": 108
       },
-      "overview": "本周（12-07 ~ 12-13）高信号看点集中在 **Patisiran-Lipid…**、**Comparing tVNS to…**、**微通道声流控中的强波-液滴耦合** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 4 项、顶刊与学者论文 73 篇及开源工具 1 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "overview": "本周（12-07 ~ 12-13）高信号看点集中在 **Patisiran-脂质纳米颗粒 (…**、**SERP-01 在成人 Alpha…**、**微通道声流控中的强波-液滴耦合** 等实质突破。全周涵盖产业/融资/专利 0 条、临床试验 4 项、顶刊与学者论文 73 篇及开源工具 1 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
         {
           "id": "item_abca1adf8db4",
           "col": "clinical",
           "date": "2026-12-09",
           "src": "ClinicalTrials · 未分期 / 器械",
-          "title": "[NCT05040373] Patisiran-Lipid Nanoparticle (LNP) Pregnancy Surveillance Program",
-          "summary": "The purpose of this study is to collect and evaluate pregnancy outcomes, pregnancy complications, and fetal/neonatal/i…"
+          "title": "[NCT05040373] Patisiran-脂质纳米颗粒 (LNP) 妊娠监测计划",
+          "summary": "**【临床登记号】NCT05040373** · 状态：招募中 · 分期：未分期/器械【申办方】Alnylam Pharmaceuticals · 适应症。"
         },
         {
-          "id": "item_b4baf91b0a12",
+          "id": "item_8caa449a3b71",
           "col": "clinical",
           "date": "2026-12-11",
-          "src": "ClinicalTrials · NA",
-          "title": "[NCT07987525] Comparing tVNS to rTMS and tDCS for Patients With Bipolar Depression",
-          "summary": "**【临床登记号】NCT07987525** · 状态：招募中 · 分期：NA。"
+          "src": "ClinicalTrials · PHASE2, PHASE3",
+          "title": "[NCT07989332] SERP-01 在成人 Alpha-1 抗胰蛋白酶缺乏症患者中的开放标签、单剂量安全性和有效性研究",
+          "summary": "参与者将： * 接受长达 **60 天**的筛查，以确认他们符合资格 * 如果他们正在使用 AAT 替代疗法。"
         },
         {
           "id": "item_203da6ed2d08",
@@ -369,16 +369,16 @@
           "col": "topic",
           "date": "2026-12-09",
           "src": "Small",
-          "title": "Artificial Intelligence‐Driven Microfluidics: From Basic Principles to Advanced Applications",
-          "summary": "Microfluidics has witnessed tremendous advances in both fundamental research and practical applications over the past…"
+          "title": "人工智能驱动的微流控：从基本原理到高级应用",
+          "summary": "最近的原理验证研究成功证明了人工智能在**微流控**平台中的广阔前景，但仍需要及时概述最新进展以指导进一步的研究。"
         },
         {
           "id": "item_88dc77acddb1",
           "col": "topic",
           "date": "2026-12-07",
           "src": "Proceedings of the National Academy of Sciences",
-          "title": "Microfluidic probe for drug response analysis in intact patient-derived brain-tumor slices",
-          "summary": "The heterogeneity in drug responses among cancer patients necessitates personalized therapeutic strategies to optimize…"
+          "title": "用于完整患者脑肿瘤切片中药物反应分析的微流体探针",
+          "summary": "我们开发了一个基于**微流控**探针（MFP）的开放空间微流控平台，这是一种非接触式扫描微流控技术，用于直接量化癌症患者完整肿瘤切片上的药物反应。"
         },
         {
           "id": "item_9615094b8e14",
@@ -389,12 +389,12 @@
           "summary": "据国家数据局数据，2024到2026年，中国日均Token调用量两年增长**1400倍**，推理取代训练成为主战场。"
         },
         {
-          "id": "item_d857315e05b9",
+          "id": "item_5989cd6d8ae5",
           "col": "ai",
-          "date": "2026-12-11",
-          "src": "量子位 QbitAI",
-          "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-          "summary": "不仅比上一代便宜了**近37%**、速度还快了**30%**。"
+          "date": "2026-12-12",
+          "src": "arXiv AI for Science",
+          "title": "通过因果图发现进行代理技能归因",
+          "summary": "在多个基准测试中，SACD 的事后诊断可以实现有害块删除，将成功率平均提高 **20.3%**，并实现中性块修剪，将技能文本压缩 **31.5%**，而性能损失可以忽略不计。"
         }
       ]
     },

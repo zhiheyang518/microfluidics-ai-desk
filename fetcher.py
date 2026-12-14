@@ -275,24 +275,43 @@ def is_mostly_english(text: str) -> bool:
         return False
     zh = len(re.findall(r"[\u4e00-\u9fff]", text))
     en = len(re.findall(r"[a-zA-Z]", text))
-    return en > 20 and zh < max(6, en * 0.12)
+    return en > 14 and zh < max(4, en * 0.16)
 
 
 def _google_translate_chunk(text: str, timeout: int = 12) -> str:
     q = urllib.parse.quote(text)
-    url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q={q}"
+    endpoints = [
+        f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q={q}",
+        f"https://translate.googleapis.com/translate_a/single?client=dict-chrome-ex&sl=auto&tl=zh-CN&dt=t&q={q}",
+        f"https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=auto&tl=zh-CN&q={q}",
+    ]
     last_err: Exception | None = None
     for attempt in range(3):
+        url = endpoints[attempt % len(endpoints)]
         try:
             raw = http_get(url, timeout=timeout)
             data = json.loads(raw.decode("utf-8", errors="replace"))
-            if isinstance(data, list) and data and isinstance(data[0], list):
-                res = "".join(seg[0] for seg in data[0] if isinstance(seg, list) and seg and seg[0]).strip()
-                if res:
-                    return to_simplified_zh(res)
+            res = ""
+            if isinstance(data, list) and data:
+                if isinstance(data[0], list):
+                    res = "".join(seg[0] for seg in data[0] if isinstance(seg, list) and seg and isinstance(seg[0], str)).strip()
+                elif isinstance(data[0], str):
+                    res = data[0].strip()
+            if res and not is_mostly_english(res):
+                return to_simplified_zh(res)
         except Exception as e:
             last_err = e
-            time.sleep(0.55 * (attempt + 1))
+        time.sleep(0.45 * (attempt + 1))
+    # 兜底：MyMemory 免费翻译接口（单段 <= 480 字符）
+    if len(text) <= 480:
+        try:
+            mm_url = f"https://api.mymemory.translated.net/get?q={q}&langpair=en|zh-CN"
+            mm = http_get_json(mm_url, timeout=timeout)
+            tr = ((mm.get("responseData") or {}).get("translatedText") or "").strip()
+            if tr and "MYMEMORY WARNING" not in tr.upper() and not is_mostly_english(tr):
+                return to_simplified_zh(tr)
+        except Exception as e:
+            last_err = e
     if last_err:
         raise last_err
     return ""
@@ -316,12 +335,12 @@ def translate_en_to_zh(text: str, max_chars: int = 2200) -> str:
     for part in re.split(r"(?<=[.!?。！？])\s+|\n+", protected):
         if not part.strip():
             continue
-        if len(cur) + len(part) + 1 <= 680:
+        if len(cur) + len(part) + 1 <= 1500:
             cur = f"{cur} {part}".strip()
         else:
             if cur:
                 chunks.append(cur)
-            cur = part[:680]
+            cur = part[:1500]
     if cur:
         chunks.append(cur)
 
@@ -413,8 +432,12 @@ def _build_local_zh_summary(item: dict) -> dict:
             p["authors"] = au_txt
         body = f"该论文近期在线发表于《{p.get('journal') or item.get('src', '国际期刊')}》（{p.get('year') or item.get('date','')[:4]}年），作者包括 {au_txt or '详见原文'}。点击右上角原文链接可查阅全文细节。"
 
+    # 清理 MDPI (Micromachines 等) RSS 自带的卷期号与 doi/Authors 前缀，避免影响中文标题和摘要可读性
+    title_for_tr = re.sub(r"^Micromachines,\s*Vol\.\s*\d+,\s*Pages\s*\d+:\s*", "", title, flags=re.I).strip()
+    body = re.sub(r"^Micromachines\s+doi:\s*\S+\s+Authors:\s*[^\n]{3,240}?\s+(?=Abstract\b|In\b|The\b|This\b|A\b|An\b|We\b|Here\b|Recent\b|Micro)", "", body, flags=re.I).strip()
+
     if not ai.get("title_zh") or is_mostly_english(ai.get("title_zh", "")):
-        ai["title_zh"] = translate_en_to_zh(title, max_chars=400) if is_mostly_english(title) else title
+        ai["title_zh"] = translate_en_to_zh(title_for_tr, max_chars=400) if is_mostly_english(title_for_tr) else title_for_tr
     ai["title_zh"] = normalize_chem_and_latex(to_simplified_zh(ai["title_zh"]))
 
     tr_limit = 4200 if col in ("company", "industry", "ai", "funding", "patent") else 2200
@@ -3039,13 +3062,26 @@ def run_fetch_pipeline(cfg: dict | None = None, do_ai: bool = True, do_push: boo
                 ai_errors.append(f"{it.get('title', '')[:30]}: {str(e)[:80]}")
                 break
 
-    # 对所有尚未有中文编译或缺少重点标粗摘要的条目，自动并发生成中文标题、中文全文与标粗摘要（零 Key 可用）
-    need_zh = [x for x in merged if not (x.get("ai") or {}).get("title_zh") or not (x.get("ai") or {}).get("abstract_zh") or not (x.get("ai") or {}).get("card_summary")]
+    # 对所有尚未有中文编译、缺少标粗摘要、或之前翻译遇限流仍残留英文的条目，自动自愈并发重译（零 Key 可用）
+    def _needs_zh(x: dict) -> bool:
+        ai = x.get("ai") or {}
+        tz = ai.get("title_zh") or ""
+        az = ai.get("abstract_zh") or ""
+        cs = ai.get("card_summary") or ""
+        if not tz or not az or not cs:
+            return True
+        if is_mostly_english(tz) or (len(az) >= 40 and is_mostly_english(az)) or (len(cs) >= 30 and is_mostly_english(cs)):
+            return True
+        if any(is_mostly_english(ai.get(k) or "") for k in ("problem", "method", "result", "insight")):
+            return True
+        return False
+
+    need_zh = [x for x in merged if _needs_zh(x)]
     if need_zh:
         def _loc(item: dict) -> tuple[dict, dict]:
             return item, _build_local_zh_summary(item)
 
-        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
             for item, ai_obj in ex.map(_loc, need_zh):
                 item["ai"] = ai_obj
                 if ai_obj.get("tldr") and (not item.get("sum") or is_mostly_english(item.get("sum", ""))):
