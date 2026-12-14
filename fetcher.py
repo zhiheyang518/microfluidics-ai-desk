@@ -7,6 +7,7 @@ AI + 微流控 信息咨询台 · 多源抓取、正文提取、五维 AI 精读
 from __future__ import annotations
 
 import argparse
+import project_sources
 import concurrent.futures
 import copy
 import datetime as dt
@@ -493,7 +494,7 @@ def _build_local_zh_summary(item: dict) -> dict:
 
 
 _DOMAIN_POS_RE = re.compile(
-    r"微流控|器官芯片|类器官|玻璃基|微球|液滴|微粒|微胶囊|微通道|声流控|数字微流控|LNP|脂质纳米|单细胞|数字\s*PCR|PINN|物理信息神经网络|CFD|代理模型|逆向设计|自驱动|光散射|In-situ\s*DLS|连续流|微反应|FDA|Lab on a Chip|Microsystems|OpenFOAM|3DuF|NeuralPDE|PINA|pyhamilton|艾玮得|毫厘|耀速|澎赞|达普|晶泰|剂泰|新格元|长光辰英|迈可隆|象生|微纳芯|宝利化|褚良银|潘大伟|骆广生",
+    r"金属有机框架|金属有机骨架|\bMOFs?\b|导电粒子|微流控|器官芯片|类器官|玻璃基|微球|液滴|微粒|微胶囊|微通道|声流控|数字微流控|LNP|脂质纳米|单细胞|数字\s*PCR|PINN|物理信息神经网络|CFD|代理模型|逆向设计|自驱动|光散射|In-situ\s*DLS|连续流|微反应|FDA|Lab on a Chip|Microsystems|OpenFOAM|3DuF|NeuralPDE|PINA|pyhamilton|艾玮得|毫厘|耀速|澎赞|达普|晶泰|剂泰|新格元|长光辰英|迈可隆|象生|微纳芯|宝利化|褚良银|潘大伟|骆广生",
     re.I,
 )
 _OFFTOPIC_PEN_RE = re.compile(
@@ -1246,6 +1247,48 @@ def _openalex_work_to_item(w: dict, col: str, tags: list[str], source_label: str
     }
 
 
+
+def _project_crossref(q: dict, since: str, until: str) -> list[dict]:
+    """项目论文主源不可用时，只用配置中的公开检索词查询题录。"""
+    params = urllib.parse.urlencode({
+        "query.title": q["query"], "rows": 8,
+        "select": "title,DOI,abstract,published,container-title,author",
+        "filter": f"from-pub-date:{since},until-pub-date:{until}",
+    })
+    works = http_get_json("https://api.crossref.org/works?" + params, timeout=16)["message"]["items"]
+    accepted = []
+    for work in works:
+        title = clean_text((work.get("title") or [""])[0])
+        doi = str(work.get("DOI") or "").strip().lower()
+        if not doi.startswith("10.") or not any(k.lower() in title.lower() for k in q["must_any"]):
+            continue
+        parts = (work.get("published") or {}).get("date-parts") or [[]]
+        try:
+            pub_date = dt.date(*parts[0]).isoformat()
+        except (TypeError, ValueError):
+            continue
+        if not since <= pub_date <= until:
+            continue
+        journal = (work.get("container-title") or [""])[0]
+        authors = ", ".join((a.get("given","") + " " + a.get("family","")).strip()
+                            for a in (work.get("author") or [])[:10])
+        abstract = html_to_paragraphs(work.get("abstract") or "", max_chars=9000)
+        now = int(dt.datetime.now().timestamp() * 1000)
+        accepted.append({
+            "id": stable_id(doi), "date": pub_date, "fetched_date": until,
+            "title": title, "url": "https://doi.org/" + doi, "col": "paper",
+            "src": journal or "Crossref", "rel": "Crossref · " + q["name"],
+            "sum": abstract[:280] or "仅收录题录，摘要和结论请核对原文。",
+            "full_text": abstract, "source_type": "crossref", "tags": q["tags"],
+            "paper": {"authors": authors, "doi": doi, "journal": journal, "year": pub_date[:4]},
+            "nature": "事实", "verify": "warn", "star": False, "read": False,
+            "done": False, "notes": "", "ai": {}, "pdf_url": "", "code_url": "",
+            "created": now, "updated": now,
+        })
+        if len(accepted) >= int(q.get("per_page", 3)):
+            break
+    return accepted
+
 def fetch_openalex_queries(cfg: dict) -> tuple[list[dict], list[dict]]:
     items: list[dict] = []
     logs: list[dict] = []
@@ -1289,6 +1332,13 @@ def fetch_openalex_queries(cfg: dict) -> tuple[list[dict], list[dict]]:
             logs.append({"source": f"OpenAlex: {name}", "status": "ok", "count": cnt})
         except Exception as e:
             logs.append({"source": f"OpenAlex: {name}", "status": "error", "error": str(e)[:120]})
+            if q.get("crossref_fallback"):
+                try:
+                    backup = _project_crossref(q, since, today)
+                    items.extend(backup)
+                    logs.append({"source": f"Crossref: {name}", "status": "ok", "count": len(backup)})
+                except Exception as backup_error:
+                    logs.append({"source": f"Crossref: {name}", "status": "error", "error": str(backup_error)[:120]})
     return items, logs
 
 
@@ -1711,6 +1761,7 @@ def fetch_single_rss(feed: dict) -> tuple[list[dict], dict]:
     col = feed.get("col", "industry")
     keywords = [k.lower() for k in (feed.get("keywords") or []) if k]
     tags = list(feed.get("tags") or [])
+    signal_any = [k.lower() for k in (feed.get("signal_any") or []) if k]
     max_items = int(feed.get("max_items", 6))
     do_fulltext = bool(feed.get("fetch_fulltext", False))
     items: list[dict] = []
@@ -1773,6 +1824,12 @@ def fetch_single_rss(feed: dict) -> tuple[list[dict], dict]:
             hay = f"{title} {body_text}".lower()
             if keywords and not any(k in hay for k in keywords):
                 continue
+
+            # 专项源要求主题和事件同时出现，避免误收其他行业的招采或融资。
+            if signal_any:
+                lead = f"{title} {body_text[:180]}".lower()
+                if not any(k in lead for k in signal_any) or not any(k in lead for k in keywords):
+                    continue
 
             # 识别 arXiv 链接自动补 PDF
             pdf_url = ""
@@ -2677,7 +2734,13 @@ def merge_items(existing: list[dict], incoming: list[dict], max_keep: int = 600)
     merged.sort(key=lambda x: (x.get("date", ""), x.get("updated", 0)), reverse=True)
     if len(merged) > max_keep:
         pinned = [x for x in merged if x.get("star") or x.get("notes") or x.get("source_type") in (None, "manual") or x.get("col") in ("learn", "todo")]
+        # 保留最近的专项线索，避免低频的采购公告被通用论文挤出。
         pinned_ids = {x["id"] for x in pinned}
+        for kind, limit in (("bid", 65), ("industry", 55)):
+            keep = [x for x in merged if x["id"] not in pinned_ids and (x.get("project") or {}).get("kind") == kind]
+            selected = keep[:max(0,min(limit,max_keep-len(pinned)))]
+            pinned.extend(selected)
+            pinned_ids.update(x["id"] for x in selected)
         rest = [x for x in merged if x["id"] not in pinned_ids]
         merged = pinned + rest[: max(0, max_keep - len(pinned))]
         merged.sort(key=lambda x: (x.get("date", ""), x.get("updated", 0)), reverse=True)
@@ -2700,6 +2763,7 @@ def run_fetch_pipeline(cfg: dict | None = None, do_ai: bool = True, do_push: boo
             ex.submit(fetch_huggingface_papers, cfg),
             ex.submit(fetch_github_repos, cfg),
             ex.submit(fetch_all_rss, cfg),
+            ex.submit(project_sources.collect, http_get, stable_id, EXCLUDED_ITEM_RE),
         ]
         for f in concurrent.futures.as_completed(futs):
             its, lgs = f.result()
@@ -2745,6 +2809,7 @@ def run_fetch_pipeline(cfg: dict | None = None, do_ai: bool = True, do_push: boo
 
     meta = {
         "last_fetch": dt.datetime.now().isoformat(timespec="seconds"),
+        "project_fetch": dt.datetime.now(project_sources.CN).isoformat(timespec="seconds"),
         "total_items": len(merged),
         "new_items": added,
         "ai_summarized": ai_done,

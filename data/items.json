@@ -7765,6 +7765,47 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_bd7feb26c9b3",
+    "date": "2026-12-04",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "华北电力大学数字微流控结合相变传热强化与流动特性实验台中标结果公告",
+    "sum": "数字微流控与相变传热实验台一套。公开结果列明型号和单价，适合核对同类仪器配置。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "华北电力大学",
+    "url": "https://zcc.ncepu.edu.cn/zbgg/40908792d84f43e1b90f7c4d402e91d8.htm",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "原公告",
+    "tags": [
+      "项目追踪",
+      "采购招标"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "华北电力大学数字微流控结合相变传热强化与流动特性实验台中标结果公告",
+      "card_summary": "数字微流控与相变传热实验台一套。公开结果列明型号和单价，适合核对同类仪器配置。",
+      "abstract_zh": "数字微流控与相变传热实验台一套。公开结果列明型号和单价，适合核对同类仪器配置。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "原公告",
+      "number": "HCZB-2026-ZB1572",
+      "amount": "中标 62.98 万元",
+      "deadline": ""
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
+  },
+  {
     "id": "item_fd56dd6f8710",
     "date": "2026-12-04",
     "fetched_date": "2026-12-12",
@@ -8974,6 +9015,48 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_2123737857a3",
+    "date": "2026-12-02",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "北京大学光电微流控系统采购项目公开招标公告",
+    "sum": "转载信息显示，招标文件获取期至 12 月 9 日，预计 12 月 23 日开标。开标时间与投标截止时间分开核对。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "采招网",
+    "url": "https://www.bidcenter.com.cn/news-457345952-1.html",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "转载待核",
+    "tags": [
+      "项目追踪",
+      "采购招标"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "北京大学光电微流控系统采购项目公开招标公告",
+      "card_summary": "转载信息显示，招标文件获取期至 12 月 9 日，预计 12 月 23 日开标。开标时间与投标截止时间分开核对。",
+      "abstract_zh": "转载信息显示，招标文件获取期至 12 月 9 日，预计 12 月 23 日开标。开标时间与投标截止时间分开核对。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "转载待核",
+      "number": "",
+      "amount": "",
+      "deadline": "",
+      "fileEnd": "2026-12-09"
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
+  },
+  {
     "id": "item_fab8206dd299",
     "date": "2026-12-02",
     "fetched_date": "2026-12-08",
@@ -9484,6 +9567,47 @@
     },
     "created": 1796631938671,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_b005b19ffbc6",
+    "date": "2026-12-01",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "深圳先进院展示用于狭小空间和电气设备的灭火微胶囊",
+    "sum": "面向电气设备内部防护，报道列举灭火片、灭火绳和涂料等形态。公开材料展示产品开发进展，未给出商业销量。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "深圳先进院",
+    "url": "https://siat.cas.cn/siatxww/kyjz/202612/t20261201_8318743.html",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "研发样品",
+    "tags": [
+      "项目追踪",
+      "产业应用"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "深圳先进院展示用于狭小空间和电气设备的灭火微胶囊",
+      "card_summary": "面向电气设备内部防护，报道列举灭火片、灭火绳和涂料等形态。公开材料展示产品开发进展，未给出商业销量。",
+      "abstract_zh": "面向电气设备内部防护，报道列举灭火片、灭火绳和涂料等形态。公开材料展示产品开发进展，未给出商业销量。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "研发样品",
+      "number": "",
+      "amount": "",
+      "deadline": ""
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
   },
   {
     "id": "item_553161195aa5",
@@ -10349,6 +10473,47 @@
     },
     "created": 1796631939341,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_d83d4c9d83a1",
+    "date": "2026-11-30",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "山东科技大学矿山灾害预防控制实验室煤岩微纳尺度动态渗润微流控可视化装置预采购项目竞争性磋商公告",
+    "sum": "采购方向为煤岩渗润过程的微流控可视化。校方页面提供山东政采网详情入口，具体时限待核。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "山东科技大学",
+    "url": "https://zcc.sdust.edu.cn/info/1007/6045.htm",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "原公告",
+    "tags": [
+      "项目追踪",
+      "采购招标"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "山东科技大学矿山灾害预防控制实验室煤岩微纳尺度动态渗润微流控可视化装置预采购项目竞争性磋商公告",
+      "card_summary": "采购方向为煤岩渗润过程的微流控可视化。校方页面提供山东政采网详情入口，具体时限待核。",
+      "abstract_zh": "采购方向为煤岩渗润过程的微流控可视化。校方页面提供山东政采网详情入口，具体时限待核。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "原公告",
+      "number": "SDGP370000000202602010477",
+      "amount": "",
+      "deadline": ""
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
   },
   {
     "id": "item_ed2d8cac9c79",
@@ -11235,6 +11400,90 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_624cf755cb04",
+    "date": "2026-11-22",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "齐鲁工业大学（山东省科学院）微流控组件采购项目公开招标公告",
+    "sum": "文件获取期至 11 月 27 日。两份转载正文均写 12 月 15 日 09:00 截标，与聚合栏零点冲突。原站未连通，须核实后续更正。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "有标了",
+    "url": "https://www.yobest.cn/bid/3349254.html",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "转载待核",
+    "tags": [
+      "项目追踪",
+      "采购招标"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "齐鲁工业大学（山东省科学院）微流控组件采购项目公开招标公告",
+      "card_summary": "文件获取期至 11 月 27 日。两份转载正文均写 12 月 15 日 09:00 截标，与聚合栏零点冲突。原站未连通，须核实后续更正。",
+      "abstract_zh": "文件获取期至 11 月 27 日。两份转载正文均写 12 月 15 日 09:00 截标，与聚合栏零点冲突。原站未连通，须核实后续更正。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "转载待核",
+      "number": "SDGP370000000202602011126",
+      "amount": "预算 53.8 万元",
+      "deadline": "2026-12-15 09:00",
+      "fileEnd": "2026-11-27",
+      "primary": "https://ggzyjyzx.shandong.gov.cn/art/2026/11/22/art_209868_11580465.html"
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
+  },
+  {
+    "id": "item_4d14ffb6efa3",
+    "date": "2026-11-20",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "华东理工大学脉冲微反应与气相色谱联用系统采购公告",
+    "sum": "二级单位比选采购。校方说明这是校内采购，涉及反应与在线分析联用。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "华东理工大学",
+    "url": "https://czzx.ecust.edu.cn/ejdwcggg/8831.chtml",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "原公告",
+    "tags": [
+      "项目追踪",
+      "采购招标"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "华东理工大学脉冲微反应与气相色谱联用系统采购公告",
+      "card_summary": "二级单位比选采购。校方说明这是校内采购，涉及反应与在线分析联用。",
+      "abstract_zh": "二级单位比选采购。校方说明这是校内采购，涉及反应与在线分析联用。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "原公告",
+      "number": "01_S2026111803",
+      "amount": "最高限价 36 万元",
+      "deadline": "2026-11-27 10:00"
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
+  },
+  {
     "id": "item_d9c50934b510",
     "date": "2026-11-19",
     "fetched_date": "2026-12-07",
@@ -11408,6 +11657,47 @@
     "source_type": "rss",
     "created": 1796635479382,
     "updated": 1796635479382
+  },
+  {
+    "id": "item_63a77320489b",
+    "date": "2026-11-16",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "上海市病毒研究院微液滴高通量筛选系统第二次招标公告",
+    "sum": "微液滴高通量筛选系统一套。第二次招标与此前更正公告按编号关联。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "上海市病毒研究院",
+    "url": "https://www.shsmu.edu.cn/shiv/info/1041/1835.htm",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "原公告",
+    "tags": [
+      "项目追踪",
+      "采购招标"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "上海市病毒研究院微液滴高通量筛选系统第二次招标公告",
+      "card_summary": "微液滴高通量筛选系统一套。第二次招标与此前更正公告按编号关联。",
+      "abstract_zh": "微液滴高通量筛选系统一套。第二次招标与此前更正公告按编号关联。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "原公告",
+      "number": "0773-2641GNSHHWGK0603",
+      "amount": "预算 210 万元",
+      "deadline": "2026-12-08 09:30"
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
   },
   {
     "id": "item_feaa03a20219",
@@ -11601,6 +11891,47 @@
     "updated": 1796712705753
   },
   {
+    "id": "item_9e428e16699a",
+    "date": "2026-11-04",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "上海市病毒研究院微液滴高通量筛选系统更正公告",
+    "sum": "原中标人放弃中标，原中标公告作废。后续已发布第二次招标公告。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "上海市病毒研究院",
+    "url": "https://www.shsmu.edu.cn/shiv/info/1041/1831.htm",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "原公告",
+    "tags": [
+      "项目追踪",
+      "采购招标"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "上海市病毒研究院微液滴高通量筛选系统更正公告",
+      "card_summary": "原中标人放弃中标，原中标公告作废。后续已发布第二次招标公告。",
+      "abstract_zh": "原中标人放弃中标，原中标公告作废。后续已发布第二次招标公告。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "原公告",
+      "number": "0773-2641GNSHHWGK0603",
+      "amount": "",
+      "deadline": ""
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
+  },
+  {
     "id": "item_912eaecf2ec2",
     "date": "2026-11-04",
     "fetched_date": "2026-12-07",
@@ -11634,6 +11965,88 @@
     "source_type": "rss",
     "created": 1796636137501,
     "updated": 1796636137501
+  },
+  {
+    "id": "item_3da0c75fad79",
+    "date": "2026-11-03",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "江南大学微流控器官芯片中标公告",
+    "sum": "采购标的为微流控器官芯片。可查中标供应商及规格，用于同类设备采购对标。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国政府采购网",
+    "url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202611/t20261103_27610685.htm",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "原公告",
+    "tags": [
+      "项目追踪",
+      "采购招标"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "江南大学微流控器官芯片中标公告",
+      "card_summary": "采购标的为微流控器官芯片。可查中标供应商及规格，用于同类设备采购对标。",
+      "abstract_zh": "采购标的为微流控器官芯片。可查中标供应商及规格，用于同类设备采购对标。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "原公告",
+      "number": "2640SUMEC/GXGG1091",
+      "amount": "中标 205.5 万元",
+      "deadline": ""
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
+  },
+  {
+    "id": "item_48d5eb89829d",
+    "date": "2026-11-03",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "天津中医药大学微流控芯片系统等仪器采购项目中标公告",
+    "sum": "包含微流控芯片系统等多种仪器，总价不能直接当作单台芯片系统价格。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国政府采购网",
+    "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261103_27613618.htm",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "原公告",
+    "tags": [
+      "项目追踪",
+      "采购招标"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "天津中医药大学微流控芯片系统等仪器采购项目中标公告",
+      "card_summary": "包含微流控芯片系统等多种仪器，总价不能直接当作单台芯片系统价格。",
+      "abstract_zh": "包含微流控芯片系统等多种仪器，总价不能直接当作单台芯片系统价格。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "原公告",
+      "number": "TJBD-2026-A-260",
+      "amount": "合计中标 149.676 万元",
+      "deadline": ""
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
   },
   {
     "id": "item_dd95b8708306",
@@ -11808,6 +12221,44 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_dea7bf4d08b0",
+    "date": "2026-10-28",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "浸大团队与内地上市公司思林杰科技签署战略合作协议 推动微流控流式细胞仪产业化",
+    "sum": "应用线索，点击原文核对实际产品、应用对象及量产阶段。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Hong Kong Baptist University – HKBU",
+    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQZ1NuVzFTbWxPQnhWSVQ1V1kxdHRUVl84WThuemdXd3FjMkhZVlJFemg0TEtQXy1YUURuV2JtLTBzcWRKeFhibjRGcnVoVS0tRWw0MWRxUV8wZlhIOWlYRUdvUW1EeTQzZnYzVkxvMHhuaUYxaUxJSHBtdWlaZ3BLUXIwV3NaZlczYVgza25tdTh6Z0Fkem5kYUJFNVVDajlRRFY2d2p4UVl1YjhxbGlZc3Rrd05FdGR5bHVJUm1kQV9qMFJrWHJrZW1lQXpWTzRzUnpYOFJ6clZPRnZsZ0VORTFPZS1GOXl6cU5SWmRxT1BGYTQyOTcwVTBsbVkwdFgtZnFyelo3U3R2bDhqWnhhaW1hOWtRbnV2eHVuRkV0ajRndDJZX0pVeU96cUhQWmhyZUMwMzg4QXhNWHM4MjE1b1ZB?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "媒体线索",
+    "tags": [
+      "项目追踪",
+      "产业应用"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "浸大团队与内地上市公司思林杰科技签署战略合作协议 推动微流控流式细胞仪产业化",
+      "card_summary": "应用线索，点击原文核对实际产品、应用对象及量产阶段。",
+      "abstract_zh": "应用线索，点击原文核对实际产品、应用对象及量产阶段。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "媒体线索"
+    },
+    "created": 1797214100621,
+    "updated": 1797214100621
+  },
+  {
     "id": "item_f0f7b76680f8",
     "date": "2026-10-21",
     "fetched_date": "2026-12-07",
@@ -11858,6 +12309,47 @@
     },
     "created": 1796635625711,
     "updated": 1796635625711
+  },
+  {
+    "id": "item_a9cffb2437b3",
+    "date": "2026-10-14",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "东华大学展示微胶囊在洗护、纺织和热管理中的应用",
+    "sum": "校方披露部分微胶囊产品实现量产。具体产品需逐项核对，不能外推到全部应用方向。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "东华大学",
+    "url": "https://news.dhu.edu.cn/_t2842/2026/1014/c7759a427503/page.psp",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "成果转化",
+    "tags": [
+      "项目追踪",
+      "产业应用"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "东华大学展示微胶囊在洗护、纺织和热管理中的应用",
+      "card_summary": "校方披露部分微胶囊产品实现量产。具体产品需逐项核对，不能外推到全部应用方向。",
+      "abstract_zh": "校方披露部分微胶囊产品实现量产。具体产品需逐项核对，不能外推到全部应用方向。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "成果转化",
+      "number": "",
+      "amount": "",
+      "deadline": ""
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
   },
   {
     "id": "item_707361dbcbf3",
@@ -12193,6 +12685,129 @@
     "updated": 1796712722877
   },
   {
+    "id": "item_283f92b70f27",
+    "date": "2026-09-16",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "中国科学院亚热带农业生态研究所微流控器官芯片培养系统采购项目中标公告",
+    "sum": "器官芯片培养系统已公示中标结果，预算与中标金额分别保留。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国政府采购网",
+    "url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202609/t20260916_27336506.htm",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "原公告",
+    "tags": [
+      "项目追踪",
+      "采购招标"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "中国科学院亚热带农业生态研究所微流控器官芯片培养系统采购项目中标公告",
+      "card_summary": "器官芯片培养系统已公示中标结果，预算与中标金额分别保留。",
+      "abstract_zh": "器官芯片培养系统已公示中标结果，预算与中标金额分别保留。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "原公告",
+      "number": "OITC-G260802728",
+      "amount": "中标 176.68 万元",
+      "deadline": ""
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
+  },
+  {
+    "id": "item_8856c0fbe368",
+    "date": "2026-09-15",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "上海电机学院微通道反应系统快速采购公告",
+    "sum": "科研教学用微通道反应系统，关注结构设计、接口与验收要求。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "上海电机学院",
+    "url": "https://www.sdju.edu.cn/2026/0915/c7235a154722/page.htm",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "原公告",
+    "tags": [
+      "项目追踪",
+      "采购招标"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "上海电机学院微通道反应系统快速采购公告",
+      "card_summary": "科研教学用微通道反应系统，关注结构设计、接口与验收要求。",
+      "abstract_zh": "科研教学用微通道反应系统，关注结构设计、接口与验收要求。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "原公告",
+      "number": "SDJU-171",
+      "amount": "",
+      "deadline": "2026-09-22 10:00"
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
+  },
+  {
+    "id": "item_702d1219732f",
+    "date": "2026-09-15",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "微流控柔性细胞分选仪招标公告",
+    "sum": "转载页摘要截止日期与正文投标截止日期不一致，两个日期均已过。此处按正文的投标截止时间标注。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "化工仪器网",
+    "url": "https://www.chem17.com/offer_tender/detail/807818.html",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "行业转载",
+    "tags": [
+      "项目追踪",
+      "采购招标"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "微流控柔性细胞分选仪招标公告",
+      "card_summary": "转载页摘要截止日期与正文投标截止日期不一致，两个日期均已过。此处按正文的投标截止时间标注。",
+      "abstract_zh": "转载页摘要截止日期与正文投标截止日期不一致，两个日期均已过。此处按正文的投标截止时间标注。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "行业转载",
+      "number": "",
+      "amount": "",
+      "deadline": "2026-10-09 14:00"
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
+  },
+  {
     "id": "item_7e9dce7755e6",
     "date": "2026-09-12",
     "fetched_date": "2026-12-07",
@@ -12226,6 +12841,44 @@
     "source_type": "rss",
     "created": 1796636137501,
     "updated": 1796636137501
+  },
+  {
+    "id": "item_1d9f8dd7a0b3",
+    "date": "2026-09-07",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "飞凯材料：超低阿尔法微球已实现量产",
+    "sum": "应用线索，点击原文核对实际产品、应用对象及量产阶段。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Sohu",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdXlxT0lTYUdROGxjYlJJUGdua0ZzMUdTVUMxLUVqTnIzQjgxVEMzaEJMNVdLTHB2UWZORExocVBHcENMQzg0M3hUVDB6S0Z3M0dsRU0yZ1RNZVBNakp1elJVZEZqZDJaRDZta19sX2lvUkVVVjBNeGhGNl9DWWl4T0FXZW51SXR4QzA4dw?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "媒体线索",
+    "tags": [
+      "项目追踪",
+      "产业应用"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "飞凯材料：超低阿尔法微球已实现量产",
+      "card_summary": "应用线索，点击原文核对实际产品、应用对象及量产阶段。",
+      "abstract_zh": "应用线索，点击原文核对实际产品、应用对象及量产阶段。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "媒体线索"
+    },
+    "created": 1797214100621,
+    "updated": 1797214100621
   },
   {
     "id": "item_eaa332f544ee",
@@ -12269,6 +12922,47 @@
     },
     "created": 1796631939604,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_19609b4c0a2a",
+    "date": "2026-08-25",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "中国科学院亚热带农业生态研究所微流控器官芯片培养系统采购项目公开招标公告",
+    "sum": "本次招标已有后续中标公告，按同一项目编号查看预算与成交情况。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国政府采购网",
+    "url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202608/t20260825_27200485.htm",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "原公告",
+    "tags": [
+      "项目追踪",
+      "采购招标"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "中国科学院亚热带农业生态研究所微流控器官芯片培养系统采购项目公开招标公告",
+      "card_summary": "本次招标已有后续中标公告，按同一项目编号查看预算与成交情况。",
+      "abstract_zh": "本次招标已有后续中标公告，按同一项目编号查看预算与成交情况。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "原公告",
+      "number": "OITC-G260802728",
+      "amount": "预算 182 万元",
+      "deadline": "2026-09-15 09:30"
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
   },
   {
     "id": "item_23198c9866c3",
@@ -12381,6 +13075,126 @@
     "source_type": "rss",
     "created": 1796636136818,
     "updated": 1796636136818
+  },
+  {
+    "id": "item_9f8becdc9087",
+    "date": "2026-08-07",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "珠海碳语新材推进 MOF 吨级量产及锂电隔膜材料应用",
+    "sum": "报道介绍 MOF 材料从克级试样走向工业吨级生产，以及锂电隔膜涂布材料业务。产能、出货和客户验证需分别核对。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "珠海特区报",
+    "url": "https://pub-zhtb.hizh.cn/a/202608/07/AP6a74d741e4b082bf2153a4bc.html",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "量产报道",
+    "tags": [
+      "项目追踪",
+      "产业应用"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "珠海碳语新材推进 MOF 吨级量产及锂电隔膜材料应用",
+      "card_summary": "报道介绍 MOF 材料从克级试样走向工业吨级生产，以及锂电隔膜涂布材料业务。产能、出货和客户验证需分别核对。",
+      "abstract_zh": "报道介绍 MOF 材料从克级试样走向工业吨级生产，以及锂电隔膜涂布材料业务。产能、出货和客户验证需分别核对。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "量产报道",
+      "number": "",
+      "amount": "",
+      "deadline": ""
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
+  },
+  {
+    "id": "item_86e89ef547c1",
+    "date": "2026-08-05",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "清华大学智能 LNP 合成仪和微流控操作装置系统公开招标公告",
+    "sum": "采购范围包括合成仪和微流控操作装置，预算为整项金额。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国政府采购网",
+    "url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202608/t20260805_27073459.htm",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "原公告",
+    "tags": [
+      "项目追踪",
+      "采购招标"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "清华大学智能 LNP 合成仪和微流控操作装置系统公开招标公告",
+      "card_summary": "采购范围包括合成仪和微流控操作装置，预算为整项金额。",
+      "abstract_zh": "采购范围包括合成仪和微流控操作装置，预算为整项金额。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "原公告",
+      "number": "清采招第20260305号",
+      "amount": "预算 88 万元",
+      "deadline": "2026-08-26 13:30"
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
+  },
+  {
+    "id": "item_f1107af443a9",
+    "date": "2026-08-05",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "国内首家先进微球材料中试平台在成都揭牌",
+    "sum": "应用线索，点击原文核对实际产品、应用对象及量产阶段。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "www.parkworld.net",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OMDB5R1M1RFFZMkRSVXJqU2Y2aUlUaTJDcVh0UFNLSlFiQ0FzbEdLemxoUHFVRUZPa3JCTGxYUzFYT3BsNUNna0IwazdjaDlvbjVMdlY2bzZ4UQ?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "媒体线索",
+    "tags": [
+      "项目追踪",
+      "产业应用"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "国内首家先进微球材料中试平台在成都揭牌",
+      "card_summary": "应用线索，点击原文核对实际产品、应用对象及量产阶段。",
+      "abstract_zh": "应用线索，点击原文核对实际产品、应用对象及量产阶段。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "媒体线索"
+    },
+    "created": 1797214100621,
+    "updated": 1797214100621
   },
   {
     "id": "item_c08fcba6af07",
@@ -12905,6 +13719,47 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_b62d818dbb47",
+    "date": "2026-06-23",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "重庆涪陵 MOF 材料产业化进展与气体吸附应用",
+    "sum": "报道涉及气体吸附产品、专利布局和规模化生产。比较同类产品时仍需核实吸附对象和测试条件。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "华龙网",
+    "url": "https://www.cqnews.net/web/content_1519063257385893888.html",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "量产报道",
+    "tags": [
+      "项目追踪",
+      "产业应用"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "重庆涪陵 MOF 材料产业化进展与气体吸附应用",
+      "card_summary": "报道涉及气体吸附产品、专利布局和规模化生产。比较同类产品时仍需核实吸附对象和测试条件。",
+      "abstract_zh": "报道涉及气体吸附产品、专利布局和规模化生产。比较同类产品时仍需核实吸附对象和测试条件。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "量产报道",
+      "number": "",
+      "amount": "",
+      "deadline": ""
+    },
+    "created": 1797214198988,
+    "updated": 1797214198988
+  },
+  {
     "id": "item_0daa0b055cc1",
     "date": "2026-06-20",
     "fetched_date": "2026-12-07",
@@ -13415,6 +14270,44 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_fc77439f3557",
+    "date": "2026-05-12",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "突破规模化瓶颈：新型微流控技术体系实现钠离子电池高熵正极材料量产",
+    "sum": "应用线索，点击原文核对实际产品、应用对象及量产阶段。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "EurekAlert!",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jcE1lOWNhSkJCV2N5THBwLWg5RVBTOVZyc2N1R3RmMTYzdjduMnAtMkxQUk9WRi0zTlZuaEN5cWxIWVRqYWI2TDd6ZjA1enkwRWlyMml2bzRWLWVmTndlTXZ2SFR4R1FNZlliVnN2Z2NSdFE?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "媒体线索",
+    "tags": [
+      "项目追踪",
+      "产业应用"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "突破规模化瓶颈：新型微流控技术体系实现钠离子电池高熵正极材料量产",
+      "card_summary": "应用线索，点击原文核对实际产品、应用对象及量产阶段。",
+      "abstract_zh": "应用线索，点击原文核对实际产品、应用对象及量产阶段。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "媒体线索"
+    },
+    "created": 1797214100621,
+    "updated": 1797214100621
+  },
+  {
     "id": "item_c93f777e8301",
     "date": "2026-05-01",
     "fetched_date": "2026-12-08",
@@ -13528,6 +14421,44 @@
     },
     "created": 1796631940725,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_c52c530c3946",
+    "date": "2026-04-08",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "从灭火剂到汽车螺栓微胶囊守护你的每一天",
+    "sum": "应用线索，点击原文核对实际产品、应用对象及量产阶段。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "广州日报",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42Z1RkbjBwMk9NS1k2X2lPeEFIVlV2RzZkMUtPSXVoSkRfYzlUbFFidEc4bG9LUXdIWGt6WGt4RHF2czhmTjJsWWpGTWpWVGI0MjV4TmR6U2Fzdk9IT1JXaHVwQU9pVTVHbWhwTmV2UnJsNDVSRXdpQTJYUURyWm8?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "媒体线索",
+    "tags": [
+      "项目追踪",
+      "产业应用"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "从灭火剂到汽车螺栓微胶囊守护你的每一天",
+      "card_summary": "应用线索，点击原文核对实际产品、应用对象及量产阶段。",
+      "abstract_zh": "应用线索，点击原文核对实际产品、应用对象及量产阶段。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "媒体线索"
+    },
+    "created": 1797214100621,
+    "updated": 1797214100621
   },
   {
     "id": "item_55b26dca8b3c",

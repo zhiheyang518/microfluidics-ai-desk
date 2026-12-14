@@ -9,6 +9,66 @@
   "sources": {
     "openalex_queries": [
       {
+        "name": "项目追踪 · 金属有机框架连续合成",
+        "query": "metal organic framework continuous flow synthesis",
+        "must_any": [
+          "metal-organic framework",
+          "metal organic framework",
+          "uio-66",
+          "mof-74"
+        ],
+        "col": "paper",
+        "tags": [
+          "项目追踪"
+        ],
+        "per_page": 3,
+        "crossref_fallback": true
+      },
+      {
+        "name": "项目追踪 · 导电粒子与封装",
+        "query": "conductive microspheres anisotropic conductive film",
+        "must_any": [
+          "conductive particle",
+          "conductive microsphere",
+          "anisotropic conductive"
+        ],
+        "col": "paper",
+        "tags": [
+          "项目追踪"
+        ],
+        "per_page": 3,
+        "crossref_fallback": true
+      },
+      {
+        "name": "项目追踪 · 双乳液微胶囊",
+        "query": "microfluidic double emulsion microcapsules",
+        "must_any": [
+          "double emulsion",
+          "microcapsul"
+        ],
+        "col": "paper",
+        "tags": [
+          "项目追踪"
+        ],
+        "per_page": 3,
+        "crossref_fallback": true
+      },
+      {
+        "name": "项目追踪 · 二氧化硅微球",
+        "query": "monodisperse silica microspheres",
+        "must_any": [
+          "silica microsphere",
+          "silica sphere",
+          "silica bead"
+        ],
+        "col": "paper",
+        "tags": [
+          "项目追踪"
+        ],
+        "per_page": 3,
+        "crossref_fallback": true
+      },
+      {
         "name": "AI + 微流控核心研究",
         "query": "microfluidic machine learning",
         "must_any": ["microfluid", "droplet", "lab-on-a-chip", "microchannel"],

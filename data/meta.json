@@ -1,6 +1,6 @@
 {
   "last_fetch": "2026-12-13T21:52:59",
-  "total_items": 425,
+  "total_items": 448,
   "new_items": 2,
   "ai_summarized": 0,
   "zh_translated": 2,
@@ -938,7 +938,114 @@
       "source": "ClinicalTrials.gov 临床试验",
       "status": "ok",
       "count": 8
+    },
+    {
+      "source": "项目追踪 · 华东理工大学 · 采购意向",
+      "url": "https://czzx.ecust.edu.cn/exposure1/index.chtml",
+      "status": "ok",
+      "count": 0,
+      "scanned": 15
+    },
+    {
+      "source": "项目追踪 · 华东理工大学 · 货物招标",
+      "url": "https://czzx.ecust.edu.cn/pgoods/index.chtml",
+      "status": "ok",
+      "count": 0,
+      "scanned": 15
+    },
+    {
+      "source": "项目追踪 · 华东理工大学 · 货物结果",
+      "url": "https://czzx.ecust.edu.cn/rgoods/index.chtml",
+      "status": "ok",
+      "count": 0,
+      "scanned": 15
+    },
+    {
+      "source": "项目追踪 · 华北电力大学 · 中标结果",
+      "url": "https://zcc.ncepu.edu.cn/zbgg/index.htm",
+      "status": "ok",
+      "count": 1,
+      "scanned": 20
+    },
+    {
+      "source": "项目追踪 · 华东理工大学 · 二级单位",
+      "url": "https://czzx.ecust.edu.cn/ejdwcggg/index.chtml",
+      "status": "ok",
+      "count": 0,
+      "scanned": 15
+    },
+    {
+      "source": "项目追踪 · 山东科技大学",
+      "url": "https://zcc.sdust.edu.cn/zbxx.htm",
+      "status": "ok",
+      "count": 1,
+      "scanned": 12
+    },
+    {
+      "source": "项目追踪 · 上海市病毒研究院",
+      "url": "https://www.shsmu.edu.cn/shiv/xwdt/zytz.htm",
+      "status": "ok",
+      "count": 2,
+      "scanned": 16
+    },
+    {
+      "source": "项目追踪 · 化工仪器网",
+      "url": "https://www.chem17.com/offer_tender/t0/list.html",
+      "status": "ok",
+      "count": 0,
+      "scanned": 25
+    },
+    {
+      "source": "项目追踪 · 深圳先进院",
+      "url": "https://siat.cas.cn/siatxww/kyjz/",
+      "status": "ok",
+      "count": 1,
+      "scanned": 10
+    },
+    {
+      "source": "项目追踪 · 产业新闻 · 微流控",
+      "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E6%B5%81%E6%8E%A7&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+      "status": "ok",
+      "count": 3,
+      "scanned": 100
+    },
+    {
+      "source": "项目追踪 · 产业新闻 · MOF材料",
+      "url": "https://news.google.com/rss/search?q=MOF%E6%9D%90%E6%96%99&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+      "status": "ok",
+      "count": 0,
+      "scanned": 100
+    },
+    {
+      "source": "项目追踪 · 产业新闻 · 微胶囊 应用",
+      "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E8%83%B6%E5%9B%8A+%E5%BA%94%E7%94%A8&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+      "status": "ok",
+      "count": 1,
+      "scanned": 61
+    },
+    {
+      "source": "项目追踪 · 产业新闻 · 二氧化硅微球",
+      "url": "https://news.google.com/rss/search?q=%E4%BA%8C%E6%B0%A7%E5%8C%96%E7%A1%85%E5%BE%AE%E7%90%83&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+      "status": "ok",
+      "count": 0,
+      "scanned": 42
+    },
+    {
+      "source": "项目追踪 · 产业新闻 · 导电微球",
+      "url": "https://news.google.com/rss/search?q=%E5%AF%BC%E7%94%B5%E5%BE%AE%E7%90%83&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+      "status": "ok",
+      "count": 0,
+      "scanned": 4
+    },
+    {
+      "source": "项目追踪 · 产业新闻 · 微球 量产",
+      "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E7%90%83+%E9%87%8F%E4%BA%A7&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+      "status": "ok",
+      "count": 1,
+      "scanned": 68
     }
   ],
-  "push_results": []
+  "push_results": [],
+  "project_fetch": "2026-12-14T10:09:10+08:00",
+  "project_added": 23
 }
