@@ -526,6 +526,20 @@ body.ai-open .lg-dock{opacity:0;pointer-events:none;transform:translate(-50%,16p
 .pj-quick-pills button{height:28px;padding:0 11px;border-radius:999px;border:1px solid var(--glass-border);background:var(--glass-strong);color:var(--ink-2);font-size:12px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:5px;box-shadow:0 2px 8px rgba(15,23,42,.04);transition:all .18s var(--ease-spring)}
 .pj-quick-pills button:hover{border-color:var(--accent-border);color:var(--accent);transform:translateY(-1px)}
 .pj-quick-pills button.accent{background:var(--accent-soft);border-color:var(--accent-border);color:var(--accent)}
+/* 阅读器内嵌：专项项目档案卡 */
+.pj-dossier{margin:16px 0 22px;padding:16px 18px;border-radius:18px;background:linear-gradient(150deg,var(--glass-strong),var(--page-bg));border:1px solid var(--glass-border);box-shadow:var(--shadow-card);display:flex;flex-direction:column;gap:12px}
+.pj-d-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.pj-d-tags{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.pj-d-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:8px}
+.pj-d-cell{padding:8px 11px;border-radius:11px;background:var(--glass-strong);border:1px solid var(--hairline-soft);min-width:0}
+.pj-d-cell span{display:block;font-size:10.8px;font-weight:600;color:var(--muted);margin-bottom:2px}
+.pj-d-cell strong{display:block;font-size:12.8px;font-weight:680;color:var(--ink);line-height:1.4;overflow-wrap:anywhere}
+.pj-d-cell.money{background:var(--amber-soft);border-color:rgba(217,119,6,.22)}
+.pj-d-cell.money strong{color:var(--amber)}
+.pj-d-cell.time{background:var(--rose-soft);border-color:rgba(225,29,72,.2)}
+.pj-d-cell.time strong{color:var(--rose)}
+.pj-d-hint{padding:9px 12px;border-radius:11px;background:var(--accent-soft);border-left:3px solid var(--accent);font-size:12.4px;line-height:1.65;color:var(--ink-2)}
+.pj-d-links{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-top:4px;border-top:1px dashed var(--hairline-soft)}
 @media(max-width:1180px){.pj-topics{grid-template-columns:repeat(4,minmax(0,1fr))}.pj-src-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:960px){.pj-grid{grid-template-columns:1fr}.pj-topics{grid-template-columns:repeat(3,minmax(0,1fr))}.pj-src-grid{grid-template-columns:1fr}}
 @media(max-width:640px){.pj-topics{grid-template-columns:repeat(2,minmax(0,1fr))}.pj-card{padding:14px 15px}.pj-kpis{gap:12px;padding:6px 12px}}
@@ -1272,6 +1286,7 @@ function renderReader(){
             <button class="pl-btn" data-act="copy-paper-ref" data-v="${esc(p.doi||cur.title)}">📋 复制 ${p.doi?'DOI':'标题'}</button>
           </div>`:''}
 
+          ${cur.project?renderProjectDossier(cur):''}
           <section class="ai-summary spotlight">
             <div class="ai-sum-head">${icon('spark')}<span>${has4D?'AI 论文精读速览':'AI 核心提炼'}</span><span class="ai-sum-badge">${esc(ai.model||'自动简体编译')}</span></div>
             ${has4D?`<div class="ai-4grid" style="margin-top:0;padding-top:0;border-top:0">
@@ -1282,7 +1297,7 @@ function renderReader(){
             </div>`:`<p class="ai-sum-text">${renderBold(zhCard(cur))}</p>`}
           </section>
 
-          <div class="art-sec-div"><span>${cur.repo?'开源仓库详情':(paper?'中文摘要译文':'完整正文')}</span></div>
+          <div class="art-sec-div"><span>${cur.repo?'开源仓库详情':(cur.project?.kind==='patent'?'专利摘要与核心权利要求':(cur.project?.kind==='bid'?'招采公告原文明细':(paper?'中文摘要译文':'完整正文')))}</span></div>
           <div class="art-content" id="art-body-live">
             ${(paper&&(/该论文近期在线发表于|发表于.*作者[：:]/.test(zhBody)&&zhBody.length<220))
               ?'<p class="muted">该论文发表于闭源期刊（如 Elsevier / ScienceDirect），出版社未向 RSS 与开放索引库公开全文摘要。请直接点击上方 <strong>「🔍 百度学术（国内直连）」</strong>、<strong>「🎓 Semantic Scholar」</strong> 或 <strong>「🌐 出版社原文」</strong> 查看完整摘要与 PDF，或点击右下角 <strong>「AI 副驾」</strong> 围绕标题与同主题文献进行解读。</p>'
@@ -1476,12 +1491,59 @@ function projectFactsHTML(it){
   const chips=[];
   if(p.origin)chips.push(`<span class="pj-fact">${esc(p.origin)}</span>`);
   if(p.amount)chips.push(`<span class="pj-fact money">💰 ${esc(p.amount)}</span>`);
+  if(p.supplier)chips.push(`<span class="pj-fact">🏢 ${esc(p.supplier)}</span>`);
+  if(p.assignee)chips.push(`<span class="pj-fact">🏛️ ${esc(p.assignee)}</span>`);
   if(p.deadline)chips.push(`<span class="pj-fact time">⏰ 截止 ${esc(p.deadline)}</span>`);
   if(p.fileEnd)chips.push(`<span class="pj-fact time">📄 领标至 ${esc(p.fileEnd)}</span>`);
   if(p.number)chips.push(`<span class="pj-fact mono">编号 ${esc(p.number)}</span>`);
   if(p.doi)chips.push(`<span class="pj-fact mono">DOI ${esc(p.doi)}</span>`);
-  if(p.credit)chips.push(`<span class="pj-fact">${esc(p.credit)}</span>`);
-  return chips.length?`<div class="pj-facts-wrap">${chips.join('')}</div>`:'';
+  if(p.credit&&!p.supplier&&!p.assignee)chips.push(`<span class="pj-fact">${esc(p.credit)}</span>`);
+  return chips.length?`<div class="pj-facts-wrap">${chips.slice(0,5).join('')}</div>`:'';
+}
+function renderProjectDossier(it){
+  const p=it.project||{};
+  const kindMap={industry:[0,1],bid:[0,2],paper:[0,3],patent:[0,4],funding:[0,5]};
+  const kinds=kindMap[p.kind]||[0];
+  const topics=(Array.isArray(p.topics)?p.topics:[]).filter(t=>projectTopics[t]);
+  const mark=track.marks.get(it.id);
+  const cells=[];
+  if(p.buyer)cells.push(['采购单位',p.buyer,'']);
+  if(p.supplier)cells.push(['中标/成交供应商',p.supplier,'']);
+  if(p.amount)cells.push(['预算 / 中标金额',p.amount,'money']);
+  if(p.deadline)cells.push(['投标截止（北京时间）',p.deadline,'time']);
+  if(p.fileEnd)cells.push(['领标文件截止',p.fileEnd,'time']);
+  if(p.number)cells.push(['项目编号 / 专利号',p.number,'']);
+  if(p.assignee)cells.push(['申请人 / 专利权人',p.assignee,'']);
+  if(p.inventors)cells.push(['发明人',p.inventors,'']);
+  if(p.filingDate)cells.push(['专利申请日',p.filingDate,'']);
+  if(p.ipc)cells.push(['IPC 分类号',p.ipc,'']);
+  if(p.origin)cells.push(['来源属性',p.origin,'']);
+  if(p.credit)cells.push(['核验说明',p.credit,'']);
+  const hintTopic=topics.find(t=>projectHints[t]);
+  const relHTML=projectRelated(it);
+  const links=[];
+  if(safeUrl(p.resolved_url))links.push(`<a class="pl-btn" href="${esc(p.resolved_url)}" target="_blank" rel="noopener noreferrer">🌐 直达新闻原文 ↗</a>`);
+  if(safeUrl(it.url))links.push(`<a class="pl-btn" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">${p.kind==='patent'?'📜 Google Patents 说明书 ↗':p.kind==='bid'?'📋 查看原始招采公告 ↗':'🔗 打开来源链接 ↗'}</a>`);
+  if(safeUrl(p.primary))links.push(`<a class="pl-btn" href="${esc(p.primary)}" target="_blank" rel="noopener noreferrer">🏛️ 原发布页 ↗</a>`);
+  if(p.kind==='bid')links.push(`<a class="pl-btn" href="https://www.ccgp.gov.cn/" target="_blank" rel="noopener noreferrer">🔍 政采网核验 ↗</a>`);
+  if(p.kind==='patent')links.push(`<a class="pl-btn" href="https://pss-system.cponline.cnipa.gov.cn/" target="_blank" rel="noopener noreferrer">🔍 国知局专利检索 ↗</a>`);
+  if(p.kind==='industry'||p.kind==='funding')links.push(`<a class="pl-btn" href="https://www.baidu.com/s?wd=${encodeURIComponent(zhTitle(it))}" target="_blank" rel="noopener noreferrer">🔍 百度深搜背景 ↗</a>`);
+  links.push(`<button class="pl-btn" data-act="ai-prompt" data-v="${esc('请结合本库与行业背景，深度分析「'+zhTitle(it)+'」的技术价值、产业进展与关注要点。')}">✨ AI 副驾深挖</button>`);
+  return `<section class="pj-dossier">
+    <div class="pj-d-hd">
+      <div class="pj-d-tags">
+        <span class="meta-pill" style="font-weight:700;color:var(--accent);background:var(--accent-soft)">专项项目档案</span>
+        ${projectBadgesHTML(it,kinds)}
+        ${topics.map(t=>`<span class="pj-hit">${esc(projectTopics[t][0])}</span>`).join('')}
+      </div>
+      <div class="pj-triage" role="group" aria-label="价值标记">
+        ${['有用','待核','无关'].map(v=>`<button aria-pressed="${v===mark}" data-act="proj-mark" data-v="${v}" data-id="${esc(it.id)}">${v}</button>`).join('')}
+      </div>
+    </div>
+    ${cells.length?`<div class="pj-d-grid">${cells.map(([k,v,cls])=>`<div class="pj-d-cell ${cls}"><span>${esc(k)}</span><strong>${esc(v)}</strong></div>`).join('')}</div>`:''}
+    ${hintTopic?`<div class="pj-d-hint"><strong>${esc(projectTopics[hintTopic][0])} · 核验要点：</strong>${esc(projectHints[hintTopic])}</div>`:''}
+    <div class="pj-d-links">${links.join('')}${relHTML}</div>
+  </section>`;
 }
 function projectRelated(it){
   if(!it.project?.number)return '';
@@ -1702,7 +1764,7 @@ function projectAction(act,id,v){
   }
   if(!['proj-more','proj-mark','proj-sources','proj-view'].includes(act))track.limit=12;
   render();
-  if(['proj-more','proj-mark','proj-sources','proj-view'].includes(act))$('.full-scroll').scrollTop=scroll;
+  if(['proj-more','proj-mark','proj-sources','proj-view'].includes(act)){const sc=$('.full-scroll');if(sc)sc.scrollTop=scroll;}
 }
 
 /* ================= 视图 2：今日早报（主编级深度研判 + 赛道热度） ================= */

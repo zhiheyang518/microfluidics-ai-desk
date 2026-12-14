@@ -2749,6 +2749,250 @@ def merge_items(existing: list[dict], incoming: list[dict], max_keep: int = 600)
     return merged, added
 
 
+def _clean_table_pipes(text: str) -> str:
+    """将政府采购网等抓取出的管道表格行（| 字段 | 值 |）整理为干净易读的键值对段落。"""
+    out = []
+    for line in re.split(r"\n+", text or ""):
+        s = line.strip()
+        if not s:
+            continue
+        if "|" in s:
+            cells = [c.strip() for c in s.split("|") if c.strip() and not re.fullmatch(r"[-:：—\s]+", c.strip())]
+            if not cells:
+                continue
+            if len(cells) == 2 and len(cells[0]) <= 24:
+                s = f"{cells[0]}：{cells[1]}"
+            elif len(cells) == 4 and len(cells[0]) <= 18 and len(cells[2]) <= 18:
+                s = f"{cells[0]}：{cells[1]}　｜　{cells[2]}：{cells[3]}"
+            else:
+                s = "　｜　".join(cells)
+        out.append(s)
+    return "\n\n".join(out)
+
+
+def _extract_google_patent(url: str) -> tuple[str, dict]:
+    """从 Google Patents 中文页抽取真实专利摘要、专利权人、发明人、日期、分类号与核心权利要求。"""
+    raw = http_get(url, timeout=14).decode("utf-8", errors="replace")
+    m_abs = re.search(r'<section[^>]+itemprop="abstract"[^>]*>(.*?)</section>', raw, re.S | re.I)
+    abs_txt = clean_text(m_abs.group(1)) if m_abs else ""
+    abs_txt = re.sub(r"^(?:Abstract|摘要)\s*[:：]?\s*", "", abs_txt, flags=re.I).strip()
+
+    assignees = list(dict.fromkeys(clean_text(x) for x in re.findall(r'<dd[^>]+itemprop="assigneeOriginal"[^>]*>(.*?)</dd>', raw, re.S | re.I) if clean_text(x)))
+    inventors = list(dict.fromkeys(clean_text(x) for x in re.findall(r'<dd[^>]+itemprop="inventor"[^>]*>(.*?)</dd>', raw, re.S | re.I) if clean_text(x)))
+    m_fdate = re.search(r'<time[^>]+itemprop="filingDate"[^>]*>([^<]+)</time>', raw, re.I)
+    m_pdate = re.search(r'<time[^>]+itemprop="publicationDate"[^>]*>([^<]+)</time>', raw, re.I)
+    ipcs = list(dict.fromkeys(clean_text(x) for x in re.findall(r'<span[^>]+itemprop="Code"[^>]*>([A-H]\d{2}[A-Z]\d+/\d+)</span>', raw, re.I)))[:4]
+
+    claims_list = []
+    for cm in re.findall(r'<div[^>]+class="claim-text"[^>]*>(.*?)</div>', raw, re.S | re.I)[:4]:
+        ct = clean_text(cm)
+        if len(ct) >= 24 and ct not in claims_list:
+            claims_list.append(ct)
+    if not claims_list:
+        m_clm = re.search(r'<section[^>]+itemprop="claims"[^>]*>(.*?)</section>', raw, re.S | re.I)
+        if m_clm:
+            ct = re.sub(r"^(?:Claims|权利要求书?)\s*\(\d+\)\s*", "", clean_text(m_clm.group(1)), flags=re.I)
+            if len(ct) >= 30:
+                claims_list.append(ct[:900])
+
+    parts = []
+    if abs_txt:
+        parts.append(f"【专利摘要】\n{to_simplified_zh(abs_txt)}")
+    meta_bits = []
+    if assignees:
+        meta_bits.append(f"申请人/专利权人：{'、'.join(to_simplified_zh(x) for x in assignees[:3])}")
+    if inventors:
+        meta_bits.append(f"发明人：{'、'.join(to_simplified_zh(x) for x in inventors[:6])}")
+    if m_fdate:
+        meta_bits.append(f"申请日：{m_fdate.group(1).strip()}")
+    if m_pdate:
+        meta_bits.append(f"公开/公告日：{m_pdate.group(1).strip()}")
+    if ipcs:
+        meta_bits.append(f"IPC 分类号：{', '.join(ipcs)}")
+    if meta_bits:
+        parts.append("【著录信息】\n" + "；".join(meta_bits) + "。")
+    if claims_list:
+        clm_txt = "\n".join(to_simplified_zh(c) for c in claims_list)[:1200]
+        parts.append(f"【核心权利要求（摘录）】\n{clm_txt}")
+
+    extra = {}
+    if assignees:
+        extra["assignee"] = to_simplified_zh(assignees[0])
+    if inventors:
+        extra["inventors"] = "、".join(to_simplified_zh(x) for x in inventors[:5])
+    if m_fdate:
+        extra["filingDate"] = m_fdate.group(1).strip()
+    if ipcs:
+        extra["ipc"] = ", ".join(ipcs[:3])
+    return "\n\n".join(parts), extra
+
+
+def _extract_paper_by_doi(doi: str) -> dict | None:
+    """按 DOI 从 OpenAlex / Europe PMC 补全项目专项论文的完整英文摘要、作者与 OA PDF。"""
+    clean_doi = re.sub(r"^https?://(dx\.)?doi\.org/", "", (doi or "").strip(), flags=re.I).strip()
+    if not clean_doi:
+        return None
+    try:
+        w = http_get_json(f"https://api.openalex.org/works/https://doi.org/{urllib.parse.quote(clean_doi, safe='/')}", timeout=12)
+        abs_txt = reconstruct_openalex_abstract(w.get("abstract_inverted_index"))
+        authors = ", ".join((a.get("author") or {}).get("display_name", "") for a in (w.get("authorships") or [])[:10] if (a.get("author") or {}).get("display_name"))
+        if len(w.get("authorships") or []) > 10:
+            authors += " et al."
+        primary = w.get("primary_location") or {}
+        journal = clean_text((primary.get("source") or {}).get("display_name") or "")
+        oa = w.get("open_access") or {}
+        best_oa = w.get("best_oa_location") or {}
+        pdf_url = best_oa.get("pdf_url") or primary.get("pdf_url") or ""
+        if pdf_url and not pdf_url.startswith("http"):
+            pdf_url = ""
+        out = {
+            "abstract": abs_txt,
+            "authors": authors,
+            "journal": journal,
+            "year": str(w.get("publication_year") or ""),
+            "doi": clean_doi,
+            "cited_by": int(w.get("cited_by_count") or 0),
+            "is_oa": bool(oa.get("is_oa")),
+            "pdf_url": pdf_url,
+        }
+        if len(abs_txt) >= 80:
+            return out
+        # OpenAlex 缺摘要时尝试 Europe PMC 兜底
+        try:
+            ep_q = urllib.parse.quote(f'DOI:"{clean_doi}"')
+            ep = http_get_json(f"https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=1&query={ep_q}", timeout=10)
+            r0 = (ep.get("resultList", {}).get("result") or [None])[0]
+            if r0 and len(r0.get("abstractText") or "") >= 80:
+                out["abstract"] = clean_text(r0["abstractText"])
+                if not out["authors"] and r0.get("authorString"):
+                    out["authors"] = clean_text(r0["authorString"])
+        except Exception:
+            pass
+        return out
+    except Exception:
+        return None
+
+
+def _resolve_gnews_via_bing(title: str) -> tuple[str, str]:
+    """针对 news.google.com 跳转链，优先按逗号前核心主句通过 Bing News 反查直达原文并抽取正文。"""
+    raw_t = (title or "").strip()
+    core = re.split(r"[，,：:|｜]", raw_t)[0].strip()
+    core = re.sub(r"[“”\"'【】\[\]（）()]", " ", core).strip()
+    if len(core) < 5:
+        return "", ""
+    want = set(re.findall(r"[\u4e00-\u9fff]{2}|[a-z0-9]{3,}", core.lower()))
+    for q in [core, re.sub(r"[，,：:、]", " ", raw_t)[:34]]:
+        try:
+            rss_url = f"https://www.bing.com/news/search?q={urllib.parse.quote(q)}&format=rss"
+            raw = http_get(rss_url, timeout=10)
+            root = ET.fromstring(raw)
+            best_link, best_desc, best_ov = "", "", 0
+            for row in root.findall("./channel/item")[:8]:
+                rt = clean_text(row.findtext("title") or "")
+                rd = clean_text(row.findtext("description") or "")
+                rl = (row.findtext("link") or "").strip()
+                got = set(re.findall(r"[\u4e00-\u9fff]{2}|[a-z0-9]{3,}", (rt + " " + rd).lower()))
+                ov = len(want & got)
+                if ov > best_ov:
+                    best_ov = ov
+                    qs = urllib.parse.parse_qs(urllib.parse.urlsplit(rl).query)
+                    best_link = (qs.get("url") or [rl])[0]
+                    best_desc = rd
+            if best_ov >= max(2, min(3, len(want))):
+                if best_link and best_link.startswith("http") and "bing.com" not in best_link:
+                    ft = fetch_article_fulltext(best_link, timeout=10)
+                    if len(ft) >= 140:
+                        return ft, best_link
+                if len(best_desc) >= 55:
+                    return best_desc, best_link
+        except Exception:
+            continue
+    return "", ""
+
+
+def _enrich_single_project_item(it: dict) -> bool:
+    """为单条项目追踪条目补全真实正文/专利说明书/论文摘要/招采详情与重点标粗摘要。"""
+    proj = it.get("project")
+    if not proj or len((it.get("full_text") or "").strip()) >= 220:
+        return False
+    kind = proj.get("kind", "")
+    url = (it.get("url") or "").strip()
+    changed = False
+
+    try:
+        if kind == "patent" and "patents.google.com" in url:
+            txt, extra = _extract_google_patent(url)
+            if len(txt) >= 120:
+                it["full_text"] = txt[:6000]
+                proj.update(extra)
+                changed = True
+        elif kind == "paper" or "doi.org/" in url:
+            doi = proj.get("doi") or (url if "doi.org/" in url else "")
+            info = _extract_paper_by_doi(doi)
+            if info:
+                p_meta = it.get("paper") or {}
+                for k in ("authors", "journal", "year", "doi", "cited_by", "is_oa"):
+                    if info.get(k):
+                        p_meta[k] = info[k]
+                it["paper"] = p_meta
+                if info.get("pdf_url") and not it.get("pdf_url"):
+                    it["pdf_url"] = info["pdf_url"]
+                if len(info.get("abstract") or "") >= 80:
+                    it["full_text"] = info["abstract"][:6000]
+                    changed = True
+                elif info.get("authors"):
+                    changed = True
+        elif url and "news.google.com" not in url and not url.lower().endswith(".pdf"):
+            raw_ft = fetch_article_fulltext(url, timeout=12)
+            ft = _clean_table_pipes(to_simplified_zh(raw_ft))
+            if len(ft) >= 140 and not EXCLUDED_ITEM_RE.search(ft):
+                it["full_text"] = ft[:6500]
+                if kind == "bid":
+                    m_sup = re.search(r"(?:中标|成交)?供应商名称[：:\s]+([^\n；;，,]{2,36})", ft)
+                    m_buy = re.search(r"(?:采购人|采购单位)(?:名称)?[：:\s]+([^\n；;，,]{2,32})", ft)
+                    m_amt = re.search(r"(?:中标|成交|预算)(?:总)?金额[：:\s]+([^\n；;，,]{2,26})", ft)
+                    if m_sup and not proj.get("supplier"):
+                        proj["supplier"] = m_sup.group(1).strip()
+                    if m_buy and not proj.get("buyer"):
+                        proj["buyer"] = m_buy.group(1).strip()
+                    if m_amt and not proj.get("amount"):
+                        proj["amount"] = m_amt.group(1).strip()
+                changed = True
+        elif "news.google.com" in url:
+            ft, real_u = _resolve_gnews_via_bing(it.get("title") or "")
+            ft = to_simplified_zh(ft)
+            if len(ft) >= 90 and not EXCLUDED_ITEM_RE.search(ft):
+                it["full_text"] = ft[:5000]
+                if real_u and real_u.startswith("http") and "bing.com" not in real_u:
+                    proj["resolved_url"] = real_u
+                changed = True
+    except Exception:
+        return False
+
+    if changed:
+        # 用真实正文重新生成精炼简体中文与重点标粗摘要（保留原有备注作为兜底）
+        if len((it.get("full_text") or "").strip()) >= 90:
+            ai_obj = _build_local_zh_summary(it)
+            it["ai"] = ai_obj
+            if ai_obj.get("tldr"):
+                it["sum"] = ai_obj["tldr"]
+        it["updated"] = int(dt.datetime.now().timestamp() * 1000)
+    return changed
+
+
+def enrich_project_items(items: list[dict], max_items: int = 120) -> int:
+    """并发为项目追踪条目补全真实正文、专利说明书、论文摘要与招采明细。"""
+    cands = [x for x in items if x.get("project") and len((x.get("full_text") or "").strip()) < 220][:max_items]
+    if not cands:
+        return 0
+    done = 0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+        for ok in ex.map(_enrich_single_project_item, cands):
+            if ok:
+                done += 1
+    return done
+
+
 def run_fetch_pipeline(cfg: dict | None = None, do_ai: bool = True, do_push: bool = False) -> dict:
     cfg = cfg or load_config()
     existing = load_items()
@@ -2774,6 +3018,9 @@ def run_fetch_pipeline(cfg: dict | None = None, do_ai: bool = True, do_push: boo
 
     max_keep = int(cfg.get("app", {}).get("max_items_keep", 600))
     merged, added = merge_items(existing, incoming, max_keep=max_keep)
+
+    # 自动为缺少正文的项目追踪条目补全招采公告全文、专利说明书、论文摘要与新闻正文
+    enrich_project_items(merged, max_items=36)
 
     # 若启用了大模型，自动对最新未精读的若干条目生成五维结构化总结
     ai_done = 0
