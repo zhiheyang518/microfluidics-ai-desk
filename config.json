@@ -3,7 +3,7 @@
     "title": "微流控 & AI 每日情报站",
     "port": 18765,
     "lookback_days": 120,
-    "max_items_keep": 600,
+    "max_items_keep": 1200,
     "auto_ai_limit_per_run": 8
   },
   "sources": {
@@ -91,6 +91,48 @@
         "col": "paper",
         "tags": ["SDL", "LNP"],
         "per_page": 8
+      },
+      {
+        "name": "项目追踪 · 微球材料",
+        "query": "microfluidics monodisperse microspheres",
+        "must_any": [
+          "monodisperse microspheres",
+          "microfluidic fabrication of microspheres"
+        ],
+        "col": "paper",
+        "tags": [
+          "项目追踪"
+        ],
+        "per_page": 4,
+        "crossref_fallback": true
+      },
+      {
+        "name": "项目追踪 · 工艺与设备",
+        "query": "microreactor scale-up continuous flow",
+        "must_any": [
+          "microreactor",
+          "microchannel reactor"
+        ],
+        "col": "paper",
+        "tags": [
+          "项目追踪"
+        ],
+        "per_page": 4,
+        "crossref_fallback": true
+      },
+      {
+        "name": "项目追踪 · 聚苯乙烯微球",
+        "query": "monodisperse polystyrene microspheres",
+        "must_any": [
+          "polystyrene microsphere",
+          "polystyrene bead"
+        ],
+        "col": "paper",
+        "tags": [
+          "项目追踪"
+        ],
+        "per_page": 4,
+        "crossref_fallback": true
       }
     ],
     "openalex_scholars": [

@@ -11531,6 +11531,48 @@
     "updated": 1796635479604
   },
   {
+    "id": "item_407e114f1368",
+    "date": "2026-11-18",
+    "fetched_date": "2026-12-14",
+    "col": "funding",
+    "title": "耀速科技获数千万元战略融资，布局器官芯片",
+    "sum": "报道同时提及年度累计投资，本轮金额与年度合计分开看。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "财联社电报",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1LcXJFZnhuWi1NRHQxOUQxQnlvaGJadVFBRzFBNjUzMDF5YU5KaVJHaDY1MUZ6cXBHUC15S05INDhxUEdwY2c?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "融资报道",
+    "tags": [
+      "项目追踪",
+      "融资",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "耀速科技获数千万元战略融资，布局器官芯片",
+      "card_summary": "报道同时提及年度累计投资，本轮金额与年度合计分开看。",
+      "abstract_zh": "报道同时提及年度累计投资，本轮金额与年度合计分开看。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "funding",
+      "origin": "融资报道",
+      "topics": [
+        "equip"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_1e76432c5a08",
     "date": "2026-11-18",
     "fetched_date": "2026-12-07",
@@ -11793,6 +11835,54 @@
     "source_type": "openalex",
     "created": 1796635479604,
     "updated": 1796635479604
+  },
+  {
+    "id": "item_8264484cf49b",
+    "date": "2026-11-10",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Unveiling proportional three‐dimensional scale‐up behavior of a chaotic microreactor and developing mathematical models",
+    "sum": "核对模型适用范围，以及实测结果与模型预测的差异。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "AIChE Journal",
+    "url": "https://doi.org/10.1002/aic.70767",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Shi‐Xiao Wei, Hao‐Tian Tong, Ting‐Liang Xie, Shuang‐Feng Yin",
+      "doi": "10.1002/aic.70767",
+      "journal": "AIChE Journal"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "混沌微反应器三维等比例放大与数学模型",
+      "card_summary": "核对模型适用范围，以及实测结果与模型预测的差异。",
+      "abstract_zh": "核对模型适用范围，以及实测结果与模型预测的差异。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "equip"
+      ],
+      "credit": "",
+      "doi": "10.1002/aic.70767"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_eb43adbdf83a",
@@ -12219,6 +12309,51 @@
     },
     "created": 1796631941436,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_26fb04975716",
+    "date": "2026-10-30",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "中国石油大学（北京）石油馏分加氢高压微反实验装置中标公告",
+    "sum": "教学仪器采购结果，可查阅整套实验装置的供应与报价范围。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国政府采购网",
+    "url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202610/t20261030_27595474.htm",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "政采网公告索引",
+    "tags": [
+      "项目追踪",
+      "采购招标",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "中国石油大学（北京）石油馏分加氢高压微反实验装置中标公告",
+      "card_summary": "教学仪器采购结果，可查阅整套实验装置的供应与报价范围。",
+      "abstract_zh": "教学仪器采购结果，可查阅整套实验装置的供应与报价范围。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "政采网公告索引",
+      "topics": [
+        "equip"
+      ],
+      "number": "HYGS-ZC-2026-101",
+      "amount": "中标 83.96 万元",
+      "deadline": ""
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_dea7bf4d08b0",
@@ -12843,6 +12978,96 @@
     "updated": 1796636137501
   },
   {
+    "id": "item_5e5582959666",
+    "date": "2026-09-11",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "南京大学微反应动力学光谱与成像系统公开招标公告",
+    "sum": "历史招标。采购对象包含光谱与成像系统，预算不能当作单一反应器报价。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国政府采购网",
+    "url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202609/t20260911_27314864.htm",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "原公告",
+    "tags": [
+      "项目追踪",
+      "采购招标",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "南京大学微反应动力学光谱与成像系统公开招标公告",
+      "card_summary": "历史招标。采购对象包含光谱与成像系统，预算不能当作单一反应器报价。",
+      "abstract_zh": "历史招标。采购对象包含光谱与成像系统，预算不能当作单一反应器报价。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "原公告",
+      "topics": [
+        "equip"
+      ],
+      "number": "GZH2602446（SNZX-20260909）",
+      "amount": "预算 110 万元",
+      "deadline": "2026-10-08 14:00"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_5ae49eeebbcc",
+    "date": "2026-09-08",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "江南大学微流控器官芯片废标公告",
+    "sum": "本轮废标，同一编号后续于 11 月发布中标公告。可对照两次公告的时间线。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国政府采购网",
+    "url": "https://www.ccgp.gov.cn/cggg/zygg/qtgg/202609/t20260908_27285509.htm",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "政采网公告索引",
+    "tags": [
+      "项目追踪",
+      "采购招标",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "江南大学微流控器官芯片废标公告",
+      "card_summary": "本轮废标，同一编号后续于 11 月发布中标公告。可对照两次公告的时间线。",
+      "abstract_zh": "本轮废标，同一编号后续于 11 月发布中标公告。可对照两次公告的时间线。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "政采网公告索引",
+      "topics": [
+        "equip"
+      ],
+      "number": "2640SUMEC/GXGG1091",
+      "amount": "",
+      "deadline": ""
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_1d9f8dd7a0b3",
     "date": "2026-09-07",
     "fetched_date": "2026-12-14",
@@ -13250,6 +13475,52 @@
     "updated": 1796635625711
   },
   {
+    "id": "item_39892673fa68",
+    "date": "2026-07-31",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "一种改性二氧化硅色谱微球及其制备方法",
+    "sum": "改性色谱微球方向。重点对照孔结构、表面改性与柱效证据，区分材料表征和应用测试。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN122183564B/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "授权公告",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "二氧化硅微球",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "一种改性二氧化硅色谱微球及其制备方法",
+      "card_summary": "改性色谱微球方向。重点对照孔结构、表面改性与柱效证据，区分材料表征和应用测试。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "改性色谱微球方向。重点对照孔结构、表面改性与柱效证据，区分材料表征和应用测试。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "授权公告",
+      "topics": [
+        "silica",
+        "beads"
+      ],
+      "number": "CN122183564B",
+      "credit": "发明人（部分） 郭保胜"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_06272470beb0",
     "date": "2026-07-30",
     "col": "company",
@@ -13314,6 +13585,181 @@
     "source_type": "rss",
     "created": 1796635479385,
     "updated": 1796635479385
+  },
+  {
+    "id": "item_7127ce797d49",
+    "date": "2026-07-27",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "曲阜师范大学探索金属有机框架在葡萄食品安全中的应用",
+    "sum": "按实际使用对象、验证范围和应用主体阅读，报道未能单独证明规模供货。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中华网",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzTTJlRmM5a20wWlFxNUN5M09pOEpsVk92SmVlMkNPUTMxTkVGa2NpVEJRWEktNnZidzJ6WGdwc1V1SDlhS0duaDBoWmVqNUhwU3lRTFJfMUx4ZjhVZEE?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "应用研究",
+    "tags": [
+      "项目追踪",
+      "产业应用",
+      "金属有机框架"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "曲阜师范大学探索金属有机框架在葡萄食品安全中的应用",
+      "card_summary": "按实际使用对象、验证范围和应用主体阅读，报道未能单独证明规模供货。",
+      "abstract_zh": "按实际使用对象、验证范围和应用主体阅读，报道未能单独证明规模供货。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "应用研究",
+      "topics": [
+        "mof"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_2f69df3adace",
+    "date": "2026-07-24",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "高单分散微米级二氧化硅微球的制备方法、微球及芯片",
+    "sum": "将微米级二氧化硅微球与芯片用途放在一起阅读。关注单分散性如何验证，以及芯片端的验收指标。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN122144747B/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "授权公告",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "二氧化硅微球",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "高单分散微米级二氧化硅微球的制备方法、微球及芯片",
+      "card_summary": "将微米级二氧化硅微球与芯片用途放在一起阅读。关注单分散性如何验证，以及芯片端的验收指标。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "将微米级二氧化硅微球与芯片用途放在一起阅读。关注单分散性如何验证，以及芯片端的验收指标。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "授权公告",
+      "topics": [
+        "silica",
+        "equip"
+      ],
+      "number": "CN122144747B",
+      "credit": "发明人（部分） 施东辉、许琼、许心意、李智"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_3e44cdb20031",
+    "date": "2026-07-14",
+    "fetched_date": "2026-12-14",
+    "col": "funding",
+    "title": "奇华顿入股瑞士微胶囊企业 Microcaps，布局无酒精香精",
+    "sum": "应用方向为香精封装。区分股权投资、共同开发和商业采购三类合作。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "华丽志",
+    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFA2NF9jMUlOakxfNHJBZjJFcXpzaDltZE5HclM1T3JQZ0ZDMlBtcDhCRXR3NzJIR0lNUzRoZEpPbTQ?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "股权投资",
+    "tags": [
+      "项目追踪",
+      "融资",
+      "微胶囊"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "奇华顿入股瑞士微胶囊企业 Microcaps，布局无酒精香精",
+      "card_summary": "应用方向为香精封装。区分股权投资、共同开发和商业采购三类合作。",
+      "abstract_zh": "应用方向为香精封装。区分股权投资、共同开发和商业采购三类合作。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "funding",
+      "origin": "股权投资",
+      "topics": [
+        "cap"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_ad78828f3e3f",
+    "date": "2026-07-08",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "金华职业技术大学微通道玻璃反应器购置项目成交公告",
+    "sum": "高校教学与实验设备采购案例，可从公告查阅成交供应商和设备清单。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国政府采购网",
+    "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202607/t20260708_26890753.htm",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "政采网公告索引",
+    "tags": [
+      "项目追踪",
+      "采购招标",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "金华职业技术大学微通道玻璃反应器购置项目成交公告",
+      "card_summary": "高校教学与实验设备采购案例，可从公告查阅成交供应商和设备清单。",
+      "abstract_zh": "高校教学与实验设备采购案例，可从公告查阅成交供应商和设备清单。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "政采网公告索引",
+      "topics": [
+        "equip"
+      ],
+      "number": "",
+      "amount": "",
+      "deadline": ""
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_3ea345c20697",
@@ -13719,6 +14165,51 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_9e168c93ec46",
+    "date": "2026-06-23",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "西南大学微流控制备仪采购中标公告",
+    "sum": "原公告附有招标文件，可与制备模块类采购分开比较。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国政府采购网",
+    "url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202606/t20260623_26797937.htm",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "政采网公告索引",
+    "tags": [
+      "项目追踪",
+      "采购招标",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "西南大学微流控制备仪采购中标公告",
+      "card_summary": "原公告附有招标文件，可与制备模块类采购分开比较。",
+      "abstract_zh": "原公告附有招标文件，可与制备模块类采购分开比较。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "政采网公告索引",
+      "topics": [
+        "equip"
+      ],
+      "number": "AZF202600040",
+      "amount": "中标 74.8 万元",
+      "deadline": ""
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_b62d818dbb47",
     "date": "2026-06-23",
     "fetched_date": "2026-12-14",
@@ -13967,6 +14458,56 @@
     },
     "created": 1796631939604,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_bc6b5e35656d",
+    "date": "2026-06-01",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Shear-thinning effects on double emulsion formation in microfluidic systems",
+    "sum": "可按流体性质、形成状态和液滴一致性整理研究证据。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "AIP Advances",
+    "url": "https://doi.org/10.1063/5.0320695",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "微胶囊",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Kaifeng Chen, Kunrong Zeng, Long Long",
+      "doi": "10.1063/5.0320695",
+      "journal": "AIP Advances"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "剪切变稀对微流控双乳液形成的影响",
+      "card_summary": "可按流体性质、形成状态和液滴一致性整理研究证据。",
+      "abstract_zh": "可按流体性质、形成状态和液滴一致性整理研究证据。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "cap",
+        "equip"
+      ],
+      "credit": "",
+      "doi": "10.1063/5.0320695"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_ecc79eb7069f",
@@ -14357,6 +14898,98 @@
     "updated": 1796712651165
   },
   {
+    "id": "item_62aa396b6fad",
+    "date": "2026-04-24",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "微流控结合喷墨打印基于乳液蒸发的核壳结构微胶囊制备方法",
+    "sum": "核壳微胶囊涉及制滴、打印和成形。可按不同阶段的尺寸与形貌判断最终壳体一致性。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN121911325A/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "申请公开",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "微胶囊",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "微流控结合喷墨打印基于乳液蒸发的核壳结构微胶囊制备方法",
+      "card_summary": "核壳微胶囊涉及制滴、打印和成形。可按不同阶段的尺寸与形貌判断最终壳体一致性。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "核壳微胶囊涉及制滴、打印和成形。可按不同阶段的尺寸与形貌判断最终壳体一致性。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "申请公开",
+      "topics": [
+        "cap",
+        "equip"
+      ],
+      "number": "CN121911325A",
+      "credit": "发明人（部分） 王依霖、陈文龙、张贺峰、邹灵龙"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_b52edeae5bdb",
+    "date": "2026-04-16",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "纳微科技年报披露导电金球、间隔物硅球与色谱填料应用",
+    "sum": "显示面板用间隔物控制盒厚，导电金球承担电连接。可对照年报中的产品分类与技术进度，注意区分具体规格和整个系列的销售情况。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "纳微科技年度报告",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-16/1225107014.PDF#page=14",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "上市公司披露",
+    "tags": [
+      "项目追踪",
+      "产业应用",
+      "导电微球",
+      "二氧化硅微球",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "纳微科技年报披露导电金球、间隔物硅球与色谱填料应用",
+      "card_summary": "显示面板用间隔物控制盒厚，导电金球承担电连接。可对照年报中的产品分类与技术进度，注意区分具体规格和整个系列的销售情况。",
+      "abstract_zh": "显示面板用间隔物控制盒厚，导电金球承担电连接。可对照年报中的产品分类与技术进度，注意区分具体规格和整个系列的销售情况。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "上市公司披露",
+      "topics": [
+        "ps",
+        "silica",
+        "beads"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_29de5aae9270",
     "date": "2026-04-11",
     "fetched_date": "2026-12-07",
@@ -14707,6 +15340,50 @@
     "updated": 1796712715160
   },
   {
+    "id": "item_fd8c4cbe100f",
+    "date": "2026-03-03",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "表面具有凸起颗粒的导电微球及其制备方法与应用",
+    "sum": "以微球表面凸起为特征。可与粗化镀镍微球对照，分别查看接触点分布、压缩与连接可靠性。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN121601297A/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "申请公开",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "导电微球"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "表面具有凸起颗粒的导电微球及其制备方法与应用",
+      "card_summary": "以微球表面凸起为特征。可与粗化镀镍微球对照，分别查看接触点分布、压缩与连接可靠性。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "以微球表面凸起为特征。可与粗化镀镍微球对照，分别查看接触点分布、压缩与连接可靠性。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "申请公开",
+      "topics": [
+        "ps"
+      ],
+      "number": "CN121601297A",
+      "credit": "发明人（部分） 付裕轩、邱大志、肖超、彭奥博"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_6d5111f3da80",
     "date": "2026-02-27",
     "fetched_date": "2026-12-07",
@@ -14749,6 +15426,50 @@
     },
     "created": 1796635625711,
     "updated": 1796635625711
+  },
+  {
+    "id": "item_93b7b1e3a36e",
+    "date": "2026-02-24",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "一种表面粗化的镀镍导电微球及其制备方法和应用",
+    "sum": "粗化表面与镀镍导电微球。适合对比表面形貌、镀层覆盖和受压后的电阻变化。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN121046825B/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "授权公告",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "导电微球"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "一种表面粗化的镀镍导电微球及其制备方法和应用",
+      "card_summary": "粗化表面与镀镍导电微球。适合对比表面形貌、镀层覆盖和受压后的电阻变化。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "粗化表面与镀镍导电微球。适合对比表面形貌、镀层覆盖和受压后的电阻变化。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "授权公告",
+      "topics": [
+        "ps"
+      ],
+      "number": "CN121046825B",
+      "credit": "发明人（部分） 邱大志、肖超、付裕轩、彭奥博"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_11495ff0bfe3",
@@ -14884,6 +15605,48 @@
     "updated": 1796712715160
   },
   {
+    "id": "item_a713886864c7",
+    "date": "2026-02-03",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "丙烷选择性金属有机框架用于丙烷与丙烯公斤级分离",
+    "sum": "报道关注分离应用。公斤级分离规模不能直接解读为框架材料的日产量。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "科学网",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96SU1NX2lJUVpwMjl2aEd4MFY3SWpiZHNYenBJczIxa0FfYnhCeVdHdEtvSkRvMi1MV0VnZFFta0xmYXNlQ2xPQkIyYjBoTldrWlZnQlFaRGRwS3gxakhXdkVRRlBlVmFVanpna0VyRGZXNWo1ejhQMg?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "应用研究",
+    "tags": [
+      "项目追踪",
+      "产业应用",
+      "金属有机框架"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "丙烷选择性金属有机框架用于丙烷与丙烯公斤级分离",
+      "card_summary": "报道关注分离应用。公斤级分离规模不能直接解读为框架材料的日产量。",
+      "abstract_zh": "报道关注分离应用。公斤级分离规模不能直接解读为框架材料的日产量。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "应用研究",
+      "topics": [
+        "mof"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_cd6affe020b8",
     "date": "2026-02-02",
     "fetched_date": "2026-12-07",
@@ -14917,6 +15680,48 @@
     "source_type": "rss",
     "created": 1796636137501,
     "updated": 1796636137501
+  },
+  {
+    "id": "item_6f7b9be8fd20",
+    "date": "2026-01-30",
+    "fetched_date": "2026-12-14",
+    "col": "funding",
+    "title": "芯宿科技完成 A+ 轮融资，方向为硅芯片与微流控平台",
+    "sum": "关注芯片、设备与平台服务的商业分工。融资金额以公司披露为准。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "电子工程专辑",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPeVEtSWFRcXladHctdlA2cWRKa3hTcTc2WjZkSnZGOFBmN1BPc3pNYjlWSDhXNWhLTjNZbGM2VUFsR2VvMVc5bjdEOXhDSGN5RmZv?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "融资报道",
+    "tags": [
+      "项目追踪",
+      "融资",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "芯宿科技完成 A+ 轮融资，方向为硅芯片与微流控平台",
+      "card_summary": "关注芯片、设备与平台服务的商业分工。融资金额以公司披露为准。",
+      "abstract_zh": "关注芯片、设备与平台服务的商业分工。融资金额以公司披露为准。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "funding",
+      "origin": "融资报道",
+      "topics": [
+        "equip"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_7288fd0a3c49",
@@ -14983,6 +15788,54 @@
     "source_type": "rss",
     "created": 1796636136818,
     "updated": 1796636136818
+  },
+  {
+    "id": "item_39d07efae8b2",
+    "date": "2026-01-15",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Electroactive Metal–Organic Frameworks for Electrocatalysis",
+    "sum": "按框架结构、电学特性与应用测试三个层面整理证据。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Advanced Functional Materials",
+    "url": "https://doi.org/10.1002/adfm.202512141",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "金属有机框架"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Irena Senkovska, Yutong Luo, Ruyan Zhao, Jianjun Zhang, Mingchao Wang, Xinliang Feng, Eike Brunner, Stefan Kaskel",
+      "doi": "10.1002/adfm.202512141",
+      "journal": "Advanced Functional Materials"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "电催化领域的电活性金属有机框架",
+      "card_summary": "按框架结构、电学特性与应用测试三个层面整理证据。",
+      "abstract_zh": "按框架结构、电学特性与应用测试三个层面整理证据。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "mof"
+      ],
+      "credit": "",
+      "doi": "10.1002/adfm.202512141"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_988da3769ae1",
@@ -15354,6 +16207,93 @@
     "updated": 1796635479292
   },
   {
+    "id": "item_a6be797e02b7",
+    "date": "2025-11-21",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "复旦大学微全流控制备模块采购公开招标公告",
+    "sum": "历史招标。属于制备模块采购，比较报价前应核实是否包含整机。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国政府采购网",
+    "url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202511/t20251121_25746248.htm",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "原公告",
+    "tags": [
+      "项目追踪",
+      "采购招标",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "复旦大学微全流控制备模块采购公开招标公告",
+      "card_summary": "历史招标。属于制备模块采购，比较报价前应核实是否包含整机。",
+      "abstract_zh": "历史招标。属于制备模块采购，比较报价前应核实是否包含整机。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "原公告",
+      "topics": [
+        "equip"
+      ],
+      "number": "HW2025093001",
+      "amount": "预算 65 万元",
+      "deadline": "2025-12-12 09:30"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_82d3ce6a8aeb",
+    "date": "2025-11-20",
+    "fetched_date": "2026-12-14",
+    "col": "funding",
+    "title": "迈锐迪医疗完成数千万元天使轮融资，关注微流控智造",
+    "sum": "跟踪产品注册、设备交付与应用单位进展，不把融资视为销售收入。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "雪球",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwNmc0alVNQW1SX21xWmc1dkVILUg5X2o0OWJPSlVFeUNpaFZ3SGpWSFp6alVwYVg2S09xbTFTTU5SR2tVV29QaHhZRlIwWURT?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "融资报道",
+    "tags": [
+      "项目追踪",
+      "融资",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "迈锐迪医疗完成数千万元天使轮融资，关注微流控智造",
+      "card_summary": "跟踪产品注册、设备交付与应用单位进展，不把融资视为销售收入。",
+      "abstract_zh": "跟踪产品注册、设备交付与应用单位进展，不把融资视为销售收入。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "funding",
+      "origin": "融资报道",
+      "topics": [
+        "equip"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_779f31736584",
     "date": "2025-11-11",
     "col": "company",
@@ -15432,6 +16372,48 @@
     "source_type": "openalex",
     "created": 1796712651167,
     "updated": 1796712651167
+  },
+  {
+    "id": "item_b5f4248597ef",
+    "date": "2025-11-06",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "玻璃态金属有机框架与锂离子电池快充研究",
+    "sum": "适合与隔膜涂布方向比较，核实材料在电池中的具体位置与测试范围。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "EurekAlert!",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8takxzVTgyMnB1RlhsV1owa2dHZEsxcFJIcHIydm4tbXp3clNmLXM0NHh5OHRoWUxFc2hBbTJnU19jT053NTdsMHNPNU54cEZoOHBtdm4yY3N4ZHFQX01PTGdJWU1VdUhfd3lhUXBPUHFNVVU?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "应用研究",
+    "tags": [
+      "项目追踪",
+      "产业应用",
+      "金属有机框架"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "玻璃态金属有机框架与锂离子电池快充研究",
+      "card_summary": "适合与隔膜涂布方向比较，核实材料在电池中的具体位置与测试范围。",
+      "abstract_zh": "适合与隔膜涂布方向比较，核实材料在电池中的具体位置与测试范围。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "应用研究",
+      "topics": [
+        "mof"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_31fa41c466d2",
@@ -15529,6 +16511,132 @@
     },
     "created": 1796631940051,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_ca3dd5d709db",
+    "date": "2025-10-10",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "金属有机框架研究成果在重庆的转化进展",
+    "sum": "可与涪陵产业化报道按时间对照，查阅合作主体、应用对象与商业进度。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国科技网",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaWVpmbmc0VC04eHRzMnVHQnlmSjFuU3lERDNDOHlaU1AzR2JEdGRldlVaODlydEpqblUtYnJlU0h0Z0JTMUlkQ1hHcmpSUTJwVS1fdlpoZEU0a21QT09kampBTWh2OVlLeFpOdnB6T3E?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "成果转化",
+    "tags": [
+      "项目追踪",
+      "产业应用",
+      "金属有机框架"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "金属有机框架研究成果在重庆的转化进展",
+      "card_summary": "可与涪陵产业化报道按时间对照，查阅合作主体、应用对象与商业进度。",
+      "abstract_zh": "可与涪陵产业化报道按时间对照，查阅合作主体、应用对象与商业进度。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "成果转化",
+      "topics": [
+        "mof"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_750ab8fa727f",
+    "date": "2025-10-10",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "金属有机框架材料在国内碳减排场景的应用探索",
+    "sum": "留意案例涉及的是材料供应、装置试点还是已交付工程。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "新京报",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lUWJhdmpSaEdIZU5kZFdDQ0k4TWw0cVB1U3k2M3NEd3pGbmtIUG41M0RkekNTOU5EQkttMEU0ZU1HeC00WWx2aUk1c3hIaXY2NVplSGcwcE9NLWR3ZFo2ZlVB?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "产业报道",
+    "tags": [
+      "项目追踪",
+      "产业应用",
+      "金属有机框架"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "金属有机框架材料在国内碳减排场景的应用探索",
+      "card_summary": "留意案例涉及的是材料供应、装置试点还是已交付工程。",
+      "abstract_zh": "留意案例涉及的是材料供应、装置试点还是已交付工程。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "产业报道",
+      "topics": [
+        "mof"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_a66e0e9f343e",
+    "date": "2025-09-30",
+    "fetched_date": "2026-12-14",
+    "col": "funding",
+    "title": "微流控芯片冷却企业 Corintis 完成 2400 万美元 A 轮融资",
+    "sum": "关注芯片内散热与外部冷板的区别，核对合作声明和供货阶段。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "电子工程专辑",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WUDdDLWJheTllRDVqQnNYbFIwYXE1M1k5TWo0REpFaTF1NVpMejRIREZHVDVYdTJmRC1NS1dyRFlnQkw3ZGJkTmdOc1N0X1U3UDA4?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "融资报道",
+    "tags": [
+      "项目追踪",
+      "融资",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "微流控芯片冷却企业 Corintis 完成 2400 万美元 A 轮融资",
+      "card_summary": "关注芯片内散热与外部冷板的区别，核对合作声明和供货阶段。",
+      "abstract_zh": "关注芯片内散热与外部冷板的区别，核对合作声明和供货阶段。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "funding",
+      "origin": "融资报道",
+      "topics": [
+        "equip"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_0bde50eeb799",
@@ -15634,6 +16742,50 @@
     "source_type": "rss",
     "created": 1796635479382,
     "updated": 1796635479382
+  },
+  {
+    "id": "item_5a916d633212",
+    "date": "2025-09-16",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "一种微流控芯片以及制备液滴的方法",
+    "sum": "微流控芯片与液滴制备。阅读附图时可对照通道结构、液滴尺寸分布及稳定运行记录。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN116651525B/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "授权公告",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "一种微流控芯片以及制备液滴的方法",
+      "card_summary": "微流控芯片与液滴制备。阅读附图时可对照通道结构、液滴尺寸分布及稳定运行记录。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "微流控芯片与液滴制备。阅读附图时可对照通道结构、液滴尺寸分布及稳定运行记录。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "授权公告",
+      "topics": [
+        "equip"
+      ],
+      "number": "CN116651525B",
+      "credit": "发明人（部分） 高则航、冯世伦、杨子欣、张旭"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_5c11e0bb40ed",
@@ -15912,6 +17064,56 @@
     "source_type": "openalex",
     "created": 1796712679915,
     "updated": 1796712679915
+  },
+  {
+    "id": "item_6c5519f0a202",
+    "date": "2025-08-04",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Algal Surface-Inspired Chitosan-Modified Monodisperse Porous Polystyrene Microspheres: Pore Size Regulation and Adsorption Mechanism for Biopharmaceutical Wastewater",
+    "sum": "关注孔结构与应用指标，不直接类比致密导电基球。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Langmuir",
+    "url": "https://doi.org/10.1021/acs.langmuir.5c02753",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "导电微球",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Xiangchi Liu, Haowei Shen, Ailing Liu, Jie Hou, Yuanshan Cheng, Xinyu Yao, Haomiao Yang, Baijun Liu, Mingyao Zhang",
+      "doi": "10.1021/acs.langmuir.5c02753",
+      "journal": "Langmuir"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "壳聚糖改性多孔聚苯乙烯微球的孔径调控与吸附",
+      "card_summary": "关注孔结构与应用指标，不直接类比致密导电基球。",
+      "abstract_zh": "关注孔结构与应用指标，不直接类比致密导电基球。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "ps",
+        "beads"
+      ],
+      "credit": "",
+      "doi": "10.1021/acs.langmuir.5c02753"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_9a41a21116af",
@@ -16200,6 +17402,54 @@
     "updated": 1796712651167
   },
   {
+    "id": "item_491040b2bec1",
+    "date": "2025-06-26",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Electrically‐Controlled Multifunctional Double‐Emulsion Droplet Carrier Manipulation",
+    "sum": "区分液滴操控和最终胶囊成形，查阅文中的载体结构。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Advanced Functional Materials",
+    "url": "https://doi.org/10.1002/adfm.202510679",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "微胶囊"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Kailiang Zhang, Mengqi Sun, Na Jia, Fangyuan Xing, Zhijie Xie",
+      "doi": "10.1002/adfm.202510679",
+      "journal": "Advanced Functional Materials"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "电控多功能双乳液液滴载体操控",
+      "card_summary": "区分液滴操控和最终胶囊成形，查阅文中的载体结构。",
+      "abstract_zh": "区分液滴操控和最终胶囊成形，查阅文中的载体结构。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "cap"
+      ],
+      "credit": "",
+      "doi": "10.1002/adfm.202510679"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_a1a0902ed6e8",
     "date": "2025-06-20",
     "fetched_date": "2026-12-08",
@@ -16314,6 +17564,48 @@
     "updated": 1796635479385
   },
   {
+    "id": "item_20eaa434cec9",
+    "date": "2025-05-23",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "显示供应链中的各向异性导电膜国产化",
+    "sum": "从显示面板封装倒推导电粒子要求。核查材料验证主体、量产阶段及客户应用范围。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "电子工程专辑",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wbVV3WkhNMWRieEhZQ0Fxa1BMbWJqckd4eFdKMG41TGZ0Q2o4REtMZl9rVHFMTjNtb0N3R3lVU3djeTRiU1gzTHNJLVNCaldhYTVr?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "下游材料",
+    "tags": [
+      "项目追踪",
+      "产业应用",
+      "导电微球"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "显示供应链中的各向异性导电膜国产化",
+      "card_summary": "从显示面板封装倒推导电粒子要求。核查材料验证主体、量产阶段及客户应用范围。",
+      "abstract_zh": "从显示面板封装倒推导电粒子要求。核查材料验证主体、量产阶段及客户应用范围。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "下游材料",
+      "topics": [
+        "ps"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_b2a46008a279",
     "date": "2025-05-20",
     "col": "company",
@@ -16343,6 +17635,48 @@
     },
     "created": 1796631939876,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_905eae7d270f",
+    "date": "2025-04-19",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "合肥昱微新材的显示用各向异性导电膜国产化进展",
+    "sum": "关注导电膜和核心粒子是否由同一主体生产，区分整膜验证与微球供货。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "搜狐",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3WDBlRWNxaXF0cmdyS2RBRHpFM3dQWGZ1ekVCcVQ3NklRMHBqQTZPeTdJSjB0Rm5iYTJfTWlnZHpxSHJqNE95TjVrT0Mwejc2cS1Dag?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "企业案例",
+    "tags": [
+      "项目追踪",
+      "产业应用",
+      "导电微球"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "合肥昱微新材的显示用各向异性导电膜国产化进展",
+      "card_summary": "关注导电膜和核心粒子是否由同一主体生产，区分整膜验证与微球供货。",
+      "abstract_zh": "关注导电膜和核心粒子是否由同一主体生产，区分整膜验证与微球供货。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "企业案例",
+      "topics": [
+        "ps"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_1220fad04579",
@@ -16413,6 +17747,50 @@
     "source_type": "rss",
     "created": 1796635483550,
     "updated": 1796635483550
+  },
+  {
+    "id": "item_5c31c17f3da6",
+    "date": "2025-04-04",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "一种基于液滴分裂融合的微流控芯片及其制作方法",
+    "sum": "液滴分裂与融合共用芯片。可从附图定位功能区域，核对两种操作是否有独立测试结果。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN119746969A/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "申请公开",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "一种基于液滴分裂融合的微流控芯片及其制作方法",
+      "card_summary": "液滴分裂与融合共用芯片。可从附图定位功能区域，核对两种操作是否有独立测试结果。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "液滴分裂与融合共用芯片。可从附图定位功能区域，核对两种操作是否有独立测试结果。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "申请公开",
+      "topics": [
+        "equip"
+      ],
+      "number": "CN119746969A",
+      "credit": "发明人（部分） 曲士良、孙璐璐、杨镇榕、叶京夫"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_2a6b25fc6908",
@@ -16547,6 +17925,104 @@
     "updated": 1796712679915
   },
   {
+    "id": "item_4484be684dce",
+    "date": "2025-03-06",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Flexible Microfluidic Devices for Tunable Formation of Double Emulsion",
+    "sum": "对照器件结构与双乳液形态，留意内外液滴尺寸的统计方式。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Analytical Chemistry",
+    "url": "https://doi.org/10.1021/acs.analchem.5c00338",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "微胶囊",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Uditha Roshan, Ajeet Singh Yadav, Xiaoyue Kang, Du Tuan Tran, Amith Mudugamuwa, Jun Zhang, Nam-Trung Nguyen",
+      "doi": "10.1021/acs.analchem.5c00338",
+      "journal": "Analytical Chemistry"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "柔性微流控器件对双乳液形成的调控",
+      "card_summary": "对照器件结构与双乳液形态，留意内外液滴尺寸的统计方式。",
+      "abstract_zh": "对照器件结构与双乳液形态，留意内外液滴尺寸的统计方式。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "cap",
+        "equip"
+      ],
+      "credit": "",
+      "doi": "10.1021/acs.analchem.5c00338"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_b0a1078b9569",
+    "date": "2025-02-21",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Covalent Metal–Organic Frameworks: Fusion of Covalent Organic Frameworks and Metal–Organic Frameworks",
+    "sum": "核对框架连接方式及作者用于判断复合结构的证据。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Accounts of Chemical Research",
+    "url": "https://doi.org/10.1021/acs.accounts.4c00774",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "金属有机框架"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Rong-Jia Wei, Xiao Luo, Guo-Hong Ning, Dan Li",
+      "doi": "10.1021/acs.accounts.4c00774",
+      "journal": "Accounts of Chemical Research"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "共价有机框架与金属有机框架的结构融合",
+      "card_summary": "核对框架连接方式及作者用于判断复合结构的证据。",
+      "abstract_zh": "核对框架连接方式及作者用于判断复合结构的证据。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "mof"
+      ],
+      "credit": "",
+      "doi": "10.1021/acs.accounts.4c00774"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_fe3a7d16c721",
     "date": "2025-02-17",
     "col": "company",
@@ -16624,7 +18100,16 @@
     },
     "source_type": "openalex",
     "created": 1796712651167,
-    "updated": 1796712651167
+    "updated": 1796712651167,
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "beads"
+      ],
+      "credit": "署名匹配 谢锐、潘大伟、褚良银",
+      "doi": "10.1021/acs.langmuir.4c03968"
+    }
   },
   {
     "id": "item_80d71f35e4ba",
@@ -16660,6 +18145,48 @@
     "source_type": "rss",
     "created": 1796695507902,
     "updated": 1796695507902
+  },
+  {
+    "id": "item_34e455c061e3",
+    "date": "2025-01-23",
+    "fetched_date": "2026-12-14",
+    "col": "funding",
+    "title": "傲睿科技完成近亿元融资，面向智能微流控产品",
+    "sum": "跟踪智能设备、配套耗材和客户验证分别走到哪一步。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "凤凰网财经",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wTUVEaFFlaVdlSVcyZk1QYnM5R1kwVktBaXFuTDRqMERQZ25uQ25pMDFPR0dHSFRHWkpQWUplNjA4NWRnTENoMUtRWUM0LVNF?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "融资报道",
+    "tags": [
+      "项目追踪",
+      "融资",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "傲睿科技完成近亿元融资，面向智能微流控产品",
+      "card_summary": "跟踪智能设备、配套耗材和客户验证分别走到哪一步。",
+      "abstract_zh": "跟踪智能设备、配套耗材和客户验证分别走到哪一步。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "funding",
+      "origin": "融资报道",
+      "topics": [
+        "equip"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_7df6b0f51151",
@@ -16838,6 +18365,48 @@
     "updated": 1796635479382
   },
   {
+    "id": "item_6d4e8e6295c0",
+    "date": "2024-12-18",
+    "fetched_date": "2026-12-14",
+    "col": "funding",
+    "title": "领通新材获数百万元天使轮融资，方向为羟基磷灰石微球",
+    "sum": "该项目属于无机微球材料。应用和性能对比时先确认材质与目标规格。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "腾讯新闻",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mZi1nRGJhVTJMRjNfSHBfNHNIcFpuSWhwbUx0VW5PemNhazVzeWRISFljeldVZjY0QUlaWDJnZ0xfeUNCb1VZOU9rb25IbmdQSnRMbHhR?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "融资报道",
+    "tags": [
+      "项目追踪",
+      "融资",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "领通新材获数百万元天使轮融资，方向为羟基磷灰石微球",
+      "card_summary": "该项目属于无机微球材料。应用和性能对比时先确认材质与目标规格。",
+      "abstract_zh": "该项目属于无机微球材料。应用和性能对比时先确认材质与目标规格。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "funding",
+      "origin": "融资报道",
+      "topics": [
+        "beads"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_d638cd3d6f23",
     "date": "2024-12-13",
     "fetched_date": "2026-12-07",
@@ -16908,6 +18477,56 @@
     "updated": 1796815895614
   },
   {
+    "id": "item_5a78eab2f3ae",
+    "date": "2024-11-20",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Efficient Fabrication of Well-Shaped and Monodisperse Silica Aerogel Microspheres by Microfluidics and Rapid Ambient Pressure Drying",
+    "sum": "可对照干燥前后球形度及收缩情况，留意气凝胶与实心球的差别。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Industrial &amp; Engineering Chemistry Research",
+    "url": "https://doi.org/10.1021/acs.iecr.4c03881",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "二氧化硅微球",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Danlong Yang, Yingzhe Liu, Yuling Shi, Qianqian Pan, Yangeng Lan, Jianhong Xu, Tao Wang",
+      "doi": "10.1021/acs.iecr.4c03881",
+      "journal": "Industrial &amp; Engineering Chemistry Research"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "微流控成形与常压快速干燥制备二氧化硅气凝胶微球",
+      "card_summary": "可对照干燥前后球形度及收缩情况，留意气凝胶与实心球的差别。",
+      "abstract_zh": "可对照干燥前后球形度及收缩情况，留意气凝胶与实心球的差别。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "silica",
+        "equip"
+      ],
+      "credit": "",
+      "doi": "10.1021/acs.iecr.4c03881"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_4573ff9270ea",
     "date": "2024-11-18",
     "col": "company",
@@ -16939,6 +18558,94 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_02f307d8adfc",
+    "date": "2024-11-12",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "连续制备mof-303金属骨架材料的方法和纯化方法",
+    "sum": "关注 MOF-303 的连续制备及纯化环节。比较时分别记录粗产物、纯化后产物与表征样品的口径。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN118930896A/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "申请公开",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "金属有机框架",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "连续制备mof-303金属骨架材料的方法和纯化方法",
+      "card_summary": "关注 MOF-303 的连续制备及纯化环节。比较时分别记录粗产物、纯化后产物与表征样品的口径。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "关注 MOF-303 的连续制备及纯化环节。比较时分别记录粗产物、纯化后产物与表征样品的口径。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "申请公开",
+      "topics": [
+        "mof",
+        "equip"
+      ],
+      "number": "CN118930896A",
+      "credit": "发明人（部分） 王之桢、王海燕、崔群、田舟航"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_7cde32021832",
+    "date": "2024-11-11",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "多孔陶瓷微球的材料与成形路线",
+    "sum": "先确定微球材质和目标孔结构，再对照不同用途的性能要求。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "粉体网",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4UU5QRFp2NkdXb0FjbEF4ZlVHSURCV0FDZmlFTGVMV3h3MHlrblRaRnBMX0ZaT1gtQzBhMmF0cVhpclp6YkhtQ3pzbnNqdmFveE1XOE13?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "行业资料",
+    "tags": [
+      "项目追踪",
+      "产业应用",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "多孔陶瓷微球的材料与成形路线",
+      "card_summary": "先确定微球材质和目标孔结构，再对照不同用途的性能要求。",
+      "abstract_zh": "先确定微球材质和目标孔结构，再对照不同用途的性能要求。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "行业资料",
+      "topics": [
+        "beads"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_1e199db4a022",
     "date": "2024-11-11",
     "col": "company",
@@ -16968,6 +18675,56 @@
     },
     "created": 1796631940058,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_26334e051540",
+    "date": "2024-10-31",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Microfluidic Synthesis of Metal-Organic and Covalent Organic Frameworks: Techniques and Benefits",
+    "sum": "分开整理两类框架材料，对照设备形式和研究目的。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Highlights in Science, Engineering and Technology",
+    "url": "https://doi.org/10.54097/yhrnkw32",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "金属有机框架",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Yankai Pan",
+      "doi": "10.54097/yhrnkw32",
+      "journal": "Highlights in Science, Engineering and Technology"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "微流控合成金属有机框架与共价有机框架的技术比较",
+      "card_summary": "分开整理两类框架材料，对照设备形式和研究目的。",
+      "abstract_zh": "分开整理两类框架材料，对照设备形式和研究目的。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "mof",
+        "equip"
+      ],
+      "credit": "",
+      "doi": "10.54097/yhrnkw32"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_d2542d37caf5",
@@ -17036,6 +18793,52 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_0703d925ba30",
+    "date": "2024-09-10",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "一种单分散疏水二氧化硅微球的制备方法",
+    "sum": "兼顾疏水性与单分散性。对照表面润湿、分散稳定性和粒径分布三类证据。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN118619283A/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "申请公开",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "二氧化硅微球",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "一种单分散疏水二氧化硅微球的制备方法",
+      "card_summary": "兼顾疏水性与单分散性。对照表面润湿、分散稳定性和粒径分布三类证据。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "兼顾疏水性与单分散性。对照表面润湿、分散稳定性和粒径分布三类证据。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "申请公开",
+      "topics": [
+        "silica",
+        "beads"
+      ],
+      "number": "CN118619283A",
+      "credit": "发明人（部分） 吴湾、刘亚龙、宫艺、丁欣"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_1d36bc3a2700",
     "date": "2024-08-30",
     "col": "company",
@@ -17065,6 +18868,50 @@
     },
     "created": 1796631940725,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_44ae2ba615d4",
+    "date": "2024-08-23",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "一种可调间距单层二氧化硅微球阵列制备方法",
+    "sum": "单层阵列的目标是间距可调。比较阵列排布、缺陷密度与球径一致性，避免把间距等同于粒径。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN118529740A/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "申请公开",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "二氧化硅微球"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "一种可调间距单层二氧化硅微球阵列制备方法",
+      "card_summary": "单层阵列的目标是间距可调。比较阵列排布、缺陷密度与球径一致性，避免把间距等同于粒径。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "单层阵列的目标是间距可调。比较阵列排布、缺陷密度与球径一致性，避免把间距等同于粒径。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "申请公开",
+      "topics": [
+        "silica"
+      ],
+      "number": "CN118529740A",
+      "credit": "发明人（部分） 王云霞、孟庆虎、韩彩芹、闫长春"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_61dd33c58ad5",
@@ -17114,6 +18961,54 @@
     "source_type": "openalex",
     "created": 1796712695176,
     "updated": 1796712695176
+  },
+  {
+    "id": "item_e807a7d23770",
+    "date": "2024-08-20",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Stretchable Anisotropic Conductive Film with Position‐Registered Conductive Microparticles Used for Strain‐Insensitive Ionic Interfacing in Stretchable Ionic Sensors",
+    "sum": "关注拉伸条件下的界面连接，区分粒子位置控制与材料本体导电率。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Advanced Functional Materials",
+    "url": "https://doi.org/10.1002/adfm.202408902",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "导电微球"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Doowon Park, Hyunsu Kwak, Seonghyeon Kim, Hyeongseok Choi, Ighyun Lim, Mingyu Kwak, Ik‐Soo Kim, Hyeji Park, In‐Yong Eom, Jung‐Woon Lee, Ikbum Park, Anna Lee, Unyong Jeong",
+      "doi": "10.1002/adfm.202408902",
+      "journal": "Advanced Functional Materials"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "可拉伸各向异性导电膜中定位排列的导电微粒",
+      "card_summary": "关注拉伸条件下的界面连接，区分粒子位置控制与材料本体导电率。",
+      "abstract_zh": "关注拉伸条件下的界面连接，区分粒子位置控制与材料本体导电率。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "ps"
+      ],
+      "credit": "",
+      "doi": "10.1002/adfm.202408902"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_258ea549228b",
@@ -17182,6 +19077,102 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_d8f5f81ba4bf",
+    "date": "2024-07-15",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Controllable Double‐Emulsion Droplet Manipulation Actuated by a Triboelectric Nanogenerator",
+    "sum": "着重看驱动方式和液滴响应之间的关系。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Advanced Functional Materials",
+    "url": "https://doi.org/10.1002/adfm.202408095",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "微胶囊"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Mingyu Yu, Zhijie Xie, Likai Hou, Jiuqing Liu, Kailiang Zhang",
+      "doi": "10.1002/adfm.202408095",
+      "journal": "Advanced Functional Materials"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "摩擦纳米发电机驱动的双乳液液滴操控",
+      "card_summary": "着重看驱动方式和液滴响应之间的关系。",
+      "abstract_zh": "着重看驱动方式和液滴响应之间的关系。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "cap"
+      ],
+      "credit": "",
+      "doi": "10.1002/adfm.202408095"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_13b788545191",
+    "date": "2024-06-21",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Optimized design of macro‐microreactor for scale‐up of liquid–liquid chemical processes",
+    "sum": "留意单通道与系统总体处理量的口径。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "AIChE Journal",
+    "url": "https://doi.org/10.1002/aic.18508",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Shuangfei Zhao, Xin Hu, Huiyue Wang, Yihuan Liu, Zheng Fang, Kai Guo, Ning Zhu",
+      "doi": "10.1002/aic.18508",
+      "journal": "AIChE Journal"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "面向液液过程放大的宏微反应器设计优化",
+      "card_summary": "留意单通道与系统总体处理量的口径。",
+      "abstract_zh": "留意单通道与系统总体处理量的口径。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "equip"
+      ],
+      "credit": "",
+      "doi": "10.1002/aic.18508"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_d9857ee99c59",
     "date": "2024-06-19",
     "fetched_date": "2026-12-08",
@@ -17217,6 +19208,54 @@
     "updated": 1796695497304
   },
   {
+    "id": "item_498daa923ffb",
+    "date": "2024-06-17",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Preparation of Monodisperse Silica Mesoporous Microspheres with Narrow Pore Size Distribution",
+    "sum": "注意孔径分布和颗粒粒径分布是两项独立指标。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Polymers",
+    "url": "https://doi.org/10.3390/polym16121724",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "二氧化硅微球"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Jiaqi Shan, Jia Liu, Jiahui Zhu, Lifei Chen, Ting Xu, Xingfa Ren, Xingzhong Guo",
+      "doi": "10.3390/polym16121724",
+      "journal": "Polymers"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "窄孔径分布的单分散介孔二氧化硅微球",
+      "card_summary": "注意孔径分布和颗粒粒径分布是两项独立指标。",
+      "abstract_zh": "注意孔径分布和颗粒粒径分布是两项独立指标。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "silica"
+      ],
+      "credit": "",
+      "doi": "10.3390/polym16121724"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_aa876b1fa9ba",
     "date": "2024-06-12",
     "col": "company",
@@ -17246,6 +19285,186 @@
     },
     "created": 1796631939999,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_60f42eab23fe",
+    "date": "2024-04-05",
+    "fetched_date": "2026-12-14",
+    "col": "topic",
+    "title": "Microfluidic Fabrication of Monodisperse Hyaluronic Acid Microspheres with Excellent Biocompatibility and Tunable Physicochemical Properties",
+    "sum": "关注物性测试和粒径统计能否对应到同一批样品。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Industrial &amp; Engineering Chemistry Research",
+    "url": "https://doi.org/10.1021/acs.iecr.4c00337",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "微球材料",
+      "工艺与设备",
+      "学者追踪",
+      "谢锐",
+      "潘大伟",
+      "褚良银"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Yong-Hua Long, Xiao-Jie Ju, Shi-Hao Yang, Si-Ke Chen, Rui Xie, Wei Wang, Zhuang Liu, Da-Wei Pan, Liang-Yin Chu",
+      "doi": "10.1021/acs.iecr.4c00337",
+      "journal": "Industrial &amp; Engineering Chemistry Research"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "单分散透明质酸微球的微流控制备及物性调控",
+      "card_summary": "关注物性测试和粒径统计能否对应到同一批样品。",
+      "abstract_zh": "关注物性测试和粒径统计能否对应到同一批样品。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "beads",
+        "equip"
+      ],
+      "credit": "署名匹配 谢锐、潘大伟、褚良银",
+      "doi": "10.1021/acs.iecr.4c00337"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_1fa1add4f2eb",
+    "date": "2024-04-01",
+    "fetched_date": "2026-12-14",
+    "col": "funding",
+    "title": "阿卡索生物完成数千万元 Pre-A 轮融资，聚焦单分散微球",
+    "sum": "关注材料规格覆盖与批次一致性，核对融资后产线进展。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "36氪",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lYTJvUWlQVmZtOFByaktPWUZ2TjBHbXl1dEZ3cFFzYlk1VHlPNGYzTFVTa2gyRWdzMzNYVTFtb1ZkaWdKTG1qeVllbE5qQQ?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "融资报道",
+    "tags": [
+      "项目追踪",
+      "融资",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "阿卡索生物完成数千万元 Pre-A 轮融资，聚焦单分散微球",
+      "card_summary": "关注材料规格覆盖与批次一致性，核对融资后产线进展。",
+      "abstract_zh": "关注材料规格覆盖与批次一致性，核对融资后产线进展。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "funding",
+      "origin": "融资报道",
+      "topics": [
+        "beads"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_48085e467aad",
+    "date": "2024-03-20",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "为度生物的微球业务与企业成长历程",
+    "sum": "从企业发展节点追溯微球产品定位、目标市场和客户类型。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "ByDrug",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5feE9kNi1RYXBrV21VQlppOTcyUXRNMV83Z2ZvYnZjMURUWS1FV3NKQ2lKOXBVV2dTTzFaUm44ZkdGV3ZfNW9VcHE1UGJtSmFYOGZGbGRFR0ExY2c5WGh3TE1RajV4SjY2TDk0ZW51M2V4OW1QTG1idzlFQjhLQQ?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "企业案例",
+    "tags": [
+      "项目追踪",
+      "产业应用",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "为度生物的微球业务与企业成长历程",
+      "card_summary": "从企业发展节点追溯微球产品定位、目标市场和客户类型。",
+      "abstract_zh": "从企业发展节点追溯微球产品定位、目标市场和客户类型。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "企业案例",
+      "topics": [
+        "beads"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_c1130ece413e",
+    "date": "2024-03-03",
+    "fetched_date": "2026-12-14",
+    "col": "funding",
+    "title": "诺善科技完成千万元天使轮融资，聚焦微流控类器官芯片",
+    "sum": "可查后续设备交付与平台服务，区分临床前研究和商业化订单。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "雪球",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfNGFCSXRqX2o2OWZPLVhvMzFrOV9RX2tFemVnUE1teWJsb05nYmJreXBhU25COXE2S0RCaW9ydXNJc2JSUmN5by0taWFLZy1G?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "融资报道",
+    "tags": [
+      "项目追踪",
+      "融资",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "诺善科技完成千万元天使轮融资，聚焦微流控类器官芯片",
+      "card_summary": "可查后续设备交付与平台服务，区分临床前研究和商业化订单。",
+      "abstract_zh": "可查后续设备交付与平台服务，区分临床前研究和商业化订单。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "funding",
+      "origin": "融资报道",
+      "topics": [
+        "equip"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_843116e075a1",
@@ -17281,6 +19500,222 @@
     "source_type": "rss",
     "created": 1796815895614,
     "updated": 1796815895614
+  },
+  {
+    "id": "item_2379e1c6981b",
+    "date": "2024-01-10",
+    "fetched_date": "2026-12-14",
+    "col": "funding",
+    "title": "达普生物完成亿元级 B1 轮融资，拓展液滴微流控平台",
+    "sum": "可按仪器、芯片与配套服务分别追踪产品发布及客户验证。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "电子工程专辑",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GdmxuTWhKdkJQR0l4SXd1ckc2d2U1WTgtOWNMZExLZ1JraEZSeWZuYTBRRGJtc0RZSDJsQmxvMmIwajZCb0NBM1dsSUU3U0pfWFZV?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "融资报道",
+    "tags": [
+      "项目追踪",
+      "融资",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "达普生物完成亿元级 B1 轮融资，拓展液滴微流控平台",
+      "card_summary": "可按仪器、芯片与配套服务分别追踪产品发布及客户验证。",
+      "abstract_zh": "可按仪器、芯片与配套服务分别追踪产品发布及客户验证。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "funding",
+      "origin": "融资报道",
+      "topics": [
+        "equip"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_991a0bef537d",
+    "date": "2024-01-01",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "微流控灭火微胶囊的包埋与应用",
+    "sum": "重点区分包埋率与载药量两个指标，并查找成品环境下的应用测试。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "电子工程专辑",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xV2plS01laUZZNTd4TnAtSTBZRXBEMkpXeUxyWnYtSzE4ZTJsb1c0ejVBRlVhaVROR1AzeUxJdDJMSjN3WWE5VmhnbFRmY24tR3dn?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "应用研究",
+    "tags": [
+      "项目追踪",
+      "产业应用",
+      "微胶囊",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "微流控灭火微胶囊的包埋与应用",
+      "card_summary": "重点区分包埋率与载药量两个指标，并查找成品环境下的应用测试。",
+      "abstract_zh": "重点区分包埋率与载药量两个指标，并查找成品环境下的应用测试。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "应用研究",
+      "topics": [
+        "cap",
+        "equip"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_ec9b91ad579b",
+    "date": "2023-12-29",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "一种微胶囊及其制备和应用",
+    "sum": "查看胶囊结构、包覆对象与实际使用环境，核对释放表现和保存稳定性是否分别给出。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN117299018A/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "申请公开",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "微胶囊"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "一种微胶囊及其制备和应用",
+      "card_summary": "查看胶囊结构、包覆对象与实际使用环境，核对释放表现和保存稳定性是否分别给出。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "查看胶囊结构、包覆对象与实际使用环境，核对释放表现和保存稳定性是否分别给出。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "申请公开",
+      "topics": [
+        "cap"
+      ],
+      "number": "CN117299018A",
+      "credit": "发明人（部分） 太美灵、李宛钊、金伸炫、瓦尤·马尔坦帕尔·哈莫南甘"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_c29abe3fe8df",
+    "date": "2023-12-26",
+    "fetched_date": "2026-12-14",
+    "col": "funding",
+    "title": "介子科技获数千万元融资，推进连续流平台应用",
+    "sum": "比较平台型技术服务与成套设备交付，关注应用项目进度。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "36氪",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SYzAyNDRIUzYySUFrZ3pmQlVCOFpKRGpNaVczVUdEc1pjem5JdDZYZHlDRjRZNFRnakVUTzJ1TU5pY0h3TkdublMzRnJUQQ?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "融资报道",
+    "tags": [
+      "项目追踪",
+      "融资",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "介子科技获数千万元融资，推进连续流平台应用",
+      "card_summary": "比较平台型技术服务与成套设备交付，关注应用项目进度。",
+      "abstract_zh": "比较平台型技术服务与成套设备交付，关注应用项目进度。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "funding",
+      "origin": "融资报道",
+      "topics": [
+        "equip"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_7e2ffa3128dd",
+    "date": "2023-12-20",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "瑞士 Microcaps 的微流控定制微胶囊与释放控制",
+    "sum": "关注交付形态、粒径定制能力和释放场景，适合与香精领域后续投资报道对读。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "36氪",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjVFFDYldBYm50ZDNmWTJjTmdGRjV1NC0wQ3RHaV9kUzR2ajlaR2luYmFrV0lQSVYyclotb01wZGluLUFDTEVZaVBHV1NXZw?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "企业案例",
+    "tags": [
+      "项目追踪",
+      "产业应用",
+      "微胶囊",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "瑞士 Microcaps 的微流控定制微胶囊与释放控制",
+      "card_summary": "关注交付形态、粒径定制能力和释放场景，适合与香精领域后续投资报道对读。",
+      "abstract_zh": "关注交付形态、粒径定制能力和释放场景，适合与香精领域后续投资报道对读。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "企业案例",
+      "topics": [
+        "cap",
+        "equip"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_827440f1c23c",
@@ -17345,6 +19780,52 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_c00c734e8385",
+    "date": "2023-12-12",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "一种10-70μm单分散聚苯乙烯微球的制备方法",
+    "sum": "标题限定了较宽的粒径范围。核对不同规格是否分别有粒径统计，再判断与目标基球的可比性。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN114230698B/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "授权公告",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "导电微球",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "一种10-70μm单分散聚苯乙烯微球的制备方法",
+      "card_summary": "标题限定了较宽的粒径范围。核对不同规格是否分别有粒径统计，再判断与目标基球的可比性。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "标题限定了较宽的粒径范围。核对不同规格是否分别有粒径统计，再判断与目标基球的可比性。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "授权公告",
+      "topics": [
+        "ps",
+        "beads"
+      ],
+      "number": "CN114230698B",
+      "credit": "发明人（部分） 张玉敏、刘晓雯、顾强、陈晓东"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_36487e9d3d89",
     "date": "2023-12-05",
     "fetched_date": "2026-12-08",
@@ -17380,6 +19861,48 @@
     "updated": 1796695507484
   },
   {
+    "id": "item_508b15f21202",
+    "date": "2023-12-01",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "研究人员探索异质纳米孔微球在痕量分离中的应用",
+    "sum": "比较孔结构设计与分离目标，关注材料指标能否对应到实际样品表现。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国科学院大学",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmQlY2QVlzSHhLZmR3YXNPbWc5cDZLRHFTaGhydmFpWHNGblJjS3JjNTNkY0JranY4N2FaVklZN0I0d1dRdDZaUmItOFVVRTYtWkhwbnJMbTNsODgtQTJaUmUzdUdqUHhBQmpFbXlRaGZ3eDg?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "应用研究",
+    "tags": [
+      "项目追踪",
+      "产业应用",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "研究人员探索异质纳米孔微球在痕量分离中的应用",
+      "card_summary": "比较孔结构设计与分离目标，关注材料指标能否对应到实际样品表现。",
+      "abstract_zh": "比较孔结构设计与分离目标，关注材料指标能否对应到实际样品表现。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "应用研究",
+      "topics": [
+        "beads"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_2c1d215c3f04",
     "date": "2023-12-01",
     "col": "company",
@@ -17411,6 +19934,54 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_dd2553594674",
+    "date": "2023-10-24",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "The influence of water on size of the monodisperse polystyrene microspheres prepared by dispersion polymerization",
+    "sum": "核对作者采用的粒径统计和重复实验，留意不同样品之间的可比性。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Journal of Applied Polymer Science",
+    "url": "https://doi.org/10.1002/app.54813",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "导电微球"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Yingrui Nie, Hong Man, Shimin Shao, Yang Wang, Zhifei Wang, Yong Jiang",
+      "doi": "10.1002/app.54813",
+      "journal": "Journal of Applied Polymer Science"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "水对分散聚合制备单分散聚苯乙烯微球尺寸的影响",
+      "card_summary": "核对作者采用的粒径统计和重复实验，留意不同样品之间的可比性。",
+      "abstract_zh": "核对作者采用的粒径统计和重复实验，留意不同样品之间的可比性。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "ps"
+      ],
+      "credit": "",
+      "doi": "10.1002/app.54813"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_b804092e7ba4",
     "date": "2023-10-12",
     "col": "company",
@@ -17440,6 +20011,244 @@
     },
     "created": 1796631939876,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_9ceb851d1f87",
+    "date": "2023-10-10",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "一种导电微球及其制造方法",
+    "sum": "关注导电层与基球的结合情况。优先查找镀层连续性、颗粒团聚与接触电阻的证据。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN116855928A/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "申请公开",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "导电微球"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "一种导电微球及其制造方法",
+      "card_summary": "关注导电层与基球的结合情况。优先查找镀层连续性、颗粒团聚与接触电阻的证据。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "关注导电层与基球的结合情况。优先查找镀层连续性、颗粒团聚与接触电阻的证据。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "申请公开",
+      "topics": [
+        "ps"
+      ],
+      "number": "CN116855928A",
+      "credit": "发明人（部分） 林志强、胡友根、段英杰、龙浩晖"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_ed547b415287",
+    "date": "2023-09-01",
+    "fetched_date": "2026-12-14",
+    "col": "topic",
+    "title": "Controllable Preparation of Monodisperse Chitosan Microspheres Based on Microfluidic Technology",
+    "sum": "比较可控尺寸区间与微球均一性，查阅原文确认评价方法。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Journal of Chemical Education",
+    "url": "https://doi.org/10.1021/acs.jchemed.2c00901",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "微球材料",
+      "工艺与设备",
+      "学者追踪",
+      "褚良银"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Si-Ke Chen, Xiao-Jie Ju, Jie Wei, Wei Wang, Liang-Yin Chu",
+      "doi": "10.1021/acs.jchemed.2c00901",
+      "journal": "Journal of Chemical Education"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "微流控制备单分散壳聚糖微球",
+      "card_summary": "比较可控尺寸区间与微球均一性，查阅原文确认评价方法。",
+      "abstract_zh": "比较可控尺寸区间与微球均一性，查阅原文确认评价方法。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "beads",
+        "equip"
+      ],
+      "credit": "署名匹配 褚良银",
+      "doi": "10.1021/acs.jchemed.2c00901"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_694776cccd9a",
+    "date": "2023-08-20",
+    "fetched_date": "2026-12-14",
+    "col": "funding",
+    "title": "墨格微流获种子轮融资，布局超声微反应平台",
+    "sum": "跟踪设备服务与纳米材料供货两种业务的后续进展。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "36氪",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQZVRYeTRlNkZYUlN4RkFjTWRITGNDNXF2bDlSNTd0UllScVh6OUF4UHlES1JuVGVzNG52aGNQMy1lckNySUQtY3lWYnZvUQ?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "融资报道",
+    "tags": [
+      "项目追踪",
+      "融资",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "墨格微流获种子轮融资，布局超声微反应平台",
+      "card_summary": "跟踪设备服务与纳米材料供货两种业务的后续进展。",
+      "abstract_zh": "跟踪设备服务与纳米材料供货两种业务的后续进展。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "funding",
+      "origin": "融资报道",
+      "topics": [
+        "equip"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_f8a57a933578",
+    "date": "2023-07-18",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "一种金属有机框架材料的气动连续合成方法",
+    "sum": "气动连续路线。核对连续运行证据、样品表征和最终产量，尤其注意重复批次与连续运行的区别。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN116440849A/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "申请公开",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "金属有机框架",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "一种金属有机框架材料的气动连续合成方法",
+      "card_summary": "气动连续路线。核对连续运行证据、样品表征和最终产量，尤其注意重复批次与连续运行的区别。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "气动连续路线。核对连续运行证据、样品表征和最终产量，尤其注意重复批次与连续运行的区别。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "申请公开",
+      "topics": [
+        "mof",
+        "equip"
+      ],
+      "number": "CN116440849A",
+      "credit": "发明人（部分） 赵学波、付秋菊、闫理停"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_dbf3ea4c1b02",
+    "date": "2023-06-26",
+    "fetched_date": "2026-12-14",
+    "col": "topic",
+    "title": "Microfluidic Fabrication of Calcium Alginate/Chitosan Composite Microcapsules with Ultrathin Shells for Peroxidase Immobilization",
+    "sum": "区分壳厚测量、结构稳定性和实际应用表现。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Industrial &amp; Engineering Chemistry Research",
+    "url": "https://doi.org/10.1021/acs.iecr.3c01062",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "微胶囊",
+      "工艺与设备",
+      "学者追踪",
+      "潘大伟",
+      "谢锐",
+      "褚良银"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Si-Ke Chen, Da-Wei Pan, Zhuang Liu, Wei Wang, Rui Xie, Xiao-Ting Mu, Xiao-Jie Ju, Liang-Yin Chu",
+      "doi": "10.1021/acs.iecr.3c01062",
+      "journal": "Industrial &amp; Engineering Chemistry Research"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "超薄壳海藻酸钙与壳聚糖复合微胶囊及其酶固定应用",
+      "card_summary": "区分壳厚测量、结构稳定性和实际应用表现。",
+      "abstract_zh": "区分壳厚测量、结构稳定性和实际应用表现。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "cap",
+        "equip"
+      ],
+      "credit": "署名匹配 潘大伟、谢锐、褚良银",
+      "doi": "10.1021/acs.iecr.3c01062"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_4f3672e374b5",
@@ -17504,6 +20313,138 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_3bc5e85d9711",
+    "date": "2023-05-01",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "SYNTHESIS OF MONODISPERSE SILICA PARTICLES BY CONTROLLED REGROWTH",
+    "sum": "适合比较种子颗粒与最终产品的尺寸分布。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Коллоидный журнал",
+    "url": "https://doi.org/10.31857/s0023291223600293",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "二氧化硅微球"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "B. N. KHLEBTSOV, A. M. BUROV",
+      "doi": "10.31857/s0023291223600293",
+      "journal": "Коллоидный журнал"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "受控再生长制备单分散二氧化硅颗粒",
+      "card_summary": "适合比较种子颗粒与最终产品的尺寸分布。",
+      "abstract_zh": "适合比较种子颗粒与最终产品的尺寸分布。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "silica"
+      ],
+      "credit": "",
+      "doi": "10.31857/s0023291223600293"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_7ac15ecab0b1",
+    "date": "2023-03-31",
+    "fetched_date": "2026-12-14",
+    "col": "funding",
+    "title": "毫厘科技完成千万级天使轮融资，面向生产型微流控芯片",
+    "sum": "核对芯片定位、生产规模和后续设备合作情况。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "搜狐",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IaVYydV9haWNBM1hkbUhYZElJZ3dia0VaOENRSGVKTk1RYzRzM0FBYVdkRjVmRE14WEdjdjFyNjlFVDVPMXJTa2QzU1BNeGY4?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "融资报道",
+    "tags": [
+      "项目追踪",
+      "融资",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "毫厘科技完成千万级天使轮融资，面向生产型微流控芯片",
+      "card_summary": "核对芯片定位、生产规模和后续设备合作情况。",
+      "abstract_zh": "核对芯片定位、生产规模和后续设备合作情况。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "funding",
+      "origin": "融资报道",
+      "topics": [
+        "equip"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_8c8013baf174",
+    "date": "2023-03-22",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "空心玻璃微球材料的研发与生产",
+    "sum": "关注空心结构与实际用途。该材料与实心二氧化硅间隔球分开比较。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "搜狐",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5N1BfWUU3dWEzem0yZXBwZjJjbGpBNFZjalNXWlVOREd3ay1WUUptYmNkbHpyczRlZ1lDT1JyeEtkdEZEMkF6aGw0bDBOMGNOczRoZg?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "企业案例",
+    "tags": [
+      "项目追踪",
+      "产业应用",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "空心玻璃微球材料的研发与生产",
+      "card_summary": "关注空心结构与实际用途。该材料与实心二氧化硅间隔球分开比较。",
+      "abstract_zh": "关注空心结构与实际用途。该材料与实心二氧化硅间隔球分开比较。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "企业案例",
+      "topics": [
+        "beads"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_87cb626b1eb0",
     "date": "2023-02-23",
     "col": "company",
@@ -17533,6 +20474,48 @@
     },
     "created": 1796631940051,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_45031da958e1",
+    "date": "2023-02-02",
+    "fetched_date": "2026-12-14",
+    "col": "company",
+    "title": "纳微科技的微球材料产业化案例",
+    "sum": "可与后续公开年报对照，跟踪产品线、应用行业和披露口径的变化。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "人民网-上海频道",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fX2dsa3llWE00QmZkQTlVMUVoQ3k1TFg3cjROdWd6VGpCRkVzR28zMDlVMzRLR0pMSkRZNmI3eG5ackNLTGRDazRONnhSTld1LXdfZjJtSV81SjFtM1R1T1pqT3YxRnBKM2c?oc=5",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "企业案例",
+    "tags": [
+      "项目追踪",
+      "产业应用",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "纳微科技的微球材料产业化案例",
+      "card_summary": "可与后续公开年报对照，跟踪产品线、应用行业和披露口径的变化。",
+      "abstract_zh": "可与后续公开年报对照，跟踪产品线、应用行业和披露口径的变化。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "industry",
+      "origin": "企业案例",
+      "topics": [
+        "beads"
+      ]
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_095f0c7d7e73",
@@ -17636,6 +20619,106 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_b0635754777a",
+    "date": "2022-11-29",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Monodisperse Porous Silica/Polymer Nanocomposite Microspheres with Tunable Silica Loading, Morphology and Porosity",
+    "sum": "重点核对二氧化硅含量、孔隙率与形貌之间的关系。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "International Journal of Molecular Sciences",
+    "url": "https://doi.org/10.3390/ijms232314977",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "二氧化硅微球",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Julia C. Steinbach, Fabio Fait, Hermann A. Mayer, Andreas Kandelbauer",
+      "doi": "10.3390/ijms232314977",
+      "journal": "International Journal of Molecular Sciences"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "多孔二氧化硅与聚合物复合微球的形貌和孔隙调控",
+      "card_summary": "重点核对二氧化硅含量、孔隙率与形貌之间的关系。",
+      "abstract_zh": "重点核对二氧化硅含量、孔隙率与形貌之间的关系。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "silica",
+        "beads"
+      ],
+      "credit": "",
+      "doi": "10.3390/ijms232314977"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_58025f2f1d6d",
+    "date": "2022-11-04",
+    "fetched_date": "2026-12-14",
+    "col": "topic",
+    "title": "An integrated system of a microreactor with a Taylor–Couette reactor for 2,2′‐dibenzothiazole disulfide synthesis",
+    "sum": "可从设备组合角度比较两种反应器的分工。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "AIChE Journal",
+    "url": "https://doi.org/10.1002/aic.17924",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "工艺与设备",
+      "学者追踪",
+      "骆广生"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Jiaxin Tian, Tianyao Tang, Jian Deng, Guangsheng Luo",
+      "doi": "10.1002/aic.17924",
+      "journal": "AIChE Journal"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "微反应器与泰勒库埃特反应器集成系统",
+      "card_summary": "可从设备组合角度比较两种反应器的分工。",
+      "abstract_zh": "可从设备组合角度比较两种反应器的分工。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "equip"
+      ],
+      "credit": "署名匹配 骆广生",
+      "doi": "10.1002/aic.17924"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_ee1dbbce848f",
     "date": "2022-10-28",
     "col": "company",
@@ -17667,6 +20750,52 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_352bf325938c",
+    "date": "2022-10-25",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "一种单分散二氧化硅微球的制备方法",
+    "sum": "对照单分散性定义、取样数量与显微图，留意粒径统计按数量还是按体积计算。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN115231578A/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "申请公开",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "二氧化硅微球",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "一种单分散二氧化硅微球的制备方法",
+      "card_summary": "对照单分散性定义、取样数量与显微图，留意粒径统计按数量还是按体积计算。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "对照单分散性定义、取样数量与显微图，留意粒径统计按数量还是按体积计算。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "申请公开",
+      "topics": [
+        "silica",
+        "beads"
+      ],
+      "number": "CN115231578A",
+      "credit": "发明人（部分） 于昕平、肖人杰、庞磊、彭凯凯"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_bb74d1b26545",
     "date": "2022-10-14",
     "col": "company",
@@ -17696,6 +20825,352 @@
     },
     "created": 1796631939876,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_e2a812617eb7",
+    "date": "2022-08-26",
+    "fetched_date": "2026-12-14",
+    "col": "topic",
+    "title": "Continuous deacylation of amides in a high-temperature and high-pressure microreactor",
+    "sum": "关注装置边界和连续运行评价方法。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Frontiers of Chemical Science and Engineering",
+    "url": "https://doi.org/10.1007/s11705-022-2182-y",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "工艺与设备",
+      "学者追踪",
+      "骆广生"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Pengcheng Zou, Kai Wang, Guangsheng Luo",
+      "doi": "10.1007/s11705-022-2182-y",
+      "journal": "Frontiers of Chemical Science and Engineering"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "高温高压微反应器中的连续脱酰基研究",
+      "card_summary": "关注装置边界和连续运行评价方法。",
+      "abstract_zh": "关注装置边界和连续运行评价方法。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "equip"
+      ],
+      "credit": "署名匹配 骆广生",
+      "doi": "10.1007/s11705-022-2182-y"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_ca50aff1a2c9",
+    "date": "2022-08-12",
+    "fetched_date": "2026-12-14",
+    "col": "topic",
+    "title": "Controllable Fabrication of Monodisperse Poly(vinyl alcohol) Microspheres with Droplet Microfluidics for Embolization",
+    "sum": "适合作为液滴成形与微球材料评价的交叉题录。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Industrial &amp; Engineering Chemistry Research",
+    "url": "https://doi.org/10.1021/acs.iecr.2c02173",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "微球材料",
+      "工艺与设备",
+      "学者追踪",
+      "谢锐",
+      "潘大伟",
+      "褚良银"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Shi-Hao Yang, Xiao-Jie Ju, Chuan-Fu Deng, Quan-Wei Cai, Yao-Yao Su, Rui Xie, Wei Wang, Zhuang Liu, Da-Wei Pan, Liang-Yin Chu",
+      "doi": "10.1021/acs.iecr.2c02173",
+      "journal": "Industrial &amp; Engineering Chemistry Research"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "液滴微流控制备单分散聚乙烯醇栓塞微球",
+      "card_summary": "适合作为液滴成形与微球材料评价的交叉题录。",
+      "abstract_zh": "适合作为液滴成形与微球材料评价的交叉题录。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "beads",
+        "equip"
+      ],
+      "credit": "署名匹配 谢锐、潘大伟、褚良银",
+      "doi": "10.1021/acs.iecr.2c02173"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_a69a64d7bfb8",
+    "date": "2022-03-28",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Chiral Metal–Organic Frameworks",
+    "sum": "从结构设计和识别能力入手，区分结构表征与应用验证。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Chemical Reviews",
+    "url": "https://doi.org/10.1021/acs.chemrev.1c00740",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "金属有机框架"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Wei Gong, Zhijie Chen, Jinqiao Dong, Yan Liu, Yong Cui",
+      "doi": "10.1021/acs.chemrev.1c00740",
+      "journal": "Chemical Reviews"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "手性金属有机框架",
+      "card_summary": "从结构设计和识别能力入手，区分结构表征与应用验证。",
+      "abstract_zh": "从结构设计和识别能力入手，区分结构表征与应用验证。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "mof"
+      ],
+      "credit": "",
+      "doi": "10.1021/acs.chemrev.1c00740"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_b63007e309c1",
+    "date": "2022-02-17",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Conductive Particles in Anisotropic Conductive Films",
+    "sum": "对照粒子结构、分布和压合后导电表现，适合作为封装方向的入门题录。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Polymer Science: Peer Review Journal",
+    "url": "https://doi.org/10.31031/psprj.2022.03.000554",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "导电微球"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Silvia Goyanes",
+      "doi": "10.31031/psprj.2022.03.000554",
+      "journal": "Polymer Science: Peer Review Journal"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "各向异性导电膜中的导电粒子",
+      "card_summary": "对照粒子结构、分布和压合后导电表现，适合作为封装方向的入门题录。",
+      "abstract_zh": "对照粒子结构、分布和压合后导电表现，适合作为封装方向的入门题录。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "ps"
+      ],
+      "credit": "",
+      "doi": "10.31031/psprj.2022.03.000554"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_90aa4c69ce0e",
+    "date": "2021-12-09",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Vectorial Catalysis in Surface‐Anchored Nanometer‐Sized Metal–Organic Frameworks‐Based Microfluidic Devices",
+    "sum": "关注框架如何固定，比较器件使用前后活性与稳定性证据。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Angewandte Chemie International Edition",
+    "url": "https://doi.org/10.1002/anie.202115100",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "金属有机框架",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Anna Lisa Semrau, Philip M. Stanley, Dominik Huber, Michael Schuster, Bauke Albada, Han Zuilhof, Mirza Cokoja, Roland A. Fischer",
+      "doi": "10.1002/anie.202115100",
+      "journal": "Angewandte Chemie International Edition"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "表面固定纳米金属有机框架的微流控催化器件",
+      "card_summary": "关注框架如何固定，比较器件使用前后活性与稳定性证据。",
+      "abstract_zh": "关注框架如何固定，比较器件使用前后活性与稳定性证据。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "mof",
+        "equip"
+      ],
+      "credit": "",
+      "doi": "10.1002/anie.202115100"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_06869241612b",
+    "date": "2021-08-31",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "一种色谱用单分散二氧化硅微球及其制备方法和用途",
+    "sum": "色谱填料方向。对照粒径分布、孔结构与装柱后的分离表现，区分材料指标与整柱指标。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN113318714A/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "申请公开",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "二氧化硅微球",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "一种色谱用单分散二氧化硅微球及其制备方法和用途",
+      "card_summary": "色谱填料方向。对照粒径分布、孔结构与装柱后的分离表现，区分材料指标与整柱指标。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "色谱填料方向。对照粒径分布、孔结构与装柱后的分离表现，区分材料指标与整柱指标。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "申请公开",
+      "topics": [
+        "silica",
+        "beads"
+      ],
+      "number": "CN113318714A",
+      "credit": "发明人（部分） 薛昆鹏、任兴发、屠炳芳、李良翔"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_e3e07dc9284d",
+    "date": "2021-06-20",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Scalable synthesis of monodisperse and recyclable sulphonated polystyrene microspheres for sustainable elimination of heavy metals in wastewater",
+    "sum": "该文面向吸附应用，适合对照放大证据和回收表现。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Environmental Technology",
+    "url": "https://doi.org/10.1080/09593330.2021.1936200",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "导电微球",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Yuhan Zhang, Kai Chen, Bin Gong, Yurong Yin, Shaoqi Zhou, Kaijun Xiao",
+      "doi": "10.1080/09593330.2021.1936200",
+      "journal": "Environmental Technology"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "可回收磺化聚苯乙烯微球的放大与废水重金属去除",
+      "card_summary": "该文面向吸附应用，适合对照放大证据和回收表现。",
+      "abstract_zh": "该文面向吸附应用，适合对照放大证据和回收表现。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "ps",
+        "beads"
+      ],
+      "credit": "",
+      "doi": "10.1080/09593330.2021.1936200"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_2c7deab23d2a",
@@ -17777,6 +21252,255 @@
     "updated": 1796635485842
   },
   {
+    "id": "item_8785283b97fb",
+    "date": "2021-05-01",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Stability Improvement Methods and Application Progress of Metal-Organic Frameworks",
+    "sum": "核对不同材料的稳定性测试条件，避免直接比较不同口径的数字。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Journal of Physics: Conference Series",
+    "url": "https://doi.org/10.1088/1742-6596/1939/1/012051",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "金属有机框架"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "FuKang Luo",
+      "doi": "10.1088/1742-6596/1939/1/012051",
+      "journal": "Journal of Physics: Conference Series"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "金属有机框架稳定性改进与应用进展",
+      "card_summary": "核对不同材料的稳定性测试条件，避免直接比较不同口径的数字。",
+      "abstract_zh": "核对不同材料的稳定性测试条件，避免直接比较不同口径的数字。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "mof"
+      ],
+      "credit": "",
+      "doi": "10.1088/1742-6596/1939/1/012051"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_24f5dcb40a51",
+    "date": "2021-03-30",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Continuous synthesis of monodisperse silica microspheres over 1 μm size",
+    "sum": "可与间歇方案比较尺寸范围、连续运行时间和产量单位。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Journal of Flow Chemistry",
+    "url": "https://doi.org/10.1007/s41981-021-00157-2",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "二氧化硅微球",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Shian Fei, Yaheng Zhang, Jie Zhang, Zhiyong Tang, Qing Wu",
+      "doi": "10.1007/s41981-021-00157-2",
+      "journal": "Journal of Flow Chemistry"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "大于一微米的单分散二氧化硅微球连续合成",
+      "card_summary": "可与间歇方案比较尺寸范围、连续运行时间和产量单位。",
+      "abstract_zh": "可与间歇方案比较尺寸范围、连续运行时间和产量单位。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "silica",
+        "equip"
+      ],
+      "credit": "",
+      "doi": "10.1007/s41981-021-00157-2"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_3a161432d954",
+    "date": "2021-03-30",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Preparation of monodisperse polystyrene microspheres with different functional groups using soap-free emulsion polymerization",
+    "sum": "可作为基球表面差异的研究参考。导电性需要另查金属化后的数据。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Colloid and Polymer Science",
+    "url": "https://doi.org/10.1007/s00396-021-04830-9",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "导电微球",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Binbin Yang, Lu Xu, Yang Liu, Baijun Liu, Mingyao Zhang",
+      "doi": "10.1007/s00396-021-04830-9",
+      "journal": "Colloid and Polymer Science"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "不同官能团单分散聚苯乙烯微球的无皂乳液聚合研究",
+      "card_summary": "可作为基球表面差异的研究参考。导电性需要另查金属化后的数据。",
+      "abstract_zh": "可作为基球表面差异的研究参考。导电性需要另查金属化后的数据。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "ps",
+        "beads"
+      ],
+      "credit": "",
+      "doi": "10.1007/s00396-021-04830-9"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_f75da4a6ee3d",
+    "date": "2021-02-08",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Ordered Mesoporous Microcapsules from Double Emulsion Confined Block Copolymer Self-Assembly",
+    "sum": "重点看壳体孔结构与整体胶囊尺寸分别如何表征。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "ACS Nano",
+    "url": "https://doi.org/10.1021/acsnano.1c00068",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "微胶囊"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Jörg G. Werner, Hyomin Lee, Ulrich Wiesner, David A. Weitz",
+      "doi": "10.1021/acsnano.1c00068",
+      "journal": "ACS Nano"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "双乳液限域自组装形成有序介孔微胶囊",
+      "card_summary": "重点看壳体孔结构与整体胶囊尺寸分别如何表征。",
+      "abstract_zh": "重点看壳体孔结构与整体胶囊尺寸分别如何表征。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "cap"
+      ],
+      "credit": "",
+      "doi": "10.1021/acsnano.1c00068"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_f78c2cf95379",
+    "date": "2020-12-10",
+    "fetched_date": "2026-12-14",
+    "col": "topic",
+    "title": "Microfluidic Fabrication of Structure-Controlled Chitosan Microcapsules via Interfacial Cross-Linking of Droplet Templates",
+    "sum": "可对比成形前液滴和最终胶囊的结构差异。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "ACS Applied Materials &amp; Interfaces",
+    "url": "https://doi.org/10.1021/acsami.0c14656",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "微胶囊",
+      "工艺与设备",
+      "学者追踪",
+      "谢锐",
+      "褚良银"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Xiao-Ting Mu, Yao Li, Xiao-Jie Ju, Xiu-Lan Yang, Rui Xie, Wei Wang, Zhuang Liu, Liang-Yin Chu",
+      "doi": "10.1021/acsami.0c14656",
+      "journal": "ACS Applied Materials &amp; Interfaces"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "液滴模板界面交联与壳聚糖微胶囊结构控制",
+      "card_summary": "可对比成形前液滴和最终胶囊的结构差异。",
+      "abstract_zh": "可对比成形前液滴和最终胶囊的结构差异。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "cap",
+        "equip"
+      ],
+      "credit": "署名匹配 谢锐、褚良银",
+      "doi": "10.1021/acsami.0c14656"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_c98b43744497",
     "date": "2020-10-30",
     "fetched_date": "2026-12-07",
@@ -17819,6 +21543,106 @@
     },
     "created": 1796635625711,
     "updated": 1796635625711
+  },
+  {
+    "id": "item_3262f9e81dd7",
+    "date": "2020-09-09",
+    "fetched_date": "2026-12-14",
+    "col": "topic",
+    "title": "Continuous-flow synthesis of (E)-2-Hexenal intermediates using a two-stage microreactor system",
+    "sum": "阅读时区分每级功能、级间衔接和系统总体效率。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Journal of Flow Chemistry",
+    "url": "https://doi.org/10.1007/s41981-020-00112-7",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "工艺与设备",
+      "学者追踪",
+      "骆广生"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Jian Deng, Pengcheng Zou, Kai Wang, Guangsheng Luo",
+      "doi": "10.1007/s41981-020-00112-7",
+      "journal": "Journal of Flow Chemistry"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "两级微反应器系统中的连续流中间体合成",
+      "card_summary": "阅读时区分每级功能、级间衔接和系统总体效率。",
+      "abstract_zh": "阅读时区分每级功能、级间衔接和系统总体效率。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "equip"
+      ],
+      "credit": "署名匹配 骆广生",
+      "doi": "10.1007/s41981-020-00112-7"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_c8ed63af34af",
+    "date": "2020-02-13",
+    "fetched_date": "2026-12-14",
+    "col": "topic",
+    "title": "Kinetics determination of fast exothermic reactions with infrared thermography in a microreactor",
+    "sum": "适合查看温度测量位置与动力学数据的关联。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Journal of Flow Chemistry",
+    "url": "https://doi.org/10.1007/s41981-019-00071-8",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "工艺与设备",
+      "学者追踪",
+      "骆广生"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Chaoyu Zhang, Jisong Zhang, Guangsheng Luo",
+      "doi": "10.1007/s41981-019-00071-8",
+      "journal": "Journal of Flow Chemistry"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "微反应器中快速放热反应的红外热成像测量",
+      "card_summary": "适合查看温度测量位置与动力学数据的关联。",
+      "abstract_zh": "适合查看温度测量位置与动力学数据的关联。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "equip"
+      ],
+      "credit": "署名匹配 骆广生",
+      "doi": "10.1007/s41981-019-00071-8"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   },
   {
     "id": "item_526f168cb63b",
@@ -17883,6 +21707,193 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_a9274feb32a9",
+    "date": "2019-05-31",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "一种浸润性引导的微胶囊的制备方法及其应用",
+    "sum": "关注表面浸润性与胶囊形态之间的对应关系，核对原文给出的结构图及应用条件。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN106140037B/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "授权公告",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "微胶囊"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "一种浸润性引导的微胶囊的制备方法及其应用",
+      "card_summary": "关注表面浸润性与胶囊形态之间的对应关系，核对原文给出的结构图及应用条件。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "关注表面浸润性与胶囊形态之间的对应关系，核对原文给出的结构图及应用条件。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "授权公告",
+      "topics": [
+        "cap"
+      ],
+      "number": "CN106140037B",
+      "credit": "发明人（部分） 赵远锦、商珞然、刘玮、程瑶"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_b7625dc53a21",
+    "date": "2019-01-04",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "一种自修复微胶囊的微流控制备装置及其制备方法和应用",
+    "sum": "面向自修复材料的微胶囊装置。适合查阅装置图、胶囊完整性及修复效果对照。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN109126652A/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "申请公开",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "微胶囊",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "一种自修复微胶囊的微流控制备装置及其制备方法和应用",
+      "card_summary": "面向自修复材料的微胶囊装置。适合查阅装置图、胶囊完整性及修复效果对照。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "面向自修复材料的微胶囊装置。适合查阅装置图、胶囊完整性及修复效果对照。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "申请公开",
+      "topics": [
+        "cap",
+        "equip"
+      ],
+      "number": "CN109126652A",
+      "credit": "发明人（部分） 陈永平、赵远锦、孙美美、高崴"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_67e278d3a8c6",
+    "date": "2018-03-13",
+    "fetched_date": "2026-12-14",
+    "col": "topic",
+    "title": "Trojan‐Horse‐Like Stimuli‐Responsive Microcapsules",
+    "sum": "从结构示意、响应条件和释放证据三方面阅读。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Advanced Science",
+    "url": "https://doi.org/10.1002/advs.201700960",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "微胶囊",
+      "学者追踪",
+      "谢锐",
+      "褚良银"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Chuan‐Lin Mou, Wei Wang, Zhi‐Lu Li, Xiao‐Jie Ju, Rui Xie, Nan‐Nan Deng, Jie Wei, Zhuang Liu, Liang‐Yin Chu",
+      "doi": "10.1002/advs.201700960",
+      "journal": "Advanced Science"
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "刺激响应型微胶囊的嵌套结构设计",
+      "card_summary": "从结构示意、响应条件和释放证据三方面阅读。",
+      "abstract_zh": "从结构示意、响应条件和释放证据三方面阅读。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "cap"
+      ],
+      "credit": "署名匹配 谢锐、褚良银",
+      "doi": "10.1002/advs.201700960"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_e56e44f82652",
+    "date": "2017-09-29",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "一种单分散聚苯乙烯微球及其制备方法与应用",
+    "sum": "聚苯乙烯基球方向。先看粒径分布和批次差异，不能从基球的单分散性直接推断镀层性能。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN107216421A/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "申请公开",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "导电微球",
+      "微球材料"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "一种单分散聚苯乙烯微球及其制备方法与应用",
+      "card_summary": "聚苯乙烯基球方向。先看粒径分布和批次差异，不能从基球的单分散性直接推断镀层性能。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "聚苯乙烯基球方向。先看粒径分布和批次差异，不能从基球的单分散性直接推断镀层性能。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "申请公开",
+      "topics": [
+        "ps",
+        "beads"
+      ],
+      "number": "CN107216421A",
+      "credit": "发明人（部分） 朱新远、陈蕊、李蕊"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
     "id": "item_dbaefdca36b2",
     "date": "2017-04-24",
     "col": "company",
@@ -17912,5 +21923,139 @@
     },
     "created": 1796631940051,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_d2868aa66f4a",
+    "date": "2016-12-14",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "一种规模化制备液滴的微流控模块",
+    "sum": "规模化制滴模块。可对照并联结构图，查看产量按单通道还是整机统计，以及不同通道的均一性。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN106215990A/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "申请公开",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "一种规模化制备液滴的微流控模块",
+      "card_summary": "规模化制滴模块。可对照并联结构图，查看产量按单通道还是整机统计，以及不同通道的均一性。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "规模化制滴模块。可对照并联结构图，查看产量按单通道还是整机统计，以及不同通道的均一性。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "申请公开",
+      "topics": [
+        "equip"
+      ],
+      "number": "CN106215990A",
+      "credit": "发明人（部分） 张莉、韩腾腾、宣晋、徐宏"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_beba4e7e4347",
+    "date": "2015-09-09",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "一种多孔金属有机框架材料的微通道化学制备方法",
+    "sum": "微通道路线与间歇制备可从产物结构、连续运行时长和后处理三个方面比较，注意产量的时间口径。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN104892404A/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "申请公开",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "金属有机框架",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "一种多孔金属有机框架材料的微通道化学制备方法",
+      "card_summary": "微通道路线与间歇制备可从产物结构、连续运行时长和后处理三个方面比较，注意产量的时间口径。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "微通道路线与间歇制备可从产物结构、连续运行时长和后处理三个方面比较，注意产量的时间口径。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "申请公开",
+      "topics": [
+        "mof",
+        "equip"
+      ],
+      "number": "CN104892404A",
+      "credit": "发明人（部分） 王树东、孙天军、胡江亮、任新宇"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
+  },
+  {
+    "id": "item_86b51e632779",
+    "date": "2013-01-09",
+    "fetched_date": "2026-12-14",
+    "col": "patent",
+    "title": "各向异性导电胶膜用复合导电粒子及制备方法",
+    "sum": "各向异性导电胶膜采用复合导电粒子。对比不同资料时，把粒子本体导电性与压合后的连接电阻分开记录。 文献类型以该公开号为准，当前法律状态另查。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "中国专利文献",
+    "url": "https://patents.google.com/patent/CN102176337B/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "授权公告",
+    "tags": [
+      "项目追踪",
+      "专利",
+      "导电微球"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "各向异性导电胶膜用复合导电粒子及制备方法",
+      "card_summary": "各向异性导电胶膜采用复合导电粒子。对比不同资料时，把粒子本体导电性与压合后的连接电阻分开记录。 文献类型以该公开号为准，当前法律状态另查。",
+      "abstract_zh": "各向异性导电胶膜采用复合导电粒子。对比不同资料时，把粒子本体导电性与压合后的连接电阻分开记录。 文献类型以该公开号为准，当前法律状态另查。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "授权公告",
+      "topics": [
+        "ps"
+      ],
+      "number": "CN102176337B",
+      "credit": "发明人（部分） 高红、马健、陈旭"
+    },
+    "created": 1797215370133,
+    "updated": 1797215370133
   }
 ]

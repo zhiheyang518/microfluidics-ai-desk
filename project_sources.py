@@ -8,9 +8,9 @@ import urllib.parse as url
 import xml.etree.ElementTree as ET
 
 CN = dt.timezone(dt.timedelta(hours=8))
-TOPIC = re.compile(r'微流控|微液滴|微全流控|微通道反应|微反应|微球制备|微球材料|光电微球|超低阿尔法微球|单分散微球|导电微球|聚苯乙烯微球|二氧化硅微球|微胶囊|相变微囊|灭火微囊|金属有机框架|金属有机骨架|\bMOFs?\b', re.I)
+TOPIC = re.compile(r'微流控|器官芯片|液滴微流控|微液滴|微全流控|微通道反应|微反应|微球制备|微球材料|光电微球|超低阿尔法微球|单分散微球|导电微球|导电金球|各向异性导电膜|间隔物微球|聚苯乙烯微球|二氧化硅微球|微胶囊|相变微囊|灭火微囊|金属有机框架|金属有机骨架|MOFs?材料|\bMOFs?\b', re.I)
 BID = re.compile(r'招标|采购|磋商|询价|竞价|中标|中选|比选|成交|更正|终止|废标|流标|失败公告|遴选')
-APPLICATION = re.compile(r'量产|产业化|投产|生产线|商业化|落地|中试|规模化|供应链|应用于|设备应用|签约|国产化|灭火|热管理|试生产|交付|获批上市|导入客户')
+APPLICATION = re.compile(r'量产|产业化|投产|生产线|商业化|落地|中试|规模化|供应链|应用于|设备应用|签约|国产化|灭火|热管理|试生产|交付|获批上市|导入客户|国产替代|客户验证|商业供货')
 SKIP = re.compile(r'市场规模|趋势报告|市场展望|论坛|展会预告|手帕|文创|活动预告|综述|招商加盟|培训班|报告会')
 LISTS = [
     ('华东理工大学 · 采购意向', 'https://czzx.ecust.edu.cn/exposure1/index.chtml', 'bid', r'/exposure1/\d+\.chtml$'),
@@ -24,6 +24,17 @@ LISTS = [
     ('深圳先进院', 'https://siat.cas.cn/siatxww/kyjz/', 'industry', r'/kyjz/\d+/t\d+_\d+\.html$'),
 ]
 NEWS = ['微流控','MOF材料','微胶囊 应用','二氧化硅微球','导电微球','微球 量产']
+EXTRA_NEWS = [
+    ('industry','各向异性导电膜 国产化'), ('industry','间隔物微球'),
+    ('industry','金属有机框架 产业化'), ('industry','微反应器 产业化'),
+    ('funding','微流控 融资'), ('funding','单分散微球 融资'),
+    ('funding','微胶囊 融资'), ('funding','微反应器 融资'),
+    ('patent','微流控芯片 专利'), ('patent','导电微球 专利'),
+    ('patent','二氧化硅微球 专利'), ('patent','微胶囊 专利'),
+]
+LABELS = {'bid':'采购招标', 'industry':'产业应用', 'funding':'融资', 'patent':'专利'}
+FUNDING = re.compile(r'完成.{0,25}融资|获.{0,20}融资|入股|领投')
+PATENT = re.compile(r'申请.{0,35}专利|获.{0,35}专利|取得.{0,35}专利|专利授权')
 NEWS_BASE = 'https://news.google.com/rss/search?'
 def clean(s):
     return ' '.join(html.unescape(re.sub('<[^>]*>', ' ', s)).split())
@@ -78,7 +89,7 @@ def listing(raw, source, today):
         raise ValueError('未识别到有日期的公告列表')
     return count,hits
 
-def news(raw,today):
+def news(raw,today,kind="industry"):
     root=ET.fromstring(unpack(raw))
     if root.find('channel') is None:
         raise ValueError('返回内容不是新闻订阅')
@@ -90,14 +101,15 @@ def news(raw,today):
         link=row.findtext('link') or ''
         if not link.startswith('https://news.google.com/') or not TOPIC.search(title):
             continue
-        if SKIP.search(title) or not APPLICATION.search(title):
+        category = 'funding' if FUNDING.search(title) else 'patent' if PATENT.search(title) else 'industry' if APPLICATION.search(title) else None
+        if SKIP.search(title) or category != kind:
             continue
         try:
             iso=email.utils.parsedate_to_datetime(row.findtext('pubDate')).astimezone(CN).date().isoformat()
         except (ValueError,TypeError,AttributeError,OverflowError):
             continue
         if active_date(iso,today):
-            hits.append((iso,title,name,link,'industry','媒体线索'))
+            hits.append((iso,title,name,link,kind,'媒体线索'))
     return len(rows),sorted(hits,reverse=True)[:5]
 
 def make_item(record,stable_id,now,extra=None):
@@ -105,10 +117,12 @@ def make_item(record,stable_id,now,extra=None):
     meta={'kind':kind,'origin':origin,**(extra or {})}
     note=meta.pop('summary','') or ('按公告标题收录。预算、投标截止时间和后续变更请核对原发布页。'
                                   if kind=='bid' else '应用线索，点击原文核对实际产品、应用对象及量产阶段。')
+    if origin=='媒体线索' and kind in ('funding','patent') and not extra:
+        note = ('融资报道，轮次和资金用途请查公司披露。' if kind=='funding' else '专利报道，申请、公开与授权请查专利原文。')
     stamp=int(now.timestamp()*1000)
-    return dict(id=stable_id(link),date=day,fetched_date=now.date().isoformat(),col='company',
+    return dict(id=stable_id(link),date=day,fetched_date=now.date().isoformat(),col=kind if kind in ('patent','funding') else 'company',
                 title=title,sum=note,full_text='',nature='线索',verify='warn',src=src,url=link,
-                pdf_url='',code_url='',rel=origin,tags=['项目追踪','采购招标' if kind=='bid' else '产业应用'],
+                pdf_url='',code_url='',rel=origin,tags=['项目追踪',LABELS[kind]],
                 star=False,read=False,done=False,notes='',paper={},source_type='project',
                 ai={'title_zh':title,'card_summary':note,'abstract_zh':note,'model':'公开来源摘要'},
                 project=meta,created=stamp,updated=stamp)
@@ -138,7 +152,7 @@ def collect(get,stable_id,excluded):
         logs.append(log)
     for source in LISTS:
         collect_one(source[0],source[1],lambda raw:listing(raw,source,today))
-    for q in NEWS:
+    for kind,q in [('industry',term) for term in NEWS]+EXTRA_NEWS:
         link=NEWS_BASE+url.urlencode({'q':q,'hl':'zh-CN','gl':'CN','ceid':'CN:zh-Hans'})
-        collect_one('产业新闻 · '+q,link,lambda raw:news(raw,today))
+        collect_one(LABELS[kind]+' · '+q,link,lambda raw:news(raw,today,kind))
     return items,logs

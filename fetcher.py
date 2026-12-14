@@ -2710,6 +2710,8 @@ def merge_items(existing: list[dict], incoming: list[dict], max_keep: int = 600)
         )
         if match:
             # 保留用户个人状态（星标、已读、笔记、AI精读、核验状态），只补全缺失的全文/PDF/引用数
+            if inc.get("project") and not match.get("project"):
+                match["project"] = copy.deepcopy(inc["project"])
             if not match.get("full_text") and inc.get("full_text"):
                 match["full_text"] = inc["full_text"]
             if not match.get("pdf_url") and inc.get("pdf_url"):
@@ -2736,7 +2738,7 @@ def merge_items(existing: list[dict], incoming: list[dict], max_keep: int = 600)
         pinned = [x for x in merged if x.get("star") or x.get("notes") or x.get("source_type") in (None, "manual") or x.get("col") in ("learn", "todo")]
         # 保留最近的专项线索，避免低频的采购公告被通用论文挤出。
         pinned_ids = {x["id"] for x in pinned}
-        for kind, limit in (("bid", 65), ("industry", 55)):
+        for kind, limit in (("bid", 65), ("industry", 90), ("patent", 75), ("funding", 55), ("paper", 120)):
             keep = [x for x in merged if x["id"] not in pinned_ids and (x.get("project") or {}).get("kind") == kind]
             selected = keep[:max(0,min(limit,max_keep-len(pinned)))]
             pinned.extend(selected)
