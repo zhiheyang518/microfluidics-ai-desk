@@ -537,7 +537,36 @@ body.ai-open .lg-dock{opacity:0;pointer-events:none;transform:translate(-50%,16p
 .pj-d-cell.time strong{color:var(--rose)}
 .pj-d-hint{padding:9px 12px;border-radius:11px;background:var(--accent-soft);border-left:3px solid var(--accent);font-size:12.4px;line-height:1.65;color:var(--ink-2)}
 .pj-d-links{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-top:4px;border-top:1px dashed var(--hairline-soft)}
-@media(max-width:1180px){.pj-topics{grid-template-columns:repeat(4,minmax(0,1fr))}.pj-src-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* 近期动态与招采行动置顶看板 */
+.pj-pulse{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.pj-pulse-col{padding:13px 15px;border-radius:16px;background:var(--glass-strong);backdrop-filter:blur(24px) saturate(190%);-webkit-backdrop-filter:blur(24px) saturate(190%);border:1px solid var(--glass-border);box-shadow:var(--shadow-card);display:flex;flex-direction:column;gap:8px;min-width:0}
+.pj-pulse-hd{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:12px;font-weight:720;color:var(--ink)}
+.pj-pulse-hd .tag{display:inline-flex;align-items:center;gap:5px}
+.pj-pulse-hd .tag i{width:7px;height:7px;border-radius:50%;display:inline-block}
+.pj-pulse-hd .more{border:0;background:none;color:var(--accent);font-size:11.2px;font-weight:600;cursor:pointer;padding:0}
+.pj-pulse-list{display:flex;flex-direction:column;gap:6px}
+.pj-pulse-item{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;padding:6px 8px;border-radius:10px;background:var(--page-bg);border:1px solid var(--hairline-soft);text-align:left;cursor:pointer;transition:all .15s;width:100%}
+.pj-pulse-item:hover{border-color:var(--accent-border);background:var(--accent-soft)}
+.pj-pulse-item .pt{font-size:12.2px;font-weight:620;color:var(--ink);line-height:1.4;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.pj-pulse-item .pm{font-size:10.8px;color:var(--muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pj-pulse-item .pd{flex:none;font-family:var(--mono);font-size:10.5px;color:var(--muted-2);padding-top:1px}
+.pj-subbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-top:8px;border-top:1px dashed var(--hairline-soft);font-size:12px}
+.pj-note-tag{display:inline-flex;align-items:center;gap:4px;font-size:11.2px;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-border);border-radius:8px;padding:2px 8px;margin-top:2px}
+.pj-note-btn{height:26px;padding:0 8px;border-radius:8px;border:1px solid var(--hairline);background:var(--page-bg);color:var(--muted);font-size:11.5px;cursor:pointer;transition:all .15s}
+.pj-note-btn:hover,.pj-note-btn.has{border-color:var(--accent-border);color:var(--accent);background:var(--accent-soft)}
+/* K10 换算器 & 分组周报弹窗 */
+.k10-box{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0}
+.k10-card{padding:13px 15px;border-radius:14px;background:var(--page-bg);border:1px solid var(--hairline)}
+.k10-card label{display:block;font-size:11.5px;font-weight:650;color:var(--muted);margin-bottom:5px}
+.k10-card input{width:100%;padding:8px 10px;border-radius:9px;border:1px solid var(--hairline);background:var(--glass-strong);color:var(--ink);font-size:16px;font-weight:700;font-family:var(--mono);outline:none}
+.k10-card input:focus{border-color:var(--accent)}
+.k10-presets{display:flex;gap:5px;flex-wrap:wrap;margin-top:7px}
+.k10-presets button{border:1px solid var(--hairline);background:var(--glass-strong);color:var(--ink-2);border-radius:99px;padding:2px 9px;font-size:11px;font-weight:600;cursor:pointer}
+.k10-presets button:hover{border-color:var(--accent-border);color:var(--accent);background:var(--accent-soft)}
+.k10-summary{padding:12px 15px;border-radius:14px;background:linear-gradient(135deg,var(--accent-soft),var(--glass-strong));border:1px solid var(--accent-border);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:10px 0}
+.k10-summary strong{font-size:20px;color:var(--accent);font-family:var(--mono)}
+.brief-pre{width:100%;min-height:280px;padding:12px 14px;border-radius:12px;border:1px solid var(--hairline);background:var(--page-bg);color:var(--ink);font-family:var(--mono);font-size:12.2px;line-height:1.65;resize:vertical}
+@media(max-width:1180px){.pj-topics{grid-template-columns:repeat(4,minmax(0,1fr))}.pj-src-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pj-pulse{grid-template-columns:1fr}}
 @media(max-width:960px){.pj-grid{grid-template-columns:1fr}.pj-topics{grid-template-columns:repeat(3,minmax(0,1fr))}.pj-src-grid{grid-template-columns:1fr}}
 @media(max-width:640px){.pj-topics{grid-template-columns:repeat(2,minmax(0,1fr))}.pj-card{padding:14px 15px}.pj-kpis{gap:12px;padding:6px 12px}}
 /* 模式 B：今日早报（iOS 液态玻璃晨报 + 赛道趋势条） */
@@ -1377,37 +1406,74 @@ function renderReader(){
 const projectTopics={
   all:['全部方向',''],
   mof:['金属有机框架','MOF, 金属有机框架, 金属有机骨架, metal-organic framework, metal organic framework, UiO-66, MOF-74, MIL-53, ZIF-8'],
-  ps:['导电微球','导电微球, 导电金球, 导电粒子, 聚苯乙烯微球, PS微球, PS 微球, conductive particle, 各向异性导电, 异方性导电, anisotropic conductive, polystyrene microsphere, conductive microsphere'],
-  cap:['微胶囊','微胶囊, 微囊, 双乳液, 双乳化, microcapsul, double emulsion, phase change capsule'],
-  silica:['二氧化硅微球','二氧化硅微球, 二氧化硅纳米球, 硅胶微球, 间隔物硅球, 硅球, silica microsphere, silica sphere, silica nanoparticle, silica bead'],
+  ps:['导电微球','导电微球, 导电金球, 导电粒子, 聚苯乙烯微球, PS微球, PS 微球, conductive particle, 各向异性导电, 异方性导电, anisotropic conductive, polystyrene microsphere, conductive microsphere, 种子溶胀, 积水化学, Sekisui, Resonac, 迪睿合, Dexerials, K10'],
+  cap:['微胶囊','微胶囊, 微囊, 双乳液, 双乳化, microcapsul, double emulsion, phase change capsule, 全氟己酮, FK-5-1-12, 灭火微囊, 灭火微胶囊, 相变微囊, 触发温度'],
+  silica:['二氧化硅微球','二氧化硅微球, 二氧化硅纳米球, 硅胶微球, 间隔物硅球, 硅球, silica microsphere, silica sphere, silica nanoparticle, silica bead, Stöber, Stober, TEOS, SEM粒径统计, Cellpose'],
   beads:['微球材料','超低阿尔法微球, 光电微球, 微球材料, 单分散微球, 微球制备, 聚合物微球, 色谱填料, monodisperse microsphere'],
   equip:['工艺与设备','微通道反应, 微全流控, 器官芯片, 微液滴, 微流控芯片, 微流控组件, 光电微流控, 数字微流控, 微流控器官, 微流控操作, 微流控可视化, 微流控柔性, 微流控流式, 微球制备, 先进微球材料, 微反应, 微混合器, 微流控设备, 微球连续生产, 微球材料中试, 高通量微流控, microreactor, microfluidic production, flow reactor, scale-up']
 };
+const PROJECT_SUBTRACKS={
+  mof:[
+    ['all','全部 MOF',null],
+    ['synth','微流控/连续流合成',/微流控|连续流|连续合成|微反应|微通道|液滴|flow synthesis|continuous|microfluid|microreactor|synthesis|制备|合成/i],
+    ['device','下游器件/电池/传感',/电池|储能|传感器|电极|超级电容|光催化|催化|吸附|分离膜|battery|sensor|electrode|cataly|device/i]
+  ],
+  ps:[
+    ['all','全部导电微球',null],
+    ['core','种子溶胀/基球力学',/种子|溶胀|交联|真圆|异形|皱缩|压缩|模量|K10|K20|回复率|swelling|crosslink|polystyrene|modulus|compression/i],
+    ['acf','导电镀层/ACF连接',/镀|金属层|导电粒子|导电膜|各向异性|异方性|ACF|连接结构|封装|conductive|anisotropic/i],
+    ['overseas','海外竞品专利',/海外竞品|积水|Sekisui|Resonac|日立化成|日本化学|迪睿合|Dexerials|WO20|US\d{7}/i]
+  ],
+  cap:[
+    ['all','全部微胶囊',null],
+    ['fire','灭火微囊/热触发',/灭火|全氟己酮|FK-5-1-12|Novec|消防|热响应|触发温度|破壳|储能|fire|extinguish|perfluorohexanone/i],
+    ['pcm','相变热管理 PCM',/相变|热管理|储热|潜热|DSC|phase change|PCM|thermal/i],
+    ['uv','同轴/UV双乳化',/双乳|同轴|紫外|光固化|壳层|包封|核壳|double emulsion|coaxial|UV|photopolymer|core-shell/i]
+  ],
+  silica:[
+    ['all','全部硅球',null],
+    ['nano','纳米低杂质(Stöber)',/纳米|Stöber|Stober|溶胶|凝胶|TEOS|低杂质|电子封装|填料|色谱|nano|sol-gel|impurity/i],
+    ['large','大尺寸(>100μm/微流控)',/大尺寸|微流控|液滴|单乳|TMOS|EM90|开裂|间隔物|盒厚|microfluid|droplet|spacer|100\s*μm|100\s*um/i],
+    ['sem','SEM 粒径统计工具',/SEM|显微|粒径统计|分割|Cellpose|OpenCV|scikit|segmentation|microscopy|particle size/i]
+  ],
+  equip:[
+    ['all','全部工艺设备',null],
+    ['chip','微流控芯片/通道',/芯片|微通道|玻璃基|PDMS|光刻|微液滴|chip|channel|droplet/i],
+    ['scale','模块/并行放大',/放大|并行|多通道|通量|中试|连续生产|微反应|微混合|scale-up|throughput|microreactor|continuous/i],
+    ['sys','整机/自动化系统',/系统|设备|实验台|装置|联用|流式|可视化|采购|招标|system|instrument|platform|automation/i]
+  ]
+};
+const PROJ_NOISE_RE=/展会咨询|展会预告|展览会|开讲啦|大讲堂|论坛预告|会议通知|培训班|招商加盟/;
 const projectKinds=['全部类型','产业应用','采购招标','论文','专利','融资','重点学者'];
 const projectKey='aimf_projects_v1';
 let prefs={};
 try{prefs=JSON.parse(localStorage.getItem(projectKey))||{}}catch{}
-const track={id:Object.hasOwn(projectTopics,prefs.id)?prefs.id:'all',kind:0,days:0,limit:12,bid:'all',
-  view:prefs.view==='list'?'list':'grid',showSources:false,
-  terms:new Map(Object.entries(prefs.terms||{})),marks:new Map(Object.entries(prefs.marks||{})),saved:false};
+const track={id:Object.hasOwn(projectTopics,prefs.id)?prefs.id:'all',sub:'all',kind:0,days:0,limit:12,bid:'all',
+  view:prefs.view==='list'?'list':'grid',noNoise:prefs.noNoise!==false,showSources:false,
+  terms:new Map(Object.entries(prefs.terms||{})),marks:new Map(Object.entries(prefs.marks||{})),notes:new Map(Object.entries(prefs.notes||{})),saved:false};
 function storeProjects(){
   try{
-    localStorage.setItem(projectKey,JSON.stringify({id:track.id,view:track.view,terms:Object.fromEntries(track.terms),marks:Object.fromEntries(track.marks)}));
+    localStorage.setItem(projectKey,JSON.stringify({id:track.id,view:track.view,noNoise:track.noNoise,terms:Object.fromEntries(track.terms),marks:Object.fromEntries(track.marks),notes:Object.fromEntries(track.notes)}));
   }catch{toast('浏览器无法保存，本次修改仅在当前页面有效',true)}
 }
 const projectTerms=id=>track.terms.get(id)??projectTopics[id][1];
 const projectNorm=s=>String(s).normalize('NFKC').toLowerCase().replace(/[‐‑‒–—]/g,'-').replace(/\s+/g,' ').trim();
 const splitTerms=s=>[...new Set(String(s).split(/[,，、;；\n]/).map(x=>x.trim()).filter(Boolean))];
-function projectList(counts){
-  const end=Date.parse(today()),start=track.days?end-(track.days-1)*864e5:0;
+function projectList(counts,opts={}){
+  const ignoreSub=!!opts.ignoreSub;
+  const end=Date.parse(today()),start=(opts.days!=null?opts.days:track.days)?end-((opts.days!=null?opts.days:track.days)-1)*864e5:0;
+  const wantId=opts.id??track.id,wantKind=opts.kind??track.kind,wantBid=opts.bid??track.bid;
   const rows=[],seen=new Set();
   const groups=Object.keys(projectTopics).filter(id=>id!=='all')
     .map(id=>[id,projectTopics[id][0],splitTerms(projectTerms(id)).map(word=>[word,projectNorm(word)])]);
+  const subList=PROJECT_SUBTRACKS[wantId]||null;
   for(const it of S.items){
     const date=Date.parse(it.date);
-    if(!Number.isFinite(date)||date<start||date>end||!matchQ(it,S.q))continue;
-    const title=projectNorm(it.title+' '+zhTitle(it));
-    const text=projectNorm([title,it.sum.slice(0,500),zhCard(it).slice(0,500),it.src,it.paper.authors,...it.tags].join(' '));
+    if(!Number.isFinite(date)||date<start||date>end||(!opts.ignoreQ&&!matchQ(it,S.q)))continue;
+    const rawTitle=it.title+' '+zhTitle(it);
+    if(track.noNoise&&!it.project&&PROJ_NOISE_RE.test(rawTitle))continue;
+    const title=projectNorm(rawTitle);
+    const text=projectNorm([title,it.sum.slice(0,500),zhCard(it).slice(0,500),it.src,it.paper.authors,...it.tags,(it.project?.origin||''),(it.project?.assignee||'')].join(' '));
     const topics=[],hits=[];
     for(const [id,label,terms] of groups){
       const curated=Array.isArray(it.project?.topics)&&!track.terms.has(id);
@@ -1415,7 +1481,7 @@ function projectList(counts){
       const term=terms.find(([,w])=>w==='mof'||w==='mofs'?/\bmofs?\b/.test(text):text.includes(w));
       if(curated||term){
         topics.push(id);
-        if(track.id==='all'||track.id===id)hits.push(label+(term?' · '+term[0]:''));
+        if(wantId==='all'||wantId===id)hits.push(label+(term?' · '+term[0]:''));
       }
     }
     if(!topics.length&&!it.project)continue;
@@ -1423,25 +1489,32 @@ function projectList(counts){
     const kinds=[0],signal=title+' '+it.sum.slice(0,180);
     if(it.project?.kind==='industry'||(!it.project&&!isPaper(it)&&/产业化|量产|商业化|投产|中试|示范线|连续生产|产能|投用|落地应用|商业订单|规模化生产|commerciali[sz]|industrial production/i.test(signal)))kinds.push(1);
     if(it.project?.kind==='bid'||(!it.project&&/招标|采购公告|采购意向|采购项目|询价|招投标|中标|成交公告|竞价公告|招采|招募供应商|\b(?:tender|procurement|rfq)\b/i.test(signal)))kinds.push(2);
-    if(isPaper(it))kinds.push(3);
-    if(it.project?.kind==='patent'||/专利|\bpatent\b/i.test(title))kinds.push(4);
-    if(it.project?.kind==='funding'||/融资|募资|领投/.test(title))kinds.push(5);
+    if(isPaper(it)||it.project?.kind==='paper')kinds.push(3);
+    if(it.project?.kind==='patent'||it.col==='patent'||/专利|\bpatent\b/i.test(title))kinds.push(4);
+    if(it.project?.kind==='funding'||it.col==='funding'||/融资|募资|领投/.test(title))kinds.push(5);
     if(it.col==='topic'||it.tags.includes('学者追踪'))kinds.push(6);
     const mark=track.marks.get(it.id);
-    if(track.saved&&mark!=='有用')continue;
+    if(!opts.ignoreSaved&&track.saved&&mark!=='有用')continue;
     const key=it.project?it.id:projectNorm(it.title);
     if(seen.has(key))continue;
     seen.add(key);
-    const sameTopic=track.id==='all'||topics.includes(track.id);
-    const sameKind=kinds.includes(track.kind)&&(track.kind!==2||track.bid==='all'||bidStatus(it)[0]===track.bid);
+    const sameTopic=wantId==='all'||topics.includes(wantId);
+    const sameKind=kinds.includes(wantKind)&&(wantKind!==2||wantBid==='all'||bidStatus(it)[0]===wantBid);
     if(counts){
       if(sameKind)for(const id of ['all',...topics])counts.ids[id]++;
       if(sameTopic)for(const k of kinds)counts.kinds[k]++;
+      if(sameTopic&&sameKind&&subList&&counts.subs){
+        for(const [sk,,re] of subList){if(!re||re.test(rawTitle+' '+zhCard(it)+' '+(it.tags||[]).join(' ')+' '+(it.project?.origin||'')+' '+(it.project?.assignee||'')))counts.subs[sk]=(counts.subs[sk]||0)+1;}
+      }
     }
     if(!sameTopic||!sameKind)continue;
-    rows.push({it,hits,kinds,mark});
+    if(!ignoreSub&&subList&&track.sub!=='all'){
+      const subObj=subList.find(s=>s[0]===track.sub);
+      if(subObj&&subObj[2]&&!subObj[2].test(rawTitle+' '+zhCard(it)+' '+(it.tags||[]).join(' ')+' '+(it.project?.origin||'')+' '+(it.project?.assignee||'')))continue;
+    }
+    rows.push({it,hits,kinds,mark,topics});
   }
-  const rank=r=>r.mark==='无关'?-1:track.kind===2&&['check','plan','change'].includes(bidStatus(r.it)[0])?2:0;
+  const rank=r=>r.mark==='无关'?-1:wantKind===2&&['check','plan','change'].includes(bidStatus(r.it)[0])?2:0;
   return rows.sort((a,b)=>rank(b)-rank(a)||b.it.date.localeCompare(a.it.date));
 }
 function projectSourceInfo(){
@@ -1599,8 +1672,34 @@ const projectHints={
   beads:'先按材质和用途分组，再比较粒径、分布、形貌与批间差异。中试平台揭牌不等于已经稳定量产。',
   equip:'比较设备时先区分芯片、模块和整机。关心放大能力时，可查单通道与整机产量、运行时长以及停机记录。'
 };
+function renderProjectPulse(){
+  const allProj=projectList(null,{id:'all',kind:0,days:0,ignoreSub:true,ignoreSaved:true,ignoreQ:true});
+  const activeBids=allProj.filter(r=>r.kinds.includes(2)&&['check','plan','change'].includes(bidStatus(r.it)[0])).slice(0,3);
+  const resBids=allProj.filter(r=>r.kinds.includes(2)&&bidStatus(r.it)[0]==='result').slice(0,3);
+  const cutoff30=Date.parse(today())-30*864e5;
+  const fresh=allProj.filter(r=>Date.parse(r.it.date)>=cutoff30&&!r.kinds.includes(2)&&r.mark!=='无关').slice(0,3);
+  const rowBtn=(r,sub)=>`<button class="pj-pulse-item" data-act="proj-read" data-id="${esc(r.it.id)}">
+    <div style="min-width:0;flex:1"><div class="pt">${esc(zhTitle(r.it))}</div><div class="pm">${esc(sub)}</div></div>
+    <span class="pd">${esc((r.it.date||'').slice(5))}</span>
+  </button>`;
+  return `<section class="pj-pulse" aria-label="近期动态与招采行动看板">
+    <div class="pj-pulse-col">
+      <div class="pj-pulse-hd"><span class="tag"><i style="background:var(--green)"></i>在招 / 意向 / 变更商机</span><button class="more" data-act="proj-pulse-bid" data-v="check">查看全部 →</button></div>
+      <div class="pj-pulse-list">${activeBids.length?activeBids.map(r=>rowBtn(r,`${bidStatus(r.it)[1]} · ${r.it.src}`)).join(''):'<div class="muted small" style="padding:8px 2px">当前暂无未截止的在招公告（可点右侧查看历史与中标参考）</div>'}</div>
+    </div>
+    <div class="pj-pulse-col">
+      <div class="pj-pulse-hd"><span class="tag"><i style="background:#7c3aed"></i>最新中标结果参考</span><button class="more" data-act="proj-pulse-bid" data-v="result">看报价与供应商 →</button></div>
+      <div class="pj-pulse-list">${resBids.length?resBids.map(r=>rowBtn(r,[r.it.project?.amount,r.it.project?.supplier,r.it.src].filter(Boolean).join(' · ')||r.it.src)).join(''):'<div class="muted small">暂无中标记录</div>'}</div>
+    </div>
+    <div class="pj-pulse-col">
+      <div class="pj-pulse-hd"><span class="tag"><i style="background:var(--accent)"></i>近 30 天新增高信号动态</span><button class="more" data-act="proj-days" data-v="30">只看近 30 天 →</button></div>
+      <div class="pj-pulse-list">${fresh.length?fresh.map(r=>rowBtn(r,`${(r.hits[0]||'专项动态')} · ${r.it.src}`)).join(''):'<div class="muted small">近 30 天暂无非招采新增</div>'}</div>
+    </div>
+  </section>`;
+}
 function renderProjects(){
-  const counts={ids:Object.fromEntries(Object.keys(projectTopics).map(k=>[k,0])),kinds:projectKinds.map(()=>0)};
+  const subList=PROJECT_SUBTRACKS[track.id]||null;
+  const counts={ids:Object.fromEntries(Object.keys(projectTopics).map(k=>[k,0])),kinds:projectKinds.map(()=>0),subs:subList?Object.fromEntries(subList.map(s=>[s[0],0])):null};
   const rows=projectList(counts),shown=rows.slice(0,track.limit);
   const stat=S.items.filter(x=>x.project).length;
   const savedCnt=[...track.marks.values()].filter(v=>v==='有用').length;
@@ -1628,11 +1727,15 @@ function renderProjects(){
           <div class="pj-kpi g"><strong>${savedCnt}</strong><span>已标有用</span></div>
         </div>
         <div class="pj-actions">
+          <button class="btn btn-sm" data-act="proj-k10" title="PS微球微小压缩模量 K10 与载荷 F 双向换算器">🧮 K10 换算</button>
+          <button class="btn btn-sm" data-act="proj-brief" title="一键生成可发给各研发组的专题周报或导出试用反馈">📋 分组周报</button>
           <button class="btn btn-sm" data-act="proj-edit">${icon('target')} 关注词</button>
           <button class="btn btn-sm btn-accent" data-act="proj-export">导出清单</button>
         </div>
       </div>
     </header>
+
+    ${renderProjectPulse()}
 
     <section class="pj-topics" aria-label="项目方向筛选">
       ${Object.entries(projectTopics).map(([id,[name]])=>{
@@ -1660,10 +1763,15 @@ function renderProjects(){
             ${[[7,'7天'],[30,'30天'],[180,'半年'],[0,'全部']].map(([d,lbl])=>`<button class="pj-seg" aria-pressed="${d===track.days}" data-act="proj-days" data-v="${d}">${lbl}</button>`).join('')}
           </div>
           <button class="pj-toggle" aria-pressed="${track.saved}" data-act="proj-saved" title="只显示标记为有用的条目">★ 仅看有用</button>
-          <button class="pj-toggle src" aria-pressed="${track.showSources}" data-act="proj-sources" title="查看 27 路专项数据源日志">来源日志</button>
+          <button class="pj-toggle src" aria-pressed="${track.noNoise}" data-act="proj-nonoise" title="过滤展会预告、大讲堂等低信号通稿">🧹 去展会噪</button>
+          <button class="pj-toggle src" aria-pressed="${track.showSources}" data-act="proj-sources" title="查看专项数据源抓取日志">来源日志</button>
           <button class="pj-toggle" data-act="proj-view" title="切换双列网格 / 单列列表">${track.view==='grid'?'⊞ 双列':'☰ 列表'}</button>
         </div>
       </div>
+      ${subList?`<div class="pj-subbar">
+        <span class="muted" style="font-weight:650;margin-right:2px">${esc(projectTopics[track.id][0])}细分路线：</span>
+        ${subList.map(([sk,lbl])=>`<button class="pj-bid-pill" aria-pressed="${sk===track.sub}" data-act="proj-sub" data-v="${sk}">${esc(lbl)} <span style="opacity:.7;font-variant-numeric:tabular-nums">${counts.subs?counts.subs[sk]||0:0}</span></button>`).join('')}
+      </div>`:''}
       ${track.kind===2?`<div class="pj-bid-row">
         <span class="muted" style="font-weight:600;margin-right:2px">招采状态：</span>
         ${bidOpts.map(([k,lbl,clr])=>`<button class="pj-bid-pill" aria-pressed="${k===track.bid}" data-act="proj-bid" data-v="${k}"><i class="pj-bid-dot" style="background:${clr}"></i>${lbl}</button>`).join('')}
@@ -1672,16 +1780,17 @@ function renderProjects(){
 
     ${projectSourcesPanel()}
     ${productRefs()}
-    ${track.id!=='all'?`<aside class="pj-banner"><div><strong>${esc(projectTopics[track.id][0])} · 阅读要点：</strong>${esc(projectHints[track.id])}</div></aside>`:''}
+    ${track.id!=='all'?`<aside class="pj-banner"><div><strong>${esc(projectTopics[track.id][0])} · 阅读要点：</strong>${esc(projectHints[track.id])}</div>${track.id==='ps'?'<button class="pj-link" data-act="proj-k10">🧮 打开 K10 ↔ 载荷换算器</button>':''}</aside>`:''}
 
     <div class="pj-list-bar">
       <div><strong>${rows.length} 条匹配情报</strong> <span style="margin-left:6px">当前展示 ${shown.length} 条 · 同条资料可跨多方向</span></div>
-      <span>${track.kind===2?'招采时间为北京时间，请分开核对领标与投标截止时间':track.kind===4?'专利申请与授权分列，法律状态请核对原文':'关注词与三态标记仅保存于本机浏览器'}</span>
+      <span>${track.kind===2?'招采时间为北京时间，请分开核对领标与投标截止时间':track.kind===4?'专利申请与授权分列，法律状态请核对原文':'关注词、三态标记与短评仅保存在本机浏览器'}</span>
     </div>
 
     ${shown.length?`<div class="pj-grid ${track.view==='list'?'list':''}">
       ${shown.map(({it,hits,kinds,mark})=>{
         const mCls=mark==='有用'?'marked-ok':mark==='待核'?'marked-warn':mark==='无关'?'marked-no':'';
+        const noteTxt=track.notes.get(it.id)||'';
         const relHTML=projectRelated(it);
         const priHTML=safeUrl(it.project?.primary)?`<a class="pj-link" href="${esc(it.project.primary)}" target="_blank" rel="noopener noreferrer">原发布页 ↗</a>`:'';
         return `<article class="pj-card ${mCls}">
@@ -1693,6 +1802,7 @@ function renderProjects(){
           <button class="pj-title" data-act="proj-read" data-id="${esc(it.id)}">${esc(zhTitle(it))}</button>
           ${projectFactsHTML(it)}
           <p class="pj-sum">${renderBold(zhCard(it).slice(0,170))}${zhCard(it).length>170?'…':''}</p>
+          ${noteTxt?`<div><span class="pj-note-tag">💬 ${esc(noteTxt)}</span></div>`:''}
           ${(relHTML||priHTML)?`<div class="pj-extra-links">${relHTML}${priHTML}</div>`:''}
           <div class="pj-card-ft">
             <div class="pj-hits">${hits.slice(0,3).map(h=>`<span class="pj-hit" title="${esc(h)}">${esc(h)}</span>`).join('')}</div>
@@ -1700,6 +1810,7 @@ function renderProjects(){
               <div class="pj-triage" role="group" aria-label="价值标记">
                 ${['有用','待核','无关'].map(v=>`<button aria-pressed="${v===mark}" data-act="proj-mark" data-v="${v}" data-id="${esc(it.id)}">${v}</button>`).join('')}
               </div>
+              <button class="pj-note-btn ${noteTxt?'has':''}" data-act="proj-note" data-id="${esc(it.id)}" title="写一句试用反馈/核验备注（仅存本机）">💬</button>
               ${it.url?`<a class="pj-open" target="_blank" rel="noopener noreferrer" href="${esc(it.url)}">原文 ↗</a>`:''}
             </div>
           </div>
@@ -1707,7 +1818,7 @@ function renderProjects(){
       }).join('')}
     </div>`:`<section class="editorial-card" style="text-align:center;padding:38px 24px">
       <h3 style="margin:0 0 8px;font-size:17px">当前筛选条件下暂无匹配情报</h3>
-      <p class="muted" style="margin:0 0 16px">可放宽时间范围、切换类型，或点击「关注词」补充同义词。空结果不代表没有市场需求。</p>
+      <p class="muted" style="margin:0 0 16px">可放宽时间范围、切换细分路线，或点击「关注词」补充同义词。空结果不代表没有市场需求。</p>
       <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap">
         ${track.days?'<button class="btn" data-act="proj-days" data-v="0">查看全部日期</button>':''}
         <button class="btn btn-accent" data-act="proj-reset">重置全部筛选</button>
@@ -1716,6 +1827,118 @@ function renderProjects(){
 
     ${rows.length>shown.length?`<div class="pj-more-wrap"><button class="btn" data-act="proj-more">加载更多（剩余 ${rows.length-shown.length} 条）</button></div>`:''}
   </div></div>`;
+}
+function openK10Modal(){
+  openModal(`<div class="m-head"><h3>🧮 微球微小压缩 K 模量 ↔ 单球载荷换算器</h3><button class="ibtn" data-act="close-modal" style="margin-left:auto">${icon('x')}</button></div>
+  <div class="m-body">
+    <p class="muted small" style="margin:0 0 10px">依据岛津 MCT 系列微小压缩试验公式 <code>K = (3 / √2) · F / (S^(3/2) · R^(1/2))</code>（适用积水化学 WO2025121407A1、日本化学工业 US8124232B2 等导电微球/PS 基球专利口径对照）。</p>
+    <div class="k10-box">
+      <div class="k10-card">
+        <label>微球直径 D（μm）</label>
+        <input id="k10-d" type="number" step="0.1" min="0.1" value="5.0">
+        <div class="k10-presets"><button data-k10-d="3.0">3.0 μm</button><button data-k10-d="5.0">5.0 μm</button><button data-k10-d="10.0">10.0 μm</button></div>
+      </div>
+      <div class="k10-card">
+        <label>压缩形变率 ε（%）</label>
+        <input id="k10-e" type="number" step="1" min="1" max="60" value="10">
+        <div class="k10-presets"><button data-k10-e="10">10% (K10)</button><button data-k10-e="20">20% (K20)</button><button data-k10-e="30">30% (K30)</button></div>
+      </div>
+      <div class="k10-card">
+        <label>压缩弹性模量 K（MPa = N/mm²）</label>
+        <input id="k10-k" type="number" step="100" min="0" value="4000">
+        <div class="k10-presets"><button data-k10-k="2500">2500</button><button data-k10-k="4000">4000</button><button data-k10-k="8000">8000</button><button data-k10-k="16000">16000</button></div>
+      </div>
+      <div class="k10-card">
+        <label>对应定形变压缩载荷 F（mN）</label>
+        <input id="k10-f" type="number" step="0.05" min="0" value="1.054">
+        <div class="k10-presets"><button data-k10-f="4.0">4.0 mN</button><button data-k10-f="10.0">10.0 mN</button><button data-k10-f="15.0">15.0 mN</button></div>
+      </div>
+    </div>
+    <div class="k10-summary">
+      <div><div class="muted small">当前形变位移 S & 换算结果</div><strong id="k10-out">F = 1.054 mN　(S = 0.500 μm)</strong></div>
+      <div class="muted small" id="k10-coef">系数：F(mN) = 0.00026352 × K(MPa)</div>
+    </div>
+    <div class="pj-d-hint"><strong>口径核验提醒：</strong>① 必须严格区分<strong>未镀覆裸 PS 母球</strong>与<strong>带金属镀层导电球</strong>；② <strong>定形变载荷 Fε</strong> 与 <strong>破碎点载荷 Fb</strong> 属于不同物理事件，不可直接用 K10 线性外推 20%/30% 或破碎载荷；③ 压至仪器上限未碎属于右删失值。</div>
+  </div>
+  <div class="m-foot"><button class="btn btn-accent" data-act="close-modal">关闭</button></div>`,'wide');
+  const calc=(src)=>{
+    const D=Math.max(0.05,parseFloat($('#k10-d')?.value)||5);
+    const eps=Math.max(0.5,parseFloat($('#k10-e')?.value)||10)/100;
+    const R=(D/2)/1000, Smm=(D*eps)/1000;
+    const coef=(Math.SQRT2/3)*Math.pow(Smm,1.5)*Math.pow(R,0.5)*1000; // F(mN)/K(MPa)
+    if(src==='f'){
+      const F=Math.max(0,parseFloat($('#k10-f')?.value)||0);
+      const K=coef>0?F/coef:0;
+      if($('#k10-k'))$('#k10-k').value=Math.round(K);
+      if($('#k10-out'))$('#k10-out').textContent=`K = ${Math.round(K).toLocaleString()} MPa　(S = ${(D*eps).toFixed(3)} μm)`;
+    }else{
+      const K=Math.max(0,parseFloat($('#k10-k')?.value)||0);
+      const F=K*coef;
+      if($('#k10-f'))$('#k10-f').value=F.toFixed(3);
+      if($('#k10-out'))$('#k10-out').textContent=`F = ${F.toFixed(3)} mN　(S = ${(D*eps).toFixed(3)} μm)`;
+    }
+    if($('#k10-coef'))$('#k10-coef').textContent=`当前换算系数：F(mN) = ${coef.toFixed(8)} × K(MPa)`;
+  };
+  ['k10-d','k10-e','k10-k'].forEach(id=>$('#'+id)?.addEventListener('input',()=>calc('k')));
+  $('#k10-f')?.addEventListener('input',()=>calc('f'));
+  $$('[data-k10-d]').forEach(b=>b.onclick=()=>{$('#k10-d').value=b.dataset.k10D;calc('k');});
+  $$('[data-k10-e]').forEach(b=>b.onclick=()=>{$('#k10-e').value=b.dataset.k10E;calc('k');});
+  $$('[data-k10-k]').forEach(b=>b.onclick=()=>{$('#k10-k').value=b.dataset.k10K;calc('k');});
+  $$('[data-k10-f]').forEach(b=>b.onclick=()=>{$('#k10-f').value=b.dataset.k10F;calc('f');});
+  calc('k');
+}
+function buildTeamBriefMd(topicId){
+  const label=projectTopics[topicId]?.[0]||'全部方向';
+  const rows=projectList(null,{id:topicId,kind:0,days:0,ignoreSub:true,ignoreSaved:true,ignoreQ:true});
+  const topActive=rows.filter(r=>r.kinds.includes(2)&&['check','plan','change'].includes(bidStatus(r.it)[0])).slice(0,5);
+  const topRes=rows.filter(r=>r.kinds.includes(2)&&bidStatus(r.it)[0]==='result').slice(0,4);
+  const topPats=rows.filter(r=>r.kinds.includes(4)).slice(0,5);
+  const topPapers=rows.filter(r=>r.kinds.includes(3)).slice(0,5);
+  const topInd=rows.filter(r=>r.kinds.includes(1)||r.kinds.includes(5)).slice(0,5);
+  const lines=[
+    `# ${today()} ${label} · 公开情报专题简报`,
+    `> 来源：Microfluidics Hub 公开情报库（共匹配 ${rows.length} 条，全部基于公开论文/专利/招采，不含内部数据）`,
+    ''
+  ];
+  if(projectHints[topicId])lines.push(`**核验口径提示**：${projectHints[topicId]}`,'');
+  const sec=(title,arr)=>{
+    if(!arr.length)return;
+    lines.push(`## ${title}（${arr.length} 条精选）`);
+    arr.forEach((r,i)=>{
+      const f=projectFacts(r.it);
+      const nt=track.notes.get(r.it.id);
+      lines.push(`${i+1}. **${zhTitle(r.it)}**（${r.it.date} · ${r.it.src}${r.mark?' · ['+r.mark+']':''}）`);
+      if(f)lines.push(`   - 关键字段：${f}`);
+      lines.push(`   - 要点：${zhCard(r.it).replace(/\*\*/g,'').slice(0,130)}`);
+      if(nt)lines.push(`   - 试用备注：${nt}`);
+      if(r.it.url)lines.push(`   - 原文核验：${r.it.url}`);
+    });
+    lines.push('');
+  };
+  sec('一、可跟进招采 / 采购意向 / 变更公告',topActive);
+  sec('二、最新中标结果参考（供应商与金额）',topRes);
+  sec('三、核心专利动态（含海外竞品专利）',topPats);
+  sec('四、前沿论文与学者进展',topPapers);
+  sec('五、产业应用与投融资线索',topInd);
+  return lines.join('\n');
+}
+function openTeamBriefModal(initTopic){
+  const tid=initTopic&&projectTopics[initTopic]?initTopic:track.id;
+  const md=buildTeamBriefMd(tid);
+  const fbCnt=track.marks.size+track.notes.size;
+  openModal(`<div class="m-head"><h3>📋 分团队公开情报周报 & 试用反馈导出</h3><button class="ibtn" data-act="close-modal" style="margin-left:auto">${icon('x')}</button></div>
+  <div class="m-body">
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">
+      ${Object.entries(projectTopics).map(([id,[name]])=>`<button class="pj-bid-pill" aria-pressed="${id===tid}" data-act="proj-brief-pick" data-v="${esc(id)}">${esc(name)}</button>`).join('')}
+    </div>
+    <textarea class="brief-pre" id="proj-brief-ta">${esc(md)}</textarea>
+    <p class="muted small" style="margin:8px 0 0">当前浏览器已记录 <strong>${track.marks.size} 条</strong>三态标记与 <strong>${track.notes.size} 条</strong>短评；可一键导出《本机试用反馈表.csv》用于内部复盘（纯本地生成，绝不上传云端）。</p>
+  </div>
+  <div class="m-foot">
+    <button class="btn" data-act="proj-fb-csv">导出试用反馈 CSV（${fbCnt}）</button>
+    <button class="btn" data-act="proj-brief-copy">复制 Markdown</button>
+    <button class="btn btn-accent" data-act="proj-brief-dl" data-v="${esc(tid)}">下载周报 .md</button>
+  </div>`,'wide');
 }
 function projectEdit(){
   openModal(`<div class="m-head"><h3>调整项目关注词</h3><button class="ibtn" data-act="close-modal" style="margin-left:auto">${icon('x')}</button></div>
@@ -1746,22 +1969,49 @@ function projectAction(act,id,v){
     }
     case 'proj-read':S.onlyUnread=false;S.ch='all';S.activeId=id;S.mode='reader';S.projectBack=id;render();return;
     case 'proj-clear':S.q='';$('#q').value='';break;
-    case 'proj-reset':track.bid='all';track.id='all';track.kind=0;track.days=0;track.saved=false;S.q='';$('#q').value='';storeProjects();break;
+    case 'proj-reset':track.bid='all';track.id='all';track.sub='all';track.kind=0;track.days=0;track.saved=false;S.q='';$('#q').value='';storeProjects();break;
     case 'proj-more':track.limit+=12;break;
     case 'proj-mark':
       if(track.marks.get(id)===v)track.marks.delete(id);else track.marks.set(id,v);
       storeProjects();break;
+    case 'proj-note':{
+      const curN=track.notes.get(id)||'';
+      const val=window.prompt('输入一句话试用反馈/核验备注（仅存本机浏览器，留空清除）：',curN);
+      if(val===null)return;
+      if(val.trim())track.notes.set(id,val.trim().slice(0,120));else track.notes.delete(id);
+      storeProjects();break;
+    }
+    case 'proj-k10':openK10Modal();return;
+    case 'proj-brief':openTeamBriefModal(track.id);return;
+    case 'proj-brief-pick':openTeamBriefModal(v);return;
+    case 'proj-brief-copy':{const ta=$('#proj-brief-ta');if(ta)copyText(ta.value).then(()=>toast('已复制分组周报 Markdown'));return;}
+    case 'proj-brief-dl':{const ta=$('#proj-brief-ta');const nm=projectTopics[v]?.[0]||'全部方向';if(ta)dl(`${nm}_情报周报_${today()}.md`,ta.value,'text/markdown;charset=utf-8');return;}
+    case 'proj-fb-csv':{
+      const ids=new Set([...track.marks.keys(),...track.notes.keys()]);
+      if(!ids.size){toast('你还没有标记任何有用/待核/无关或填写短评',true);return;}
+      const escCsv=s=>'"'+String(s||'').replace(/"/g,'""')+'"';
+      const rowsCsv=[['记录日期','条目ID','发布日期','来源','标题','三态标记','试用短评','原文链接'].map(escCsv).join(',')];
+      for(const iid of ids){
+        const it=S.items.find(x=>x.id===iid);if(!it)continue;
+        rowsCsv.push([today(),iid,it.date,it.src,zhTitle(it),track.marks.get(iid)||'',track.notes.get(iid)||'',it.url].map(escCsv).join(','));
+      }
+      dl(`项目追踪_本机试用反馈_${today()}.csv`,'\uFEFF'+rowsCsv.join('\n'),'text/csv;charset=utf-8');
+      toast(`已导出 ${rowsCsv.length-1} 条试用反馈 CSV`);return;
+    }
+    case 'proj-pulse-bid':track.id='all';track.sub='all';track.kind=2;track.bid=v||'all';track.days=0;break;
     case 'proj-saved':track.saved=!track.saved;break;
+    case 'proj-nonoise':track.noNoise=!track.noNoise;storeProjects();break;
     case 'proj-sources':track.showSources=!track.showSources;break;
     case 'proj-view':track.view=track.view==='grid'?'list':'grid';storeProjects();break;
-    case 'proj-id':track.id=v;storeProjects();break;
+    case 'proj-id':track.id=v;track.sub='all';storeProjects();break;
+    case 'proj-sub':track.sub=v;break;
     case 'proj-days':track.days=Number(v);break;
     case 'proj-kind':track.kind=Number(v);track.bid='all';break;
     case 'proj-bid':track.bid=v;break;
   }
-  if(!['proj-more','proj-mark','proj-sources','proj-view'].includes(act))track.limit=12;
+  if(!['proj-more','proj-mark','proj-note','proj-sources','proj-view'].includes(act))track.limit=12;
   render();
-  if(['proj-more','proj-mark','proj-sources','proj-view'].includes(act)){const sc=$('.full-scroll');if(sc)sc.scrollTop=scroll;}
+  if(['proj-more','proj-mark','proj-note','proj-sources','proj-view'].includes(act)){const sc=$('.full-scroll');if(sc)sc.scrollTop=scroll;}
 }
 
 /* ================= 视图 2：今日早报（主编级深度研判 + 赛道热度） ================= */

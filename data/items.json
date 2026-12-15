@@ -13146,6 +13146,55 @@
     "updated": 1796635479604
   },
   {
+    "id": "item_112effd99f12",
+    "date": "2026-11-23",
+    "fetched_date": "2026-12-15",
+    "col": "paper",
+    "title": "Hansen Solubility Parameter Analysis of Pore Structure Regulation in Porous Polystyrene Microspheres with Temperature-Dependent Adsorption after NIPAM Modification",
+    "sum": "多孔聚苯乙烯微球（PPS）的孔结构影响传质和功能应用，但溶胀剂相容性与孔形成之间的关系仍有待阐明。 本研究阐明了溶胀剂组成、HSP匹配和PPS孔结构之间的关系，为孔结构调控和改性后温度依赖性吸附研究提供参考。",
+    "full_text": "The pore structure of porous polystyrene microspheres (PPS) influences mass transfer and functional applications, yet the relationship between swelling agent compatibility and pore formation remains to be clarified. In this study, PPS microspheres were prepared by two-step seed swelling polymerization, and the effects of single and mixed swelling agents on seed swelling and pore structure were investigated using Hansen solubility parameter (HSP) analysis. The total solubility parameter difference (Δδ) and Hansen distance (Ra) were used to assess parameter matching. Toluene (TL) showed favorable HSP matching with polystyrene, yielding microspheres with uniform surface pores and a specific surface area of 33.67 m2/g, the highest among the single swelling agent systems. Increasing the cyclohexane/1,2-dichloroethane (CYH/DCE) mass ratio from 10/90 to 50/50 altered the HSPs and pore structures. The 20/80 system exhibited the highest specific surface area and pore volume within this series, whereas the average pore diameter reached 47.52 nm in the 30/70 system. When TL was blended with dibutyl phthalate (DBP), the high boiling point of DBP favored liquid-phase retention, while its plasticizing effect facilitated seed swelling. The resulting microspheres retained their spherical morphology and exhibited relatively uniform surface pores. N-Isopropylacrylamide (NIPAM) was subsequently introduced into this formulation. The modified microspheres showed dye-dependent changes in adsorption between 25 and 45 °C, with lower residual methylene blue (MB) absorbance after treatment at 45 °C. This study elucidates the relationships among swelling agent composition, HSP matching, and PPS pore structure, providing a reference for pore structure regulation and the investigation of temperature-dependent adsorption after modification.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Langmuir",
+    "url": "https://doi.org/10.1021/acs.langmuir.6c05544",
+    "pdf_url": "https://doi.org/10.2139/ssrn.7139248",
+    "code_url": "",
+    "rel": "OpenAlex · 项目追踪 · 种子溶胀与微球力学",
+    "tags": [
+      "项目追踪",
+      "导电微球",
+      "种子溶胀",
+      "Langmuir"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Xiangchi Liu, Haomiao Yang, Yinan Sun, Maosen Tian, Baijun Liu, Mingyao Zhang",
+      "journal": "Langmuir",
+      "year": "2026",
+      "doi": "10.1021/acs.langmuir.6c05544",
+      "cited_by": 0,
+      "is_oa": true
+    },
+    "ai": {
+      "title_zh": "NIPAM 改性后温度依赖性吸附多孔聚苯乙烯微球孔结构调节的汉森溶解度参数分析",
+      "abstract_zh": "多孔聚苯乙烯微球（PPS）的孔结构影响传质和功能应用，但溶胀剂相容性与孔形成之间的关系仍有待阐明。本研究通过两步种子溶胀聚合制备了PPS微球，并利用汉森溶解度参数（HSP）分析研究了单一和混合溶胀剂对种子溶胀和孔结构的影响。总溶解度参数差（Δδ）和汉森距离（Ra）用于评估参数匹配。甲苯(TL)与聚苯乙烯表现出良好的HSP匹配性，产生的微球具有均匀的表面孔，比表面积为33.67 m2/g，是单一溶胀剂体系中最高的。将环己烷/1,2-二氯乙烷 (CYH/DCE) 质量比从 10/90 增加到 50/50 改变了 HSP 和孔结构。 20/80系统表现出该系列中最高的比表面积和孔体积，而30/70系统的平均孔径达到47.52 nm。当TL与邻苯二甲酸二丁酯(DBP)共混时，DBP的高沸点有利于液相保留，而其增塑作用有利于种子溶胀。所得微球保留了其球形形态并表现出相对均匀的表面孔。随后将 N-异丙基丙烯酰胺 (NIPAM) 引入该配方中。\n\n改性微球在 25 至 45 °C 之间表现出依赖于染料的吸附变化，在 45 °C 处理后残留亚甲基蓝 (MB) 吸光度较低。本研究阐明了溶胀剂组成、HSP匹配和PPS孔结构之间的关系，为孔结构调控和改性后温度依赖性吸附研究提供参考。",
+      "tldr": "多孔聚苯乙烯微球（PPS）的孔结构影响传质和功能应用，但溶胀剂相容性与孔形成之间的关系仍有待阐明。 本研究阐明了溶胀剂组成、HSP匹配和PPS孔结构之间的关系，为孔结构调控和改性后温度依赖性吸附研究提供参考。",
+      "card_summary": "多孔聚苯乙烯**微球**（PPS）的孔结构影响传质和功能应用，但溶胀剂相容性与孔形成之间的关系仍有待阐明。 本研究阐明了溶胀剂组成、HSP匹配和PPS孔结构之间的关系，为孔结构调控和改性后温度依赖性吸附研究提供参考。",
+      "problem": "多孔聚苯乙烯微球（PPS）的孔结构影响传质和功能应用，但溶胀剂相容性与孔形成之间的关系仍有待阐明。",
+      "method": "本研究通过两步种子溶胀聚合制备了PPS微球，并利用汉森溶解度参数（HSP）分析研究了单一和混合溶胀剂对种子溶胀和孔结构的影响。 总溶解度参数差（Δδ）和汉森距离（Ra）用于评估参数匹配。",
+      "result": "本研究阐明了溶胀剂组成、HSP匹配和PPS孔结构之间的关系，为孔结构调控和改性后温度依赖性吸附研究提供参考。",
+      "insight": "涉及方向：大语言模型 / Agent、液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-15T09:18:09"
+    },
+    "source_type": "openalex",
+    "created": 1797297477895,
+    "updated": 1797297477895
+  },
+  {
     "id": "item_5cc7e8069929",
     "date": "2026-11-23",
     "fetched_date": "2026-12-07",
@@ -14158,7 +14207,6 @@
       "number": "TJBD-2026-A-260",
       "amount": "合计中标 149.676 万元",
       "deadline": "",
-      "supplier": "｜　供应商地址　｜　统一社会信用代码　｜　企业办公电话　｜　中标金额(万",
       "buyer": "天津中医药大学"
     },
     "created": 1797214198988,
@@ -14467,6 +14515,55 @@
     "updated": 1797214100621
   },
   {
+    "id": "item_3807374a13cd",
+    "date": "2026-10-25",
+    "fetched_date": "2026-12-15",
+    "col": "paper",
+    "title": "Fabrication and Performance of Thermally Triggered Active Fire-Extinguishing Patches Based on Perfluorohexanone Microcapsule-Modified Epoxy Resin",
+    "sum": "为了解决及时发现和局部扑灭初发火灾的挑战，以及主要依靠被动隔热或阻燃阻燃的传统阻燃材料的固有局限性，本研究开发了以全氟己酮为核心材料、三聚氰胺脲甲醛（MUF）树脂为外壳的热响应微胶囊。 该工作为全氟己酮基主动灭火复合材料在主动消防中的应用提供了实验证据。",
+    "full_text": "To address the challenges of timely detection and local suppression of incipient fires, as well as the inherent limitations of traditional flame-retardant materials that primarily rely on passive thermal insulation or combustion retardation, this study developed thermally responsive microcapsules with perfluorohexanone as the core material and melamine-urea-formaldehyde (MUF) resin as the shell. These microcapsules were incorporated into an epoxy resin matrix to fabricate active fire-extinguishing patches. The morphology, chemical structure, thermal stability, thermally triggered release behavior, and fire-extinguishing performance of the microcapsules and the composite patches were systematically characterized by microscopic observation, FTIR, XPS, TGA particle size analysis, and combustion tests. The results showed that the prepared microcapsules exhibited a nearly spherical morphology with a median particle size (D50) of 143.94 μm and an encapsulation efficiency of 87.78%. After heating at 60 °C for 24 h, the mass loss was 5.88%, and after sealed storage at room temperature for 360 days, the mass loss was only 1.8%, indicating satisfactory thermal stability and storage stability. When the microcapsules were compounded with epoxy resin, the self-extinguishing time of the resulting patches decreased with increasing microcapsule content, reaching a minimum of 4.81 s. Mechanism analysis suggested that the fire-extinguishing effect of the composite system originated predominantly from gas-phase flame inhibition by the released perfluorohexanone, possibly synergized with a condensed-phase barrier effect derived from the charring epoxy matrix upon heating. This work provides experimental evidence for the application of perfluorohexanone-based active fire-extinguishing composites in proactive fire protection.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Polymers",
+    "url": "https://doi.org/10.3390/polym18212640",
+    "pdf_url": "https://doi.org/10.3390/polym18212640",
+    "code_url": "",
+    "rel": "OpenAlex · 项目追踪 · 灭火与相变微胶囊",
+    "tags": [
+      "项目追踪",
+      "微胶囊",
+      "热响应",
+      "Polymers"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Zihou Tian, Le Yang, Songdi Zhang, Xiaoqian Wang, Xinteng Li, Jinliang An",
+      "journal": "Polymers",
+      "year": "2026",
+      "doi": "10.3390/polym18212640",
+      "cited_by": 0,
+      "is_oa": true
+    },
+    "ai": {
+      "title_zh": "全氟己酮微胶囊改性环氧树脂热触发主动灭火补片的制备及性能",
+      "abstract_zh": "为了解决及时发现和局部扑灭初发火灾的挑战，以及主要依靠被动隔热或阻燃阻燃的传统阻燃材料的固有局限性，本研究开发了以全氟己酮为核心材料、三聚氰胺脲甲醛（MUF）树脂为外壳的热响应微胶囊。这些微胶囊被纳入环氧树脂基质中以制造活性灭火贴片。通过显微观察、FTIR、XPS、TGA粒度分析和燃烧试验，系统地表征了微胶囊和复合补片的形貌、化学结构、热稳定性、热触发释放行为和灭火性能。结果表明，所制备的微胶囊形貌接近球形，中值粒径（D50）为143.94 μm，包封率为87.78%。 60℃加热24h后，质量损失为5.88%，室温密封储存360天后，质量损失仅为1.8%，热稳定性和储存稳定性良好。当微胶囊与环氧树脂复合时，所得贴片的自熄时间随着微胶囊含量的增加而降低，最短达到4.81 s。\n\n机理分析表明，复合系统的灭火效果主要源自释放的全氟己酮的气相火焰抑制，可能与加热时炭化环氧树脂基体产生的凝相阻隔效应协同作用。该工作为全氟己酮基主动灭火复合材料在主动消防中的应用提供了实验证据。",
+      "tldr": "为了解决及时发现和局部扑灭初发火灾的挑战，以及主要依靠被动隔热或阻燃阻燃的传统阻燃材料的固有局限性，本研究开发了以全氟己酮为核心材料、三聚氰胺脲甲醛（MUF）树脂为外壳的热响应微胶囊。 该工作为全氟己酮基主动灭火复合材料在主动消防中的应用提供了实验证据。",
+      "card_summary": "为了解决及时发现和局部扑灭初发火灾的挑战，以及主要依靠被动隔热或阻燃阻燃的传统阻燃材料的固有局限性，本研究开发了以全氟己酮为核心材料、三聚氰胺脲甲醛（MUF）树脂为外壳的热响应**微胶囊**。 该工作为全氟己酮基主动灭火复合材料在主动消防中的应用提供了实验证据。",
+      "problem": "为了解决及时发现和局部扑灭初发火灾的挑战，以及主要依靠被动隔热或阻燃阻燃的传统阻燃材料的固有局限性，本研究开发了以全氟己酮为核心材料、三聚氰胺脲甲醛（MUF）树脂为外壳的热响应微胶囊。",
+      "method": "这些微胶囊被纳入环氧树脂基质中以制造活性灭火贴片。 通过显微观察、FTIR、XPS、TGA粒度分析和燃烧试验，系统地表征了微胶囊和复合补片的形貌、化学结构、热稳定性、热触发释放行为和灭火性能。",
+      "result": "该工作为全氟己酮基主动灭火复合材料在主动消防中的应用提供了实验证据。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-15T09:18:09"
+    },
+    "source_type": "openalex",
+    "created": 1797297471178,
+    "updated": 1797297471178
+  },
+  {
     "id": "item_f0f7b76680f8",
     "date": "2026-10-21",
     "fetched_date": "2026-12-07",
@@ -14517,6 +14614,55 @@
     },
     "created": 1796635625711,
     "updated": 1796635625711
+  },
+  {
+    "id": "item_85f5e2870409",
+    "date": "2026-10-15",
+    "fetched_date": "2026-12-15",
+    "col": "paper",
+    "title": "Core–Shell Structure Fire Extinguishing Microcapsules: A New and Efficient Fire Extinguishing/Flame-Retardant Material",
+    "sum": "火灾的频繁发生和传统灭火剂的局限性正在推动灭火材料向环保、高效、智能化方向升级。 旨在为高效智能灭火材料的研发和工程应用提供参考。",
+    "full_text": "Frequent fire occurrences and the limitations of traditional fire extinguishing agents are driving the upgrade of fire suppression materials toward environmental friendliness, high efficiency, and intelligence. As a new generation of clean and intelligent fire extinguishing material, fire extinguishing microcapsules feature a unique core–shell structure and thermally responsive controlled-release performance. They effectively overcome drawbacks such as residual pollution and environmental damage caused by conventional agents and have become a research hotspot intersecting safety science and materials science. This paper systematically reviews the evolution of fire suppression materials and summarizes the development history, structural composition, preparation techniques, fire extinguishing mechanisms, performance, and application scope of fire extinguishing microcapsules. In view of the existing deficiencies in material systems and preparation technologies, future development trends are projected from the perspectives of material innovation, process optimization, and industrialization advancement. We aim to provide references for the research, development, and engineering application of high-efficiency intelligent fire suppression materials.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Fire",
+    "url": "https://doi.org/10.3390/fire9100454",
+    "pdf_url": "https://doi.org/10.3390/fire9100454",
+    "code_url": "",
+    "rel": "OpenAlex · 项目追踪 · 灭火与相变微胶囊",
+    "tags": [
+      "项目追踪",
+      "微胶囊",
+      "热响应",
+      "Fire"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Weifeng Xie, Gang Kong, Chunshan Che, Delin Lai",
+      "journal": "Fire",
+      "year": "2026",
+      "doi": "10.3390/fire9100454",
+      "cited_by": 0,
+      "is_oa": true
+    },
+    "ai": {
+      "title_zh": "核壳结构灭火微胶囊：一种新型高效灭火/阻燃材料",
+      "abstract_zh": "火灾的频繁发生和传统灭火剂的局限性正在推动灭火材料向环保、高效、智能化方向升级。灭火微胶囊作为新一代清洁智能灭火材料，具有独特的核壳结构和热响应控释性能。它们有效克服了常规药剂造成的残留污染和环境破坏等弊端，已成为安全科学和材料科学交叉的研究热点。本文系统回顾了灭火材料的发展历程，总结了灭火微胶囊的发展历史、结构组成、制备技术、灭火机理、性能和应用范围。针对现有材料体系和制备技术的不足，从材料创新、工艺优化、产业化推进等角度展望未来发展趋势。旨在为高效智能灭火材料的研发和工程应用提供参考。",
+      "tldr": "火灾的频繁发生和传统灭火剂的局限性正在推动灭火材料向环保、高效、智能化方向升级。 旨在为高效智能灭火材料的研发和工程应用提供参考。",
+      "card_summary": "火灾的频繁发生和传统灭火剂的局限性正在推动灭火材料向环保、高效、智能化方向升级。 旨在为高效智能灭火材料的研发和工程应用提供参考。",
+      "problem": "火灾的频繁发生和传统灭火剂的局限性正在推动灭火材料向环保、高效、智能化方向升级。",
+      "method": "灭火微胶囊作为新一代清洁智能灭火材料，具有独特的核壳结构和热响应控释性能。 它们有效克服了常规药剂造成的残留污染和环境破坏等弊端，已成为安全科学和材料科学交叉的研究热点。",
+      "result": "旨在为高效智能灭火材料的研发和工程应用提供参考。",
+      "insight": "涉及方向：大语言模型 / Agent。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-15T09:18:07"
+    },
+    "source_type": "openalex",
+    "created": 1797297471178,
+    "updated": 1797297471178
   },
   {
     "id": "item_a9cffb2437b3",
@@ -14653,6 +14799,53 @@
     "updated": 1797243167325
   },
   {
+    "id": "item_cdf1bae310a3",
+    "date": "2026-10-08",
+    "fetched_date": "2026-12-15",
+    "col": "paper",
+    "title": "High‐Throughput Microspheres Production Assisted by Hydrophobic Interface for Tumor Organoid Culture and Drug Evaluation",
+    "sum": "传统的微流控液滴技术需要很长的输出管道来确保基质胶微球的凝胶化，这通常会受到液滴聚结、管道堵塞和系统稳定性差的影响。 该集成平台为高通量、标准化肿瘤类器官培养和个性化治疗筛选提供了可靠的技术解决方案。",
+    "full_text": "Conventional microfluidic droplet techniques requiring a long output pipeline to ensure the gelation of Matrigel microspheres, which are often compromised by droplet coalescence, tubing clogging, and poor system stability. To overcome these limitations, a well‐plate‐based in situ gelation strategy was developed. This approach relocated the gelation process from lengthy tubing to a receiving well‐plate deposited with hydrophobic particles, thereby enabling short‐path droplet transport and off‐tubing gelation. The hydrophobic interface at the well bottom was systematically screened and optimized. Silanized silica nanoparticles were identified as an effective modifier. This layer maintained high optical transparency and demonstrated favorable biocompatibility while effectively preserving the spherical morphology of the droplets. Matrigel microspheres encapsulating A549 cells and patient‐derived lung cancer organoids were successfully fabricated using this system. Chemosensitivity testing demonstrated that the prepared microspheres exhibited differential responses to chemotherapeutic agents and radiotherapy across the various models, comparable to those from traditional long‐tubing preparation systems. The integrated platform provides a reliable technical solution for high‐throughput, standardized tumor organoid culture and personalized therapeutic screening.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Journal of Applied Polymer Science",
+    "url": "https://doi.org/10.1002/app.71609",
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/app.71609",
+    "code_url": "",
+    "rel": "OpenAlex · 项目追踪 · 二氧化硅微球双路线",
+    "tags": [
+      "项目追踪",
+      "二氧化硅微球"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Enmin Wang, Guomeng Feng, Siyuan Wang, Zhengyang Fan, Fang Cao, Guoshuang Zheng, Ruyun Lou, Shanshan Liang, Weiting Yu, Lingyun Jia et al.",
+      "journal": "Journal of Applied Polymer Science",
+      "year": "2026",
+      "doi": "10.1002/app.71609",
+      "cited_by": 0,
+      "is_oa": true
+    },
+    "ai": {
+      "title_zh": "疏水界面辅助的高通量微球生产用于肿瘤类器官培养和药物评价",
+      "abstract_zh": "传统的微流控液滴技术需要很长的输出管道来确保基质胶微球的凝胶化，这通常会受到液滴聚结、管道堵塞和系统稳定性差的影响。为了克服这些限制，开发了基于孔板的原位凝胶策略。这种方法将凝胶过程从长管转移到沉积有疏水颗粒的接收孔板，从而实现短路径液滴传输和管外凝胶。对井底疏水界面进行了系统筛选和优化。硅烷化二氧化硅纳米颗粒被认为是一种有效的改性剂。该层保持了高光学透明度并表现出良好的生物相容性，同时有效地保留了液滴的球形形态。使用该系统成功制造了封装 A549 细胞和患者来源的肺癌类器官的基质胶微球。化学敏感性测试表明，制备的微球在各种模型中对化疗药物和放射治疗表现出不同的反应，与传统的长管制备系统的反应相当。该集成平台为高通量、标准化肿瘤类器官培养和个性化治疗筛选提供了可靠的技术解决方案。",
+      "tldr": "传统的微流控液滴技术需要很长的输出管道来确保基质胶微球的凝胶化，这通常会受到液滴聚结、管道堵塞和系统稳定性差的影响。 该集成平台为高通量、标准化肿瘤类器官培养和个性化治疗筛选提供了可靠的技术解决方案。",
+      "card_summary": "传统的**微流控**液滴技术需要很长的输出管道来确保基质胶**微球**的凝胶化，这通常会受到液滴聚结、管道堵塞和系统稳定性差的影响。 该集成平台为**高通量**、标准化肿瘤**类器官**培养和个性化治疗筛选提供了可靠的技术解决方案。",
+      "problem": "传统的微流控液滴技术需要很长的输出管道来确保基质胶微球的凝胶化，这通常会受到液滴聚结、管道堵塞和系统稳定性差的影响。",
+      "method": "为了克服这些限制，开发了基于孔板的原位凝胶策略。 这种方法将凝胶过程从长管转移到沉积有疏水颗粒的接收孔板，从而实现短路径液滴传输和管外凝胶。",
+      "result": "该集成平台为高通量、标准化肿瘤类器官培养和个性化治疗筛选提供了可靠的技术解决方案。",
+      "insight": "涉及方向：大语言模型 / Agent、液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-15T09:18:07"
+    },
+    "source_type": "openalex",
+    "created": 1797297473275,
+    "updated": 1797297473275
+  },
+  {
     "id": "item_d756d50bb9dd",
     "date": "2026-10-08",
     "fetched_date": "2026-12-14",
@@ -14698,6 +14891,152 @@
     "source_type": "openalex",
     "created": 1797243170741,
     "updated": 1797243170741
+  },
+  {
+    "id": "item_2635ea66a1e2",
+    "date": "2026-10-04",
+    "fetched_date": "2026-12-15",
+    "col": "paper",
+    "title": "Fire‐Safe Hierarchical Solid Polymer Electrolytes Enabled by Dual‐Functional Microcapsules for Lithium Metal Batteries",
+    "sum": "锂金属电池具有高能量密度，但存在与枝晶生长和易燃电解质相关的严重安全风险，可能导致热失控和燃烧。 这项工作提供了一种将灭火功能集成到固态电解质中的可行方法，为更安全的锂金属电池的设计提供了新的见解。",
+    "full_text": "Lithium metal batteries offer high energy density but suffer from severe safety risks associated with dendrite growth and flammable electrolytes, which can lead to thermal runaway and combustion. Although solid-state electrolytes improve thermal stability, they primarily rely on intrinsic nonflammability and remain ineffective in suppressing combustion once thermal runaway is triggered. Here, we report a dual-functional fire-safe microcapsule-enabled strategy to construct hierarchical solid polymer electrolytes (HSPEs) with integrated fire-suppression capability. Fire-extinguishing agents, perfluoro(2-methyl-3-pentanone), are encapsulated within ammonium hydrogen phytate-modified urea-formaldehyde-based resin shells and incorporated into an ethylene-vinyl acetate matrix. Upon thermal stimulation, the microcapsules undergo rapid structural rupture, releasing perfluoro(2-methyl-3-pentanone) to suppress combustion, while the ammonium hydrogen phytate-derived shell forms a protective char layer that retards heat and mass transfer. This dual-functional design enables thermally triggered fire suppression within the electrolyte framework. Importantly, the HSPEs maintain desirable electrochemical properties, including a room-temperature ionic conductivity of 0.64 mS cm-1 and an electrochemical stability window of up to 4.6 V. Furthermore, pouch cells based on HSPEs effectively resist ignition under thermal abuse conditions. This work provides a viable approach to integrating fire-suppression functionality into solid-state electrolytes, offering new insights into the design of safer lithium metal batteries.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Advanced Science",
+    "url": "https://doi.org/10.1002/advs.78034",
+    "pdf_url": "https://doi.org/10.1002/advs.78034",
+    "code_url": "",
+    "rel": "OpenAlex · 项目追踪 · 灭火与相变微胶囊",
+    "tags": [
+      "项目追踪",
+      "微胶囊",
+      "热响应",
+      "Advanced Science"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Ziqi Huang, Jiuqing Gui, Qiaoying Cao, Yong Xiao, Hang Hu, Yeru Liang",
+      "journal": "Advanced Science",
+      "year": "2026",
+      "doi": "10.1002/advs.78034",
+      "cited_by": 0,
+      "is_oa": true
+    },
+    "ai": {
+      "title_zh": "用于锂金属电池的双功能微胶囊实现的防火多级固体聚合物电解质",
+      "abstract_zh": "锂金属电池具有高能量密度，但存在与枝晶生长和易燃电解质相关的严重安全风险，可能导致热失控和燃烧。尽管固态电解质提高了热稳定性，但它们主要依赖于固有的不可燃性，一旦触发热失控，仍然无法有效抑制燃烧。在这里，我们报告了一种双功能防火微胶囊策略，用于构建具有集成灭火能力的分层固体聚合物电解质（HSPE）。灭火剂全氟（2-甲基-3-戊酮）被封装在植酸氢铵改性的脲醛基树脂壳内，并掺入乙烯-醋酸乙烯酯基质中。在热刺激下，微胶囊发生快速结构破裂，释放全氟（2-甲基-3-戊酮）以抑制燃烧，而植酸氢铵衍生的壳形成保护性炭层，阻碍热量和质量传递。这种双功能设计可在电解质框架内实现热触发灭火。重要的是，HSPE 保持了理想的电化学性能，包括 0.64 mS cm-1 的室温离子电导率和高达 4.6 V 的电化学稳定性窗口。此外，基于 HSPE 的软包电池在热滥用条件下可有效抵抗点火。\n\n这项工作提供了一种将灭火功能集成到固态电解质中的可行方法，为更安全的锂金属电池的设计提供了新的见解。",
+      "tldr": "锂金属电池具有高能量密度，但存在与枝晶生长和易燃电解质相关的严重安全风险，可能导致热失控和燃烧。 这项工作提供了一种将灭火功能集成到固态电解质中的可行方法，为更安全的锂金属电池的设计提供了新的见解。",
+      "card_summary": "**锂金属电池具有高能量密度**，但存在与枝晶生长和易燃电解质相关的严重安全风险，可能导致热失控和燃烧。 这项工作提供了一种将灭火功能集成到固态电解质中的可行方法，为更安全的锂金属电池的设计提供了新的见解。",
+      "problem": "锂金属电池具有高能量密度，但存在与枝晶生长和易燃电解质相关的严重安全风险，可能导致热失控和燃烧。",
+      "method": "尽管固态电解质提高了热稳定性，但它们主要依赖于固有的不可燃性，一旦触发热失控，仍然无法有效抑制燃烧。 在这里，我们报告了一种双功能防火微胶囊策略，用于构建具有集成灭火能力的分层固体聚合物电解质（HSPE）。",
+      "result": "这项工作提供了一种将灭火功能集成到固态电解质中的可行方法，为更安全的锂金属电池的设计提供了新的见解。",
+      "insight": "涉及方向：大语言模型 / Agent。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-15T09:18:09"
+    },
+    "source_type": "openalex",
+    "created": 1797297471178,
+    "updated": 1797297471178
+  },
+  {
+    "id": "item_b83a8703fcef",
+    "date": "2026-10-01",
+    "fetched_date": "2026-12-15",
+    "col": "paper",
+    "title": "Nonlinear displacement dynamics of solid gallium microspheres under traveling surface acoustic waves",
+    "sum": "液态金属微球的高精度尺寸分选对于柔性电子、生物医学和微流控具有重要意义。 这些结果为具有复杂特性的材料的声流控操作和液态金属微球的精确尺寸分选的定量参数提供了机械见解。",
+    "full_text": "High-precision size sorting of liquid-metal microspheres is of great significance for flexible electronics, biomedicine, and microfluidics. Traveling surface acoustic waves (TSAWs) enable non-contact manipulation under continuous-flow conditions; however, the acoustic response of liquid-metal microspheres, which combine high density and extremely low compressibility, remains unclear, and the competition between acoustic radiation force and acoustic streaming is difficult to decouple. Solid Ga microspheres were used as the primary objects, with polystyrene (PS) and fused silica microspheres as references, while liquid eutectic gallium–indium droplets were limited to dispersion-medium screening and liquid-droplet-model validation. Electro-acoustic-fluid multiphysics simulations and experimental observations were combined to investigate the swirling, patterning, and migration modes of microspheres of different materials and sizes in TSAW fields. The results showed that, in the small-particle-size range, the migration boundary of solid Ga microspheres shifted overall toward smaller sizes. Low-ka analysis and PS-baseline parameter scans showed that the small-size acoustic-radiation-force response was highly sensitive to bulk compressibility. Further analysis showed that Ga microsphere trajectories exhibited an alternating step-like pattern of steep-rise and plateau segments, caused by alternating strengthening and weakening of the acoustic radiation force along the propagation direction due to near-wall diffraction; when a microsphere entered a low-force region, the driving force dropped abruptly, and the lateral motion temporarily slowed. These results provide mechanistic insight into acoustofluidic manipulation of materials with complex properties and quantitative parameters for precise size sorting of liquid-metal microspheres.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Physics of Fluids",
+    "url": "https://doi.org/10.1063/5.0353450",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "OpenAlex · 项目追踪 · 二氧化硅微球双路线",
+    "tags": [
+      "项目追踪",
+      "二氧化硅微球",
+      "Physics of Fluids"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Zhaomiao Liu, Shiyu Zhao, Siyu Zhao, Rui Chen, Yan Pang",
+      "journal": "Physics of Fluids",
+      "year": "2026",
+      "doi": "10.1063/5.0353450",
+      "cited_by": 0,
+      "is_oa": false
+    },
+    "ai": {
+      "title_zh": "行进表面声波下固体镓微球的非线性位移动力学",
+      "abstract_zh": "液态金属微球的高精度尺寸分选对于柔性电子、生物医学和微流控具有重要意义。行波表面声波 (TSAW) 可在连续流动条件下实现非接触式操纵；然而，兼具高密度和极低压缩性的液态金属微球的声学响应仍不清楚，并且声辐射力和声流之间的竞争很难解耦。以固体Ga微球为主要对象，以聚苯乙烯（PS）和熔融石英微球为参考，而液体共晶镓-铟液滴仅限于分散介质筛选和液滴模型验证。结合电声流体多物理场模拟和实验观察，研究了不同材料和尺寸的微球在 TSAW 场中的旋转、图案化和迁移模式。结果表明，在小粒径范围内，固态Ga微球的迁移边界整体向较小尺寸方向移动。低 ka 分析和 PS 基线参数扫描表明，小尺寸声辐射力响应对体积压缩性高度敏感。\n\n进一步分析表明，Ga微球轨迹呈现出陡峭段和平台段交替的阶梯状图案，这是由于近壁衍射导致声辐射力沿传播方向交替增强和减弱造成的；当微球进入低力区域时，驱动力突然下降，横向运动暂时减慢。这些结果为具有复杂特性的材料的声流控操作和液态金属微球的精确尺寸分选的定量参数提供了机械见解。",
+      "tldr": "液态金属微球的高精度尺寸分选对于柔性电子、生物医学和微流控具有重要意义。 这些结果为具有复杂特性的材料的声流控操作和液态金属微球的精确尺寸分选的定量参数提供了机械见解。",
+      "card_summary": "液态金属**微球**的高精度尺寸分选对于柔性电子、生物医学和**微流控**具有重要意义。 这些结果为具有复杂特性的材料的声流控操作和液态金属微球的精确尺寸分选的定量参数提供了机械见解。",
+      "problem": "液态金属微球的高精度尺寸分选对于柔性电子、生物医学和微流控具有重要意义。",
+      "method": "行波表面声波 (TSAW) 可在连续流动条件下实现非接触式操纵； 然而，兼具高密度和极低压缩性的液态金属微球的声学响应仍不清楚，并且声辐射力和声流之间的竞争很难解耦。",
+      "result": "这些结果为具有复杂特性的材料的声流控操作和液态金属微球的精确尺寸分选的定量参数提供了机械见解。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-15T09:18:09"
+    },
+    "source_type": "openalex",
+    "created": 1797297473275,
+    "updated": 1797297473275
+  },
+  {
+    "id": "item_1671f59f8b23",
+    "date": "2026-10-01",
+    "fetched_date": "2026-12-15",
+    "col": "paper",
+    "title": "C6F12O Fire-Extinguishing Microcapsules Prepared with Urea-Formaldehyde Resin Shell by In Situ Polymerization",
+    "sum": "灭火微胶囊由外壳和灭火芯剂组成，可以快速控制早期火灾。 该涂层含有25 wt%的灭火微胶囊，可以在10秒内熄灭蜡烛的火焰，这表明其未来的应用前景广阔。",
+    "full_text": "Fire-extinguishing microcapsules, consisting of a shell and a fire-extinguishing core agent, can quickly control fires in early stages. In this study, C6F12O-based fire-extinguishing microcapsules were synthesized through in situ polymerization. How different emulsifiers, shell materials, inorganic additives and drying temperature influenced the yield of both the core substance and the microcapsules were investigated. The most effective emulsifier was poly(ethylene-alt-maleic anhydride) (SMA), whose average molecular mass was 28,000. Moreover, the use of melamine-formaldehyde (MF) resin and inorganic nanosheets negatively affected the yield of the microcapsules. When the samples were dried at 20°C, the core content and yield of the fire-extinguishing microcapsules with urea-formaldehyde (UF) shell were 66.1 and 67.7 wt %, respectively. With increasing drying temperature, the core content and yield of microcapsules decreased. The coating, containing 25 wt % fire-extinguishing microcapsules, can extinguish the fire of a candle within 10 s, suggesting promising potential for future applications.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Polymer Science Series A",
+    "url": "https://doi.org/10.1134/s0965545x26600845",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "OpenAlex · 项目追踪 · 灭火与相变微胶囊",
+    "tags": [
+      "项目追踪",
+      "微胶囊",
+      "热响应",
+      "Polymer Science Series A"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Chuanhong Wang, Jiaxian Liu, Yaochun Liu, Hongbin Sun",
+      "journal": "Polymer Science Series A",
+      "year": "2026",
+      "doi": "10.1134/s0965545x26600845",
+      "cited_by": 0,
+      "is_oa": false
+    },
+    "ai": {
+      "title_zh": "原位聚合脲醛树脂壳C6F12O灭火微胶囊",
+      "abstract_zh": "灭火微胶囊由外壳和灭火芯剂组成，可以快速控制早期火灾。本研究通过原位聚合合成了C6F12O基灭火微胶囊。研究了不同的乳化剂、壳材料、无机添加剂和干燥温度如何影响核心物质和微胶囊的产率。最有效的乳化剂是聚(乙烯-马来酸酐)(SMA)，其平均分子量为28,000。此外，三聚氰胺甲醛（MF）树脂和无机纳米片的使用对微胶囊的产率产生负面影响。当样品在20℃干燥时，脲醛(UF)壳灭火微胶囊的芯含量和收率分别为66.1和67.7 wt%。随着干燥温度的升高，微胶囊的芯含量和收率下降。该涂层含有25 wt%的灭火微胶囊，可以在10秒内熄灭蜡烛的火焰，这表明其未来的应用前景广阔。",
+      "tldr": "灭火微胶囊由外壳和灭火芯剂组成，可以快速控制早期火灾。 该涂层含有25 wt%的灭火微胶囊，可以在10秒内熄灭蜡烛的火焰，这表明其未来的应用前景广阔。",
+      "card_summary": "灭火**微胶囊**由外壳和灭火芯剂组成，可以快速控制早期火灾。 该涂层含有25 wt%的灭火微胶囊，可以在10秒内熄灭蜡烛的火焰，这表明其未来的应用前景广阔。",
+      "problem": "灭火微胶囊由外壳和灭火芯剂组成，可以快速控制早期火灾。",
+      "method": "本研究通过原位聚合合成了C6F12O基灭火微胶囊。 研究了不同的乳化剂、壳材料、无机添加剂和干燥温度如何影响核心物质和微胶囊的产率。",
+      "result": "该涂层含有25 wt%的灭火微胶囊，可以在10秒内熄灭蜡烛的火焰，这表明其未来的应用前景广阔。",
+      "insight": "涉及方向：大语言模型 / Agent。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-15T09:18:11"
+    },
+    "source_type": "openalex",
+    "created": 1797297471178,
+    "updated": 1797297471178
   },
   {
     "id": "item_707361dbcbf3",
@@ -14747,6 +15086,55 @@
     "source_type": "openalex",
     "created": 1796712722877,
     "updated": 1796712722877
+  },
+  {
+    "id": "item_d4671ce515d7",
+    "date": "2026-09-28",
+    "fetched_date": "2026-12-15",
+    "col": "paper",
+    "title": "Facile Fabrication of Double-Shell PA-MEL@PU@CFO Microcapsules and Their Fire Suppression Performance in Confined Spaces",
+    "sum": "通过在制备的PU@CFO微胶囊上进一步用植酸三聚氰胺盐（PA-MEL）外壳进行包覆，成功制备了新型双壳PA-MEL@PU@CFO微胶囊。 PA-MEL@PU@CFO微胶囊在阻燃涂料、锂离子电池等实际应用中具有巨大的实际应用潜力。",
+    "full_text": "Novel double-shell PA-MEL@PU@CFO microcapsules were successfully prepared by further coating the as-prepared PU@CFO microcapsules with the outer shell of phytic acid-melamine salt (PA-MEL). The fire suppression performance was then investigated in a simulated confined space experimental device. Effects of the emulsification conditions on the morphology of microcapsules were investigated in detail. Systematic characterization results demonstrated that the double-shell structure was successfully constructed. PA-MEL@PU@CFO microcapsules fabricated under the optimal emulsification conditions exhibited regular spherical morphology with rough flocculent surface and uniform particle size. The introduction of the outer PA-MEL shell raises the release temperature of core material, thereby improving the low-temperature storage stability of the microcapsules and facilitating their storage and transportation. PA-MEL@PU@CFO microcapsules exhibited favorable storage stability overall, with a relatively high core content of 53.18%. PA-MEL@PU@CFO microcapsules demonstrated excellent flame retardant and fire-extinguishing performance for the fires in confined spaces at the incipient fire stage, reducing the maximum flame temperature by 238.6 °C, shortening the extinguishing time by 53 s, and effectively inhibiting flame re-ignition. PA-MEL@PU@CFO microcapsules achieved efficient fire suppression by a synergistic effect of physical cooling, chemical suppression and phosphorus-nitrogen synergistic flame retardancy. PA-MEL@PU@CFO microcapsules hold great practical application potential in practical application such as anti-flame coatings and lithium-ion batteries.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Materials",
+    "url": "https://doi.org/10.3390/ma19194135",
+    "pdf_url": "https://doi.org/10.3390/ma19194135",
+    "code_url": "",
+    "rel": "OpenAlex · 项目追踪 · 灭火与相变微胶囊",
+    "tags": [
+      "项目追踪",
+      "微胶囊",
+      "热响应",
+      "Materials"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Zhe Wen, Zihan Wang, Lingfeng Xiong, Hongxiang Ou, Fang Zhu, Honglai Xue, Yingchu Wang",
+      "journal": "Materials",
+      "year": "2026",
+      "doi": "10.3390/ma19194135",
+      "cited_by": 0,
+      "is_oa": true
+    },
+    "ai": {
+      "title_zh": "双壳PA-MEL@PU@CFO微胶囊的简易制备及其密闭空间灭火性能",
+      "abstract_zh": "通过在制备的PU@CFO微胶囊上进一步用植酸三聚氰胺盐（PA-MEL）外壳进行包覆，成功制备了新型双壳PA-MEL@PU@CFO微胶囊。然后在模拟密闭空间实验装置中研究灭火性能。详细研究了乳化条件对微胶囊形貌的影响。系统表征结果表明双壳结构成功构建。在最佳乳化条件下制备的PA-MEL@PU@CFO微胶囊呈现规则的球形形貌、粗糙的絮状表面和均匀的粒径。 PA-MEL外壳的引入提高了芯材的释放温度，从而提高了微胶囊的低温储存稳定性，有利于其储存和运输。 PA-MEL@PU@CFO微胶囊总体表现出良好的储存稳定性，核心含量较高，达到53.18%。 PA-MEL@PU@CFO微胶囊对密闭空间火灾初发阶段表现出优异的阻燃灭火性能，最高火焰温度降低238.6℃，灭火时间缩短53s，并有效抑制火焰复燃。\n\nPA-MEL@PU@CFO微胶囊通过物理降温、化学抑制和磷氮协同阻燃的协同作用实现高效灭火。 PA-MEL@PU@CFO微胶囊在阻燃涂料、锂离子电池等实际应用中具有巨大的实际应用潜力。",
+      "tldr": "通过在制备的PU@CFO微胶囊上进一步用植酸三聚氰胺盐（PA-MEL）外壳进行包覆，成功制备了新型双壳PA-MEL@PU@CFO微胶囊。 PA-MEL@PU@CFO微胶囊在阻燃涂料、锂离子电池等实际应用中具有巨大的实际应用潜力。",
+      "card_summary": "通过在制备的PU@CFO**微胶囊**上进一步用植酸三聚氰胺盐（PA-MEL）外壳进行包覆，成功制备了新型双壳PA-MEL@PU@CFO微胶囊。 PA-MEL@PU@CFO微胶囊在阻燃涂料、锂离子电池等实际应用中具有巨大的实际应用潜力。",
+      "problem": "通过在制备的PU@CFO微胶囊上进一步用植酸三聚氰胺盐（PA-MEL）外壳进行包覆，成功制备了新型双壳PA-MEL@PU@CFO微胶囊。",
+      "method": "在最佳乳化条件下制备的PA-MEL@PU@CFO微胶囊呈现规则的球形形貌、粗糙的絮状表面和均匀的粒径。 PA-MEL外壳的引入提高了芯材的释放温度，从而提高了微胶囊的低温储存稳定性，有利于其储存和运输。",
+      "result": "PA-MEL@PU@CFO微胶囊在阻燃涂料、锂离子电池等实际应用中具有巨大的实际应用潜力。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-15T09:18:14"
+    },
+    "source_type": "openalex",
+    "created": 1797297471178,
+    "updated": 1797297471178
   },
   {
     "id": "item_e9e0bb9a2991",
@@ -16088,7 +16476,6 @@
       "number": "",
       "amount": "￥55.900000 万元（人民币）",
       "deadline": "",
-      "supplier": "中标供应商地址",
       "buyer": "金华职业技术大学"
     },
     "created": 1797215370133,
@@ -16368,6 +16755,54 @@
     },
     "created": 1796631941436,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_64977edc2fa2",
+    "date": "2026-07-01",
+    "fetched_date": "2026-12-15",
+    "col": "paper",
+    "title": "Preparation of multifunctional magnetic-fluorescent encoded microspheres",
+    "sum": "为了实现多种miRNA的高灵敏度检测，开发了多功能磁性荧光编码微球。 实验结果表明，所制备的磁性荧光编码微球形态规则、粒径均匀、磁性含量高、荧光编码信号分辨良好、具有良好的抗非特异性吸附性能，为构建多重miRNA检测平台奠定了坚实的物质基础。",
+    "full_text": "To achieve high-sensitivity detection of multiple miRNAs, a multifunctional magnetic-fluorescent encoded microsphere was developed. In this study, monodisperse porous polystyrene microspheres were synthesized via a two-step seed swelling polymerization method. Magnetic-fluorescent encoded microspheres with a core-shell-shell structure were constructed by in-situ deposition of Fe 3 O 4 magnetic cores followed by layer-by-layer coating of quantum dots. The anti-nonspecific adsorption performance of the microspheres was enhanced through zwitterionic surface modification. Nucleic acid probes were covalently immobilized on the microsphere surface via EDC/NHS coupling reaction, yielding microspheres with target capture capability. Experimental results demonstrate that the as-prepared magnetic-fluorescent encoding microspheres exhibit regular morphology, uniform particle size, high magnetic content, well-resolved fluorescent encoding signals, and favorable anti-nonspecific adsorption properties, laying a solid material foundation for the construction of a multiplex miRNA detection platform.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Journal of Physics Conference Series",
+    "url": "https://doi.org/10.1088/1742-6596/3277/1/012072",
+    "pdf_url": "https://iopscience.iop.org/article/10.1088/1742-6596/3277/1/012072/pdf",
+    "code_url": "",
+    "rel": "OpenAlex · 项目追踪 · 种子溶胀与微球力学",
+    "tags": [
+      "项目追踪",
+      "导电微球",
+      "种子溶胀"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Jihan He, Tianyu Wu, Qingjiang Sun",
+      "journal": "Journal of Physics Conference Series",
+      "year": "2026",
+      "doi": "10.1088/1742-6596/3277/1/012072",
+      "cited_by": 0,
+      "is_oa": true
+    },
+    "ai": {
+      "title_zh": "多功能磁性荧光编码微球的制备",
+      "abstract_zh": "为了实现多种miRNA的高灵敏度检测，开发了多功能磁性荧光编码微球。本研究通过两步种子溶胀聚合法合成了单分散多孔聚苯乙烯微球。通过原位沉积Fe 3 O 4 磁核并逐层涂覆量子点，构建了具有核-壳-壳结构的磁荧光编码微球。通过两性离子表面修饰增强了微球的抗非特异性吸附性能。通过EDC/NHS偶联反应将核酸探针共价固定在微球表面，得到具有靶标捕获能力的微球。实验结果表明，所制备的磁性荧光编码微球形态规则、粒径均匀、磁性含量高、荧光编码信号分辨良好、具有良好的抗非特异性吸附性能，为构建多重miRNA检测平台奠定了坚实的物质基础。",
+      "tldr": "为了实现多种miRNA的高灵敏度检测，开发了多功能磁性荧光编码微球。 实验结果表明，所制备的磁性荧光编码微球形态规则、粒径均匀、磁性含量高、荧光编码信号分辨良好、具有良好的抗非特异性吸附性能，为构建多重miRNA检测平台奠定了坚实的物质基础。",
+      "card_summary": "为了实现多种miRNA的高灵敏度检测，开发了多功能磁性荧光编码**微球**。 实验结果表明，所制备的磁性荧光编码微球形态规则、粒径均匀、磁性含量高、荧光编码信号分辨良好、具有良好的抗非特异性吸附性能，为构建多重miRNA检测平台奠定了坚实的物质基础。",
+      "problem": "为了实现多种miRNA的高灵敏度检测，开发了多功能磁性荧光编码微球。",
+      "method": "本研究通过两步种子溶胀聚合法合成了单分散多孔聚苯乙烯微球。 通过原位沉积Fe 3 O 4 磁核并逐层涂覆量子点，构建了具有核-壳-壳结构的磁荧光编码微球。",
+      "result": "实验结果表明，所制备的磁性荧光编码微球形态规则、粒径均匀、磁性含量高、荧光编码信号分辨良好、具有良好的抗非特异性吸附性能，为构建多重miRNA检测平台奠定了坚实的物质基础。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-15T09:18:13"
+    },
+    "source_type": "openalex",
+    "created": 1797297477895,
+    "updated": 1797297477895
   },
   {
     "id": "item_f83640d4e81a",
@@ -16669,6 +17104,55 @@
     "source_type": "openalex",
     "created": 1796712679915,
     "updated": 1796712679915
+  },
+  {
+    "id": "item_c7c5896970ce",
+    "date": "2026-06-16",
+    "fetched_date": "2026-12-15",
+    "col": "paper",
+    "title": "Natural rubber composite: Effect of reinforcing filler to processing parameters and mechanical properties",
+    "sum": "用二氧化硅、炭黑 (CB) 和石墨增强的天然橡胶 (NR) 复合材料被制备为单一填料和混合填料系统，以研究填料类型和混合组合物如何影响热老化前后的固化行为、机械性能、电阻率和形态。 这些结果表明，优化的混合填料系统可以增强 NR 复合材料的多功能性能，并为隔振器、导电弹性体和结构橡胶组件等应用提供配方指导。",
+    "full_text": "Natural rubber (NR) composites reinforced with silica, carbon black (CB), and graphite were prepared as single-filler and hybrid-filler systems to investigate how filler type and hybrid composition influence cure behavior, mechanical performance, electrical resistivity, and morphology before and after thermal aging. The compounds were prepared using a two-roll mill followed by vulcanization. Cure characteristics were evaluated by moving die rheometry using ML, MH, and the torque increment ΔM (MH − ML) as indicators of compound structuring and effective network development in filled systems. Mechanical properties were assessed through 100% modulus, tensile strength, elongation at break, hardness, and compression set, while volume resistivity measurements were used to evaluate insulating and conductive network formation. SEM observations were employed to examine filler dispersion and interfacial characteristics. Silica improved electrical insulation and maintained higher extensibility, whereas CB produced the strongest reinforcement with the highest modulus and hardness. Graphite alone provided limited reinforcement due to its larger particle size and weaker interfacial interaction; however, its performance improved in hybrid systems with CB or silica. Hybrid filler formulations, particularly silica/CB and CB/graphite systems, provided higher modulus and tunable electrical behavior compared with single fillers, especially at a total filler content of 45 phr. These results demonstrate that optimized hybrid filler systems can enhance the multifunctional performance of NR composites and provide formulation guidance for applications such as vibration isolators, conductive elastomers, and structural rubber components.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Results in Materials",
+    "url": "https://doi.org/10.1016/j.rinma.2026.100992",
+    "pdf_url": "https://doi.org/10.1016/j.rinma.2026.100992",
+    "code_url": "",
+    "rel": "OpenAlex · 项目追踪 · 种子溶胀与微球力学",
+    "tags": [
+      "项目追踪",
+      "导电微球",
+      "种子溶胀",
+      "Results in Materials"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Watthanaphon Cheewawuttipong, Wiriya Thongruang, Anin Memon, Ponlapath Tipboonsri",
+      "journal": "Results in Materials",
+      "year": "2026",
+      "doi": "10.1016/j.rinma.2026.100992",
+      "cited_by": 1,
+      "is_oa": true
+    },
+    "ai": {
+      "title_zh": "天然橡胶复合材料：补强填料对加工参数和机械性能的影响",
+      "abstract_zh": "用二氧化硅、炭黑 (CB) 和石墨增强的天然橡胶 (NR) 复合材料被制备为单一填料和混合填料系统，以研究填料类型和混合组合物如何影响热老化前后的固化行为、机械性能、电阻率和形态。该化合物使用两辊研磨机制备，然后进行硫化。使用 ML、MH 和扭矩增量 ΔM (MH – ML) 作为填充系统中化合物结构和有效网络发展的指标，通过移动模具流变仪评估固化特性。通过 100% 模量、拉伸强度、断裂伸长率、硬度和压缩永久变形来评估机械性能，同时使用体积电阻率测量来评估绝缘和导电网络的形成。采用 SEM 观察来检查填料分散和界面特性。二氧化硅改善了电绝缘性并保持了较高的延展性，而炭黑则产生了最强的增强材料，具有最高的模量和硬度。由于粒径较大且界面相互作用较弱，仅石墨提供的增强效果有限；然而，在含有炭黑或二氧化硅的混合系统中，其性能得到改善。与单一填料相比，混合填料配方，特别是二氧化硅/炭黑和炭黑/石墨系统，提供了更高的模量和可调节的电性能，特别是在总填料含量为 45 份的情况下。\n\n这些结果表明，优化的混合填料系统可以增强 NR 复合材料的多功能性能，并为隔振器、导电弹性体和结构橡胶组件等应用提供配方指导。",
+      "tldr": "用二氧化硅、炭黑 (CB) 和石墨增强的天然橡胶 (NR) 复合材料被制备为单一填料和混合填料系统，以研究填料类型和混合组合物如何影响热老化前后的固化行为、机械性能、电阻率和形态。 这些结果表明，优化的混合填料系统可以增强 NR 复合材料的多功能性能，并为隔振器、导电弹性体和结构橡胶组件等应用提供配方指导。",
+      "card_summary": "**用二氧化硅、炭黑** (CB) 和石墨增强的天然橡胶 (NR) 复合材料被制备为单一填料和混合填料系统，以研究填料类型和混合组合物如何影响热老化前后的固化行为、机械性能、电阻率和形态。",
+      "problem": "用二氧化硅、炭黑 (CB) 和石墨增强的天然橡胶 (NR) 复合材料被制备为单一填料和混合填料系统，以研究填料类型和混合组合物如何影响热老化前后的固化行为、机械性能、电阻率和形态。",
+      "method": "使用 ML、MH 和扭矩增量 ΔM (MH – ML) 作为填充系统中化合物结构和有效网络发展的指标，通过移动模具流变仪评估固化特性。 通过 100% 模量、拉伸强度、断裂伸长率、硬度和压缩永久变形来评估机械性能，同时使用体积电阻率测量来评估绝缘和导电网络的形成。",
+      "result": "这些结果表明，优化的混合填料系统可以增强 NR 复合材料的多功能性能，并为隔振器、导电弹性体和结构橡胶组件等应用提供配方指导。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-15T09:18:14"
+    },
+    "source_type": "openalex",
+    "created": 1797297477895,
+    "updated": 1797297477895
   },
   {
     "id": "item_9cd77026b81a",
@@ -17520,6 +18004,55 @@
     },
     "created": 1796631939999,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_5318828c07ce",
+    "date": "2026-04-01",
+    "fetched_date": "2026-12-15",
+    "col": "paper",
+    "title": "Modern Computational and Experimental Approaches to Assessing the Mechanical Properties of Porous PEDOT:PSS Particles",
+    "sum": "基于聚（3,4-乙撑二氧噻吩）聚（苯乙烯磺酸）（PEDOT:PSS）的多孔导电微粒是现代复合材料的有前途的填料。 获得的结果证实了所提出的使用逆有限元分析在宏观层面描述多孔颗粒的力学行为的方法的充分性，并允许确定一组可用于进一步设计和计算基于 PEDOT:PSS 的复合材料制成的产品的常数。",
+    "full_text": "Porous conductive microparticles based on poly(3,4-ethylenedioxythiophene) poly(styrene sulfonate) (PEDOT:PSS) are promising fillers for modern composite materials. However, description of their mechanical properties is a complex task due to the developed highly porous structure and the impossibility of manufacturing standardized samples. In this paper, a hybrid computational-experimental method for determining the mechanical constants of individual porous PEDOT:PSS macroparticles is proposed and verified in a full-scale experiment. Spherical particles with a porosity of more than 95% were obtained by freeze-drying. The particle morphology was visualized using scanning electron microscopy. Mechanical compression tests between parallel plates were carried out. The mechanical constants of the material were determined using inverse finite element analysis. The solution to the reverse engineering problem is performed in axisymmetric conditions, and an assumption is made about a bilinear model of material deformation. Based on the experimental curves, Young’s modulus, Poisson’s ratio, yield strength and tangent modulus were determined. Verification of the model on particles of larger diameter showed good correspondence between the predicted numerical and experimental data. The obtained results confirm the adequacy of the proposed approach to the use of inverse finite element analysis to describe the mechanical behavior of porous particles at the macro level and allow one to determine a set of constants that can be used for further design and calculation of products made of composite materials based on PEDOT:PSS.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Nanobiotechnology Reports",
+    "url": "https://doi.org/10.1134/s263516762660224x",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "OpenAlex · 项目追踪 · 种子溶胀与微球力学",
+    "tags": [
+      "项目追踪",
+      "导电微球",
+      "种子溶胀",
+      "Nanobiotechnology Reports"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Nikita Golovkin, А. Е. Крупнин, Yu. D. Zagoskin, Sergey N. Malakhov, Petr V. Dmitryakov, Grigoriev T.E., N. M. Kuznetsov, Sergei N. Chvalun",
+      "journal": "Nanobiotechnology Reports",
+      "year": "2026",
+      "doi": "10.1134/s263516762660224x",
+      "cited_by": 0,
+      "is_oa": false
+    },
+    "ai": {
+      "title_zh": "评估多孔 PEDOT:PSS 颗粒机械性能的现代计算和实验方法",
+      "abstract_zh": "基于聚（3,4-乙撑二氧噻吩）聚（苯乙烯磺酸）（PEDOT:PSS）的多孔导电微粒是现代复合材料的有前途的填料。然而，由于发达的高度多孔结构和制造标准化样品的不可能，描述它们的机械性能是一项复杂的任务。本文提出了一种计算实验混合方法，用于确定单个多孔 PEDOT:PSS 大颗粒的机械常数，并在全尺寸实验中进行了验证。通过冷冻干燥得到孔隙率大于95%的球形颗粒。使用扫描电子显微镜观察颗粒形态。进行平行板之间的机械压缩试验。使用逆有限元分析确定材料的机械常数。逆向工程问题的求解是在轴对称条件下进行的，并对材料变形的双线性模型进行了假设。根据实验曲线，确定了杨氏模量、泊松比、屈服强度和切线模量。对较大直径颗粒的模型验证表明，预测数值与实验数据之间具有良好的对应性。\n\n获得的结果证实了所提出的使用逆有限元分析在宏观层面描述多孔颗粒的力学行为的方法的充分性，并允许确定一组可用于进一步设计和计算基于 PEDOT:PSS 的复合材料制成的产品的常数。",
+      "tldr": "基于聚（3,4-乙撑二氧噻吩）聚（苯乙烯磺酸）（PEDOT:PSS）的多孔导电微粒是现代复合材料的有前途的填料。 获得的结果证实了所提出的使用逆有限元分析在宏观层面描述多孔颗粒的力学行为的方法的充分性，并允许确定一组可用于进一步设计和计算基于 PEDOT:PSS 的复合材料制成的产品的常数。",
+      "card_summary": "基于聚（3,4-乙撑二氧噻吩）聚（苯乙烯磺酸）（PEDOT:PSS）的多孔导电微粒是现代复合材料的有前途的填料。",
+      "problem": "基于聚（3,4-乙撑二氧噻吩）聚（苯乙烯磺酸）（PEDOT:PSS）的多孔导电微粒是现代复合材料的有前途的填料。",
+      "method": "然而，由于发达的高度多孔结构和制造标准化样品的不可能，描述它们的机械性能是一项复杂的任务。 本文提出了一种计算实验混合方法，用于确定单个多孔 PEDOT:PSS 大颗粒的机械常数，并在全尺寸实验中进行了验证。",
+      "result": "获得的结果证实了所提出的使用逆有限元分析在宏观层面描述多孔颗粒的力学行为的方法的充分性，并允许确定一组可用于进一步设计和计算基于 PEDOT:PSS 的复合材料制成的产品的常数。",
+      "insight": "涉及方向：CFD / 多相流仿真、液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-15T09:18:15"
+    },
+    "source_type": "openalex",
+    "created": 1797297477895,
+    "updated": 1797297477895
   },
   {
     "id": "item_5f53bd7eedbf",
@@ -18421,6 +18954,54 @@
     },
     "created": 1796635625711,
     "updated": 1796635625711
+  },
+  {
+    "id": "item_5b0e41d95d22",
+    "date": "2026-01-01",
+    "fetched_date": "2026-12-15",
+    "col": "paper",
+    "title": "Electrical, Thermal and Mechanical Properties of Epoxy Composites with Carbon Micro- and Nanofillers",
+    "sum": "研究人员对含有不同类型碳填料的环氧复合材料的电学、热学和机械性能进行了研究：胶体石墨（CGr）、炭黑（CB）以及碳纳米管（CNT）和热膨胀石墨（TEG）。 获得的结果表明所研究的具有隔热性能的材料在功能性防护系统中的应用潜力。",
+    "full_text": "The electrical, thermal, and mechanical properties of epoxy composites with different types of carbon fillers: colloidal graphite (CGr), carbon black (CB), as well as carbon nanotubes (CNTs) and thermally expanded graphite (TEG) have been investigated. Measurements of surface and volume electrical resistivity of the samples were carried out at room temperature. It was established that the electrical conductivity of the composites exhibits a percolation behavior and strongly depends on the morphology and concentration of the fillers. It was shown that composites filled with carbon black are characterized by electrical resistivity lower by several orders of magnitude compared to composites with colloidal graphite at the same filler content (10-20 wt.%), which is explained by the formation of a continuous conductive cluster at lower filler concentrations. The addition of 1-2 wt.% of carbon nanotubes or thermally expanded graphite along with CGr or CB particles reduces the electrical resistivity of the composites by 1-2 orders of magnitude due to a synergistic effect between the particles of the basic carbon filler (CGr or CB) and the nanoscale fillers during the formation of a continuous electrically conductive cluster. The incorporation of 10-20 wt.% of carbon black into the epoxy matrix (also in combination with nanocarbon fillers, CNTs or porous TEG), leads to a significant increase in the electrical conductivity of the composites. It was shown that, unlike electrical conductivity, the thermal conductivity of epoxy composites with carbon fillers, colloidal graphite or carbon black, changes slightly and varies within (0.25-0.55 W/(mK)) depending on the type and content of the carbon filler. Load-strain diagrams of carbon-epoxy composite samples under uniaxial compression up to failure were studied. An increase in the effective Young's modulus with increasing content of the basic filler (CGr or CB) and its decrease upon the introduction of nanofillers (CNTs or TEG) were established. The obtained results indicate the potential of the studied materials with thermal insulation properties for use in functional protective systems.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Journal of Nano- and Electronic Physics",
+    "url": "https://doi.org/10.21272/jnep.18(4).04002",
+    "pdf_url": "https://jnep.sumdu.edu.ua/download/numbers/2026/4/articles/jnep_18_4_04002.pdf",
+    "code_url": "",
+    "rel": "OpenAlex · 项目追踪 · 种子溶胀与微球力学",
+    "tags": [
+      "项目追踪",
+      "导电微球",
+      "种子溶胀"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Tetyana A. Len, Л. Л. Вовченко, Lyudmila Yu. Matzui, Galyna V. Saenko, A. V. Zhuravkov, B. M. Savchenko, Nadiya Sova, О. О. Слєпцов",
+      "journal": "Journal of Nano- and Electronic Physics",
+      "year": "2026",
+      "doi": "10.21272/jnep.18(4).04002",
+      "cited_by": 0,
+      "is_oa": true
+    },
+    "ai": {
+      "title_zh": "碳微纳米填料环氧复合材料的电学、热学和机械性能",
+      "abstract_zh": "研究人员对含有不同类型碳填料的环氧复合材料的电学、热学和机械性能进行了研究：胶体石墨（CGr）、炭黑（CB）以及碳纳米管（CNT）和热膨胀石墨（TEG）。样品的表面电阻率和体积电阻率的测量在室温下进行。已确定复合材料的电导率表现出渗流行为，并且强烈依赖于填料的形态和浓度。结果表明，在相同填料含量（10-20 wt.%）下，与胶体石墨复合材料相比，填充炭黑的复合材料的电阻率低几个数量级，这是通过在较低填料浓度下形成连续导电簇来解释的。添加 1-2 wt.% 的碳纳米管或热膨胀石墨以及 CGr 或 CB 颗粒可将复合材料的电阻率降低 1-2 个数量级，这是由于在形成连续导电簇的过程中碱性碳填料（CGr 或 CB）颗粒与纳米级填料之间的协同效应。将 10-20 wt.% 的炭黑掺入环氧基质（也与纳米碳填料、碳纳米管或多孔 TEG 结合）可显着提高复合材料的电导率。\n\n结果表明，与电导率不同，含有碳填料、胶体石墨或炭黑的环氧复合材料的导热系数略有变化，并根据碳填料的类型和含量在(0.25-0.55 W/(m·K))内变化。研究了单轴压缩下碳-环氧树脂复合材料样品直至失效的载荷-应变图。有效杨氏模量随着碱性填料（CGr 或 CB）含量的增加而增加，并且随着纳米填料（CNT 或 TEG）的引入而减少。获得的结果表明所研究的具有隔热性能的材料在功能性防护系统中的应用潜力。",
+      "tldr": "研究人员对含有不同类型碳填料的环氧复合材料的电学、热学和机械性能进行了研究：胶体石墨（CGr）、炭黑（CB）以及碳纳米管（CNT）和热膨胀石墨（TEG）。 获得的结果表明所研究的具有隔热性能的材料在功能性防护系统中的应用潜力。",
+      "card_summary": "研究人员对含有不同类型碳填料的环氧复合材料的电学、热学和机械性能进行了研究：胶体石墨（CGr）、炭黑（CB）以及碳纳米管（CNT）和热膨胀石墨（TEG）。 获得的结果表明所研究的具有隔热性能的材料在功能性防护系统中的应用潜力。",
+      "problem": "研究人员对含有不同类型碳填料的环氧复合材料的电学、热学和机械性能进行了研究：胶体石墨（CGr）、炭黑（CB）以及碳纳米管（CNT）和热膨胀石墨（TEG）。",
+      "method": "样品的表面电阻率和体积电阻率的测量在室温下进行。 已确定复合材料的电导率表现出渗流行为，并且强烈依赖于填料的形态和浓度。",
+      "result": "获得的结果表明所研究的具有隔热性能的材料在功能性防护系统中的应用潜力。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-15T09:18:16"
+    },
+    "source_type": "openalex",
+    "created": 1797297477895,
+    "updated": 1797297477895
   },
   {
     "id": "item_274d1e4fd787",
@@ -20006,6 +20587,58 @@
     },
     "created": 1796631940058,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_97eaf54bfca2",
+    "date": "2025-06-12",
+    "fetched_date": "2026-12-15",
+    "col": "patent",
+    "title": "WO2025121407A1 · 导电粒子、导电材料及连接结构（10%/20%/30% 多形变段 K 值与镀层脆裂判据）",
+    "sum": "积水化学工业 (Sekisui Chemical) 公开专利（WO2025121407A1）：导电粒子、导电材料及连接结构（10%/20%/30% 多形变段 K 值与镀层脆裂判据）",
+    "full_text": "【专利摘要】 Provided are conductive particles capable of achieving both low connection resistance and high conduction reliability even when electrodes are electrically connected at relatively low pressure. Conductive particles according to the present invention comprise a base material particle and a conductive layer disposed on the surface of the base material particle. In a correlation diagram of a compression test in which the conductive particles are compressed, with compression displacement on the X-axis and compression load on the Y-axis, a variation indicating brittle fracture of the conductive layer is observed in the correlation line before a variation indicating destruction of the base material particle is observed. 【着录信息】 申请人/专利权人：Sekisui Chemical Co Ltd；发明人：聡 久永、良 栗浦；申请日：2024-12-06；公开/公告日：2025-06-12；IPC 分类号：H01B1/00, H01B1/20, H01B1/22, H01B5/00。 【核心权利要求（摘录）】 Claims ( 11 ) Translated from Japanese 基材粒子と、前记基材粒子の表面上に配置された导电层とを备え、 导电性粒子を圧缩する圧缩试験での、圧缩変位がＸ轴であり圧缩荷重がＹ轴である相关図における相关线において、前记基材粒子の破壊を示す変动が観察されるまでに、前记导电层の脆性破壊を示す変动が観察される、导电性粒子。 A conductive layer is provided on a surface of a substrate particle.\n\n1 .一种导电性粒子，其特征在于，在对导电性粒子进行压缩的压缩试验中，在以压缩位移为X轴、以压缩载荷为Y轴的相关图中的相关线上，在观察到表示母材粒子的破坏的变动之前，观察到表示导电层的脆性破坏的变动。在预记录相关线中，观察到指示预导电导电层脆性断裂的变化，直到预导电导电颗粒被压缩30％。权利要求1所述的导电性粒子，其特征在于，观察到表示导电层脆性破坏的相关线的变动。",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "海外专利 · 积水化学工业",
+    "url": "https://patents.google.com/patent/WO2025121407A1/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "海外竞品专利",
+    "tags": [
+      "项目追踪",
+      "海外竞品专利",
+      "导电微球",
+      "种子溶胀",
+      "WO2025121407A1"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "ai": {
+      "title_zh": "WO2025121407A1｜导电粒子、导电材料及连接结构（10%/20%/30% 多形变段 K 值与镀层脆裂判据）",
+      "abstract_zh": "【专利摘要】 Provided are conductive particles capable of achieving both low connection resistance and high conduction reliability even when electrodes are electrically connected at relatively low pressure. Conductive particles according to the present invention comprise a base material particle and a conductive layer disposed on the surface of the base material particle. In a correlation diagram of a compression test in which the conductive particles are compressed, with compression displacement on the X-axis and compression load on the Y-axis, a variation indicating brittle fracture of the conductive layer is observed in the correlation line before a variation indicating destruction of the base material particle is observed. 【着录信息】 申请人/专利权人：Sekisui Chemical Co Ltd；发明人：聡 久永、良 栗浦；申请日：2024-12-06；公开/公告日：2025-06-12；IPC 分类号：H01B1/00, H01B1/20, H01B1/22, H01B5/00。 【核心权利要求（摘录）】 Claims ( 11 ) Translated from Japanese 基材粒子と、前记基材粒子の表面上に配置された导电层とを备え、 导电性粒子を圧缩する圧缩试験での、圧缩変位がＸ轴であり圧缩荷重がＹ轴である相关図における相关线において、前记基材粒子の破壊を示す変动が観察されるまでに、前记导电层の脆性破壊を示す変动が観察される、导电性粒子。 A conductive layer is provided on a surface of a substrate particle.\n\n1 .一种导电性粒子，其特征在于，在对导电性粒子进行压缩的压缩试验中，在以压缩位移为X轴、以压缩载荷为Y轴的相关图中的相关线上，在观察到表示母材粒子的破坏的变动之前，观察到表示导电层的脆性破坏的变动。在预记录相关线中，观察到指示预导电导电层脆性断裂的变化，直到预导电导电颗粒被压缩30％。权利要求1所述的导电性粒子，其特征在于，观察到表示导电层脆性破坏的相关线的变动。",
+      "tldr": "【专利摘要】 Provided are conductive particles capable of achieving both low connection resistance and high conduction reliability even when electrodes are electrically co…",
+      "card_summary": "**【专利摘要】** 本发明提供一种即使在通电时也能够实现低连接电阻和高导通可靠性的导电粒子。",
+      "model": "自动中文编译"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "海外竞品专利",
+      "topics": [
+        "ps",
+        "beads"
+      ],
+      "number": "WO2025121407A1",
+      "assignee": "Sekisui Chemical Co Ltd",
+      "credit": "公开专利题录 · 需区分母球与镀后导电球测试口径",
+      "inventors": "聡 久永、良 栗浦",
+      "filingDate": "2024-12-06",
+      "ipc": "H01B1/00, H01B1/20, H01B1/22"
+    },
+    "source_type": "project",
+    "created": 1797297443564,
+    "updated": 1797297443564
   },
   {
     "id": "item_7ae7a8d147b6",
@@ -21954,6 +22587,52 @@
     "updated": 1797215370133
   },
   {
+    "id": "item_531f35c80c76",
+    "date": "2024-03-05",
+    "fetched_date": "2026-12-15",
+    "col": "tool",
+    "title": "abria/TeraStitcher: A tool for fast automatic 3D-stitching of teravoxel-sized microscopy images",
+    "sum": "用于快速自动 3D 缝合 teravoxel 大小的显微图像的工具",
+    "full_text": "【开源项目】abria/TeraStitcher（GitHub 94 Stars · 34 Forks · 主要语言：C++ · 开源协议：NOASSERTION）\n\n项目简介：用于快速自动 3D 缝合 teravoxel 大小的显微图像的工具\n\n主题标签：科研工程开源。最近活跃更新日期：2024-03-05，可直接访问 GitHub 仓库克隆代码并评估复现与二次开发价值。",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "GitHub · C++",
+    "url": "https://github.com/abria/TeraStitcher",
+    "pdf_url": "",
+    "code_url": "https://github.com/abria/TeraStitcher",
+    "rel": "开源工具 · SEM 与显微微球自动粒径统计工具",
+    "tags": [
+      "GitHub开源",
+      "SEM粒径统计",
+      "二氧化硅微球",
+      "项目追踪",
+      "C++"
+    ],
+    "star": false,
+    "read": false,
+    "notes": "",
+    "source_type": "github",
+    "repo": {
+      "full_name": "abria/TeraStitcher",
+      "stars": 94,
+      "forks": 34,
+      "language": "C++",
+      "license": "NOASSERTION",
+      "topics": [],
+      "pushed_at": "2024-03-05"
+    },
+    "ai": {
+      "title_zh": "abria/TeraStitcher（94★ · C++）：用于快速自动 3D 缝合 teravoxel 大小的显微图像的工具",
+      "card_summary": "GitHub **开源**项目 abria/TeraStitcher（94★，C++）：用于快速自动 3D 缝合 teravoxel 大小的显微图像的工具",
+      "tldr": "abria/TeraStitcher（94★，C++）：用于快速自动 3D 缝合 teravoxel 大小的显微图像的工具",
+      "abstract_zh": "【开源项目】abria/TeraStitcher（GitHub 94 Stars · 34 Forks · 主要语言：C++ · 开源协议：NOASSERTION）\n\n项目简介：用于快速自动 3D 缝合 teravoxel 大小的显微图像的工具\n\n主题标签：科研工程开源。最近活跃更新日期：2024-03-05，可直接访问 GitHub 仓库克隆代码并评估复现与二次开发价值。",
+      "model": "GitHub 开源追踪",
+      "generated_at": "2026-12-15T09:18:03"
+    },
+    "created": 1797297477895,
+    "updated": 1797297477895
+  },
+  {
     "id": "item_c1130ece413e",
     "date": "2024-03-03",
     "fetched_date": "2026-12-14",
@@ -22031,6 +22710,58 @@
     "source_type": "rss",
     "created": 1796815895614,
     "updated": 1796815895614
+  },
+  {
+    "id": "item_b1bbc8a5db06",
+    "date": "2024-01-30",
+    "fetched_date": "2026-12-15",
+    "col": "patent",
+    "title": "US11884782B2 · 树脂粒子、导电粒子与连接结构（DSC 放热特性与热处理前后 K10 稳定性）",
+    "sum": "积水化学工业 (Sekisui Chemical) 公开专利（US11884782B2）：树脂粒子、导电粒子与连接结构（DSC 放热特性与热处理前后 K10 稳定性）",
+    "full_text": "【专利摘要】 本发明提供一种树脂粒子，其能够与被粘物均匀地接触，在使用表面形成有导电部的导电粒子将电极彼此电连接时，能够有效地提高与导电部的密合性和耐冲击性，并且还能够有效地降低连接电阻。在根据本发明的树脂颗粒中，当通过在空气气氛中以5℃/分钟的升温速率将树脂颗粒从100℃加热至350℃进行差示扫描量热测定时，观察到放热峰。 【着录信息】 申请人/专利权人：Sekisui Chemical Co Ltd；发明人：Hiroyuki Morita、Takeshi Wakiya；申请日：2020-03-18；公开/公告日：2024-01-30；IPC分类号：C08J3/00, C08J3/12, C08G59/00, C08G59/18。 【核心权利要求（摘录）】 1.一种观察到放热峰的树脂颗粒，其特征在于，通过差示扫描量热法将所述树脂颗粒在空气气氛中以5℃/分钟的升温速率从100℃加热至350℃，其中所述树脂颗粒满足选自由结构（1）和结构（2）组成的组中的至少一种结构，如下： 结构（1）：在所述放热峰中，具有最大峰面积的放热峰处的放热量为2,000mJ/mg以上且25,000mJ/mg以下；\n\n构成(2)：将树脂粒子压缩10％时的压缩弹性模量与将树脂粒子在200℃加热10分钟时压缩10％时的压缩弹性模量之差的绝对值为180N/mm 2 以上。 2.根据权利要求1所述的树脂颗粒，其中所述树脂颗粒满足构造（1）。 3.根据权利要求1所述的树脂颗粒，其中所述树脂颗粒满足构造（2）。",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "海外专利 · 积水化学工业",
+    "url": "https://patents.google.com/patent/US11884782B2/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "海外竞品专利",
+    "tags": [
+      "项目追踪",
+      "海外竞品专利",
+      "导电微球",
+      "种子溶胀",
+      "US11884782B2"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "ai": {
+      "title_zh": "US11884782B2｜树脂粒子、导电粒子与连接结构（DSC 放热特性与热处理前后 K10 稳定性）",
+      "abstract_zh": "【专利摘要】 本发明提供一种树脂粒子，其能够与被粘物均匀地接触，在使用表面形成有导电部的导电粒子将电极彼此电连接时，能够有效地提高与导电部的密合性和耐冲击性，并且还能够有效地降低连接电阻。在根据本发明的树脂颗粒中，当通过在空气气氛中以5℃/分钟的升温速率将树脂颗粒从100℃加热至350℃进行差示扫描量热测定时，观察到放热峰。 【着录信息】 申请人/专利权人：Sekisui Chemical Co Ltd；发明人：Hiroyuki Morita、Takeshi Wakiya；申请日：2020-03-18；公开/公告日：2024-01-30；IPC分类号：C08J3/00, C08J3/12, C08G59/00, C08G59/18。 【核心权利要求（摘录）】 1.一种观察到放热峰的树脂颗粒，其特征在于，通过差示扫描量热法将所述树脂颗粒在空气气氛中以5℃/分钟的升温速率从100℃加热至350℃，其中所述树脂颗粒满足选自由结构（1）和结构（2）组成的组中的至少一种结构，如下： 结构（1）：在所述放热峰中，具有最大峰面积的放热峰处的放热量为2,000mJ/mg以上且25,000mJ/mg以下；\n\n构成(2)：将树脂粒子压缩10％时的压缩弹性模量与将树脂粒子在200℃加热10分钟时压缩10％时的压缩弹性模量之差的绝对值为180N/mm 2 以上。 2.根据权利要求1所述的树脂颗粒，其中所述树脂颗粒满足构造（1）。 3.根据权利要求1所述的树脂颗粒，其中所述树脂颗粒满足构造（2）。",
+      "tldr": "在根据本发明的树脂颗粒中，当通过在空气气氛中以5℃/分钟的升温速率将树脂颗粒从100℃加热至350℃进行差示扫描量热测定时，观察到放热峰。 【核心权利要求（摘录）】 1.一种观察到放热峰的树脂颗粒，其特征在于，通过差示扫描量热法将所述树脂颗粒在空气气氛中以5℃/分钟的升温速率从100℃加热至350℃，其中所述树脂颗粒满足选自由结…",
+      "card_summary": "在根据本发明的树脂颗粒中，当通过在空气气氛中以**5℃**/分钟的升温速率将树脂颗粒从**100℃**加热至**350℃**进行差示扫描量热测定时，观察到放热峰。",
+      "model": "自动中文编译"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "海外竞品专利",
+      "topics": [
+        "ps",
+        "beads"
+      ],
+      "number": "US11884782B2",
+      "assignee": "Sekisui Chemical Co Ltd",
+      "credit": "公开专利题录 · 需区分母球与镀后导电球测试口径",
+      "inventors": "Hiroyuki Morita、Takeshi Wakiya",
+      "filingDate": "2020-03-18",
+      "ipc": "C08J3/00, C08J3/12, C08G59/00"
+    },
+    "source_type": "project",
+    "created": 1797297443564,
+    "updated": 1797297443564
   },
   {
     "id": "item_2379e1c6981b",
@@ -22606,6 +23337,58 @@
     },
     "created": 1797215370133,
     "updated": 1797226879706
+  },
+  {
+    "id": "item_0042b5efe343",
+    "date": "2023-10-05",
+    "fetched_date": "2026-12-15",
+    "col": "patent",
+    "title": "WO2023190055A1 · 异方性导电连接结构（20% 形变 K20 模量优选区间与 ACF 连接可靠性）",
+    "sum": "迪睿合 (Dexerials Corporation) 公开专利（WO2023190055A1）：异方性导电连接结构（20% 形变 K20 模量优选区间与 ACF 连接可靠性）",
+    "full_text": "In this connection structure 1A, an electrode 11 of a first electronic component 10 and an electrode 21 of a second electronic component 20 are connected via filler 2, the electrode 11 is embedded in an insulating resin layer 3 on the second electronic component 20, and a top surface 13 of the first electronic component 10 is exposed from the insulating resin layer 3. The connection structure has an inclined region 4 of the insulating resin layer 3 around the first electronic component 10, and a flat region 5 of the insulating resin layer 3 adjacent to the inclined region 4. When the height of the top surface 13 of the first electronic component 10 from an electrode surface 11a is defined as A, the height of the first electronic component 10 of the portion exposed from the insulating resin layer 3 as B, and the distance between the outer edge of the inclined region 4 and the first electronic component 10 as E, 0≤B/A\n\n申请人/专利权人：Dexerials Corp；发明人：大树 野田、怜司 冢尾、直树 林、一梦 渡部、俊纪 白岩；申请日：2023-03-23；公开/公告日：2023-10-05；IPC 分类号：H05K1/00, H05K1/02, H05K1/03, H05K1/0313。\n\nTranslated from Japanese\n\n第１电子部品の电极と第２电子部品の电极がフィラーを介して接続されると共に、第２电子部品上の绝縁性树脂层に第１电子部品の电极及び电极の形成基面が埋め込まれ、第１电子部品の天面が绝縁性树脂层から露出している接続构造体であって、\n\n第１电子部品の周りに绝縁性树脂层の厚みが第１电子部品との距离に応じて変化している倾斜领域を有すると共に、该倾斜领域に邻接して绝縁性树脂层の厚みが一定の平坦领域を有し、\n\n第１电子部品の电极面からの第１电子部品の天面の高さをＡ、绝縁性树脂层から露出している部分の第１电子部品の高さをＢ、倾斜领域の外縁部と第１电子部品との距离をＥとした场合に、\n\n０≦Ｂ/Ａ＜１、かつＥ≦５００μｍ\n\nThe electrode of the first electronic component and the electrode of the second electronic component are connected via a filler, and the electrode of the first electronic component and the base surface for forming the electrode are embedded in the insulating resin layer on the second electronic component, A connection structure in which a top surface of a first electronic component is exposed from an insulating resin layer, There is a sloped area around the first electronic component in which the thickness of the insulating r",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "海外专利 · 迪睿合",
+    "url": "https://patents.google.com/patent/WO2023190055A1/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "海外竞品专利",
+    "tags": [
+      "项目追踪",
+      "海外竞品专利",
+      "导电微球",
+      "种子溶胀",
+      "WO2023190055A1"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "ai": {
+      "title_zh": "WO2023190055A1｜异方性导电连接结构（20% 形变 K20 模量优选区间与 ACF 连接可靠性）",
+      "abstract_zh": "In this connection structure 1A, an electrode 11 of a first electronic component 10 and an electrode 21 of a second electronic component 20 are connected via filler 2, the electrode 11 is embedded in an insulating resin layer 3 on the second electronic component 20, and a top surface 13 of the first electronic component 10 is exposed from the insulating resin layer 3. The connection structure has an inclined region 4 of the insulating resin layer 3 around the first electronic component 10, and a flat region 5 of the insulating resin layer 3 adjacent to the inclined region 4. When the height of the top surface 13 of the first electronic component 10 from an electrode surface 11a is defined as A, the height of the first electronic component 10 of the portion exposed from the insulating resin layer 3 as B, and the distance between the outer edge of the inclined region 4 and the first electronic component 10 as E, 0≤B/A\n\n申请人/专利权人：Dexerials Corp；发明人：大树 野田、怜司 冢尾、直树 林、一梦 渡部、俊纪 白岩；申请日：2023-03-23；公开/公告日：2023-10-05；IPC 分类号：H05K1/00, H05K1/02, H05K1/03, H05K1/0313。\n\nTranslated from Japanese\n\n第１电子部品の电极と第２电子部品の电极がフィラーを介して接続されると共に、第２电子部品上の绝縁性树脂层に第１电子部品の电极及び电极の形成基面が埋め込まれ、第１电子部品の天面が绝縁性树脂层から露出している接続构造体であって、\n\n第１电子部品の周りに绝縁性树脂层の厚みが第１电子部品との距离に応じて変化している倾斜领域を有すると共に、该倾斜领域に邻接して绝縁性树脂层の厚みが一定の平坦领域を有し、\n\n第１电子部品の电极面からの第１电子部品の天面の高さをＡ、绝縁性树脂层から露出している部分の第１电子部品の高さをＢ、倾斜领域の外縁部と第１电子部品との距离をＥとした场合に、\n\n０≦Ｂ/Ａ＜１、かつＥ≦５００μｍ\n\nThe electrode of the first electronic component and the electrode of the second electronic component are connected via a filler, and the electrode of the first electronic component and the base surface for forming the electrode are embedded in the insulating resin layer on the second electronic component, A connection structure in which a top surface of a first electronic component is exposed from an insulating resin layer, There is a sloped area around the first electronic component in which the thickness of the insulating r",
+      "tldr": "In this connection structure 1A, an electrode 11 of a first electronic component 10 and an electrode 21 of a second electronic component 20 are connected via filler…",
+      "card_summary": "**在该连接结构1A中**，第一电子部件10的电极11和第二电子部件2的电极21…",
+      "model": "自动中文编译"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "海外竞品专利",
+      "topics": [
+        "ps",
+        "beads"
+      ],
+      "number": "WO2023190055A1",
+      "assignee": "Dexerials Corp",
+      "credit": "公开专利题录 · 需区分母球与镀后导电球测试口径",
+      "inventors": "大树 野田、怜司 冢尾、直树 林、一梦 渡部、俊纪 白岩",
+      "filingDate": "2023-03-23",
+      "ipc": "H05K1/00, H05K1/02, H05K1/03"
+    },
+    "source_type": "project",
+    "created": 1797297443564,
+    "updated": 1797297443564
   },
   {
     "id": "item_ed547b415287",
@@ -23911,6 +24694,59 @@
     "updated": 1797226883966
   },
   {
+    "id": "item_24f5dcb40a51",
+    "date": "2021-03-30",
+    "fetched_date": "2026-12-14",
+    "col": "paper",
+    "title": "Continuous synthesis of monodisperse silica microspheres over 1 μm size",
+    "sum": "可与间歇方案比较尺寸范围、连续运行时间和产量单位。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "Journal of Flow Chemistry",
+    "url": "https://doi.org/10.1007/s41981-021-00157-2",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "论文题录",
+    "tags": [
+      "项目追踪",
+      "论文",
+      "二氧化硅微球",
+      "工艺与设备"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Shian Fei, Yaheng Zhang, Jie Zhang, Zhiyong Tang, Qing Wu",
+      "doi": "10.1007/s41981-021-00157-2",
+      "journal": "Journal of Flow Chemistry",
+      "year": "2021",
+      "cited_by": 11,
+      "is_oa": true
+    },
+    "source_type": "crossref",
+    "ai": {
+      "title_zh": "大于一微米的单分散二氧化硅微球连续合成",
+      "card_summary": "可与间歇方案比较尺寸范围、连续运行时间和产量单位。",
+      "abstract_zh": "可与间歇方案比较尺寸范围、连续运行时间和产量单位。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "paper",
+      "origin": "论文题录",
+      "topics": [
+        "silica",
+        "equip"
+      ],
+      "credit": "",
+      "doi": "10.1007/s41981-021-00157-2"
+    },
+    "created": 1797215370133,
+    "updated": 1797259976649
+  },
+  {
     "id": "item_3a161432d954",
     "date": "2021-03-30",
     "fetched_date": "2026-12-14",
@@ -23963,57 +24799,56 @@
     "updated": 1797259972684
   },
   {
-    "id": "item_24f5dcb40a51",
-    "date": "2021-03-30",
-    "fetched_date": "2026-12-14",
-    "col": "paper",
-    "title": "Continuous synthesis of monodisperse silica microspheres over 1 μm size",
-    "sum": "可与间歇方案比较尺寸范围、连续运行时间和产量单位。",
-    "full_text": "",
-    "nature": "线索",
-    "verify": "warn",
-    "src": "Journal of Flow Chemistry",
-    "url": "https://doi.org/10.1007/s41981-021-00157-2",
+    "id": "item_bb980b5e6963",
+    "date": "2021-02-11",
+    "fetched_date": "2026-12-15",
+    "col": "patent",
+    "title": "WO2021025113A1 · 树脂粒子、导电粒子、导电材料及连接结构（10% K值与200℃热压回复率评价）",
+    "sum": "积水化学工业 (Sekisui Chemical) 公开专利（WO2021025113A1）：树脂粒子、导电粒子、导电材料及连接结构（10% K值与200℃热压回复率评价）",
+    "full_text": "【专利摘要】 Provided is a resin particle which makes it possible to bring about increases in the area of​​ contact between the resin particle or a particle comprising the resin particle and an adherend and in the resistance of friction therebetween and hence to inhibit interfacial separation between the resin particle or particle comprising the resin particle and the adherend. When this resin particle is held at 200°C for 10 minutes in the state of being compressed by 30% with respect to the particle diameter and thereafter released from the compression, then the released resin particle has two flat portions which face each other in the compression direction. 【着录信息】 申请人/专利权人：Sekisui Chemical Co Ltd；发明人：弘幸 森田；申请日：2020-08-06；公开/公告日：2021-02-11；IPC 分类号：C08G59/00, C08G59/18, C08J3/00, C08J3/12。 【核心权利要求（摘录）】 Claims ( 13 ) Translated from Japanese 树脂粒子であって、 前记树脂粒子を粒子径に対して３０％圧缩した状态で２００℃にて１０分间保持した后、圧缩から解放したときに、圧缩解放后の前记树脂粒子が、圧缩方向において互いに対向する２つの平面部分を有する、树脂粒子。 Resin particles When the resin particles are held at 200 ° C. for 10 minutes in a state of being compressed by 30% with respect to the particle size and then released from compression, the resin particles after compression release are two planes facing each other in the compression direction. Resin particles having a portion. 前记圧缩解放后の前记树脂粒子の前记平面部分の长径の、前记圧缩解放后の前记树脂粒子の最长径に対する比が、０．１０以上０．９５以下である、请求项１に记载の树脂粒子。\n\n2.根据权利要求1所述的树脂粒子，其中，压缩剥离后的树脂粒子的扁平部的长径与压缩剥离后的树脂粒子的最长径之比为0.10以上且0.95以下。的r",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "海外专利 · 积水化学工业",
+    "url": "https://patents.google.com/patent/WO2021025113A1/zh",
     "pdf_url": "",
     "code_url": "",
-    "rel": "论文题录",
+    "rel": "海外竞品专利",
     "tags": [
       "项目追踪",
-      "论文",
-      "二氧化硅微球",
-      "工艺与设备"
+      "海外竞品专利",
+      "导电微球",
+      "种子溶胀",
+      "WO2021025113A1"
     ],
     "star": false,
     "read": false,
     "done": false,
     "notes": "",
-    "paper": {
-      "authors": "Shian Fei, Yaheng Zhang, Jie Zhang, Zhiyong Tang, Qing Wu",
-      "doi": "10.1007/s41981-021-00157-2",
-      "journal": "Journal of Flow Chemistry",
-      "year": "2021",
-      "cited_by": 11,
-      "is_oa": true
-    },
-    "source_type": "crossref",
+    "paper": {},
     "ai": {
-      "title_zh": "大于一微米的单分散二氧化硅微球连续合成",
-      "card_summary": "可与间歇方案比较尺寸范围、连续运行时间和产量单位。",
-      "abstract_zh": "可与间歇方案比较尺寸范围、连续运行时间和产量单位。",
-      "model": "公开来源摘要"
+      "title_zh": "WO2021025113A1｜树脂粒子、导电粒子、导电材料及连接结构（10% K值与200℃热压回复率评价）",
+      "abstract_zh": "【专利摘要】 Provided is a resin particle which makes it possible to bring about increases in the area of​​ contact between the resin particle or a particle comprising the resin particle and an adherend and in the resistance of friction therebetween and hence to inhibit interfacial separation between the resin particle or particle comprising the resin particle and the adherend. When this resin particle is held at 200°C for 10 minutes in the state of being compressed by 30% with respect to the particle diameter and thereafter released from the compression, then the released resin particle has two flat portions which face each other in the compression direction. 【着录信息】 申请人/专利权人：Sekisui Chemical Co Ltd；发明人：弘幸 森田；申请日：2020-08-06；公开/公告日：2021-02-11；IPC 分类号：C08G59/00, C08G59/18, C08J3/00, C08J3/12。 【核心权利要求（摘录）】 Claims ( 13 ) Translated from Japanese 树脂粒子であって、 前记树脂粒子を粒子径に対して３０％圧缩した状态で２００℃にて１０分间保持した后、圧缩から解放したときに、圧缩解放后の前记树脂粒子が、圧缩方向において互いに対向する２つの平面部分を有する、树脂粒子。 Resin particles When the resin particles are held at 200 ° C. for 10 minutes in a state of being compressed by 30% with respect to the particle size and then released from compression, the resin particles after compression release are two planes facing each other in the compression direction. Resin particles having a portion. 前记圧缩解放后の前记树脂粒子の前记平面部分の长径の、前记圧缩解放后の前记树脂粒子の最长径に対する比が、０．１０以上０．９５以下である、请求项１に记载の树脂粒子。\n\n2.根据权利要求1所述的树脂粒子，其中，压缩剥离后的树脂粒子的扁平部的长径与压缩剥离后的树脂粒子的最长径之比为0.10以上且0.95以下。的r",
+      "tldr": "【专利摘要】 Provided is a resin particle which makes it possible to bring about increases in the area of​​ contact between the resin particle or a particle comprising the…",
+      "card_summary": "**【专利摘要】** 提供一种树脂颗粒，其可以增加树脂颗粒与…之间的接触面积。",
+      "model": "自动中文编译"
     },
     "project": {
-      "kind": "paper",
-      "origin": "论文题录",
+      "kind": "patent",
+      "origin": "海外竞品专利",
       "topics": [
-        "silica",
-        "equip"
+        "ps",
+        "beads"
       ],
-      "credit": "",
-      "doi": "10.1007/s41981-021-00157-2"
+      "number": "WO2021025113A1",
+      "assignee": "Sekisui Chemical Co Ltd",
+      "credit": "公开专利题录 · 需区分母球与镀后导电球测试口径",
+      "inventors": "弘幸 森田",
+      "filingDate": "2020-08-06",
+      "ipc": "C08G59/00, C08G59/18, C08J3/00"
     },
-    "created": 1797215370133,
-    "updated": 1797259976649
+    "source_type": "project",
+    "created": 1797297443564,
+    "updated": 1797297443564
   },
   {
     "id": "item_f75da4a6ee3d",
@@ -24433,6 +25268,58 @@
     "updated": 1797226887715
   },
   {
+    "id": "item_2de03ad598de",
+    "date": "2018-11-29",
+    "fetched_date": "2026-12-15",
+    "col": "patent",
+    "title": "WO2018216784A1 · 种子溶胀聚合法制备交联乳胶微粒（种子溶胀引入 DVB 共聚工艺）",
+    "sum": "积水化学工业 / 积水医疗 (Sekisui) 公开专利（WO2018216784A1）：种子溶胀聚合法制备交联乳胶微粒（种子溶胀引入 DVB 共聚工艺）",
+    "full_text": "专利摘要本发明涉及测定试剂用乳胶粒子，该乳胶粒子的粒径变异系数为10％以下，平均粒径为250～1000nm。每个胶乳颗粒含有20重量％以上的折射率为1.60以上的化合物。当将通过将胶乳颗粒分散在超纯水中而制备的固体物质浓度为1重量%的液体分散体放入主体内径为10.8毫米的管状10毫升量筒中，然后放置10天时，上清液的深度为5毫米或更小。根据该粒子，即使在测定试样中的被检物质的浓度低的情况下，也能够以高灵敏度进行测定试样的测定。 【着录信息】申请人/专利权人：Sekisui Chemical Co Ltd、Sekisui Medical Co Ltd；发明人：理杉本、邻屋农业司、北原慎一郎、真亜纱池上、佑也稲叶；申请日：2018-05-24；公开/日：2018-11-29；IPC分类号：G01N33/00, G01N33/48, G01N33/50, G01N33/53。 【核心权利要求（摘录）】权利要求（9）译自日文上记ラテックス粒子は、屈折率１．60以上的化合物を20重量％以上含み、上记ラテkkusu粒子を超纯水に分散させて得られた固形分浓度１重量％の分散液を胴内径１0．8ｍｍの円筒状の１0 ｍlメsushirinダーに入れて１０日间静置したときの上澄み液の深さが5ｍｍ以内となる、测定试薬用ラテkkusu粒子。\n\n粒径变异系数为10％以下、平均粒径为250～1000nm的测定试剂用乳胶粒子，该乳胶粒子含有20重量％以上的折射率为1.60以上的化合物，将上述乳胶粒子分散于超纯水中而得到的固体成分为1重量％的分散液，置于具有10ml圆筒状量筒的情况下的上清液的深度。内径10.8毫米的桶并静置10天。长度为5mm以下的测定试剂用乳胶粒子。",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "海外专利 · 积水化学工业",
+    "url": "https://patents.google.com/patent/WO2018216784A1/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "海外竞品专利",
+    "tags": [
+      "项目追踪",
+      "海外竞品专利",
+      "导电微球",
+      "种子溶胀",
+      "WO2018216784A1"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "ai": {
+      "title_zh": "WO2018216784A1｜种子溶胀聚合法制备交联乳胶微粒（种子溶胀引入 DVB 共聚工艺）",
+      "abstract_zh": "专利摘要本发明涉及测定试剂用乳胶粒子，该乳胶粒子的粒径变异系数为10％以下，平均粒径为250～1000nm。每个胶乳颗粒含有20重量％以上的折射率为1.60以上的化合物。当将通过将胶乳颗粒分散在超纯水中而制备的固体物质浓度为1重量%的液体分散体放入主体内径为10.8毫米的管状10毫升量筒中，然后放置10天时，上清液的深度为5毫米或更小。根据该粒子，即使在测定试样中的被检物质的浓度低的情况下，也能够以高灵敏度进行测定试样的测定。 【着录信息】申请人/专利权人：Sekisui Chemical Co Ltd、Sekisui Medical Co Ltd；发明人：理杉本、邻屋农业司、北原慎一郎、真亜纱池上、佑也稲叶；申请日：2018-05-24；公开/日：2018-11-29；IPC分类号：G01N33/00, G01N33/48, G01N33/50, G01N33/53。 【核心权利要求（摘录）】权利要求（9）译自日文上记ラテックス粒子は、屈折率１．60以上的化合物を20重量％以上含み、上记ラテkkusu粒子を超纯水に分散させて得られた固形分浓度１重量％の分散液を胴内径１0．8ｍｍの円筒状の１0 ｍlメsushirinダーに入れて１０日间静置したときの上澄み液の深さが5ｍｍ以内となる、测定试薬用ラテkkusu粒子。\n\n粒径变异系数为10％以下、平均粒径为250～1000nm的测定试剂用乳胶粒子，该乳胶粒子含有20重量％以上的折射率为1.60以上的化合物，将上述乳胶粒子分散于超纯水中而得到的固体成分为1重量％的分散液，置于具有10ml圆筒状量筒的情况下的上清液的深度。内径10.8毫米的桶并静置10天。长度为5mm以下的测定试剂用乳胶粒子。",
+      "tldr": "专利摘要本发明涉及测定试剂用乳胶粒子，该乳胶粒子的粒径变异系数为10％以下，平均粒径为250～1000nm。 当将通过将胶乳颗粒分散在超纯水中而制备的固体物质浓度为1重量%的液体分散体放入主体内径为10.8毫米的管状10毫升量筒中，然后放置10天时，上清液的深度为5毫米或更小。",
+      "card_summary": "专利摘要本发明涉及测定试剂用乳胶粒子，该乳胶粒子的粒径变异系数为10％以下，平均粒径为250～**1000nm**。",
+      "model": "自动中文编译"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "海外竞品专利",
+      "topics": [
+        "ps",
+        "beads"
+      ],
+      "number": "WO2018216784A1",
+      "assignee": "Sekisui Chemical Co Ltd",
+      "credit": "公开专利题录 · 需区分母球与镀后导电球测试口径",
+      "inventors": "理 杉本、胁屋　武司、北原　慎一郎、真亜纱 池上、祐也 稲叶",
+      "filingDate": "2018-05-24",
+      "ipc": "G01N33/00, G01N33/48, G01N33/50"
+    },
+    "source_type": "project",
+    "created": 1797297443564,
+    "updated": 1797297443564
+  },
+  {
     "id": "item_67e278d3a8c6",
     "date": "2018-03-13",
     "fetched_date": "2026-12-14",
@@ -24568,6 +25455,58 @@
     },
     "created": 1796631940051,
     "updated": 1796634677613
+  },
+  {
+    "id": "item_58709078e5b4",
+    "date": "2017-03-30",
+    "fetched_date": "2026-12-15",
+    "col": "patent",
+    "title": "WO2017051872A1 · 连接结构制法、导电粒子与导电膜（3 μm 商品基球表面处理与导电层构筑）",
+    "sum": "积水化学工业 (Sekisui Chemical) 公开专利（WO2017051872A1）：连接结构制法、导电粒子与导电膜（3 μm 商品基球表面处理与导电层构筑）",
+    "full_text": "【专利摘要】 本发明提供一种能够降低电极间的连接电阻的连接结构体的制造方法。该连接结构体的制造方法具备以下工序：使用包含导电性粒子和130℃下的粘度为50～1000Pa·s的粘合剂树脂的导电膜、表面上具有第一电极的第一被连接部件、以及表面上具有第二电极的第二被连接部件，通过将导电膜配置在第一被连接部件和第二被连接部件之间，使得第一电极和第二电极彼此相对而获得层叠体。其他；以及对所述层叠体进行加热压缩而热压接而得到连接结构体的工序。由此获得的连接结构中的第一电极中压有导电颗粒且深度为5nm以上的压痕的数量为每500μm 2 的第一电极的表面积5个以上。 【着录信息】 申请人/专利权人：积水化学工业株式会社；发明人：茂雄真原、暁舸 王、悠人土桥、昌男笹平；申请日：2016-09-23；公开/公告日：2017-03-30；IPC分类号：H01B13/00, H01B13/0016, H01B5/00, H01B5/16。 【核心权利要求（摘录）】权利要求 ( 12 ) 译自日文\n\n使用含有在130℃下的粘度为50Pa·s以上且1000Pa·s以下的粘合剂树脂和导电性颗粒的导电膜，在其表面上具有第一导电体和在表面上具有第二导电体的第一连接目标部件。使用具有第一电池组的第二连接目标构件，并将电池膜布置在第一电池组和第二电池组之间，使得第一电池室和第二电池室彼此面对，从而获得电池； 1.一种连接结构体的制造方法，其特征在于，对所述预记录层体进行加热加压，并进行热压接，得到连接结构体，其中，在所述第一电池的每500μm 2 的表面上，将所述预记录电粒子压入所述第一电池的深度为5nm以上的压痕的数量为5个以上。使用包含在130°C下的粘度为50Pa·s以上且1000Pa·s以下的粘合剂树脂和导电性粒子的导电膜，使用在其表面上具有第一电极的第一连接目标部件、使用在表面上具有两个电极的第二连接目标部件，将导电膜连接至第一连接目标部件和第二连接目标部件，使得第一电极和第二电极彼此面对。安排在连接目标成员之间",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "海外专利 · 积水化学工业",
+    "url": "https://patents.google.com/patent/WO2017051872A1/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "海外竞品专利",
+    "tags": [
+      "项目追踪",
+      "海外竞品专利",
+      "导电微球",
+      "种子溶胀",
+      "WO2017051872A1"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "ai": {
+      "title_zh": "WO2017051872A1｜连接结构制法、导电粒子与导电膜（3 μm 商品基球表面处理与导电层构筑）",
+      "abstract_zh": "【专利摘要】 本发明提供一种能够降低电极间的连接电阻的连接结构体的制造方法。该连接结构体的制造方法具备以下工序：使用包含导电性粒子和130℃下的粘度为50～1000Pa·s的粘合剂树脂的导电膜、表面上具有第一电极的第一被连接部件、以及表面上具有第二电极的第二被连接部件，通过将导电膜配置在第一被连接部件和第二被连接部件之间，使得第一电极和第二电极彼此相对而获得层叠体。其他；以及对所述层叠体进行加热压缩而热压接而得到连接结构体的工序。由此获得的连接结构中的第一电极中压有导电颗粒且深度为5nm以上的压痕的数量为每500μm 2 的第一电极的表面积5个以上。 【着录信息】 申请人/专利权人：积水化学工业株式会社；发明人：茂雄真原、暁舸 王、悠人土桥、昌男笹平；申请日：2016-09-23；公开/公告日：2017-03-30；IPC分类号：H01B13/00, H01B13/0016, H01B5/00, H01B5/16。 【核心权利要求（摘录）】权利要求 ( 12 ) 译自日文\n\n使用含有在130℃下的粘度为50Pa·s以上且1000Pa·s以下的粘合剂树脂和导电性颗粒的导电膜，在其表面上具有第一导电体和在表面上具有第二导电体的第一连接目标部件。使用具有第一电池组的第二连接目标构件，并将电池膜布置在第一电池组和第二电池组之间，使得第一电池室和第二电池室彼此面对，从而获得电池； 1.一种连接结构体的制造方法，其特征在于，对所述预记录层体进行加热加压，并进行热压接，得到连接结构体，其中，在所述第一电池的每500μm 2 的表面上，将所述预记录电粒子压入所述第一电池的深度为5nm以上的压痕的数量为5个以上。使用包含在130°C下的粘度为50Pa·s以上且1000Pa·s以下的粘合剂树脂和导电性粒子的导电膜，使用在其表面上具有第一电极的第一连接目标部件、使用在表面上具有两个电极的第二连接目标部件，将导电膜连接至第一连接目标部件和第二连接目标部件，使得第一电极和第二电极彼此面对。安排在连接目标成员之间",
+      "tldr": "该连接结构体的制造方法具备以下工序：使用包含导电性粒子和130℃下的粘度为50～1000Pa·s的粘合剂树脂的导电膜、表面上具有第一电极的第一被连接部件、以及表面上具有第二电极的第二被连接部件，通过将导电膜配置在第一被连接部件和第二被连接部件之间，使得第一电极和第二电极彼此相对而获得层叠体。 由此获得的连接结构中的第一电极中压有…",
+      "card_summary": "该连接结构体的制造方法具备以下工序：使用包含导电性粒子和**130℃**下的粘度为50～1000Pa·s的粘合剂树脂的导电膜、表面上具有第一电极的第一被连接部件、以及表面上具有第二电极的第二被连接部件，通过将导电膜配置在第一被连接部件和第二被连接部件之间，使得第一电极和第二电极彼此相…",
+      "model": "自动中文编译"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "海外竞品专利",
+      "topics": [
+        "ps",
+        "beads"
+      ],
+      "number": "WO2017051872A1",
+      "assignee": "Sekisui Chemical Co Ltd",
+      "credit": "公开专利题录 · 需区分母球与镀后导电球测试口径",
+      "inventors": "茂雄 真原、暁舸 王、悠人 土桥、昌男 笹平",
+      "filingDate": "2016-09-23",
+      "ipc": "H01B13/00, H01B13/0016, H01B5/00"
+    },
+    "source_type": "project",
+    "created": 1797297443564,
+    "updated": 1797297443564
   },
   {
     "id": "item_d2868aa66f4a",
@@ -24716,5 +25655,161 @@
     },
     "created": 1797215370133,
     "updated": 1797226891378
+  },
+  {
+    "id": "item_b8ba51b8e026",
+    "date": "2012-04-05",
+    "fetched_date": "2026-12-15",
+    "col": "patent",
+    "title": "WO2012043681A1 · 树脂粒子及其种子聚合制法（种子溶胀单体吸收与阴离子表面活性剂单分散控制）",
+    "sum": "积水化成品工业 (Sekisui Kasei) 公开专利（WO2012043681A1）：树脂粒子及其种子聚合制法（种子溶胀单体吸收与阴离子表面活性剂单分散控制）",
+    "full_text": "【专利摘要】一种树脂粒子的制造方法，其特征在于，包括：在不使用分散剂的情况下，在不具有聚氧乙烯链但具有烷基的阴离子表面活性剂的存在下，将包含聚合引发剂和至少一种包含苯乙烯单体和/或(甲基)丙烯酸单体的可聚合单体的可聚合混合物吸收到水性介质中的种子粒子中的步骤；以及在具有聚氧乙烯链的阴离子表面活性剂的存在下，在水性介质中不使用分散剂而使聚合性单体聚合而得到树脂粒子的工序。该树脂颗粒包含衍生自至少一种包含苯乙烯单体和/或(甲基)丙烯酸单体的可聚合单体的树脂，其中该树脂颗粒的至少85个数％是粒径为体积平均粒径的80-120％的颗粒，并且该树脂颗粒在150℃恒温室中加热2小时后具有用颜色和色差计测量的b * 值在以下范围内： -1.0 至 +2.0。 【着录信息】 申请人/专利权人：Sekisui Plastics Co Ltd；发明人：真章中村、原田远良佑、光一郎冈本；申请日：2011-09-28；公开/公告日：2012-04-05；IPC分类号：C08F2/00, C08F2/12, C08F2/14, B32B5/00。 【核心权利要求（摘录）】 权利主张 ( 14 ) 译自日文水性媒体中、分散剤を用いることなく、ポリオキシエチren锁を有さずかつaルキル基を有するるるるるる性界面存在活性剤の下、suchren系単量体及び（メタ）akuriru系単量体の少なくとも双方を含む重合性単量体と重合开始剤とを含む重合性混合物を种粒子に吸收させる工程と、\n\n一种桑葚油粒子的制造方法，其特征在于，不使用分散剂，在含有聚氧乙烯的阴离子表面活性剂的存在下，在水性介质中使上述聚合性单体聚合，得到桑葚油粒子。 [0070] 在水性介质中，不使用分散剂，在不具有聚氧乙烯链且具有烷基的阴离子表面活性剂的存在下，使种子颗粒吸收含有聚合引发剂和聚合引发剂的聚合性单体的聚合性混合物；不使用分散剂而将具有聚氧乙烯链的表面活性剂在水性介质中得到树脂粒子。颗粒生产方法。",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "海外专利 · 积水化成品工业",
+    "url": "https://patents.google.com/patent/WO2012043681A1/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "海外竞品专利",
+    "tags": [
+      "项目追踪",
+      "海外竞品专利",
+      "导电微球",
+      "种子溶胀",
+      "WO2012043681A1"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "ai": {
+      "title_zh": "WO2012043681A1｜树脂粒子及其种子聚合制法（种子溶胀单体吸收与阴离子表面活性剂单分散控制）",
+      "abstract_zh": "【专利摘要】一种树脂粒子的制造方法，其特征在于，包括：在不使用分散剂的情况下，在不具有聚氧乙烯链但具有烷基的阴离子表面活性剂的存在下，将包含聚合引发剂和至少一种包含苯乙烯单体和/或(甲基)丙烯酸单体的可聚合单体的可聚合混合物吸收到水性介质中的种子粒子中的步骤；以及在具有聚氧乙烯链的阴离子表面活性剂的存在下，在水性介质中不使用分散剂而使聚合性单体聚合而得到树脂粒子的工序。该树脂颗粒包含衍生自至少一种包含苯乙烯单体和/或(甲基)丙烯酸单体的可聚合单体的树脂，其中该树脂颗粒的至少85个数％是粒径为体积平均粒径的80-120％的颗粒，并且该树脂颗粒在150℃恒温室中加热2小时后具有用颜色和色差计测量的b * 值在以下范围内： -1.0 至 +2.0。 【着录信息】 申请人/专利权人：Sekisui Plastics Co Ltd；发明人：真章中村、原田远良佑、光一郎冈本；申请日：2011-09-28；公开/公告日：2012-04-05；IPC分类号：C08F2/00, C08F2/12, C08F2/14, B32B5/00。 【核心权利要求（摘录）】 权利主张 ( 14 ) 译自日文水性媒体中、分散剤を用いることなく、ポリオキシエチren锁を有さずかつaルキル基を有するるるるるる性界面存在活性剤の下、suchren系単量体及び（メタ）akuriru系単量体の少なくとも双方を含む重合性単量体と重合开始剤とを含む重合性混合物を种粒子に吸收させる工程と、\n\n一种桑葚油粒子的制造方法，其特征在于，不使用分散剂，在含有聚氧乙烯的阴离子表面活性剂的存在下，在水性介质中使上述聚合性单体聚合，得到桑葚油粒子。 [0070] 在水性介质中，不使用分散剂，在不具有聚氧乙烯链且具有烷基的阴离子表面活性剂的存在下，使种子颗粒吸收含有聚合引发剂和聚合引发剂的聚合性单体的聚合性混合物；不使用分散剂而将具有聚氧乙烯链的表面活性剂在水性介质中得到树脂粒子。颗粒生产方法。",
+      "tldr": "【专利摘要】一种树脂粒子的制造方法，其特征在于，包括：在不使用分散剂的情况下，在不具有聚氧乙烯链但具有烷基的阴离子表面活性剂的存在下，将包含聚合引发剂和至少一种包含苯乙烯单体和/或(甲基)丙烯酸单体的可聚合单体的可聚合混合物吸收到水性介质中的种子粒子中的步骤； 该树脂颗粒包含衍生自至少一种包含苯乙烯单体和/或(甲基)丙烯酸单体的…",
+      "card_summary": "**【专利摘要】一种树脂粒子的制造方法**，其特征在于，包括：在不使用分散剂的情况下，在不具有聚氧乙烯链但具有烷基的阴离子表面活性剂的存在下，将包含聚合引发剂和至少一种包含苯乙烯单体和/或(甲基)丙烯酸单体的可聚合单体的可聚合混合物吸收到水性介质中的种子粒子中的步骤； 该树脂颗粒包含…",
+      "model": "自动中文编译"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "海外竞品专利",
+      "topics": [
+        "ps",
+        "beads"
+      ],
+      "number": "WO2012043681A1",
+      "assignee": "Sekisui Plastics Co Ltd",
+      "credit": "公开专利题录 · 需区分母球与镀后导电球测试口径",
+      "inventors": "真章 中村、原田　良祐、光一郎 冈本",
+      "filingDate": "2011-09-28",
+      "ipc": "C08F2/00, C08F2/12, C08F2/14"
+    },
+    "source_type": "project",
+    "created": 1797297443564,
+    "updated": 1797297443564
+  },
+  {
+    "id": "item_5eb3bcb97c86",
+    "date": "2012-02-28",
+    "fetched_date": "2026-12-15",
+    "col": "patent",
+    "title": "US8124232B2 · 包覆导电粉体及导电粘合剂（岛津 MCTM-500 10% 变形 K 值与回复率测定）",
+    "sum": "日本化学工业 (Nippon Chemical Industrial) 公开专利（US8124232B2）：包覆导电粉体及导电粘合剂（岛津 MCTM-500 10% 变形 K 值与回复率测定）",
+    "full_text": "【专利摘要】 本发明的目的在于提供一种特别适用于作为用于电路板、电路部件等电互连的各向异性导电粘合剂的导电填料的涂覆导电粉末，以及一种即使对于IC芯片等小型电子部件的电极与电路板的连接也能够提供高电可靠性连接的导电粘合剂。本发明的包覆导电粉是用绝缘物质包覆导电粒子的表面而得到的包覆导电粉，其中，所述绝缘物质是粉末状的热潜伏性固化剂。另外，在本发明中，被覆导电粉的粒子表面进一步被绝缘性无机微粒被覆。 【着录信息】 申请人/专利权人：日本化学工业株式会社；发明人：Shinji Abe；申请日：2008-10-21；公开公告/日：2012-02-28；IPC分类号：H01B1/00, H01B1/20, H01B1/22, C09J163/00。 【核心权利要求（摘录）】 1. Acoated导电粉末包括：导电颗粒；导电颗粒表面涂覆有绝缘物质，所述绝缘物质为粉状热潜固化剂。 2.根据权利要求1所述的包覆导电粉末，其中所述导电颗粒为镀覆导电颗粒，其包含： 芯材颗粒；以及在芯材颗粒的表面上形成的金属涂层。",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "海外专利 · 日本化学工业",
+    "url": "https://patents.google.com/patent/US8124232B2/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "海外竞品专利",
+    "tags": [
+      "项目追踪",
+      "海外竞品专利",
+      "导电微球",
+      "种子溶胀",
+      "US8124232B2"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "ai": {
+      "title_zh": "US8124232B2｜包覆导电粉体及导电粘合剂（岛津 MCTM-500 10% 变形 K 值与回复率测定）",
+      "abstract_zh": "【专利摘要】 本发明的目的在于提供一种特别适用于作为用于电路板、电路部件等电互连的各向异性导电粘合剂的导电填料的涂覆导电粉末，以及一种即使对于IC芯片等小型电子部件的电极与电路板的连接也能够提供高电可靠性连接的导电粘合剂。本发明的包覆导电粉是用绝缘物质包覆导电粒子的表面而得到的包覆导电粉，其中，所述绝缘物质是粉末状的热潜伏性固化剂。另外，在本发明中，被覆导电粉的粒子表面进一步被绝缘性无机微粒被覆。 【着录信息】 申请人/专利权人：日本化学工业株式会社；发明人：Shinji Abe；申请日：2008-10-21；公开公告/日：2012-02-28；IPC分类号：H01B1/00, H01B1/20, H01B1/22, C09J163/00。 【核心权利要求（摘录）】 1. Acoated导电粉末包括：导电颗粒；导电颗粒表面涂覆有绝缘物质，所述绝缘物质为粉状热潜固化剂。 2.根据权利要求1所述的包覆导电粉末，其中所述导电颗粒为镀覆导电颗粒，其包含： 芯材颗粒；以及在芯材颗粒的表面上形成的金属涂层。",
+      "tldr": "【专利摘要】 本发明的目的在于提供一种特别适用于作为用于电路板、电路部件等电互连的各向异性导电粘合剂的导电填料的涂覆导电粉末，以及一种即使对于IC芯片等小型电子部件的电极与电路板的连接也能够提供高电可靠性连接的导电粘合剂。 本发明的包覆导电粉是用绝缘物质包覆导电粒子的表面而得到的包覆导电粉，其中，所述绝缘物质是粉末状的热潜伏性固…",
+      "card_summary": "**【专利摘要】** 本发明的目的在于提供一种特别适用于作为用于电路板、电路部件等电互连的各向异性导电粘合剂的导电填料的涂覆导电粉末，以及一种即使对于IC芯片等小型电子部件的电极与电路板的连接也能够提供高电可靠性连接的导电粘合剂。",
+      "model": "自动中文编译"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "海外竞品专利",
+      "topics": [
+        "ps",
+        "beads"
+      ],
+      "number": "US8124232B2",
+      "assignee": "Nippon Chemical Industrial Co Ltd",
+      "credit": "公开专利题录 · 需区分母球与镀后导电球测试口径",
+      "inventors": "Shinji Abe",
+      "filingDate": "2008-10-21",
+      "ipc": "H01B1/00, H01B1/20, H01B1/22"
+    },
+    "source_type": "project",
+    "created": 1797297443564,
+    "updated": 1797297443564
+  },
+  {
+    "id": "item_5ab4827b4d22",
+    "date": "2011-12-22",
+    "fetched_date": "2026-12-15",
+    "col": "patent",
+    "title": "WO2011158761A1 · 交联聚合物粒子及其制法与导电粒子（自由基聚合后官能团后交联强化路线）",
+    "sum": "力森诺科 / 原日立化成 (Resonac / Hitachi Chemical) 公开专利（WO2011158761A1）：交联聚合物粒子及其制法与导电粒子（自由基聚合后官能团后交联强化路线）",
+    "full_text": "本发明公开了一种交联聚合物颗粒(10)，其可以通过下述方法获得：(a)获得由交联聚合物形成的基体颗粒(1)，并且使所述可聚合单体进行自由基聚合，所述交联聚合物是通过制备包含第一类单体的可聚合单体而制备的，所述第一类单体具有双键和可与氨基反应的官能团，其中形成双键的原子中，更靠近所述官能团的原子与所述官能团连接有四个或更多个原子其中，在工序(a)之后，使基材粒子(1)与具有氨基的氨基化合物接触，通过使官能团与氨基反应，使交联聚合物进一步交联。 【着录信息】 申请人/专利权人：日立化学株式会社；发明人：优渡边、忧子永原、高井健次；申请日：2011-06-10；公开/日：2011-12-22；IPC分类号：C08J3/00, C08J3/12, C08F8/00, C08F8/30。 【核心权利要求（摘录）】 权利主张 ( 13 ) 译自日文二重结合及びミノ基と反応し得る官能基を有し且つ前记二重结合を形成する原子のうち前记官能基に近い侧の原子と前记官能基とが4个以上の原子を介して链接している第１の単量体を含有する重合性単量体を用意し、该重合性単量体をラジカル重合してなる架桥ポリマーから形成された粒子母を得る工程（a）と、前记工程（a）の后、前记母探针とミノ基を有するミノ化合物とを接触させて、前记官能基と前记ミノ基との反応により前记架桥ポリマーを更に架桥する工程（b）と、を経て得ることのできる桥架ポrimaー粒子。在具有双键和能够与氨基反应并形成双键的官能团的原子中，更靠近该官能团的原子与该官能团经由四个或更多个原子连接。\n\n制备含有第一单体的可聚合单体，并获得由通过可聚合单体的自由基聚合获得的交联聚合物形成的母粒；在工序(a)之后，进行使基材粒子与具有氨基的氨基化合物接触、通过两者之间的反应进一步使交联聚合物交联的工序。",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "海外专利 · 力森诺科",
+    "url": "https://patents.google.com/patent/WO2011158761A1/zh",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "海外竞品专利",
+    "tags": [
+      "项目追踪",
+      "海外竞品专利",
+      "导电微球",
+      "种子溶胀",
+      "WO2011158761A1"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "ai": {
+      "title_zh": "WO2011158761A1｜交联聚合物粒子及其制法与导电粒子（自由基聚合后官能团后交联强化路线）",
+      "abstract_zh": "本发明公开了一种交联聚合物颗粒(10)，其可以通过下述方法获得：(a)获得由交联聚合物形成的基体颗粒(1)，并且使所述可聚合单体进行自由基聚合，所述交联聚合物是通过制备包含第一类单体的可聚合单体而制备的，所述第一类单体具有双键和可与氨基反应的官能团，其中形成双键的原子中，更靠近所述官能团的原子与所述官能团连接有四个或更多个原子其中，在工序(a)之后，使基材粒子(1)与具有氨基的氨基化合物接触，通过使官能团与氨基反应，使交联聚合物进一步交联。 【着录信息】 申请人/专利权人：日立化学株式会社；发明人：优渡边、忧子永原、高井健次；申请日：2011-06-10；公开/日：2011-12-22；IPC分类号：C08J3/00, C08J3/12, C08F8/00, C08F8/30。 【核心权利要求（摘录）】 权利主张 ( 13 ) 译自日文二重结合及びミノ基と反応し得る官能基を有し且つ前记二重结合を形成する原子のうち前记官能基に近い侧の原子と前记官能基とが4个以上の原子を介して链接している第１の単量体を含有する重合性単量体を用意し、该重合性単量体をラジカル重合してなる架桥ポリマーから形成された粒子母を得る工程（a）と、前记工程（a）の后、前记母探针とミノ基を有するミノ化合物とを接触させて、前记官能基と前记ミノ基との反応により前记架桥ポリマーを更に架桥する工程（b）と、を経て得ることのできる桥架ポrimaー粒子。在具有双键和能够与氨基反应并形成双键的官能团的原子中，更靠近该官能团的原子与该官能团经由四个或更多个原子连接。\n\n制备含有第一单体的可聚合单体，并获得由通过可聚合单体的自由基聚合获得的交联聚合物形成的母粒；在工序(a)之后，进行使基材粒子与具有氨基的氨基化合物接触、通过两者之间的反应进一步使交联聚合物交联的工序。",
+      "tldr": "本发明公开了一种交联聚合物颗粒(10)，其可以通过下述方法获得：(a)获得由交联聚合物形成的基体颗粒(1)，并且使所述可聚合单体进行自由基聚合，所述交联聚合物是通过制备包含第一类单体的可聚合单体而制备的，所述第一类单体具有双键和可与氨基反应的官能团，其中形成双键的原子中，更靠近所述官能团的原子与所述官能团连接有四个或更多个原子其…",
+      "card_summary": "**本发明公开了一种交联聚合物颗粒(10)**，其可以通过下述方法获得：(a)获得由交联聚合物形成的基体颗粒(1)，并且使所述可聚合单体进行自由基聚合，所述交联聚合物是通过制备包含第一类单体的可聚合单体而制备的，所述第一类单体具有双键和可与氨基反应的官能团，其中形成双键的原子中，更靠…",
+      "model": "自动中文编译"
+    },
+    "project": {
+      "kind": "patent",
+      "origin": "海外竞品专利",
+      "topics": [
+        "ps",
+        "beads"
+      ],
+      "number": "WO2011158761A1",
+      "assignee": "Hitachi Chemical Co Ltd",
+      "credit": "公开专利题录 · 需区分母球与镀后导电球测试口径",
+      "inventors": "优 渡边、忧子 永原、高井　健次",
+      "filingDate": "2011-06-10",
+      "ipc": "C08J3/00, C08J3/12, C08F8/00"
+    },
+    "source_type": "project",
+    "created": 1797297443564,
+    "updated": 1797297443564
   }
 ]

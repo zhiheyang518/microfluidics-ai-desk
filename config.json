@@ -133,6 +133,62 @@
         ],
         "per_page": 4,
         "crossref_fallback": true
+      },
+      {
+        "name": "项目追踪 · 灭火与相变微胶囊",
+        "query": "fire extinguishing microcapsule OR perfluorohexanone microcapsule OR phase change microcapsule microfluidic",
+        "must_any": [
+          "microcapsule",
+          "perfluorohexanone",
+          "phase change",
+          "core-shell",
+          "fire"
+        ],
+        "col": "paper",
+        "tags": [
+          "项目追踪",
+          "微胶囊",
+          "热响应"
+        ],
+        "per_page": 5,
+        "crossref_fallback": true
+      },
+      {
+        "name": "项目追踪 · 二氧化硅微球双路线",
+        "query": "monodisperse silica microsphere stober OR microfluidic silica microsphere droplet",
+        "must_any": [
+          "silica",
+          "microsphere",
+          "stober",
+          "teos",
+          "tmos"
+        ],
+        "col": "paper",
+        "tags": [
+          "项目追踪",
+          "二氧化硅微球"
+        ],
+        "per_page": 5,
+        "crossref_fallback": true
+      },
+      {
+        "name": "项目追踪 · 种子溶胀与微球力学",
+        "query": "seeded swelling polymerization polystyrene microsphere OR compression modulus conductive particle",
+        "must_any": [
+          "polystyrene",
+          "swelling",
+          "microsphere",
+          "conductive",
+          "crosslink"
+        ],
+        "col": "paper",
+        "tags": [
+          "项目追踪",
+          "导电微球",
+          "种子溶胀"
+        ],
+        "per_page": 5,
+        "crossref_fallback": true
       }
     ],
     "openalex_scholars": [
@@ -245,6 +301,13 @@
         "query": "self-driving-lab OR pylabrobot OR opentrons liquid-handling stars:>40",
         "col": "tool",
         "tags": ["GitHub开源", "自驱动实验室"],
+        "per_page": 5
+      },
+      {
+        "name": "SEM 与显微微球自动粒径统计工具",
+        "query": "cellpose OR microsphere segmentation OR particle size microscopy stars:>25",
+        "col": "tool",
+        "tags": ["GitHub开源", "SEM粒径统计", "二氧化硅微球", "项目追踪"],
         "per_page": 5
       }
     ],

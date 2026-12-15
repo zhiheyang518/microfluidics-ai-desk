@@ -27,6 +27,8 @@ NEWS = ['微流控','MOF材料','微胶囊 应用','二氧化硅微球','导电�
 EXTRA_NEWS = [
     ('industry','各向异性导电膜 国产化'), ('industry','间隔物微球'),
     ('industry','金属有机框架 产业化'), ('industry','微反应器 产业化'),
+    ('industry','全氟己酮 微胶囊'), ('industry','相变微胶囊 热管理'),
+    ('industry','单分散二氧化硅 电子封装'), ('bid','灭火微囊 储能'),
     ('funding','微流控 融资'), ('funding','单分散微球 融资'),
     ('funding','微胶囊 融资'), ('funding','微反应器 融资'),
     ('patent','微流控芯片 专利'), ('patent','导电微球 专利'),
