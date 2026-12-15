@@ -1,16 +1,16 @@
 {
-  "last_fetch": "2026-12-16T00:15:26",
-  "project_fetch": "2026-12-16T00:15:26+08:00",
-  "total_items": 688,
-  "new_items": 54,
+  "last_fetch": "2026-12-16T03:51:50",
+  "project_fetch": "2026-12-16T03:51:50+08:00",
+  "total_items": 700,
+  "new_items": 12,
   "ai_summarized": 0,
-  "zh_translated": 48,
+  "zh_translated": 12,
   "ai_errors": [],
   "llm_ready": false,
   "briefing": {
     "date": "2026-12-16",
-    "headline": "12-15 焦点：聚对二甲苯涂层作为生物相容性… × 用于流重建、外推和偏微分方程…（当日新发 20 条）",
-    "lead": "截至 2026-12-16 已累计沉淀 **688 条**高信号微流控与 AI 情报（最近更新日期 **2026-12-15**，当日收录 **20 条**）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向**玻璃基芯片**与**原位在线监测**演进；算法端以 **PINN 物理神经网络**与深度学习液滴分选压低试错成本；资本与临床端则通过**亿元级融资**与 **FDA / ClinicalTrials** 加速验证闭环商业价值。",
+    "headline": "12-15 焦点：聚对二甲苯涂层作为生物相容性… × 用于流重建、外推和偏微分方程…（当日新发 28 条）",
+    "lead": "截至 2026-12-16 已累计沉淀 **700 条**高信号微流控与 AI 情报（最近更新日期 **2026-12-15**，当日收录 **28 条**）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向**玻璃基芯片**与**原位在线监测**演进；算法端以 **PINN 物理神经网络**与深度学习液滴分选压低试错成本；资本与临床端则通过**亿元级融资**与 **FDA / ClinicalTrials** 加速验证闭环商业价值。",
     "sections": [
       {
         "key": "signals",
@@ -285,12 +285,12 @@
     ],
     "mode": "structured_synthesis",
     "model": "本地事实提炼与研判引擎",
-    "generated_at": "2026-12-16T00:15:26"
+    "generated_at": "2026-12-16T03:51:50"
   },
   "daily_summary": [
     {
-      "title": "主编研判：12-15 焦点：聚对二甲苯涂层作为生物相容性… × 用于流重建、外推和偏微分方程…（当日新发 20 条）",
-      "text": "截至 2026-12-16 已累计沉淀 688 条高信号微流控与 AI 情报（最近更新日期 2026-12-15，当日收录 20 条）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向玻璃基芯片与原位在线监测演进；算法端以 PINN 物理神经网络与深度学习液滴分选压低试错成本；资本与临床端则通过亿元级融资与 FDA / ClinicalTrials 加速验证闭环商业价值。"
+      "title": "主编研判：12-15 焦点：聚对二甲苯涂层作为生物相容性… × 用于流重建、外推和偏微分方程…（当日新发 28 条）",
+      "text": "截至 2026-12-16 已累计沉淀 700 条高信号微流控与 AI 情报（最近更新日期 2026-12-15，当日收录 28 条）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向玻璃基芯片与原位在线监测演进；算法端以 PINN 物理神经网络与深度学习液滴分选压低试错成本；资本与临床端则通过亿元级融资与 FDA / ClinicalTrials 加速验证闭环商业价值。"
     },
     {
       "title": "本期 3 个最值得关注的关键变化",
@@ -314,14 +314,14 @@
       "week": "2026-W51",
       "span": "12-14 ~ 12-15",
       "counts": {
-        "total": 53,
+        "total": 61,
         "company": 3,
         "funding": 0,
         "patent": 0,
         "clinical": 3,
         "paper": 19,
         "tool": 0,
-        "ai": 28
+        "ai": 36
       },
       "overview": "本周（12-14 ~ 12-15）高信号看点集中在 **江西凡响工程项目管理有限公司关于江西…**、**天津科技大学天津科技大学微区电化学测…**、**检测内分泌治疗耐药性的生物标志物** 等实质突破。全周涵盖产业/融资/专利 3 条、临床试验 3 项、顶刊与学者论文 19 篇及开源工具 0 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
@@ -390,12 +390,12 @@
           "summary": "**从2022年启动** AI 虚拟细胞早期项目“基因模拟器”起步，到 2026 年构建下一代生命科学研发范式，百曜科技核心研发团队已具备搭建“数据—模型—智能化实验室—RSI”体系的能力。"
         },
         {
-          "id": "item_83939f665fc0",
+          "id": "item_4a688ecfa686",
           "col": "ai",
           "date": "2026-12-15",
-          "src": "arXiv AI for Science",
-          "title": "使用多智能体虚拟干湿循环进行 TCR-pMHC 结合预测的持续进化",
-          "summary": "**预测 T 细胞受体** (TCR) 对肽主要组织相容性复合物 (pMHC) 靶标的识别有助于抗原发现、疫苗设计和免疫治疗。"
+          "src": "量子位 QbitAI",
+          "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+          "summary": "上个月，伯克利拿下CoRL 2026最佳论文的SuperMimic，将人形机器人的训练算力需求降低了**约1000倍**，也把具身智能圈对仿真训练的关注推到了一个前所未有的高度。"
         }
       ]
     },
@@ -403,14 +403,14 @@
       "week": "2026-W50",
       "span": "12-07 ~ 12-13",
       "counts": {
-        "total": 222,
+        "total": 225,
         "company": 8,
         "funding": 0,
         "patent": 0,
         "clinical": 4,
         "paper": 78,
         "tool": 2,
-        "ai": 130
+        "ai": 133
       },
       "overview": "本周（12-07 ~ 12-13）高信号看点集中在 **青岛科技大学高温高压微流控仪及流变仪…**、**山东科技大学矿山灾害预防控制实验室煤…**、**Patisiran-脂质纳米颗粒 (…** 等实质突破。全周涵盖产业/融资/专利 8 条、临床试验 4 项、顶刊与学者论文 78 篇及开源工具 2 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
@@ -500,14 +500,14 @@
       "week": "2026-W49",
       "span": "11-30 ~ 12-06",
       "counts": {
-        "total": 92,
+        "total": 93,
         "company": 14,
         "funding": 2,
         "patent": 1,
         "clinical": 8,
         "paper": 39,
         "tool": 4,
-        "ai": 27
+        "ai": 28
       },
       "overview": "本周（11-30 ~ 12-06）高信号看点集中在 **资金流信息平台上线两周年 银行加快构…**、**共进微电子B轮融资**、**迈瑞新专利揭秘** 等实质突破。全周涵盖产业/融资/专利 14 条、临床试验 8 项、顶刊与学者论文 39 篇及开源工具 4 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
@@ -1053,7 +1053,7 @@
       "count": 6
     },
     {
-      "source": "RSS: 单细胞与数字微流控动态",
+      "source": "RSS: 微球制备与高通量微流控动态",
       "status": "ok",
       "count": 0
     },
@@ -1063,27 +1063,22 @@
       "count": 0
     },
     {
-      "source": "RSS: 微流控行业与公司报道（中文）",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "RSS: 微球制备与高通量微流控动态",
-      "status": "ok",
-      "count": 0
-    },
-    {
       "source": "RSS: 器官芯片与微球产业动态（中文）",
       "status": "ok",
       "count": 0
     },
     {
-      "source": "RSS: 微流控芯片与工艺专利动态",
+      "source": "RSS: 单细胞与数字微流控动态",
       "status": "ok",
       "count": 0
     },
     {
       "source": "RSS: 器官芯片与 FDA/NMPA 监管动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 微流控行业与公司报道（中文）",
       "status": "ok",
       "count": 0
     },
@@ -1098,9 +1093,9 @@
       "count": 0
     },
     {
-      "source": "RSS: Micromachines（开放获取微流控期刊）",
+      "source": "RSS: 微流控芯片与工艺专利动态",
       "status": "ok",
-      "count": 6
+      "count": 0
     },
     {
       "source": "RSS: 全球微流控产业报道（国际）",
@@ -1108,7 +1103,12 @@
       "count": 5
     },
     {
-      "source": "RSS: Fluigent 官方动态与产品",
+      "source": "RSS: bioRxiv Bioengineering（免费预印本）",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: Micromachines（开放获取微流控期刊）",
       "status": "ok",
       "count": 6
     },
@@ -1123,11 +1123,6 @@
       "count": 6
     },
     {
-      "source": "RSS: bioRxiv Bioengineering（免费预印本）",
-      "status": "ok",
-      "count": 6
-    },
-    {
       "source": "RSS: 储能消防与全氟己酮招采动态（中文）",
       "status": "ok",
       "count": 0
@@ -1136,6 +1131,11 @@
       "source": "RSS: MOF与微球设备招采动态（中文）",
       "status": "ok",
       "count": 0
+    },
+    {
+      "source": "RSS: Fluigent 官方动态与产品",
+      "status": "ok",
+      "count": 6
     },
     {
       "source": "RSS: Nature 综合科研动态",
@@ -1282,7 +1282,7 @@
       "url": "https://news.google.com/rss/search?q=%E4%BA%8C%E6%B0%A7%E5%8C%96%E7%A1%85%E5%BE%AE%E7%90%83&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 40
+      "scanned": 39
     },
     {
       "source": "项目追踪 · 产业应用 · 导电微球",
@@ -1394,28 +1394,28 @@
       "url": "https://news.google.com/rss/search?q=%E5%8D%95%E5%88%86%E6%95%A3%E5%BE%AE%E7%90%83+%E8%9E%8D%E8%B5%84&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 3
+      "scanned": 2
     },
     {
       "source": "项目追踪 · 融资 · 微胶囊 融资",
       "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E8%83%B6%E5%9B%8A+%E8%9E%8D%E8%B5%84&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 13
+      "scanned": 10
     },
     {
       "source": "项目追踪 · 融资 · 微反应器 融资",
       "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E5%8F%8D%E5%BA%94%E5%99%A8+%E8%9E%8D%E8%B5%84&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 11
+      "scanned": 10
     },
     {
       "source": "项目追踪 · 专利 · 微流控芯片 专利",
       "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E6%B5%81%E6%8E%A7%E8%8A%AF%E7%89%87+%E4%B8%93%E5%88%A9&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 59
+      "scanned": 58
     },
     {
       "source": "项目追踪 · 专利 · 导电微球 专利",
@@ -1436,7 +1436,7 @@
       "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E8%83%B6%E5%9B%8A+%E4%B8%93%E5%88%A9&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 36
+      "scanned": 37
     },
     {
       "source": "会议 · ESIE 储能国际峰会暨展览会",
