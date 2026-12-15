@@ -150,7 +150,7 @@ def collect(get,stable_id,excluded):
             log['status']='error'
             log['error']='请求失败，稍后再试' if isinstance(exc,OSError) else '列表格式或日期异常'
             if getattr(exc,'code',None):
-                log['error']='请求未成功（%s）'%exc.code
+                log['error']='高校地域限制（483，国内网络可同步）' if exc.code==483 else ('请求未成功（%s）'%exc.code)
         logs.append(log)
     for source in LISTS:
         collect_one(source[0],source[1],lambda raw:listing(raw,source,today))

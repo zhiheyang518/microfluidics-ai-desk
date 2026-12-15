@@ -12,6 +12,7 @@ import concurrent.futures
 import copy
 import datetime as dt
 import email.utils
+import gzip
 import hashlib
 import html
 import json
@@ -46,6 +47,8 @@ DATA_DIR = ROOT / "data"
 CONFIG_PATH = ROOT / "config.json"
 LOCAL_CONFIG_PATH = ROOT / "config.local.json"
 ITEMS_JSON = DATA_DIR / "items.json"
+ITEMS_INDEX_JSON = DATA_DIR / "items-index.json"
+ITEMS_BODIES_JSON = DATA_DIR / "items-bodies.json"
 ITEMS_JS = DATA_DIR / "items.js"
 META_JSON = DATA_DIR / "meta.json"
 COMPANIES_JSON = DATA_DIR / "companies.json"
@@ -138,7 +141,11 @@ def save_local_config(patch: dict) -> dict:
 # ==================== HTTP 与文本提取工具 ====================
 
 def http_get(url: str, timeout: int = 15, headers: dict | None = None) -> bytes:
-    req_headers = {"User-Agent": UA, "Accept": "*/*"}
+    req_headers = {
+        "User-Agent": UA,
+        "Accept": "*/*",
+        "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+    }
     if headers:
         req_headers.update(headers)
     req = urllib.request.Request(url, headers=req_headers)
@@ -1187,13 +1194,30 @@ def fetch_article_fulltext(url: str, timeout: int = 12) -> str:
         return ""
     try:
         raw = http_get(url, timeout=timeout)
+        if raw.startswith(b"\x1f\x8b"):
+            raw = gzip.decompress(raw)
         # 粗判编码
         charset = "utf-8"
         m = re.search(rb'charset=["\']?([a-zA-Z0-9_-]+)', raw[:2048], re.I)
         if m:
             charset = m.group(1).decode("ascii", errors="ignore") or "utf-8"
         text = raw.decode(charset, errors="replace")
-        return html_to_paragraphs(text, max_chars=9000)
+        out = html_to_paragraphs(text, max_chars=9000)
+        if len(out) < 140:
+            # 高校招采常见 VSB/CMS 正文容器兜底抽取
+            m_cms = re.search(
+                r'<div[^>]+(?:id=["\']vsb_content[^"\']*["\']|class=["\'][^"\']*v_news_content[^"\']*["\'])[^>]*>(.*?)</div>\s*(?:<div|</form|</td|</section)',
+                text,
+                re.S | re.I,
+            )
+            if m_cms:
+                cms_txt = re.sub(r"<(br|p|/p|/div|/tr|/li)\b[^>]*>", "\n", m_cms.group(1), flags=re.I)
+                cms_txt = html.unescape(re.sub(r"<[^>]+>", " ", cms_txt))
+                lines = [re.sub(r"[ \t\u00a0]+", " ", ln).strip() for ln in cms_txt.splitlines()]
+                cms_clean = "\n\n".join(ln for ln in lines if ln)[:9000]
+                if len(cms_clean) > len(out):
+                    return cms_clean
+        return out
     except Exception:
         return ""
 
@@ -2683,6 +2707,38 @@ def save_all_data(items: list[dict], meta: dict, cfg: dict) -> None:
     ITEMS_JSON.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
     META_JSON.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     OPML_PATH.write_text(generate_opml(cfg), encoding="utf-8")
+    # 拆分首屏轻量索引（剔除长正文与长译文，首屏体积瘦身 ~75%）+ 按需加载正文包
+    slim_items: list[dict] = []
+    bodies: dict[str, dict] = {}
+    for it in items:
+        s_it = dict(it)
+        ft = str(s_it.pop("full_text", "") or "")
+        ai_orig = s_it.get("ai")
+        az = ""
+        if isinstance(ai_orig, dict):
+            s_ai = dict(ai_orig)
+            az = str(s_ai.pop("abstract_zh", "") or "")
+            s_it["ai"] = s_ai
+        if ft or az:
+            s_it["_has_body"] = 1
+            if ft and az and ft == az:
+                bodies[it["id"]] = {"f": ft, "s": 1}
+            else:
+                b: dict[str, str] = {}
+                if ft:
+                    b["f"] = ft
+                if az:
+                    b["a"] = az
+                bodies[it["id"]] = b
+        slim_items.append(s_it)
+    ITEMS_INDEX_JSON.write_text(
+        json.dumps(slim_items, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
+    ITEMS_BODIES_JSON.write_text(
+        json.dumps(bodies, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
     # 同步生成 JS 包装文件，确保直接双击 index.html (file://) 时无 CORS 限制也能加载真实数据与企业库
     js_payload = json.dumps({"items": items, "meta": meta, "companies": companies}, ensure_ascii=False)
     ITEMS_JS.write_text(f"window.__DESK_DATA__ = {js_payload};\n", encoding="utf-8")
@@ -2891,6 +2947,20 @@ def _extract_paper_by_doi(doi: str) -> dict | None:
                     out["authors"] = clean_text(r0["authorString"])
         except Exception:
             pass
+        # Springer (10.1007/) 公开摘要页面兜底
+        if len(out.get("abstract") or "") < 80 and clean_doi.startswith("10.1007/"):
+            try:
+                sp_raw = http_get(f"https://link.springer.com/article/{urllib.parse.quote(clean_doi, safe='/')}", timeout=12)
+                if sp_raw.startswith(b"\x1f\x8b"):
+                    sp_raw = gzip.decompress(sp_raw)
+                sp_html = sp_raw.decode("utf-8", errors="replace")
+                m_abs = re.search(r'id=["\']Abs1-content["\'][^>]*>(.*?)</div>', sp_html, re.S | re.I)
+                if m_abs:
+                    sp_abs = clean_text(re.sub(r"<[^>]+>", " ", m_abs.group(1)))
+                    if len(sp_abs) >= 80:
+                        out["abstract"] = sp_abs
+            except Exception:
+                pass
         return out
     except Exception:
         return None
@@ -2974,12 +3044,18 @@ def _enrich_single_project_item(it: dict) -> bool:
                     m_sup = re.search(r"(?:中标|成交)?供应商名称[：:\s]+([^\n；;，,]{2,36})", ft)
                     m_buy = re.search(r"(?:采购人|采购单位)(?:名称)?[：:\s]+([^\n；;，,]{2,32})", ft)
                     m_amt = re.search(r"(?:中标|成交|预算)(?:总)?金额[：:\s]+([^\n；;，,]{2,26})", ft)
+                    m_num = re.search(r"项目编号[：:\s]+([A-Za-z0-9\-_]{6,42})", ft)
+                    m_gov = re.search(r"(https?://(?:www\.)?ccgp(?:-[a-z]+)?\.gov\.cn/[^\s<>\"']+)", ft)
                     if m_sup and not proj.get("supplier"):
                         proj["supplier"] = m_sup.group(1).strip()
                     if m_buy and not proj.get("buyer"):
                         proj["buyer"] = m_buy.group(1).strip()
                     if m_amt and not proj.get("amount"):
                         proj["amount"] = m_amt.group(1).strip()
+                    if m_num and not proj.get("number"):
+                        proj["number"] = m_num.group(1).strip()
+                    if m_gov and not proj.get("primary"):
+                        proj["primary"] = m_gov.group(1).strip()
                 changed = True
         elif "news.google.com" in url:
             ft, real_u = _resolve_gnews_via_bing(it.get("title") or "")

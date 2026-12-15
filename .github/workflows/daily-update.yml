@@ -57,7 +57,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/items.json data/items.js data/meta.json data/feeds.opml
+          git add data/items.json data/items-index.json data/items-bodies.json data/items.js data/meta.json data/feeds.opml
           git diff --staged --quiet || git commit -m "chore: daily auto update $(date -u +%Y-%m-%d)"
           git push
 

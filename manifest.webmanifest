@@ -1,0 +1,20 @@
+{
+  "name": "微流控与 AI 情报站 · Microfluidics Hub",
+  "short_name": "微流控情报",
+  "description": "面向微流控、微球材料、MOF、微胶囊、二氧化硅微球与 AI4S 的公开科研与产业情报站",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f1f4f9",
+  "theme_color": "#ff5c00",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

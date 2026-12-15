@@ -4,7 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>微流控与 AI 情报站 · Microfluidics Hub</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23FF5C00'/%3E%3Cpath d='M12 5s4.8 5.2 4.8 8.6a4.8 4.8 0 1 1-9.6 0C7.2 10.2 12 5 12 5z' fill='%23fff'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#ff5c00">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="微流控情报">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<link rel="apple-touch-icon" href="assets/icon.svg">
 <script>
   try{
     var t=localStorage.getItem('aimf_theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
@@ -1001,7 +1007,9 @@ const S={
   items:[],
   companies:[],
   meta:{},
-  config:{}
+  config:{},
+  _bodiesLoaded:false,
+  _bodiesPromise:null
 };
 let SYNC_TIMER=null,REFRESHING=false,SET_TAB='llm',COMP_DATA=null,MODAL_OPEN=false;
 const AUTO_FT_TRIED=new Set();
@@ -1021,6 +1029,7 @@ function normItem(x){
     project:x.project&&typeof x.project==='object'?x.project:null,
     trial:x.trial&&typeof x.trial==='object'?x.trial:null,
     ai:x.ai&&typeof x.ai==='object'?x.ai:{},
+    _has_body:!!x._has_body,
     created:+x.created||Date.now(),updated:+x.updated||Date.now()
   };
 }
@@ -1146,26 +1155,102 @@ const TRACK_RADAR=[
   {name:'开源工具与科研智能体',q:'开源',re:/开源|github|智能体|agent|自驱动|自动化实验/i}
 ];
 
+const CANONICAL_PUBLIC_URL='https://microfluidics-hub.pages.dev/';
+function canonicalBaseUrl(){
+  if(location.protocol.startsWith('http')&&!['127.0.0.1','localhost'].includes(location.hostname)){
+    return location.origin+location.pathname;
+  }
+  return CANONICAL_PUBLIC_URL;
+}
+function articleShareUrl(it){
+  return canonicalBaseUrl()+'?mode=reader&id='+encodeURIComponent(it.id);
+}
+function projectViewShareUrl(){
+  const kinds=['all','industry','bid','paper','patent','funding','scholar'];
+  const p=new URLSearchParams({mode:'projects'});
+  if(track.id&&track.id!=='all')p.set('topic',track.id);
+  if(track.kind>0&&kinds[track.kind])p.set('kind',kinds[track.kind]);
+  if(track.sub&&track.sub!=='all')p.set('sub',track.sub);
+  return canonicalBaseUrl()+'?'+p.toString();
+}
+function formatChatCard(it){
+  const kindMap={industry:'产业应用',bid:'采购招标',paper:'前沿论文',patent:'公开专利',funding:'投融资'};
+  const tag=it.project?.kind?(kindMap[it.project.kind]||'项目追踪'):(COL_LABEL[it.col]||'微流控情报');
+  const sum=zhCard(it).replace(/\*\*/g,'').replace(/\s+/g,' ').trim().slice(0,140);
+  const facts=[];
+  if(it.project?.amount)facts.push('金额：'+it.project.amount);
+  if(it.project?.deadline)facts.push('截止：'+it.project.deadline);
+  if(it.project?.supplier)facts.push('中标：'+it.project.supplier);
+  if(it.project?.number)facts.push('编号：'+it.project.number);
+  const lines=[
+    `【微流控情报 · ${tag}】${zhTitle(it)}`,
+    `来源：${it.src||'公开来源'}（${it.date}）`,
+    facts.length?`关键要素：${facts.join(' ｜ ')}`:'',
+    sum?`核心要点：${sum}${zhCard(it).length>140?'…':''}`:'',
+    `直达阅读：${articleShareUrl(it)}`
+  ].filter(Boolean);
+  return lines.join('\n');
+}
+function domesticItemLink(it){
+  const res=safeUrl(it.project?.resolved_url||'');
+  if(res)return {href:res,label:'原文 ↗'};
+  const u=safeUrl(it.url||'');
+  if(u&&/news\.google\.com/i.test(u)){
+    return {href:'https://www.baidu.com/s?wd='+encodeURIComponent(zhTitle(it)),label:'百度原文 ↗'};
+  }
+  return u?{href:u,label:'原文 ↗'}:null;
+}
+
+async function ensureBodiesLoaded(rerender=false){
+  if(S._bodiesLoaded||!location.protocol.startsWith('http'))return;
+  if(!S._bodiesPromise){
+    const cb='?_t='+Date.now();
+    S._bodiesPromise=fetch('data/items-bodies.json'+cb,{cache:'no-store'})
+      .then(r=>r.ok?r.json():null)
+      .then(bodies=>{
+        if(bodies&&typeof bodies==='object'){
+          for(const it of S.items){
+            const b=bodies[it.id];
+            if(!b)continue;
+            if(b.f&&!it.full_text)it.full_text=b.f;
+            if(b.s&&b.f){it.ai=it.ai||{};if(!it.ai.abstract_zh)it.ai.abstract_zh=b.f;}
+            else if(b.a){it.ai=it.ai||{};if(!it.ai.abstract_zh)it.ai.abstract_zh=b.a;}
+          }
+        }
+        S._bodiesLoaded=true;
+      })
+      .catch(()=>{S._bodiesLoaded=true;});
+  }
+  await S._bodiesPromise;
+  if(rerender&&S.mode==='reader')render();
+}
+
 async function boot(){
   if(location.protocol.startsWith('http')){
     try{
       const r=await fetch('/api/data',{cache:'no-store'});
-      if(r.ok){const d=await r.json();if(d.ok){S.live=true;S.items=(d.items||[]).map(normItem);S.meta=d.meta||{};S.companies=d.companies||[];S.config=d.config||{};return;}}
+      if(r.ok){const d=await r.json();if(d.ok){S.live=true;S.items=(d.items||[]).map(normItem);S.meta=d.meta||{};S.companies=d.companies||[];S.config=d.config||{};S._bodiesLoaded=true;return;}}
     }catch(e){}
     try{
       const cb='?_t='+Date.now();
-      const [ri,rm,rc]=await Promise.all([
-        fetch('data/items.json'+cb,{cache:'no-store'}),
+      const [rIdx,rm,rc]=await Promise.all([
+        fetch('data/items-index.json'+cb,{cache:'no-store'}),
         fetch('data/meta.json'+cb,{cache:'no-store'}),
         fetch('data/companies.json'+cb,{cache:'no-store'})
       ]);
-      if(ri.ok)S.items=(await ri.json()).map(normItem);
+      if(rIdx.ok){
+        S.items=(await rIdx.json()).map(normItem);
+        S._bodiesLoaded=false;
+      }else{
+        const ri=await fetch('data/items.json'+cb,{cache:'no-store'});
+        if(ri.ok){S.items=(await ri.json()).map(normItem);S._bodiesLoaded=true;}
+      }
       if(rm.ok)S.meta=await rm.json();
       if(rc.ok)S.companies=await rc.json();
       return;
     }catch(e){}
   }
-  if(window.__DESK_DATA__){S.items=(window.__DESK_DATA__.items||[]).map(normItem);S.meta=window.__DESK_DATA__.meta||{};S.companies=window.__DESK_DATA__.companies||[];}
+  if(window.__DESK_DATA__){S.items=(window.__DESK_DATA__.items||[]).map(normItem);S.meta=window.__DESK_DATA__.meta||{};S.companies=window.__DESK_DATA__.companies||[];S._bodiesLoaded=true;}
 }
 function persist(deletedIds=[]){
   try{localStorage.setItem('aimf_folo_v5',JSON.stringify(S.items));}catch(e){}
@@ -1208,6 +1293,7 @@ function renderReader(){
   const list=channelItems(S.ch);
   if(!S.activeId||!list.some(i=>i.id===S.activeId))S.activeId=list[0]?list[0].id:null;
   const cur=S.items.find(i=>i.id===S.activeId)||null;
+  if(cur&&cur._has_body&&!S._bodiesLoaded)ensureBodiesLoaded(true);
   const EXTRA_CH={funding:{key:'funding',name:'投融资动态'},patent:{key:'patent',name:'专利授权'},papers_all:{key:'papers_all',name:'顶刊与学者'}};
   const chObj=CHANNELS.find(c=>c.key===S.ch)||EXTRA_CH[S.ch]||CHANNELS[0];
 
@@ -1272,6 +1358,8 @@ function renderReader(){
           <button class="ibtn ${cur.star?'on':''} ${STAR_POP_ID===cur.id?'star-pop':''}" data-act="star" data-id="${cur.id}" title="收藏">${icon('star')}</button>
           <button class="ibtn" id="btn-ai-one" data-act="ai-one" data-id="${cur.id}" title="大模型深度精读">${icon('spark')}</button>
           <button class="ibtn" data-act="cite" data-id="${cur.id}" title="复制引用格式">${icon('quote')}</button>
+          <button class="ibtn" data-act="copy-link" data-id="${cur.id}" title="复制本文直达链接">🔗</button>
+          <button class="ibtn" data-act="copy-chat" data-id="${cur.id}" title="复制微信/飞书群聊摘要卡片">💬</button>
           ${cur.repo?`<a class="btn btn-sm btn-soft" href="${esc(cur.url)}" target="_blank" rel="noopener">${icon('code')} GitHub ★${cur.repo.stars}</a>`:''}
           ${cur.trial?`<a class="btn btn-sm btn-soft" href="${esc(cur.url)}" target="_blank" rel="noopener">${icon('heart')} ${esc(cur.trial.nct_id)}</a>`:''}
           ${isRealPdf(cur.pdf_url)?`<a class="btn btn-sm btn-soft" href="${esc(cur.pdf_url)}" target="_blank" rel="noopener">${icon('file')} PDF</a>`:''}
@@ -1325,7 +1413,9 @@ function renderReader(){
 
           <div class="art-sec-div"><span>${cur.repo?'开源仓库详情':(cur.project?.kind==='patent'?'专利摘要与核心权利要求':(cur.project?.kind==='bid'?'招采公告原文明细':(paper?'中文摘要译文':'完整正文')))}</span></div>
           <div class="art-content" id="art-body-live">
-            ${(paper&&(/该论文近期在线发表于|发表于.*作者[：:]/.test(zhBody)&&zhBody.length<220))
+            ${(cur._has_body&&!S._bodiesLoaded&&!zhBody)
+              ?'<p class="muted">正在按需加载完整正文与译文…</p>'
+              :(paper&&(/该论文近期在线发表于|发表于.*作者[：:]/.test(zhBody)&&zhBody.length<220))
               ?'<p class="muted">该论文发表于闭源期刊（如 Elsevier / ScienceDirect），出版社未向 RSS 与开放索引库公开全文摘要。请直接点击上方 <strong>「🔍 百度学术（国内直连）」</strong>、<strong>「🎓 Semantic Scholar」</strong> 或 <strong>「🌐 出版社原文」</strong> 查看完整摘要与 PDF，或点击右下角 <strong>「AI 副驾」</strong> 围绕标题与同主题文献进行解读。</p>'
               :(zhBody.split(/\n{2,}/).filter(Boolean).map(para=>`<p>${renderMath(para).replace(/\n/g,'<br>')}</p>`).join('')||(paper?'<p class="muted">该出版社暂未向开放索引库公开全文摘要，建议直接点击上方「百度学术（国内直连）」或「Semantic Scholar」查看摘要与免费 PDF，或点击右下角「AI 副驾」解读相关技术背景。</p>':'<p class="muted">暂无正文内容</p>'))}
           </div>
@@ -1727,6 +1817,7 @@ function renderProjects(){
           <div class="pj-kpi g"><strong>${savedCnt}</strong><span>已标有用</span></div>
         </div>
         <div class="pj-actions">
+          <button class="btn btn-sm" data-act="proj-share-view" title="复制当前项目方向/细分路线的专属链接，方便发给对应研发组">🔗 分享视图</button>
           <button class="btn btn-sm" data-act="proj-k10" title="PS微球微小压缩模量 K10 与载荷 F 双向换算器">🧮 K10 换算</button>
           <button class="btn btn-sm" data-act="proj-brief" title="一键生成可发给各研发组的专题周报或导出试用反馈">📋 分组周报</button>
           <button class="btn btn-sm" data-act="proj-edit">${icon('target')} 关注词</button>
@@ -1811,7 +1902,8 @@ function renderProjects(){
                 ${['有用','待核','无关'].map(v=>`<button aria-pressed="${v===mark}" data-act="proj-mark" data-v="${v}" data-id="${esc(it.id)}">${v}</button>`).join('')}
               </div>
               <button class="pj-note-btn ${noteTxt?'has':''}" data-act="proj-note" data-id="${esc(it.id)}" title="写一句试用反馈/核验备注（仅存本机）">💬</button>
-              ${it.url?`<a class="pj-open" target="_blank" rel="noopener noreferrer" href="${esc(it.url)}">原文 ↗</a>`:''}
+              <button class="pj-note-btn" data-act="copy-chat" data-id="${esc(it.id)}" title="一键复制微信/飞书群聊摘要与直达链接">🔗</button>
+              ${(()=>{const dlk=domesticItemLink(it);return dlk?`<a class="pj-open" target="_blank" rel="noopener noreferrer" href="${esc(dlk.href)}">${dlk.label}</a>`:'';})()}
             </div>
           </div>
         </article>`;
@@ -1980,6 +2072,11 @@ function projectAction(act,id,v){
       if(val===null)return;
       if(val.trim())track.notes.set(id,val.trim().slice(0,120));else track.notes.delete(id);
       storeProjects();break;
+    }
+    case 'proj-share-view':{
+      const u=projectViewShareUrl();
+      const nm=projectTopics[track.id]?.[0]||'全部方向';
+      copyText(u).then(()=>toast(`已复制「${nm}」专属视图链接，可直接发群试用`));return;
     }
     case 'proj-k10':openK10Modal();return;
     case 'proj-brief':openTeamBriefModal(track.id);return;
@@ -3079,6 +3176,8 @@ document.addEventListener('click',async e=>{
     case 'save-note':{const it=S.items.find(x=>x.id===id);if(it){it.notes=$('#r-notes').value;persist();toast('批注已保存');}break;}
     case 'font':FONT_I=(FONT_I+1)%FONT_SIZES.length;document.documentElement.style.setProperty('--read-size',FONT_SIZES[FONT_I]);toast('字号已切换为 '+['小','标准','大'][FONT_I]);break;
     case 'cite':{const it=S.items.find(x=>x.id===id);if(it)copyText(formatCitation(it)).then(()=>toast('已复制引用格式'));break;}
+    case 'copy-link':{const it=S.items.find(x=>x.id===id);if(it)copyText(articleShareUrl(it)).then(()=>toast('已复制本文直达链接'));break;}
+    case 'copy-chat':{const it=S.items.find(x=>x.id===id);if(it)copyText(formatChatCard(it)).then(()=>toast('已复制微信/飞书群聊摘要卡片'));break;}
     case 'ai-one':aiSummarizeOne(id);break;
     case 'refresh':refreshNow();break;
     case 'settings':openSettings('llm');break;
@@ -3147,6 +3246,7 @@ boot().then(()=>{
     track.kind=Math.max(0,kinds.indexOf(sp.get('kind')));
     track.days=0;
     if(sp.has('kind')||sp.has('topic'))track.id=Object.hasOwn(projectTopics,sp.get('topic'))?sp.get('topic'):'all';
+    if(sp.get('sub'))track.sub=sp.get('sub');
   }
   const qMode=sp.get('mode');
   if(['reader','morning','projects','companies','digest'].includes(qMode))S.mode=qMode;
@@ -3157,15 +3257,19 @@ boot().then(()=>{
   const qId=sp.get('id');
   if(qId&&S.items.some(x=>x.id===qId)){
     const target=S.items.find(x=>x.id===qId);
+    if(!qMode)S.mode='reader';
     S.ch=qCh&&CHANNELS.some(c=>c.key===qCh)?qCh:(target.col==='industry'?'ai':target.col);
     S.activeId=qId;
   }else if(qCh&&CHANNELS.some(c=>c.key===qCh)){S.ch=qCh;}
   else{
     // 默认首屏优先定位到一篇带完整原文的微流控企业动态，点开即见“干净原文 + 标粗 AI 摘要”
-    const firstCo=S.items.find(x=>x.col==='company'&&(x.full_text||'').length>=300);
+    const firstCo=S.items.find(x=>x.col==='company'&&((x.full_text||'').length>=300||x._has_body));
     if(firstCo){S.ch='company';S.activeId=firstCo.id;}
   }
   render();
+  if(!S._bodiesLoaded&&location.protocol.startsWith('http')){
+    setTimeout(()=>ensureBodiesLoaded(false),1200);
+  }
   if(sp.get('ai')==='1'){
     const sc=sp.get('scope')||'library';
     const aq=sp.get('ai_q')||'';
