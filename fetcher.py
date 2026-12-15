@@ -453,6 +453,7 @@ def _build_local_zh_summary(item: dict) -> dict:
         not cur_abs
         or is_mostly_english(cur_abs)
         or (not is_mostly_english(body) and len(body) > len(cur_abs) * 1.8 and len(cur_abs) < 400)
+        or (is_mostly_english(body) and len(body) >= 240 and len(cur_abs) < 80)
     )
     if need_tr:
         if is_mostly_english(body):
@@ -1196,6 +1197,8 @@ def fetch_article_fulltext(url: str, timeout: int = 12) -> str:
         raw = http_get(url, timeout=timeout)
         if raw.startswith(b"\x1f\x8b"):
             raw = gzip.decompress(raw)
+        if raw.lstrip().startswith(b"%PDF-") or raw[:4] in (b"PK\x03\x04", b"\x89PNG", b"\xff\xd8\xff"):
+            return ""
         # 粗判编码
         charset = "utf-8"
         m = re.search(rb'charset=["\']?([a-zA-Z0-9_-]+)', raw[:2048], re.I)

@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-title" content="微流控情报">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
-<link rel="apple-touch-icon" href="assets/icon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png">
 <script>
   try{
     var t=localStorage.getItem('aimf_theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
@@ -1219,7 +1219,7 @@ async function ensureBodiesLoaded(rerender=false){
         }
         S._bodiesLoaded=true;
       })
-      .catch(()=>{S._bodiesLoaded=true;});
+      .catch(()=>{S._bodiesPromise=null;});
   }
   await S._bodiesPromise;
   if(rerender&&S.mode==='reader')render();
@@ -1299,7 +1299,7 @@ function renderReader(){
 
   const animFeed=!!S._animFeed;S._animFeed=false;
   const feedHTML=list.map((it,idx)=>{
-    const hasFull=!isPaper(it)&&(it.full_text||'').length>=200;
+    const hasFull=!isPaper(it)&&((it.full_text||'').length>=200||!!it._has_body);
     const stg=animFeed&&idx<14?` style="--i:${idx}"`:'';
     return `<div class="entry ${animFeed&&idx<14?'anim-in':''} ${it.id===S.activeId?'active':''} ${it.read?'read':''}"${stg} data-act="pick" data-id="${it.id}">
       ${S.compareMode?`<input type="checkbox" style="margin-top:3px;accent-color:var(--accent)" data-act="chk" data-id="${it.id}" ${S.selected.has(it.id)?'checked':''}>`:''}
@@ -2201,7 +2201,7 @@ function renderMorning(){
     </div>
     <div class="bento-grid">
       ${list.slice(0,24).map((it,idx)=>{
-        const hasFull=!isPaper(it)&&(it.full_text||'').length>=200;
+        const hasFull=!isPaper(it)&&((it.full_text||'').length>=200||!!it._has_body);
         return `<article class="story-tile spotlight lg-tilt" style="--i:${Math.min(idx,10)}" data-act="jump-read" data-id="${it.id}">
           <div class="tile-top">
             <span class="tile-cat">${COL_LABEL[it.col]||'动态'}</span><span>·</span><span>${esc(it.src)}</span>
@@ -3026,6 +3026,7 @@ async function askAiCopilot(question, opts={}){
   const msgObj={role:'assistant',loading:true,content:'',citations:[],companies:[],followups:[]};
   AI_STATE.msgs.push(msgObj);
   renderAiDrawer();
+  if(!S._bodiesLoaded)await ensureBodiesLoaded(false);
 
   const cur=S.items.find(x=>x.id===S.activeId)||null;
   const hist=AI_STATE.msgs.filter(m=>!m.loading&&m.content).slice(-6,-1).map(m=>({role:m.role,content:m.content}));
@@ -3208,7 +3209,7 @@ document.addEventListener('click',async e=>{
     case 'export-md':dl(`每日简报_${S.digestDate||latestDate()}.md`,mdForDate(S.digestDate||latestDate()),'text/markdown;charset=utf-8');break;
     case 'export-bib':{const ps=S.items.filter(isPaper);dl(`微流控论文_${today()}.bib`,ps.map((it,i)=>`@article{ref${i+1},\n  title={${it.title}},\n  journal={${(it.paper&&it.paper.journal)||it.src}},\n  year={${(it.paper&&it.paper.year)||it.date.slice(0,4)}},\n  doi={${(it.paper&&it.paper.doi)||''}}\n}`).join('\n\n'),'application/x-bibtex');toast(`已导出 ${ps.length} 篇 BibTeX`);break;}
     case 'export-csv':{const q=s=>`"${String(s??'').replace(/"/g,'""')}"`;dl(`微流控情报_${today()}.csv`,'\ufeff'+['日期,栏目,中文标题,摘要,来源,链接',...S.items.map(i=>[i.date,COL_LABEL[i.col]||'',zhTitle(i),zhCard(i).replace(/\*\*/g,''),i.src,i.url].map(q).join(','))].join('\r\n'),'text/csv');break;}
-    case 'export-json':dl(`微流控情报备份_${today()}.json`,JSON.stringify({items:S.items,companies:S.companies,meta:S.meta},null,2),'application/json');break;
+    case 'export-json':await ensureBodiesLoaded(false);dl(`微流控情报备份_${today()}.json`,JSON.stringify({items:S.items,companies:S.companies,meta:S.meta},null,2),'application/json');break;
     case 'comp-copy':if(COMP_DATA)copyText(COMP_DATA.markdown).then(()=>toast('已复制对比表'));break;
     case 'print':window.print();break;
   }

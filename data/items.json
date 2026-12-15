@@ -10660,8 +10660,8 @@
     "fetched_date": "2026-12-14",
     "col": "company",
     "title": "北京大学光电微流控系统采购项目公开招标公告",
-    "sum": "转载信息显示，招标文件获取期至 12 月 9 日，预计 12 月 23 日开标。",
-    "full_text": "�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003{�{�����sHd��BFIn� /� �NML\u0001� @`��Z�\bTPR��ZX�Yf�䜟W��W�\u001bRY���� ��*��V�� �VH�H,*N-�--IӵPRЇ\u0019U�Y��j�d׮gsv�\\��b}��>D �.�n%$�6�P'�$�T\u0017'\u0017e\u0016�@y �������X����W��X�����&�����^�ag�)����Z៦�^Z�c��i�k�Y W�Q��f�����4���(3/]�TӺ\u0016�,}��l��εч\u0006-\u0000> yww\u0001\u0000\u0000",
+    "sum": "该条来源指向原始文件或特殊编码页面，请点击原文链接查阅详情。",
+    "full_text": "",
     "nature": "线索",
     "verify": "warn",
     "src": "采招网",
@@ -10681,10 +10681,10 @@
     "source_type": "project",
     "ai": {
       "title_zh": "北京大学光电微流控系统采购项目公开招标公告",
-      "card_summary": "**转载信息显示**，招标文件获取期至 12 月 9 日，预计 12 月 23 日开标。",
-      "abstract_zh": "转载信息显示，招标文件获取期至 12 月 9 日，预计 12 月 23 日开标。开标时间与投标截止时间分开核对。",
+      "card_summary": "该条来源指向原始文件或特殊编码页面，请点击原文链接查阅详情。",
+      "abstract_zh": "该条来源指向原始文件或特殊编码页面，请点击原文链接查阅详情。",
       "model": "公开来源摘要",
-      "tldr": "转载信息显示，招标文件获取期至 12 月 9 日，预计 12 月 23 日开标。"
+      "tldr": "该条来源指向原始文件或特殊编码页面，请点击原文链接查阅详情。"
     },
     "project": {
       "kind": "bid",
@@ -13814,7 +13814,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Unveiling proportional three‐dimensional scale‐up behavior of a chaotic microreactor and developing mathematical models",
-    "sum": "核对模型适用范围，以及实测结果与模型预测的差异。",
+    "sum": "由于复杂的混沌演化机制，为混沌微反应器建立有效的放大策略仍然具有挑战性。 这项工作建立了一种可靠的方法，并为惯性驱动混沌微反应器的工业规模扩大提供指导，同时保持有效的混合。",
     "full_text": "Establishing effective scale‐up strategies for chaotic microreactors remains challenging due to complex chaos evolution mechanisms. This study adopts an oscillating feedback microreactor (OFM) as a representative chaotic microreactor, integrates computational fluid dynamics and experimental validation to investigate proportional three‐dimensional scale‐up. We propose a unified analytical framework that bridges flow dynamics (secondary and chaotic structures), chaotic intensity (Lyapunov exponent), and mixing performance through empirical correlations consisting of inertia‐intensification, intrinsic, and scale‐factor terms. Results demonstrate that correlations describe 1×–3× OFMs quantitatively, while 6× and 12× cases retain the inherent feedback‐driven flow and effective mixing despite kinematic prediction deviations. The practical efficacy of this strategy is verified via the continuous synthesis of FePO 4 and Ce 2 (C 2 O 4) 3 across various scales, yielding consistent morphologies and comparable LiFePO 4 electrochemical performance. This work establishes a robust methodology and provides guidance for the industrial scale‐up of inertia‐driven chaotic microreactors while retaining effective mixing.",
     "nature": "线索",
     "verify": "warn",
@@ -13841,10 +13841,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "混沌微反应器三维等比例放大与数学模型",
-      "card_summary": "**核对模型适用范围**，以及实测结果与模型预测的差异。",
-      "abstract_zh": "核对模型适用范围，以及实测结果与模型预测的差异。",
+      "card_summary": "**由于复杂的混沌演化机制**，为混沌微反应器建立有效的放大策略仍然具有挑战性。 这项工作建立了一种可靠的方法，并为惯性驱动混沌微反应器的工业规模扩大提供指导，同时保持有效的混合。",
+      "abstract_zh": "由于复杂的混沌演化机制，为混沌微反应器建立有效的放大策略仍然具有挑战性。本研究采用振荡反馈微反应器（OFM）作为代表性的混沌微反应器，结合计算流体动力学和实验验证来研究比例三维放大。我们提出了一个统一的分析框架，通过由惯性强化、内在和尺度因子项组成的经验相关性，将流动动力学（二级和混沌结构）、混沌强度（李雅普诺夫指数）和混合性能联系起来。结果表明，相关性定量地描述了 1×–3× OFM，而 6× 和 12× 情况则保留了固有的反馈驱动流和有效混合，尽管存在运动学预测偏差。该策略的实际功效通过不同规模的FePO 4 和Ce 2 (C 2 O 4) 3 的连续合成得到验证，产生一致的形貌和可比较的LiFePO 4 电化学性能。这项工作建立了一种可靠的方法，并为惯性驱动混沌微反应器的工业规模扩大提供指导，同时保持有效的混合。",
       "model": "公开来源摘要",
-      "tldr": "核对模型适用范围，以及实测结果与模型预测的差异。"
+      "tldr": "由于复杂的混沌演化机制，为混沌微反应器建立有效的放大策略仍然具有挑战性。 这项工作建立了一种可靠的方法，并为惯性驱动混沌微反应器的工业规模扩大提供指导，同时保持有效的混合。",
+      "problem": "由于复杂的混沌演化机制，为混沌微反应器建立有效的放大策略仍然具有挑战性。",
+      "method": "本研究采用振荡反馈微反应器（OFM）作为代表性的混沌微反应器，结合计算流体动力学和实验验证来研究比例三维放大。 我们提出了一个统一的分析框架，通过由惯性强化、内在和尺度因子项组成的经验相关性，将流动动力学（二级和混沌结构）、混沌强度（李雅普诺夫指数）和混合性能联系起来。",
+      "result": "这项工作建立了一种可靠的方法，并为惯性驱动混沌微反应器的工业规模扩大提供指导，同时保持有效的混合。",
+      "insight": "涉及方向：CFD / 多相流仿真。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:14:22"
     },
     "project": {
       "kind": "paper",
@@ -17292,7 +17297,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Shear-thinning effects on double emulsion formation in microfluidic systems",
-    "sum": "可按流体性质、形成状态和液滴一致性整理研究证据。",
+    "sum": "这项数值研究研究了同轴微流体装置中双乳液液滴的形成动力学，重点关注通过 Carreau-Yasuda 方程建模的外部连续相中的剪切稀化效应。 这些发现为控制微流体系统中双乳液的生成提供了基本见解，并为涉及复杂流体行为的乳化和封装过程提供了设计指南。",
     "full_text": "This numerical study investigates the formation dynamics of double emulsion droplets in a coaxial microfluidic device, focusing on shear-thinning effects in the outer continuous phase modeled via the Carreau–Yasuda equation. The inner and middle phases are Newtonian. Using the volume of fluid method, we simulate three-phase immiscible flows and validate our model against experimental data. A parametric analysis examines the influence of power-law index (n), inner capillary number (Cain), middle capillary number (Camid), Carreau number (Cr), and flow rate ratio (Q*) on droplet size, generation frequency, and flow regime transitions. Results identify three distinct regimes—dripping, jetting, and tubular—whose emergence depends on rheological properties and hydrodynamic conditions. Lower n and Camid values promote dripping, while increasing either parameter triggers transitions to jetting or tubular regimes. Droplet size and frequency exhibit sharp changes at critical thresholds, correlating with regime shifts. Higher Q* values intensify outer shear forces, reducing droplet size and enhancing generation frequency, particularly at elevated n. These findings provide fundamental insights into controlling double emulsion generation in microfluidic systems and offering design guidelines for emulsification and encapsulation processes involving complex fluid behaviors.",
     "nature": "线索",
     "verify": "warn",
@@ -17321,10 +17326,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "剪切变稀对微流控双乳液形成的影响",
-      "card_summary": "可按流体性质、形成状态和液滴一致性整理研究证据。",
-      "abstract_zh": "可按流体性质、形成状态和液滴一致性整理研究证据。",
+      "card_summary": "这项数值研究研究了同轴微流体装置中双乳液液滴的形成动力学，重点关注通过 Carreau-Yasuda 方程建模的外部连续相中的剪切稀化效应。 这些发现为控制微流体系统中双乳液的生成提供了基本见解，并为涉及复杂流体行为的乳化和封装过程提供了设计指南。",
+      "abstract_zh": "这项数值研究研究了同轴微流体装置中双乳液液滴的形成动力学，重点关注通过 Carreau-Yasuda 方程建模的外部连续相中的剪切稀化效应。内相和中间相是牛顿相。使用流体体积法，我们模拟了三相不混溶流，并根据实验数据验证了我们的模型。参数分析检查幂律指数 (n)、内毛细管数 (Cain)、中间毛细管数 (Camid)、卡罗数 (Cr) 和流量比 (Q*) 对液滴尺寸、生成频率和流态转变的影响。结果确定了三种不同的状态——滴流、喷射和管状——它们的出现取决于流变特性和流体动力学条件。较低的 n 和 Camid 值会促进滴落，而增加任一参数会触发向喷射或管状状态的转变。液滴尺寸和频率在临界阈值下表现出急剧变化，与状态变化相关。较高的 Q* 值会增强外部剪切力，从而减小液滴尺寸并提高生成频率，特别是在较高的 n 下。这些发现为控制微流体系统中双乳液的生成提供了基本见解，并为涉及复杂流体行为的乳化和封装过程提供了设计指南。",
       "model": "公开来源摘要",
-      "tldr": "可按流体性质、形成状态和液滴一致性整理研究证据。"
+      "tldr": "这项数值研究研究了同轴微流体装置中双乳液液滴的形成动力学，重点关注通过 Carreau-Yasuda 方程建模的外部连续相中的剪切稀化效应。 这些发现为控制微流体系统中双乳液的生成提供了基本见解，并为涉及复杂流体行为的乳化和封装过程提供了设计指南。",
+      "problem": "这项数值研究研究了同轴微流体装置中双乳液液滴的形成动力学，重点关注通过 Carreau-Yasuda 方程建模的外部连续相中的剪切稀化效应。",
+      "method": "使用流体体积法，我们模拟了三相不混溶流，并根据实验数据验证了我们的模型。 参数分析检查幂律指数 (n)、内毛细管数 (Cain)、中间毛细管数 (Camid)、卡罗数 (Cr) 和流量比 (Q*) 对液滴尺寸、生成频率和流态转变的影响。",
+      "result": "这些发现为控制微流体系统中双乳液的生成提供了基本见解，并为涉及复杂流体行为的乳化和封装过程提供了设计指南。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:14:28"
     },
     "project": {
       "kind": "paper",
@@ -17833,8 +17843,8 @@
     "fetched_date": "2026-12-14",
     "col": "company",
     "title": "纳微科技年报披露导电金球、间隔物硅球与色谱填料应用",
-    "sum": "显示面板用间隔物控制盒厚，导电金球承担电连接。 可对照年报中的产品分类与技术进度，注意区分具体规格和整个系列的销售情况。",
-    "full_text": "%PDF-1.7 %³�� 3 0 obj <> endobj 13 0 obj <> endobj 19 0 obj <> stream ����\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000\u0001\u0000\u0001\u0000\u0000��\u0000C\u0000\b\u0006\u0006\u0007\u0006\u0005\b\u0007\u0007\u0007 \b \u0014 \u0019\u0012\u0013\u000f\u0014 \u001a \u001a $.' \",# (7),01444 '9=82<.342��\u0000C\u0001 \u0018 \u00182! !22222222222222222222222222222222222222222222222222��\u0000\u0011\b \u0014\u0007 \u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000 \u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b ��\u0000�\u0010\u0000\u0002\u0001\u0003\u0003\u0002\u0004\u0003\u0005\u0005\u0004\u0004\u0000\u0000\u0001}\u0001\u0002\u0003\u0000\u0004\u0011\u0005\u0012!1A\u0006\u0013Qa\u0007\"q\u00142���\b#B��\u0015R��$3br� \u0016\u0017\u0018\u0019\u001a%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz���������������������������������������������������������������������������\u0000 \u0001\u0000\u0003\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b ��\u0000�\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000\u0001\u0002w\u0000\u0001\u0002\u0003\u0011\u0004\u0005!1\u0006\u0012AQ\u0007aq\u0013\"2�\b\u0014B���� #3R�\u0015br� \u0016$4�%�\u0017\u0018\u0019\u001a&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz��������������������������������������������������������������������������\u0000 \u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000��(�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (��(\u0000�$\u000e������O&4o>a�\bx S\\���u �G��G����z�E<4�C��.\u0014�ݝ�Υgh\u000f�s gз?�e���.\u0012B�� �S�k�w,I$�{���u�\u0003 ��\u0019f\u0013{#� ٩�mg?]���G��s���\u000f���k�cP��>�L���=.\u000f\u001b�� Y\"?�����i�Y_ �]E/��'�\u0016j�HѾ�b�:\u00158\"�X\b����0����TW�i�6մ� $�j�\u0004�\u0003ֻ�\u0013�\u001af��0�E��\u0000�R \u0013�=뎮\u0016�?C��*\u0015<���Fh�s�(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(��\u0000(������\u0017�V � 3 &�Wb\\\\Ek\u0003�3�D\u0019,OJ�5�\u0016� ｜ �\u0005�h��\u0016���\u0002� ｜ E�9u������~D����ej�0�D�4�#\u0013�r ｜ �ز\u001a� ���o��X",
+    "sum": "该条来源指向原始文件或特殊编码页面，请点击原文链接查阅详情。",
+    "full_text": "",
     "nature": "线索",
     "verify": "warn",
     "src": "纳微科技年度报告",
@@ -17857,10 +17867,10 @@
     "source_type": "project",
     "ai": {
       "title_zh": "纳微科技年报披露导电金球、间隔物硅球与色谱填料应用",
-      "card_summary": "**显示面板用间隔物控制盒厚**，导电金球承担电连接。 可对照年报中的产品分类与技术进度，注意区分具体规格和整个系列的销售情况。",
-      "abstract_zh": "显示面板用间隔物控制盒厚，导电金球承担电连接。可对照年报中的产品分类与技术进度，注意区分具体规格和整个系列的销售情况。",
+      "card_summary": "该条来源指向原始文件或特殊编码页面，请点击原文链接查阅详情。",
+      "abstract_zh": "该条来源指向原始文件或特殊编码页面，请点击原文链接查阅详情。",
       "model": "公开来源摘要",
-      "tldr": "显示面板用间隔物控制盒厚，导电金球承担电连接。 可对照年报中的产品分类与技术进度，注意区分具体规格和整个系列的销售情况。"
+      "tldr": "该条来源指向原始文件或特殊编码页面，请点击原文链接查阅详情。"
     },
     "project": {
       "kind": "industry",
@@ -18742,7 +18752,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Electroactive Metal–Organic Frameworks for Electrocatalysis",
-    "sum": "按框架结构、电学特性与应用测试三个层面整理证据。",
+    "sum": "电活性金属有机框架由于其大表面积和多功能的结构设计而成为一类有前途的电催化材料。 通过总结当前趋势并确定知识差距，本综述旨在为可持续能源转换和化学合成的下一代 MOF 电催化剂的合理设计提供见解。",
     "full_text": "Electroactive metal–organic frameworks have emerged as a promising class of materials for electrocatalysis owing to their large surface area and versatile structural design. Recent advances have highlighted their potential in a broad range of energy and environmentally relevant electrochemical transformations, including hydrogen evolution reaction, oxygen evolution reaction, carbon dioxide reduction reaction, nitrogen reduction reaction, and the production of fine chemicals from biomass. This review provides a comprehensive overview of design strategies, selected structure‐property relationships, and recent progress in the application of MOFs for electrocatalytic processes. Particular emphasis is placed on emerging directions, such as hybrid composites and the use of MOFs in paired electrolysis systems. Challenges related to stability, conductivity, and scalability are also discussed, along with potential solutions. By summarising current trends and identifying knowledge gaps, this review aims to provide insights into the rational design of next‐generation MOF‐based electrocatalysts for sustainable energy conversion and chemical synthesis.",
     "nature": "线索",
     "verify": "warn",
@@ -18771,10 +18781,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "电催化领域的电活性金属有机框架",
-      "card_summary": "按框架结构、电学特性与应用测试三个层面整理证据。",
-      "abstract_zh": "按框架结构、电学特性与应用测试三个层面整理证据。",
+      "card_summary": "电活性金属有机框架由于其大表面积和多功能的结构设计而成为一类有前途的电催化材料。 通过总结当前趋势并确定知识差距，本综述旨在为可持续能源转换和化学合成的下一代 MOF 电催化剂的合理设计提供见解。",
+      "abstract_zh": "电活性金属有机框架由于其大表面积和多功能的结构设计而成为一类有前途的电催化材料。最近的进展凸显了它们在广泛的能源和环境相关电化学转化中的潜力，包括析氢反应、析氧反应、二氧化碳还原反应、氮还原反应以及从生物质生产精细化学品。本综述全面概述了设计策略、选定的结构-性能关系以及 MOF 在电催化过程中的应用的最新进展。特别强调新兴方向，例如混合复合材料和 MOF 在配对电解系统中的使用。还讨论了与稳定性、电导率和可扩展性相关的挑战以及潜在的解决方案。通过总结当前趋势并确定知识差距，本综述旨在为可持续能源转换和化学合成的下一代 MOF 电催化剂的合理设计提供见解。",
       "model": "公开来源摘要",
-      "tldr": "按框架结构、电学特性与应用测试三个层面整理证据。"
+      "tldr": "电活性金属有机框架由于其大表面积和多功能的结构设计而成为一类有前途的电催化材料。 通过总结当前趋势并确定知识差距，本综述旨在为可持续能源转换和化学合成的下一代 MOF 电催化剂的合理设计提供见解。",
+      "problem": "电活性金属有机框架由于其大表面积和多功能的结构设计而成为一类有前途的电催化材料。",
+      "method": "最近的进展凸显了它们在广泛的能源和环境相关电化学转化中的潜力，包括析氢反应、析氧反应、二氧化碳还原反应、氮还原反应以及从生物质生产精细化学品。 本综述全面概述了设计策略、选定的结构-性能关系以及 MOF 在电催化过程中的应用的最新进展。",
+      "result": "通过总结当前趋势并确定知识差距，本综述旨在为可持续能源转换和化学合成的下一代 MOF 电催化剂的合理设计提供见解。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:14:48"
     },
     "project": {
       "kind": "paper",
@@ -20130,7 +20145,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Algal Surface-Inspired Chitosan-Modified Monodisperse Porous Polystyrene Microspheres: Pore Size Regulation and Adsorption Mechanism for Biopharmaceutical Wastewater",
-    "sum": "关注孔结构与应用指标，不直接类比致密导电基球。",
+    "sum": "通过两步溶胀聚合方法结合二次交联技术成功制备了单分散多孔聚苯乙烯微球（PPS）及其衍生物。 这项研究提出了构建具有可调节结构和协同优化性能的多孔微球的可行策略，为多孔材料中孔径的调节和功能表面改性提供了实用途径。",
     "full_text": "Monodisperse porous polystyrene microspheres (PPS) and their derivatives were successfully fabricated via a two-step swelling polymerization approach combined with secondary cross-linking technology. Inspired by the surface morphology of algae, PPS and derivatives were subsequently modified using chitosan with different viscosities (CS-1 and CS-2), thereby constructing chitosan-functionalized PPS. By precisely adjusting the amounts of vinyl chloroacetate (VCA) and the cross-linker 1,4-bis(chloromethyl)benzene (XDC), the pore size of PPS and derivatives could be finely tuned within the range of 5-20 nm. The specific surface area of PPS after secondary cross-linking (HPPS) reached up to 380.79 m2/g, which is approximately 3-5 times higher than that of uncross-linked PPS. Surface modification with chitosan significantly enhanced the water dispersibility, suspension stability, and adsorption capacity of PPS and derivatives toward organic pollutants. The adsorption kinetics of the modified microspheres were better described by a pseudo-second-order model. Notably, PPS containing chlorinated groups and modified with CS-2 (PPS-Cl@CS-2) retained over 80% of their adsorption efficiency after five consecutive cycles. This study presents a viable strategy for constructing porous microspheres with tunable structures and synergistically optimized performance, offering a practical pathway for the regulation of pore size and functional surface modification in porous materials.",
     "nature": "线索",
     "verify": "warn",
@@ -20159,10 +20174,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "壳聚糖改性多孔聚苯乙烯微球的孔径调控与吸附",
-      "card_summary": "**关注孔结构与应用指标**，不直接类比致密导电基球。",
-      "abstract_zh": "关注孔结构与应用指标，不直接类比致密导电基球。",
+      "card_summary": "通过两步溶胀聚合方法结合二次交联技术成功制备了单分散多孔聚苯乙烯**微球**（PPS）及其衍生物。 这项研究提出了构建具有可调节结构和协同优化性能的多孔微球的可行策略，为多孔材料中孔径的调节和功能表面改性提供了实用途径。",
+      "abstract_zh": "通过两步溶胀聚合方法结合二次交联技术成功制备了单分散多孔聚苯乙烯微球（PPS）及其衍生物。受藻类表面形态的启发，随后使用不同粘度的壳聚糖（CS-1和CS-2）对PPS及其衍生物进行修饰，从而构建了壳聚糖功能化的PPS。通过精确调节氯乙酸乙烯酯（VCA）和交联剂1,4-双（氯甲基）苯（XDC）的用量，PPS及其衍生物的孔径可以在5-20 nm范围内微调。二次交联（HPPS）后的PPS比表面积高达380.79 m2/g，比未交联的PPS高约3-5倍。壳聚糖表面修饰显着增强了PPS及其衍生物的水分散性、悬浮稳定性以及对有机污染物的吸附能力。伪二阶模型可以更好地描述改性微球的吸附动力学。值得注意的是，含有氯化基团并经 CS-2 改性的 PPS (PPS-Cl@CS-2) 在连续五个循环后保留了超过 80% 的吸附效率。这项研究提出了构建具有可调节结构和协同优化性能的多孔微球的可行策略，为多孔材料中孔径的调节和功能表面改性提供了实用途径。",
       "model": "公开来源摘要",
-      "tldr": "关注孔结构与应用指标，不直接类比致密导电基球。"
+      "tldr": "通过两步溶胀聚合方法结合二次交联技术成功制备了单分散多孔聚苯乙烯微球（PPS）及其衍生物。 这项研究提出了构建具有可调节结构和协同优化性能的多孔微球的可行策略，为多孔材料中孔径的调节和功能表面改性提供了实用途径。",
+      "problem": "通过两步溶胀聚合方法结合二次交联技术成功制备了单分散多孔聚苯乙烯微球（PPS）及其衍生物。",
+      "method": "受藻类表面形态的启发，随后使用不同粘度的壳聚糖（CS-1和CS-2）对PPS及其衍生物进行修饰，从而构建了壳聚糖功能化的PPS。 通过精确调节氯乙酸乙烯酯（VCA）和交联剂1,4-双（氯甲基）苯（XDC）的用量，PPS及其衍生物的孔径可以在5-20 nm范围内微调。",
+      "result": "这项研究提出了构建具有可调节结构和协同优化性能的多孔微球的可行策略，为多孔材料中孔径的调节和功能表面改性提供了实用途径。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:14:54"
     },
     "project": {
       "kind": "paper",
@@ -20469,7 +20489,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Electrically‐Controlled Multifunctional Double‐Emulsion Droplet Carrier Manipulation",
-    "sum": "区分液滴操控和最终胶囊成形，查阅文中的载体结构。",
+    "sum": "双乳液液滴载体的灵活操作对于从细胞培养到货物运输的许多应用具有重要意义。 因此，这种液滴操纵方法对于许多需要样品加载、输送和释放的应用来说是有前景的。",
     "full_text": "Flexible manipulation of double‐emulsion droplet carriers is significant for lots of applications ranging from cell cultures to cargo delivery. However, the current techniques remain constrained by reliance on specialized platforms and unique functional materials, as well as the limitation to singular functionalities, thereby limiting their practical applicability. Herein, an innovative approach for multifunctional manipulations of double‐emulsion droplet carriers including transportation, rotation, and core release is introduced. Functional samples can be effortlessly encapsulated within the inner cores of droplet carriers, while the carrier shell is composed of a commonly used yet biologically harmless mixture of polydimethylsiloxane(PDMS) and silicone oil. In the designed microdevice, droplet carriers are initially transported from the channel entrances to the target region through the traveling‐wave dielectrophoresis effect, followed by the rotation under a rotating electric field for measuring the electric property of the droplet carrier. Ultimately, the shell‐thinning and final break is triggered by sufficient electric Maxwell stress at droplet interfaces, leading to the release of nanoparticles and anti‐cancer drugs. The modulation of droplet carriers can be flexibly adjusted by changing the voltage, frequency, and phase variation direction of electric signals. Therefore, this droplet manipulation method can be promising for many applications needing sample loading, delivery, and release.",
     "nature": "线索",
     "verify": "warn",
@@ -20498,10 +20518,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "电控多功能双乳液液滴载体操控",
-      "card_summary": "**区分液滴操控和最终胶囊成形**，查阅文中的载体结构。",
-      "abstract_zh": "区分液滴操控和最终胶囊成形，查阅文中的载体结构。",
+      "card_summary": "双乳液液滴载体的灵活操作对于从细胞培养到货物运输的许多应用具有重要意义。 因此，这种液滴操纵方法对于许多需要样品加载、输送和释放的应用来说是有前景的。",
+      "abstract_zh": "双乳液液滴载体的灵活操作对于从细胞培养到货物运输的许多应用具有重要意义。然而，当前的技术仍然受到对专用平台和独特功能材料的依赖以及对单一功能的限制的限制，从而限制了它们的实际适用性。在此，介绍了一种双乳液液滴载体多功能操纵的创新方法，包括运输、旋转和核心释放。功能样品可以毫不费力地封装在液滴载体的内核中，而载体外壳由常用但对生物无害的聚二甲基硅氧烷（PDMS）和硅油混合物组成。在设计的微器件中，液滴载体首先通过行波介电泳效应从通道入口传输到目标区域，然后在旋转电场下旋转以测量液滴载体的电特性。最终，液滴界面处足够的麦克斯韦电应力会触发壳变薄和最终破裂，从而释放纳米颗粒和抗癌药物。通过改变电信号的电压、频率和相位变化方向，可以灵活地调节液滴载体的调制。\n\n因此，这种液滴操纵方法对于许多需要样品加载、输送和释放的应用来说是有前景的。",
       "model": "公开来源摘要",
-      "tldr": "区分液滴操控和最终胶囊成形，查阅文中的载体结构。"
+      "tldr": "双乳液液滴载体的灵活操作对于从细胞培养到货物运输的许多应用具有重要意义。 因此，这种液滴操纵方法对于许多需要样品加载、输送和释放的应用来说是有前景的。",
+      "problem": "双乳液液滴载体的灵活操作对于从细胞培养到货物运输的许多应用具有重要意义。",
+      "method": "然而，当前的技术仍然受到对专用平台和独特功能材料的依赖以及对单一功能的限制的限制，从而限制了它们的实际适用性。 在此，介绍了一种双乳液液滴载体多功能操纵的创新方法，包括运输、旋转和核心释放。",
+      "result": "因此，这种液滴操纵方法对于许多需要样品加载、输送和释放的应用来说是有前景的。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:15:06"
     },
     "project": {
       "kind": "paper",
@@ -21054,7 +21079,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Flexible Microfluidic Devices for Tunable Formation of Double Emulsion",
-    "sum": "对照器件结构与双乳液形态，留意内外液滴尺寸的统计方式。",
+    "sum": "双乳液是高度结构化的分散系统，可产生双层液滴。 这种创新方法显着推进了基于液滴的微流体领域，为高精度和可重复性的双乳液液滴的生成提供了现场实时可调性。",
     "full_text": "Double emulsions are highly structured dispersion systems that generate double-layered droplets. Double emulsions offer an effective platform for encapsulating liquid samples. Multilayer protection, controlled release of encapsulated materials, and stability make double emulsions superior to single emulsions in handling sensitive liquid samples. This technology is widely used in biology, food technology, cosmetics, and environmental sciences. Microfluidic emulsification is a promising method for producing highly monodisperse double-emulsion droplets with a high encapsulation efficiency. Well-controlled adjustment of the core size and shell thickness is critical for applications of double emulsions. Changing the flow rates of the fluid phases is the most straightforward method to control the emulsion sizes. However, monodisperse double-emulsions can only be generated within a small range of flow rates. Thus, producing monodisperse double emulsions with a wide size range without changing the device design or drastically altering the fluid properties is challenging. Here, we demonstrate a facile method to generate monodisperse double-emulsion droplets with tunable core size and shell thickness without changing the flow rates of the fluid phases. To address this challenge, we developed a proof-of-concept flexible and stretchable microfluidic device capable of controlling core size, shell thickness, and generation frequency by adjusting channel dimensions and stretching the microfluidic device. We incorporated three stretching cases to assess the feasibility of controlling the generation process of the double emulsion. We demonstrated that stretching increases the core size and shell thickness and decreases the generation frequency. Experimental results showed an ∼84% increase in core volume and an ∼23% increase in shell volume by applying ∼16% device strain. This innovative approach significantly advances the field of droplet-based microfluidics, providing on-site, real-time tunability for the generation of double-emulsion droplets with high precision and reproducibility.",
     "nature": "线索",
     "verify": "warn",
@@ -21083,10 +21108,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "柔性微流控器件对双乳液形成的调控",
-      "card_summary": "**对照器件结构与双乳液形态**，留意内外液滴尺寸的统计方式。",
-      "abstract_zh": "对照器件结构与双乳液形态，留意内外液滴尺寸的统计方式。",
+      "card_summary": "**双乳液是高度结构化的分散系统**，可产生双层液滴。 这种创新方法显着推进了基于液滴的微流体领域，为高精度和可重复性的双乳液液滴的生成提供了现场实时可调性。",
+      "abstract_zh": "双乳液是高度结构化的分散系统，可产生双层液滴。双乳液为封装液体样品提供了有效的平台。多层保护、包封材料的控制释放以及稳定性使得双乳液在处理敏感液体样品时优于单乳液。该技术广泛应用于生物学、食品技术、化妆品和环境科学。微流控乳化是一种具有高封装效率的生产高度单分散双乳液液滴的有前途的方法。核尺寸和壳厚度的良好控制调整对于双乳液的应用至关重要。改变流体相的流速是控制乳液尺寸的最直接的方法。然而，单分散双乳液只能在较小的流速范围内产生。因此，在不改变设备设计或大幅改变流体性质的情况下生产具有宽尺寸范围的单分散双乳液是具有挑战性的。在这里，我们演示了一种简便的方法，可以在不改变流体相流速的情况下生成具有可调核尺寸和壳厚度的单分散双乳液液滴。\n\n为了应对这一挑战，我们开发了一种概念验证的柔性可拉伸微流体装置，能够通过调整通道尺寸和拉伸微流体装置来控制核心尺寸、壳厚度和生成频率。我们结合了三个拉伸案例来评估控制双乳液生成过程的可行性。我们证明拉伸会增加核尺寸和壳厚度并降低生成频率。实验结果表明，通过施加约 16% 的装置应变，核体积增加了约 84%，壳体积增加了约 23%。这种创新方法显着推进了基于液滴的微流体领域，为高精度和可重复性的双乳液液滴的生成提供了现场实时可调性。",
       "model": "公开来源摘要",
-      "tldr": "对照器件结构与双乳液形态，留意内外液滴尺寸的统计方式。"
+      "tldr": "双乳液是高度结构化的分散系统，可产生双层液滴。 这种创新方法显着推进了基于液滴的微流体领域，为高精度和可重复性的双乳液液滴的生成提供了现场实时可调性。",
+      "problem": "双乳液是高度结构化的分散系统，可产生双层液滴。",
+      "method": "多层保护、包封材料的控制释放以及稳定性使得双乳液在处理敏感液体样品时优于单乳液。 该技术广泛应用于生物学、食品技术、化妆品和环境科学。",
+      "result": "这种创新方法显着推进了基于液滴的微流体领域，为高精度和可重复性的双乳液液滴的生成提供了现场实时可调性。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:15:18"
     },
     "project": {
       "kind": "paper",
@@ -21107,7 +21137,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Covalent Metal–Organic Frameworks: Fusion of Covalent Organic Frameworks and Metal–Organic Frameworks",
-    "sum": "核对框架连接方式及作者用于判断复合结构的证据。",
+    "sum": "金属有机骨架（MOF）和共价有机骨架（COF）作为新兴的多孔晶体材料，引起了化学、物理学和材料科学领域的广泛关注。 此外，CMOFs 协同了 MOFs 和 COFs 的优点，含有确保各种有趣特性的金属活性位点，以及即使在恶劣条件下也能保持相当高的化学稳定性的共价键。",
     "full_text": "ConspectusMetal-organic frameworks (MOFs) and covalent organic frameworks (COFs), as emerging porous crystalline materials, have attracted remarkable attention in chemistry, physics, and materials science. MOFs are constructed by metal clusters (or ions) and organic linkers through coordination bonds, while COFs are prepared by pure organic building blocks via covalent bonds. Because of the nature of linkages, MOFs and COFs have their own shortcomings. Typically, the relatively weak bond strengths of coordination bonds lead to poor chemical stability of MOFs, which limits their practical implementations. On the other hand, due to the strong covalent bonds, COFs exhibit rather higher stability under harsh conditions, compared to MOFs. However, the lack of open metal sites restricts their functionalization and application. Therefore, it is hypothesized that the \"cream-skimming\" of MOFs and COFs would address these drawbacks and produce a new class of crystalline porous material, namely, covalent metal-organic frameworks (CMOFs), with unprecedented structural complexity and advanced functionality. The CMOFs reveal a new synthetic approach for the preparation of reticular materials. Specifically, metal ions are reacted with chelating ligands to assemble metal complexes or clusters with functional reactive sites (e.g., -CHO, and -NH2), which can be further connected with organic linkers to form networked structures via dynamic covalent chemistry (DCC). The isolated metal complex or cluster precursors show enhanced stability which prevents structural decomposition and rearrangements during the self-assembly process of CMOFs. Since the topology of preassembled metal nodes is well-defined, the CMOFs structure can be readily predicted upon directed networking of covalent bonds. Unaccessible reticular materials from unstable or highly reactive metal ion/clusters under traditional conditions can be prepared via the DCC approach. Moreover, CMOFs synergize the advantages of MOFs and COFs, containing metal active sites ensuring various interesting properties, and covalent linkages that allow rather high chemical stability even under harsh conditions. In the past few years, our group has specifically focused on the development of general synthetic strategies for CMOFs by networking coinage metal (Cu, Ag, and Au)-based cyclic trinuclear units (CTUs) with DCC. The CTUs exhibit trigonal planar structures and can be functionalized with reactive sites, such as -NH2 and -CHO, that can further react with organic linkers to afford CMOFs. Notably, CTUs also features interesting properties including metallophilic attraction, π-acidity/basicity, luminescence, redox activity and catalytic activity, which can be incorporated into CMOFs. Therefore, we envision that CMOFs would be promising platforms not only for the development of novel reticular materials, but also for potential applications in many research fields including gas absorption/separation, sensing, full-color display, catalysis, energy, and biological applications. In this Account, we summarize the recent studies on CMOFs, starting with linkage and topological design, structural transformation, morphological control, and potential applications in various fields. We also discuss the future opportunities and challenges in this rapidly developed research field of CMOFs. We hope this Account may promote new scientific discoveries and further development of CMOF-based materials and technologies in the future.",
     "nature": "线索",
     "verify": "warn",
@@ -21135,10 +21165,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "共价有机框架与金属有机框架的结构融合",
-      "card_summary": "**核对框架连接方式及作者用于判断复合结构的证据**。",
-      "abstract_zh": "核对框架连接方式及作者用于判断复合结构的证据。",
+      "card_summary": "金属有机骨架（MOF）和共价有机骨架（COF）作为新兴的多孔晶体材料，引起了化学、物理学和材料科学领域的广泛关注。 此外，CMOFs 协同了 MOFs 和 COFs 的优点，含有确保各种有趣特性的金属活性位点，以及即使在恶劣条件下也能保持相当高的化学稳定性的共价键。",
+      "abstract_zh": "金属有机骨架（MOF）和共价有机骨架（COF）作为新兴的多孔晶体材料，引起了化学、物理学和材料科学领域的广泛关注。 MOF由金属簇（或离子）和有机连接体通过配位键构建，而COF由纯有机构件通过共价键制备。由于连接的性质，MOF 和 COF 有其自身的缺点。通常，配位键的键强度相对较弱，导致MOF的化学稳定性较差，这限制了其实际应用。另一方面，由于强共价键，与 MOF 相比，COF 在恶劣条件下表现出更高的稳定性。然而，开放金属位点的缺乏限制了它们的功能化和应用。因此，假设MOF和COF的“撇奶油”将解决这些缺点并产生一类新型的结晶多孔材料，即共价金属有机框架（CMOF），其具有前所未有的结构复杂性和先进的功能。 CMOF 揭示了一种制备网状材料的新合成方法。具体来说，金属离子与螯合配体反应，组装具有功能性反应位点（例如-CHO和-NH2）的金属配合物或簇，这些金属配合物或簇可以进一步与有机连接基连接，通过动态共价化学（DCC）形成网络结构。\n\n孤立的金属配合物或簇前驱体表现出增强的稳定性，可防止 CMOF 自组装过程中的结构分解和重排。由于预组装金属节点的拓扑结构是明确定义的，因此可以根据共价键的定向网络轻松预测 CMOF 结构。在传统条件下，可以通过 DCC 方法从不稳定或高反应性金属离子/簇中制备出难以接近的网状材料。此外，CMOFs 协同了 MOFs 和 COFs 的优点，含有确保各种有趣特性的金属活性位点，以及即使在恶劣条件下也能保持相当高的化学稳定性的共价键。在过去的几年里，欧",
       "model": "公开来源摘要",
-      "tldr": "核对框架连接方式及作者用于判断复合结构的证据。"
+      "tldr": "金属有机骨架（MOF）和共价有机骨架（COF）作为新兴的多孔晶体材料，引起了化学、物理学和材料科学领域的广泛关注。 此外，CMOFs 协同了 MOFs 和 COFs 的优点，含有确保各种有趣特性的金属活性位点，以及即使在恶劣条件下也能保持相当高的化学稳定性的共价键。",
+      "problem": "金属有机骨架（MOF）和共价有机骨架（COF）作为新兴的多孔晶体材料，引起了化学、物理学和材料科学领域的广泛关注。",
+      "method": "MOF由金属簇（或离子）和有机连接体通过配位键构建，而COF由纯有机构件通过共价键制备。 由于连接的性质，MOF 和 COF 有其自身的缺点。",
+      "result": "此外，CMOFs 协同了 MOFs 和 COFs 的优点，含有确保各种有趣特性的金属活性位点，以及即使在恶劣条件下也能保持相当高的化学稳定性的共价键。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:15:29"
     },
     "project": {
       "kind": "paper",
@@ -21612,7 +21647,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Efficient Fabrication of Well-Shaped and Monodisperse Silica Aerogel Microspheres by Microfluidics and Rapid Ambient Pressure Drying",
-    "sum": "可对照干燥前后球形度及收缩情况，留意气凝胶与实心球的差别。",
+    "sum": "二氧化硅气凝胶微球以其优于块体二氧化硅气凝胶的独特性能，包括优异的生物相容性和流动性，在生物医学、吸附净化、催化反应、储能和传感等方面具有更广阔的应用前景。 这种创新工艺为高效合成高质量二氧化硅气凝胶微球提供了一种新方法。",
     "full_text": "Silica aerogel microspheres are known for their unique features which are better than those of the bulk silica aerogel, including excellent biocompatibility and flowability, and have a broader application prospect for biomedicine, adsorption purification, catalytic reactions, energy storage, and sensing. However, the production of high-quality silica aerogel microspheres still poses significant challenges, such as low sphericity, difficult size adjustment, uneven morphology, and a prolonged drying process, especially ambient pressure drying for several hours. Herein, we report a novel process for efficiently synthesizing high-quality silica aerogel microspheres through the use of microfluidic and ambient pressure drying techniques. In the novel process, the colloidal sol microdroplets were prepared in stepped T-microchannels to achieve size adjustment with a narrow diameter distribution and good sphericity. A new drying process under ambient pressure at high temperature was proposed, which realized the rapid drying under ambient pressure for 10 min while the linear shrinkage of the microspheres was less than 5%. Highly spherical and uniform silica aerogel microspheres with diameters adjustable from 50–300 μm were successfully fabricated. The prepared silica aerogel microspheres exhibited high mesoporosity along with ultralow density, high specific surface area, and high hydrophobicity. In addition, the factors that significantly influence the final morphology of the silica aerogel microspheres have been thoroughly researched. This innovative process offers a new approach for the efficient synthesis of high-quality silica aerogel microspheres.",
     "nature": "线索",
     "verify": "warn",
@@ -21641,10 +21676,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "微流控成形与常压快速干燥制备二氧化硅气凝胶微球",
-      "card_summary": "**可对照干燥前后球形度及收缩情况**，留意气凝胶与实心球的差别。",
-      "abstract_zh": "可对照干燥前后球形度及收缩情况，留意气凝胶与实心球的差别。",
+      "card_summary": "二氧化硅气凝胶**微球**以其优于块体二氧化硅气凝胶的独特性能，包括优异的生物相容性和流动性，在生物医学、吸附净化、催化反应、储能和传感等方面具有更广阔的应用前景。 这种创新工艺为高效合成高质量二氧化硅气凝胶微球提供了一种新方法。",
+      "abstract_zh": "二氧化硅气凝胶微球以其优于块体二氧化硅气凝胶的独特性能，包括优异的生物相容性和流动性，在生物医学、吸附净化、催化反应、储能和传感等方面具有更广阔的应用前景。然而，高质量二氧化硅气凝胶微球的生产仍然面临重大挑战，例如球形度低、尺寸调整困难、形貌不均匀以及干燥过程较长，尤其是常压干燥数小时。在此，我们报告了一种通过使用微流体和常压干燥技术有效合成高质量二氧化硅气凝胶微球的新工艺。在该新工艺中，在阶梯式T形微通道中制备胶体溶胶微滴，以实现尺寸调节，具有窄的直径分布和良好的球形度。提出了一种常压高温干燥新工艺，实现了常压10 min的快速干燥，同时微球的线性收缩率小于5%。成功制备了高度球形且均匀的二氧化硅气凝胶微球，其直径可在 50-300 μm 范围内调节。制备的二氧化硅气凝胶微球具有高介孔率、超低密度、高比表面积和高疏水性。\n\n此外，还对影响二氧化硅气凝胶微球最终形貌的因素进行了深入研究。这种创新工艺为高效合成高质量二氧化硅气凝胶微球提供了一种新方法。",
       "model": "公开来源摘要",
-      "tldr": "可对照干燥前后球形度及收缩情况，留意气凝胶与实心球的差别。"
+      "tldr": "二氧化硅气凝胶微球以其优于块体二氧化硅气凝胶的独特性能，包括优异的生物相容性和流动性，在生物医学、吸附净化、催化反应、储能和传感等方面具有更广阔的应用前景。 这种创新工艺为高效合成高质量二氧化硅气凝胶微球提供了一种新方法。",
+      "problem": "二氧化硅气凝胶微球以其优于块体二氧化硅气凝胶的独特性能，包括优异的生物相容性和流动性，在生物医学、吸附净化、催化反应、储能和传感等方面具有更广阔的应用前景。",
+      "method": "然而，高质量二氧化硅气凝胶微球的生产仍然面临重大挑战，例如球形度低、尺寸调整困难、形貌不均匀以及干燥过程较长，尤其是常压干燥数小时。 在此，我们报告了一种通过使用微流体和常压干燥技术有效合成高质量二氧化硅气凝胶微球的新工艺。",
+      "result": "这种创新工艺为高效合成高质量二氧化硅气凝胶微球提供了一种新方法。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:15:46"
     },
     "project": {
       "kind": "paper",
@@ -21822,7 +21862,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Microfluidic Synthesis of Metal-Organic and Covalent Organic Frameworks: Techniques and Benefits",
-    "sum": "分开整理两类框架材料，对照设备形式和研究目的。",
+    "sum": "微流控技术代表了金属有机框架（MOF）和共价有机框架（COF）合成的重大进步，可通过精确控制反应条件实现快速、连续的生产。 这些进展表明，微流体合成不仅简化了生产过程，而且为可扩展的工业应用开辟了新的可能性，为催化、气体储存和传感领域的创新应用铺平了道路。",
     "full_text": "Microfluidic technology represents a significant advancement in the synthesis of metal-organic frameworks (MOFs) and covalent organic frameworks (COFs), offering rapid and continuous production with precise control over reaction conditions. Traditional methods for synthesizing these materials, such as hydrothermal and solvothermal techniques, often require several hours or days and can result in inconsistent particle sizes and crystallinity. In contrast, microfluidic approaches could enable faster synthesis, enhance crystallinity, and make particle size uniform within minutes. This technology could prevent channel clogging and improve mas, and heat transfer efficiency enabled the successful production of hierarchical structures and core-shell composites with superior stability and catalytic properties. Examples like the synthesis of HKUST-1, MOF-5, IRMOF-3, UiO-66, and advanced COF fibers demonstrate the versatility and scalability of microfluidic systems. These advancements suggest that microfluidic synthesis not only streamlines the production process but also opens new possibilities for scalable industrial applications, paving the way for innovative uses in catalysis, gas storage, and sensing.",
     "nature": "线索",
     "verify": "warn",
@@ -21852,10 +21892,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "微流控合成金属有机框架与共价有机框架的技术比较",
-      "card_summary": "**分开整理两类框架材料**，对照设备形式和研究目的。",
-      "abstract_zh": "分开整理两类框架材料，对照设备形式和研究目的。",
+      "card_summary": "**微流控**技术代表了金属有机框架（MOF）和共价有机框架（COF）合成的重大进步，可通过精确控制反应条件实现快速、连续的生产。 这些进展表明，微流体合成不仅简化了生产过程，而且为可扩展的工业应用开辟了新的可能性，为催化、气体储存和传感领域的创新应用铺平了道路。",
+      "abstract_zh": "微流控技术代表了金属有机框架（MOF）和共价有机框架（COF）合成的重大进步，可通过精确控制反应条件实现快速、连续的生产。合成这些材料的传统方法，例如水热和溶剂热技术，通常需要数小时或数天，并且可能导致粒径和结晶度不一致。相比之下，微流体方法可以实现更快的合成，增强结晶度，并在几分钟内使颗粒尺寸均匀。该技术可以防止通道堵塞并改善质量和传热效率，从而能够成功生产具有优异稳定性和催化性能的分级结构和核壳复合材料。 HKUST-1、MOF-5、IRMOF-3、UiO-66 和先进 COF 纤维的合成等示例证明了微流体系统的多功能性和可扩展性。这些进展表明，微流体合成不仅简化了生产过程，而且为可扩展的工业应用开辟了新的可能性，为催化、气体储存和传感领域的创新应用铺平了道路。",
       "model": "公开来源摘要",
-      "tldr": "分开整理两类框架材料，对照设备形式和研究目的。"
+      "tldr": "微流控技术代表了金属有机框架（MOF）和共价有机框架（COF）合成的重大进步，可通过精确控制反应条件实现快速、连续的生产。 这些进展表明，微流体合成不仅简化了生产过程，而且为可扩展的工业应用开辟了新的可能性，为催化、气体储存和传感领域的创新应用铺平了道路。",
+      "problem": "微流控技术代表了金属有机框架（MOF）和共价有机框架（COF）合成的重大进步，可通过精确控制反应条件实现快速、连续的生产。",
+      "method": "合成这些材料的传统方法，例如水热和溶剂热技术，通常需要数小时或数天，并且可能导致粒径和结晶度不一致。 相比之下，微流体方法可以实现更快的合成，增强结晶度，并在几分钟内使颗粒尺寸均匀。",
+      "result": "这些进展表明，微流体合成不仅简化了生产过程，而且为可扩展的工业应用开辟了新的可能性，为催化、气体储存和传感领域的创新应用铺平了道路。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:15:51"
     },
     "project": {
       "kind": "paper",
@@ -22122,7 +22167,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Stretchable Anisotropic Conductive Film with Position‐Registered Conductive Microparticles Used for Strain‐Insensitive Ionic Interfacing in Stretchable Ionic Sensors",
-    "sum": "关注拉伸条件下的界面连接，区分粒子位置控制与材料本体导电率。",
+    "sum": "人们探索了多种方法来以最小的缺陷实现微粒（MP）的精确位置登记； 这项研究表明，S-ACF 可用于可拉伸设备中的电子接口和离子接口，以消除离子传感器中外部机械力的影响。",
     "full_text": "Numerous approaches are explored to achieve precise position registry of microparticles (MPs) with minimal defects; however, MP assembly in a periodic pattern or an arbitrary manner has been a challenging issue over the past several decades. Utilizing the position‐registered conductive MPs, polymer composites of the MPs are used as anisotropic conductive film (ACF) and soft interfacing. One of the remaining challenges is maintaining the MP positions while producing or utilizing the ACF. This study proposes a simple strategy to produce a stretchable ACF (S‐ACF) by mechanical rubbing, without disturbing the MP positions during the production and use. A practical means of precise MP positioning on a ultraviolet (UV)‐patternable soft template is investigated first. This study investigates, through both experiment and finite element method calculation, the relationship between local adhesion of the template and mechanical rubbing variables (pressure, rubbing velocity, and MP size). Based on this exploration, a fast and simple method to fabricate large‐area S‐ACF is presented. This study demonstrates that the S‐ACF can be used for electronic interfacing in stretchable devices and for ionic interfacing to remove the effect of external mechanical force in ionic sensors.",
     "nature": "线索",
     "verify": "warn",
@@ -22150,10 +22195,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "可拉伸各向异性导电膜中定位排列的导电微粒",
-      "card_summary": "**关注拉伸条件下的界面连接**，区分粒子位置控制与材料本体导电率。",
-      "abstract_zh": "关注拉伸条件下的界面连接，区分粒子位置控制与材料本体导电率。",
+      "card_summary": "人们探索了多种方法来以最小的缺陷实现微粒（MP）的精确位置登记； 这项研究表明，S-ACF 可用于可拉伸设备中的电子接口和离子接口，以消除离子传感器中外部机械力的影响。",
+      "abstract_zh": "人们探索了多种方法来以最小的缺陷实现微粒（MP）的精确位置登记；然而，在过去的几十年里，周期性或任意方式的议员集会一直是一个具有挑战性的问题。利用位置记录的导电 MP，MP 的聚合物复合材料可用作各向异性导电薄膜 (ACF) 和软界面。剩下的挑战之一是在生产或利用 ACF 的同时维持议员职位。本研究提出了一种简单的策略，通过机械摩擦生产可拉伸的 ACF（S-ACF），在生产和使用过程中不会干扰 MP 的位置。首先研究了在紫外 (UV) 可图案化软模板上精确 MP 定位的实用方法。本研究通过实验和有限元方法计算，研究了模板的局部粘附力与机械摩擦变量（压力、摩擦速度和MP尺寸）之间的关系。基于这一探索，提出了一种快速、简单的大面积 S-ACF 制造方法。这项研究表明，S-ACF 可用于可拉伸设备中的电子接口和离子接口，以消除离子传感器中外部机械力的影响。",
       "model": "公开来源摘要",
-      "tldr": "关注拉伸条件下的界面连接，区分粒子位置控制与材料本体导电率。"
+      "tldr": "人们探索了多种方法来以最小的缺陷实现微粒（MP）的精确位置登记； 这项研究表明，S-ACF 可用于可拉伸设备中的电子接口和离子接口，以消除离子传感器中外部机械力的影响。",
+      "problem": "人们探索了多种方法来以最小的缺陷实现微粒（MP）的精确位置登记；",
+      "method": "然而，在过去的几十年里，周期性或任意方式的议员集会一直是一个具有挑战性的问题。 利用位置记录的导电 MP，MP 的聚合物复合材料可用作各向异性导电薄膜 (ACF) 和软界面。",
+      "result": "这项研究表明，S-ACF 可用于可拉伸设备中的电子接口和离子接口，以消除离子传感器中外部机械力的影响。",
+      "insight": "涉及方向：CFD / 多相流仿真、液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:15:55"
     },
     "project": {
       "kind": "paper",
@@ -22239,7 +22289,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Controllable Double‐Emulsion Droplet Manipulation Actuated by a Triboelectric Nanogenerator",
-    "sum": "聚焦“摩擦纳米发电机驱动的双乳液液滴操控”，来自 Advanced Functional Materials。",
+    "sum": "电控液滴操纵对于材料合成和药物输送等许多应用都很有吸引力。 因此，这种便携式、有效且自供电的液滴操纵技术对于那些基于液滴的应用来说是有吸引力的。",
     "full_text": "Electrically controlled droplet manipulation is attractive for lots of applications ranging from material synthesis and drug delivery. However, the present techniques using bulky and expensive power supplies to generate high‐voltage electrical signals are easy to cause electrode electrolysis, bubble formation in buffer solution, and are incapable for point‐of‐care testing. Herein, a novel and portable electrical method for self‐powered emulsion droplet core coalescence and release based on triboelectric nanogenerator (TENG) is presented. The electrical signal with a 2.25 kV open‐voltage and a 35 µA short‐circuit current can be conveniently generated via frictional electrification effect, and the harmful electrochemical reaction in solutions can be avoided. The high transient pulse voltage and stable sinusoidal signal between two electrodes in microfluidic device can generate a strong electric field, which causes apparent Maxwell electrical stresses at droplet interfaces and subsequently promotes the core coalescence and release of double‐emulsions. By adjusting the voltage magnitude, the core coalescence and release behaviors of double‐emulsion droplets can be controllably achieved, followed by the synthesis copper‐based metal–organic framework (Cu‐MOF) nanoparticles. Thus, this portable, effective and self‐powered droplet manipulation technique can be attractive for those droplet‐based applications.",
     "nature": "线索",
     "verify": "warn",
@@ -22267,10 +22317,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "摩擦纳米发电机驱动的双乳液液滴操控",
-      "card_summary": "**聚焦“摩擦纳米发电机驱动的双乳液液滴操控”**，来自 Advanced Functional Materials。",
-      "abstract_zh": "着重看驱动方式和液滴响应之间的关系。",
+      "card_summary": "电控液滴操纵对于材料合成和药物输送等许多应用都很有吸引力。 因此，这种便携式、有效且自供电的液滴操纵技术对于那些基于液滴的应用来说是有吸引力的。",
+      "abstract_zh": "电控液滴操纵对于材料合成和药物输送等许多应用都很有吸引力。然而，现有技术使用笨重且昂贵的电源来产生高压电信号，容易引起电极电解、缓冲溶液中形成气泡，并且无法用于即时测试。在此，提出了一种基于摩擦纳米发电机（TENG）的自供电乳液液滴核心聚结和释放的新型便携式电方法。通过摩擦起电效应可以方便地产生2.25 kV开路电压和35 µA短路电流的电信号，并且可以避免溶液中有害的电化学反应。微流控装置中两个电极之间的高瞬态脉冲电压和稳定的正弦信号可以产生强电场，在液滴界面处产生明显的麦克斯韦电应力，从而促进核心聚结和双乳液的释放。通过调节电压大小，可以可控地实现双乳液液滴的核心聚结和释放行为，进而合成铜基金属有机骨架（Cu-MOF）纳米颗粒。因此，这种便携式、有效且自供电的液滴操纵技术对于那些基于液滴的应用来说是有吸引力的。",
       "model": "公开来源摘要",
-      "tldr": "聚焦“摩擦纳米发电机驱动的双乳液液滴操控”，来自 Advanced Functional Materials。"
+      "tldr": "电控液滴操纵对于材料合成和药物输送等许多应用都很有吸引力。 因此，这种便携式、有效且自供电的液滴操纵技术对于那些基于液滴的应用来说是有吸引力的。",
+      "problem": "电控液滴操纵对于材料合成和药物输送等许多应用都很有吸引力。",
+      "method": "然而，现有技术使用笨重且昂贵的电源来产生高压电信号，容易引起电极电解、缓冲溶液中形成气泡，并且无法用于即时测试。 在此，提出了一种基于摩擦纳米发电机（TENG）的自供电乳液液滴核心聚结和释放的新型便携式电方法。",
+      "result": "因此，这种便携式、有效且自供电的液滴操纵技术对于那些基于液滴的应用来说是有吸引力的。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:15:59"
     },
     "project": {
       "kind": "paper",
@@ -22290,7 +22345,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Optimized design of macro‐microreactor for scale‐up of liquid–liquid chemical processes",
-    "sum": "聚焦“面向液液过程放大的宏微反应器设计优化”，来自 AIChE Journal。",
+    "sum": "基于微反应器的流动化学工艺的放大是化学工程中的巨大挑战。 这些宏微反应器将在工业化学品制造中找到进一步的应用。",
     "full_text": "The scale‐up of microreactor‐based flow chemical process represents a grand challenge in chemical engineering. The small characteristic size (<1000 μm) of a typical microreactor leads to not only microscale effect (process intensification) but also low throughput. Here, we report macro‐microreactor to achieve scale‐up of liquid–liquid chemical operation with process intensification. By incorporating the designed internals based on computational fluid dynamics, the characteristic size of the macro‐microreactor is expanded into 3000–4000 μm. The optimized design of macro‐microreactor with helical‐shaped internal exhibits both similar or even stronger microscale effect and high throughput in contrast to the typical microreactor. For the liquid–liquid chemical process, seven times higher mass transfer coefficient and about half reduction of the pressure drop are realized. These macro‐microreactors would find further applications in industrial chemical manufacturing.",
     "nature": "线索",
     "verify": "warn",
@@ -22318,10 +22373,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "面向液液过程放大的宏微反应器设计优化",
-      "card_summary": "**聚焦“面向液液过程放大的宏微反应器设计优化”**，来自 AIChE Journal。",
-      "abstract_zh": "留意单通道与系统总体处理量的口径。",
+      "card_summary": "基于微反应器的流动化学工艺的放大是化学工程中的巨大挑战。 这些宏微反应器将在工业化学品制造中找到进一步的应用。",
+      "abstract_zh": "基于微反应器的流动化学工艺的放大是化学工程中的巨大挑战。典型微反应器的小特征尺寸（<1000 μm）不仅会导致微尺度效应（过程强化），而且会导致通量低。在这里，我们报告了宏微反应器，以实现液-液化学操作的规模化和过程强化。通过结合基于计算流体动力学设计的内部结构，宏微反应器的特征尺寸扩大到3000-4000μm。与典型微反应器相比，具有螺旋形内部的宏微反应器的优化设计表现出相似甚至更强的微尺度效应和高通量。对于液-液化学过程，传质系数提高了七倍，压降降低了一半左右。这些宏微反应器将在工业化学品制造中找到进一步的应用。",
       "model": "公开来源摘要",
-      "tldr": "聚焦“面向液液过程放大的宏微反应器设计优化”，来自 AIChE Journal。"
+      "tldr": "基于微反应器的流动化学工艺的放大是化学工程中的巨大挑战。 这些宏微反应器将在工业化学品制造中找到进一步的应用。",
+      "problem": "基于微反应器的流动化学工艺的放大是化学工程中的巨大挑战。",
+      "method": "典型微反应器的小特征尺寸（<1000 μm）不仅会导致微尺度效应（过程强化），而且会导致通量低。 在这里，我们报告了宏微反应器，以实现液-液化学操作的规模化和过程强化。",
+      "result": "这些宏微反应器将在工业化学品制造中找到进一步的应用。",
+      "insight": "涉及方向：CFD / 多相流仿真。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:01"
     },
     "project": {
       "kind": "paper",
@@ -22376,7 +22436,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Preparation of Monodisperse Silica Mesoporous Microspheres with Narrow Pore Size Distribution",
-    "sum": "聚焦“窄孔径分布的单分散介孔二氧化硅微球”，来自 Polymers。",
+    "sum": "本研究的目的是制备窄孔径分布的单分散二氧化硅介孔微球，以促进其在液相色谱领域的应用。 二氧化硅介孔微球粒径大、粒径分布均匀、平均孔径和孔容大、介孔孔径分布窄，基本能满足制备型液相色谱柱的要求。",
     "full_text": "The purpose of this study is to prepare monodisperse silica mesoporous microspheres with narrow pore size distribution to promote their application in the field of liquid chromatography. An improved emulsion method was used to prepare silica mesoporous microspheres, and the rotary evaporation temperature, emulsification speed, dosage of porogen DMF, and dosage of the catalyst NH3·H2O were optimized. Subsequently, these microspheres were respectively treated by alkali-heating, calcination, and sieving. The D50 (particle size at the cumulative particle size distribution percentage of 50%) of as-prepared silica mesoporous microspheres is 26.3 μm, and the D90/D10 (the ratio of particle size at a cumulative particle size distribution percentage of 90% to a cumulative particle size distribution percentage of 10%) is 1.94. The resultant silica mesoporous microspheres have distinctive pore structures, with a pore volume of more than 1.0 cm3/g, an average pore size of 11.35 nm, and a median pore size of 13.4 nm. The silica mesoporous microspheres with a large particle size, uniform particle size distribution, large average pore size and pore volume, and narrow mesopore size distribution can basically meet the requirements of preparative liquid chromatographic columns.",
     "nature": "线索",
     "verify": "warn",
@@ -22405,10 +22465,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "窄孔径分布的单分散介孔二氧化硅微球",
-      "card_summary": "聚焦“窄孔径分布的单分散介孔二氧化硅**微球**”，来自 Polymers。",
-      "abstract_zh": "注意孔径分布和颗粒粒径分布是两项独立指标。",
+      "card_summary": "本研究的目的是制备窄孔径分布的单分散二氧化硅介孔**微球**，以促进其在液相色谱领域的应用。 二氧化硅介孔微球粒径大、粒径分布均匀、平均孔径和孔容大、介孔孔径分布窄，基本能满足制备型液相色谱柱的要求。",
+      "abstract_zh": "本研究的目的是制备窄孔径分布的单分散二氧化硅介孔微球，以促进其在液相色谱领域的应用。采用改进的乳液法制备二氧化硅介孔微球，并对旋转蒸发温度、乳化速度、致孔剂DMF用量和催化剂NH3·H2O用量进行了优化。随后，将这些微球分别进行碱加热、煅烧和过筛处理。制得的二氧化硅介孔微球的D50(累积粒径分布百分率50%时的粒径)为26.3μm，D90/D10(累积粒径分布百分率90%时的粒径与累积粒径分布百分率10%时的粒径之比)为1.94。所得二氧化硅介孔微球具有独特的孔结构，孔容大于1.0 cm3/g，平均孔径为11.35 nm，中值孔径为13.4 nm。二氧化硅介孔微球粒径大、粒径分布均匀、平均孔径和孔容大、介孔孔径分布窄，基本能满足制备型液相色谱柱的要求。",
       "model": "公开来源摘要",
-      "tldr": "聚焦“窄孔径分布的单分散介孔二氧化硅微球”，来自 Polymers。"
+      "tldr": "本研究的目的是制备窄孔径分布的单分散二氧化硅介孔微球，以促进其在液相色谱领域的应用。 二氧化硅介孔微球粒径大、粒径分布均匀、平均孔径和孔容大、介孔孔径分布窄，基本能满足制备型液相色谱柱的要求。",
+      "problem": "本研究的目的是制备窄孔径分布的单分散二氧化硅介孔微球，以促进其在液相色谱领域的应用。",
+      "method": "采用改进的乳液法制备二氧化硅介孔微球，并对旋转蒸发温度、乳化速度、致孔剂DMF用量和催化剂NH3·H2O用量进行了优化。 随后，将这些微球分别进行碱加热、煅烧和过筛处理。",
+      "result": "二氧化硅介孔微球粒径大、粒径分布均匀、平均孔径和孔容大、介孔孔径分布窄，基本能满足制备型液相色谱柱的要求。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:03"
     },
     "project": {
       "kind": "paper",
@@ -22459,7 +22524,7 @@
     "fetched_date": "2026-12-14",
     "col": "topic",
     "title": "Microfluidic Fabrication of Monodisperse Hyaluronic Acid Microspheres with Excellent Biocompatibility and Tunable Physicochemical Properties",
-    "sum": "关注物性测试和粒径统计能否对应到同一批样品。",
+    "sum": "开发了一种基于液滴微流控的简单有效的方法，用于可控地制造具有优异的生物相容性和可调节的物理化学性质的单分散透明质酸（HA）微球。 本研究提出的策略和结果为简单有效地制备具有优异生物相容性和可调节理化性质的单分散HA微球提供了有价值的指导，这些微球是各种应用所迫切需要的。",
     "full_text": "A simple and efficient method based on droplet microfluidics is developed for controllably fabricating monodisperse hyaluronic acid (HA) microspheres with excellent biocompatibility and tunable physicochemical properties. By using adipic dihydrazide (ADH) as the cross-linking agent in the HA dispersed phase and 1-ethyl-3-(3-(dimethylamino)propyl)carbodiimide (EDC) as the activator in the receiving solution, chemically cross-linked HA microspheres with uniform sizes and excellent biocompatibility can be efficiently obtained in one step with the microfluidic emulsion droplets as templates. By adjusting the dimensions of the microfluidic devices as well as the flow rates of the dispersed and continuous phases, the sizes of the droplet templates and the resultant cross-linked HA microspheres can be precisely controlled. The swelling property, elasticity property, and stability of the HA microspheres can be regulated by adjusting the EDC concentrations in the receiving solutions and the mass ratios of ADH to HA in the dispersed phases. The in vitro blood compatibility and cell experiments demonstrate that the fabricated HA microspheres have excellent biocompatibility. The proposed strategy and the results in this study provide valuable guidance for the simple and efficient preparation of monodisperse HA microspheres with excellent biocompatibility and tunable physicochemical properties, which are highly desired for various applications.",
     "nature": "线索",
     "verify": "warn",
@@ -22492,10 +22557,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "单分散透明质酸微球的微流控制备及物性调控",
-      "card_summary": "**关注物性测试和粒径统计能否对应到同一批样品**。",
-      "abstract_zh": "关注物性测试和粒径统计能否对应到同一批样品。",
+      "card_summary": "开发了一种基于**液滴微流控**的简单有效的方法，用于可控地制造具有优异的生物相容性和可调节的物理化学性质的单分散透明质酸（HA）**微球**。 本研究提出的策略和结果为简单有效地制备具有优异生物相容性和可调节理化性质的单分散HA微球提供了有价值的指导，这些微球是各种应用所迫切需要的。",
+      "abstract_zh": "开发了一种基于液滴微流控的简单有效的方法，用于可控地制造具有优异的生物相容性和可调节的物理化学性质的单分散透明质酸（HA）微球。通过在HA分散相中使用己二酰肼(ADH)作为交联剂，在接收液中使用1-乙基-3-(3-(二甲氨基)丙基)碳二亚胺(EDC)作为活化剂，以微流乳液液滴为模板，一步高效地获得尺寸均匀、生物相容性优异的化学交联HA微球。通过调节微流体装置的尺寸以及分散相和连续相的流速，可以精确控制液滴模板和所得交联HA微球的尺寸。通过调节接收液中的EDC浓度和分散相中ADH与HA的质量比，可以调节HA微球的溶胀性能、弹性性能和稳定性。体外血液相容性和细胞实验表明，制备的HA微球具有良好的生物相容性。本研究提出的策略和结果为简单有效地制备具有优异生物相容性和可调节理化性质的单分散HA微球提供了有价值的指导，这些微球是各种应用所迫切需要的。",
       "model": "公开来源摘要",
-      "tldr": "关注物性测试和粒径统计能否对应到同一批样品。"
+      "tldr": "开发了一种基于液滴微流控的简单有效的方法，用于可控地制造具有优异的生物相容性和可调节的物理化学性质的单分散透明质酸（HA）微球。 本研究提出的策略和结果为简单有效地制备具有优异生物相容性和可调节理化性质的单分散HA微球提供了有价值的指导，这些微球是各种应用所迫切需要的。",
+      "problem": "开发了一种基于液滴微流控的简单有效的方法，用于可控地制造具有优异的生物相容性和可调节的物理化学性质的单分散透明质酸（HA）微球。",
+      "method": "通过在HA分散相中使用己二酰肼(ADH)作为交联剂，在接收液中使用1-乙基-3-(3-(二甲氨基)丙基)碳二亚胺(EDC)作为活化剂，以微流乳液液滴为模板，一步高效地获得尺寸均匀、生物相容性优异的化学交联HA微球。 通过调节微流体装置的尺寸以及分散相和连续相的流速，可以精确控制液滴模板和所得交联HA微球的尺寸。",
+      "result": "本研究提出的策略和结果为简单有效地制备具有优异生物相容性和可调节理化性质的单分散HA微球提供了有价值的指导，这些微球是各种应用所迫切需要的。",
+      "insight": "涉及方向：大语言模型 / Agent、液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:05"
     },
     "project": {
       "kind": "paper",
@@ -23221,7 +23291,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "The influence of water on size of the monodisperse polystyrene microspheres prepared by dispersion polymerization",
-    "sum": "核对作者采用的粒径统计和重复实验，留意不同样品之间的可比性。",
+    "sum": "尺寸均匀的聚苯乙烯微球在生物医学工程中具有广泛的应用。 在甲醇和异丙醇中也观察到了这种模式，证明了其普适性和可预测性，使其适用于不同溶剂中微球尺寸的精确预测。",
     "full_text": "Polystyrene microspheres with uniform sizes have a wide range of applications in biomedical engineering. However, detailed and systematic investigations on the influence of water content on alcohol/water systems are relatively scarce. In this study, the impact of trace water content on microsphere size was comprehensively examined, and a systematic exploration of the varying effects of different hydration levels on particle nucleation and growth mechanisms was conducted. When the water content increased from 0.1% to 0.4%, the microsphere diameter rapidly decreases from 3.6 to 2.71 μm. Correspondingly, the molecular weight increased from 29,797 to 69,186. However, within the water content range of 0.5%–14.5%, alterations in water content induced only slight variations in the microsphere diameter. The microsphere size, molecular weight, conversion rate, and reaction rate were compared in two stages. It was observed that the diminishing influence of water on the system was due to the changes in the main polymerization sites. Subsequently, the addition of water content up to 33.5% revealed an exponential decrease in the microsphere size with increasing water content in ethanol. This pattern was also observed in methanol and isopropanol, demonstrating its universality and predictability, making it applicable for precise prediction of microsphere size in different solvents.",
     "nature": "线索",
     "verify": "warn",
@@ -23249,10 +23319,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "水对分散聚合制备单分散聚苯乙烯微球尺寸的影响",
-      "card_summary": "**核对作者采用的粒径统计和重复实验**，留意不同样品之间的可比性。",
-      "abstract_zh": "核对作者采用的粒径统计和重复实验，留意不同样品之间的可比性。",
+      "card_summary": "尺寸均匀的聚苯乙烯**微球**在生物医学工程中具有广泛的应用。 在甲醇和异丙醇中也观察到了这种模式，证明了其普适性和可预测性，使其适用于不同溶剂中微球尺寸的精确预测。",
+      "abstract_zh": "尺寸均匀的聚苯乙烯微球在生物医学工程中具有广泛的应用。然而，关于水含量对醇/水体系影响的详细、系统的研究相对较少。本研究全面考察了微量水含量对微球尺寸的影响，并系统探讨了不同水化程度对颗粒成核和生长机制的不同影响。当含水量从0.1%增加到0.4%时，微球直径从3.6μm迅速减小到2.71μm。相应地，分子量从29,797增加到69,186。然而，在0.5%~14.5%的含水量范围内，含水量的变化仅引起微球直径的轻微变化。分两个阶段比较微球尺寸、分子量、转化率和反应速率。据观察，水对系统的影响减弱是由于主要聚合位点的变化。随后，添加高达 33.5% 的水含量表明，随着乙醇中水含量的增加，微球尺寸呈指数减小。在甲醇和异丙醇中也观察到了这种模式，证明了其普适性和可预测性，使其适用于不同溶剂中微球尺寸的精确预测。",
       "model": "公开来源摘要",
-      "tldr": "核对作者采用的粒径统计和重复实验，留意不同样品之间的可比性。"
+      "tldr": "尺寸均匀的聚苯乙烯微球在生物医学工程中具有广泛的应用。 在甲醇和异丙醇中也观察到了这种模式，证明了其普适性和可预测性，使其适用于不同溶剂中微球尺寸的精确预测。",
+      "problem": "尺寸均匀的聚苯乙烯微球在生物医学工程中具有广泛的应用。",
+      "method": "然而，关于水含量对醇/水体系影响的详细、系统的研究相对较少。 本研究全面考察了微量水含量对微球尺寸的影响，并系统探讨了不同水化程度对颗粒成核和生长机制的不同影响。",
+      "result": "在甲醇和异丙醇中也观察到了这种模式，证明了其普适性和可预测性，使其适用于不同溶剂中微球尺寸的精确预测。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:08"
     },
     "project": {
       "kind": "paper",
@@ -23404,7 +23479,7 @@
     "fetched_date": "2026-12-14",
     "col": "topic",
     "title": "Controllable Preparation of Monodisperse Chitosan Microspheres Based on Microfluidic Technology",
-    "sum": "比较可控尺寸区间与微球均一性，查阅原文确认评价方法。",
+    "sum": "以往有关微流控技术的教育文章主要集中在连续微流控上，因此我们设立了一个本科生实验室实验来向学生介绍液滴微流控。 该实验操作简便、周期短，适合作为本科生实验。",
     "full_text": "Previous educational articles on microfluidic technology mainly focused on continuous microfluidics, so we set up an undergraduate laboratory experiment to introduce droplet microfluidics to students. Students can understand the concept of microfluidic channels and the principles of droplet microfluidics, prepare polydimethylsiloxane (PDMS) devices and split-flow strategy, explore the controllable preparation and monodispersity of chitosan (CS) microspheres, and gain a more comprehensive understanding of microfluidic technology. The experiment has the advantages of easy operation and a short cycle, and it is suitable as an undergraduate experiment.",
     "nature": "线索",
     "verify": "warn",
@@ -23435,10 +23510,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "微流控制备单分散壳聚糖微球",
-      "card_summary": "比较可控尺寸区间与**微球**均一性，查阅原文确认评价方法。",
-      "abstract_zh": "比较可控尺寸区间与微球均一性，查阅原文确认评价方法。",
+      "card_summary": "以往有关**微流控**技术的教育文章主要集中在连续微流控上，因此我们设立了一个本科生实验室实验来向学生介绍**液滴微流控**。 该实验操作简便、周期短，适合作为本科生实验。",
+      "abstract_zh": "以往有关微流控技术的教育文章主要集中在连续微流控上，因此我们设立了一个本科生实验室实验来向学生介绍液滴微流控。学生可以了解微流通道的概念和液滴微流控原理，制备聚二甲基硅氧烷（PDMS）器件和分流策略，探索壳聚糖（CS）微球的可控制备和单分散性，对微流控技术有更全面的了解。该实验操作简便、周期短，适合作为本科生实验。",
       "model": "公开来源摘要",
-      "tldr": "比较可控尺寸区间与微球均一性，查阅原文确认评价方法。"
+      "tldr": "以往有关微流控技术的教育文章主要集中在连续微流控上，因此我们设立了一个本科生实验室实验来向学生介绍液滴微流控。 该实验操作简便、周期短，适合作为本科生实验。",
+      "problem": "以往有关微流控技术的教育文章主要集中在连续微流控上，因此我们设立了一个本科生实验室实验来向学生介绍液滴微流控。",
+      "method": "学生可以了解微流通道的概念和液滴微流控原理，制备聚二甲基硅氧烷（PDMS）器件和分流策略，探索壳聚糖（CS）微球的可控制备和单分散性，对微流控技术有更全面的了解。",
+      "result": "该实验操作简便、周期短，适合作为本科生实验。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:10"
     },
     "project": {
       "kind": "paper",
@@ -23552,7 +23632,7 @@
     "fetched_date": "2026-12-14",
     "col": "topic",
     "title": "Microfluidic Fabrication of Calcium Alginate/Chitosan Composite Microcapsules with Ultrathin Shells for Peroxidase Immobilization",
-    "sum": "聚焦“超薄壳海藻酸钙与壳聚糖复合微胶囊及其酶固定应用”，来自 Industrial & Engineering Chemistry Research。",
+    "sum": "提出了一种简单的微流体策略，用于可控制备用于固定过氧化物酶的超薄壳海藻酸钙/壳聚糖（CaA/CS）微胶囊。 所开发的制备超薄壳过氧化物酶固定化 CaA/CS 微胶囊的新策略对于酶固定化应用具有巨大的潜在价值。",
     "full_text": "A simple microfluidic strategy is proposed for the controllable preparation of calcium alginate/chitosan (CaA/CS) microcapsules with ultrathin shells for peroxidase immobilization. In this study, the composite microcapsules are composed of CaA and CS, which are beneficial to improve the stability of CaA microcapsules, and are generated using a two-stage capillary microfluidic device. The inner layer of the composite capsule shells is ionically cross-linked CaA, and the outer layer is covalently cross-linked CS. Moreover, the Fe 3 O 4 magnetic nanoparticles are added to facilitate the recovery and reuse of the composite microcapsules. The morphology, permeability, encapsulation efficiency, enzyme activity, and reusability of CaA/CS microcapsules are investigated. The overall thickness of the double-layered shell is about 346 nm. Meanwhile, the microcapsules have good molecular selective permeability, excellent encapsulation performance, stable enzyme activity, and good stability for reusability. The composite microcapsules retained above 80% of residual activity after six recycle uses. The developed novel strategy for fabricating peroxidase-immobilized CaA/CS microcapsules with ultrathin shells is of great potential value for enzyme immobilization applications.",
     "nature": "线索",
     "verify": "warn",
@@ -23585,10 +23665,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "超薄壳海藻酸钙与壳聚糖复合微胶囊及其酶固定应用",
-      "card_summary": "聚焦“超薄壳海藻酸钙与壳聚糖复合**微胶囊**及其酶固定应用”，来自 Industrial & Engineering Chemistry Research。",
-      "abstract_zh": "区分壳厚测量、结构稳定性和实际应用表现。",
+      "card_summary": "提出了一种简单的微流体策略，用于可控制备用于固定过氧化物酶的超薄壳海藻酸钙/壳聚糖（CaA/CS）**微胶囊**。 所开发的制备超薄壳过氧化物酶固定化 CaA/CS 微胶囊的新策略对于酶固定化应用具有巨大的潜在价值。",
+      "abstract_zh": "提出了一种简单的微流体策略，用于可控制备用于固定过氧化物酶的超薄壳海藻酸钙/壳聚糖（CaA/CS）微胶囊。本研究中，复合微胶囊由CaA和CS组成，有利于提高CaA微胶囊的稳定性，并使用两级毛细管微流控装置生成。复合胶囊壳的内层是离子交联的CaA，外层是共价交联的CS。此外，添加Fe 3 O 4 磁性纳米粒子有利于复合微胶囊的回收和再利用。研究了 CaA/CS 微胶囊的形态、渗透性、封装效率、酶活性和可重复使用性。双层壳的总厚度约为346 nm。同时，微胶囊具有良好的分子选择渗透性、优异的包封性能、酶活性稳定、重复使用稳定性好。复合微胶囊在六次回收使用后保留了80%以上的残余活性。所开发的制备超薄壳过氧化物酶固定化 CaA/CS 微胶囊的新策略对于酶固定化应用具有巨大的潜在价值。",
       "model": "公开来源摘要",
-      "tldr": "聚焦“超薄壳海藻酸钙与壳聚糖复合微胶囊及其酶固定应用”，来自 Industrial & Engineering Chemistry Research。"
+      "tldr": "提出了一种简单的微流体策略，用于可控制备用于固定过氧化物酶的超薄壳海藻酸钙/壳聚糖（CaA/CS）微胶囊。 所开发的制备超薄壳过氧化物酶固定化 CaA/CS 微胶囊的新策略对于酶固定化应用具有巨大的潜在价值。",
+      "problem": "提出了一种简单的微流体策略，用于可控制备用于固定过氧化物酶的超薄壳海藻酸钙/壳聚糖（CaA/CS）微胶囊。",
+      "method": "本研究中，复合微胶囊由CaA和CS组成，有利于提高CaA微胶囊的稳定性，并使用两级毛细管微流控装置生成。 复合胶囊壳的内层是离子交联的CaA，外层是共价交联的CS。",
+      "result": "所开发的制备超薄壳过氧化物酶固定化 CaA/CS 微胶囊的新策略对于酶固定化应用具有巨大的潜在价值。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:12"
     },
     "project": {
       "kind": "paper",
@@ -23671,7 +23756,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "SYNTHESIS OF MONODISPERSE SILICA PARTICLES BY CONTROLLED REGROWTH",
-    "sum": "聚焦“受控再生长制备单分散二氧化硅颗粒”，来自 Коллоидный журнал。",
+    "sum": "从单分散二氧化硅颗粒在光子学、生物传感和生物医学中的众多应用的角度来看，开发一种简单且可重复的合成单分散二氧化硅颗粒的方法引起了人们的极大兴趣。 所开发的逐步生长方法的另一个优点是可以将荧光团和 SERS 标签包含到二氧化硅基质中。",
     "full_text": "The development of a simple and reproducible method for the synthesis of monodisperse silica particles is of considerable interest from the point of view of their numerous applications in photonics, biosensing, and biomedicine. When using the well-known Stober method, there is a continuous formation and growth of seeds, which leads to the synthesis of polydisperse colloids. In this work, we used the method of successive growth of silica particles obtained by hydrolytic condensation of tetraethylorthosilicate in an alcoholic-aqueous medium using an alkaline catalyst. It is shown that this technique makes it possible to obtain colloids with a particle size from 50 nm to 3 μm and a standard deviation of less than 5%. An additional advantage of the developed method of stepwise growth is the possibility to include fluorophores and SERS tags into the silica matrix.",
     "nature": "线索",
     "verify": "warn",
@@ -23700,10 +23785,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "受控再生长制备单分散二氧化硅颗粒",
-      "card_summary": "**聚焦“受控再生长制备单分散二氧化硅颗粒”**，来自 Коллоидный журнал。",
-      "abstract_zh": "适合比较种子颗粒与最终产品的尺寸分布。",
+      "card_summary": "从单分散二氧化硅颗粒在光子学、生物传感和生物医学中的众多应用的角度来看，开发一种简单且可重复的合成单分散二氧化硅颗粒的方法引起了人们的极大兴趣。 所开发的逐步生长方法的另一个优点是可以将荧光团和 SERS 标签包含到二氧化硅基质中。",
+      "abstract_zh": "从单分散二氧化硅颗粒在光子学、生物传感和生物医学中的众多应用的角度来看，开发一种简单且可重复的合成单分散二氧化硅颗粒的方法引起了人们的极大兴趣。当使用众所周知的 Stober 方法时，种子会连续形成和生长，从而导致多分散胶体的合成。在这项工作中，我们使用了二氧化硅颗粒连续生长的方法，该二氧化硅颗粒是通过使用碱性催化剂在醇-水介质中水解缩合原硅酸四乙酯而获得的。结果表明，该技术可以获得粒径从50 nm到3 μm、标准偏差小于5%的胶体。所开发的逐步生长方法的另一个优点是可以将荧光团和 SERS 标签包含到二氧化硅基质中。",
       "model": "公开来源摘要",
-      "tldr": "聚焦“受控再生长制备单分散二氧化硅颗粒”，来自 Коллоидный журнал。"
+      "tldr": "从单分散二氧化硅颗粒在光子学、生物传感和生物医学中的众多应用的角度来看，开发一种简单且可重复的合成单分散二氧化硅颗粒的方法引起了人们的极大兴趣。 所开发的逐步生长方法的另一个优点是可以将荧光团和 SERS 标签包含到二氧化硅基质中。",
+      "problem": "从单分散二氧化硅颗粒在光子学、生物传感和生物医学中的众多应用的角度来看，开发一种简单且可重复的合成单分散二氧化硅颗粒的方法引起了人们的极大兴趣。",
+      "method": "当使用众所周知的 Stober 方法时，种子会连续形成和生长，从而导致多分散胶体的合成。 在这项工作中，我们使用了二氧化硅颗粒连续生长的方法，该二氧化硅颗粒是通过使用碱性催化剂在醇-水介质中水解缩合原硅酸四乙酯而获得的。",
+      "result": "所开发的逐步生长方法的另一个优点是可以将荧光团和 SERS 标签包含到二氧化硅基质中。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:14"
     },
     "project": {
       "kind": "paper",
@@ -23768,7 +23858,7 @@
     "col": "company",
     "title": "空心玻璃微球材料的研发与生产",
     "sum": "基于填充有环氧树脂/空心玻璃微球聚合物的1�C3-2压电复合材料的新型空气耦合超声换能器的设计与制造 本研究基于改进的1�C3�C2压电复合材料，并引入环氧树脂/空心玻璃微球填充体系，设计了一种新型高效气耦合超声换能器。",
-    "full_text": "基于填充有环氧树脂/空心玻璃微球聚合物的1�C3-2压电复合材料的新型空气耦合超声换能器的设计与制造\n\n《Sensors and Actuators A: Physical》：Design and fabrication of a new air-coupled ultrasonic transducer based on 1�C3-2 piezoelectric composite filled with epoxy resin/hollow glass microsphere polymer\n\n来源：Sensors and Actuators A: Physical 4.1\n\n中国北方工业大学机械工程学院，山西太原030051\n\n本研究基于改进的1�C3�C2压电复合材料，并引入环氧树脂/空心玻璃微球填充体系，设计了一种新型高效气耦合超声换能器。通过理论建模分析了不同基底厚度下陶瓷体积分数对1�C3�C2压电复\n\n中国北方工业大学机械工程学院，山西太原030051\n\n本研究基于改进的1�C3�C2压电复合材料，并引入环氧树脂/空心玻璃微球填充体系，设计了一种新型高效气耦合超声换能器。通过理论建模分析了不同基底厚度下陶瓷体积分数对1�C3�C2压电复合材料声学性能的影响。所制备的复合材料的机电耦合系数为0.7，声阻抗为14.05 MRayl，与理论预测值吻合良好。随后，基于Leach模型和传输线理论建立了1�C3�C2气耦合超声换能器的仿真模型。对比分析表明，双层匹配设计使检测信号幅度相比单层匹配提高了约123.2%，从而确定了最优的匹配层参数。最终，该换能器在与日本市售探头的对比测试中展现出更出色的缺陷检测能力。\n\n在航空航天复合材料、对湿度敏感的材料检测以及工业在线检测领域，由于污染风险、材料腐蚀或操作限制，液体耦合剂往往无法使用[1][2]。而无需耦合剂的气耦合超声技术在这些领域具有显著优势和应用前景。在气耦合超声检测系统中，超声换能器决定了整个系统的能量效率与性能[3]。然而，空气与压电材料之间的巨大声阻抗差异严重限制了气耦合超声换能器的能量传输效率。为突破这一瓶颈，研究人员探索了多种采用低声阻抗材料及新型结构的方案。Viktor等人[4]设计了基于蜂窝结构聚丙烯铁电薄膜的气耦合超声换能器，该材料具有极低的声阻抗和介电损耗。Baborowski等人[5]采用溶胶-凝胶沉积法制备了2μm厚的PZT薄膜，并以此为基础开发出了压电微机械超声换能器，其机电耦合系数为5.3%，空气传输距离可达20厘米。不过，薄膜型敏感元件的机电耦合系数与块状压电陶瓷材料有所不同，且其性能与基底的材料特性及制造工艺密切相关。同时，其他研究人员则致力于开发1�C3压电复合材料，由于其可调的低声阻抗和显著的厚度振动模式，这类材料逐渐成为气耦合换能器中广泛使用的传感元件。周等人[6]提出了用于预测匹配层声学特性的模型，基于该模型，他们使用了1�C3压电复合材料，开发出了具有双层匹配层的平板型气耦合超声换能器。该敏感元件（1�C3压电复合材料）的声阻抗为19.37 MRayl。王等人[7]根据KLM等效电路模型，设计了基于平行层压压电结构的双层匹配层低损耗气耦合超声换能器，其敏感元件（1�C3压电复合材料）的声阻抗在17至18 MRayl之间。徐等人[8]则采用了空心玻璃微球/硅胶复合材料作为匹配层来开发气耦合换能器，其敏感元件为纯PZT陶瓷，声阻抗为30�C35 MRayl。Gomez等人[9]设计了采用聚丙烯泡沫铁电薄膜作为活性匹配层的全新气耦合压电换能器，该换能器的敏感元件为声阻抗为17 MRayl的1�C3压电复合材料。尽管这些研究通过匹配层设计和等效电路方法提升了换能器性能，但敏感材料本身的声阻抗和机电耦合特性仍是其性能提升的根本限制。若要大幅提高声能传输效率，就需要从材料层面入手，通过结构设计优化声阻抗和机电耦合性能。马等人[10]采用纤维定向排列和环氧树脂浇注法制备了1�C3压电复合材料，虽然这些复合材料的声阻抗较低，但其厚度方向的机电耦合系数仍然偏低，还需进一步优化。沈等人[11]采用火花等离子烧结法制备了细晶粒的无铅NKLNT陶瓷，并结合改进的切块填充法制备了NKLNT/环氧树脂1�C3压电复合材料，实验测得的机电耦合系数为0.65。但由于环氧树脂的密度和声阻抗相对较高，因此机电性能的提升较为有限。为优化1�C3压电复合材料的性能，研究人员将空心玻璃微球引入环氧树脂中[12][13]，这不仅可以显著降低复合材料的声阻抗，还能提升机电耦合系数。对于1�C3压电复合材料而言，降低陶瓷相的体积分数可直接降低材料的声阻抗。但陶瓷含量过低会导致压电柱过于脆弱，机械稳定性差；而聚合物相比例过高则会降低整体的机电耦合效率。为解决这一问题，本研究采用了具有连续陶瓷基底的1�C3�C2压电复合结构。这种设计利用连续稳定的基底解决了低陶瓷体积分数下的机械不稳定问题，从而为降低声阻抗创造了条件。与1�C3压电复合材料相比，1�C3�C2压电复合材料的优势在于其三维结构由压电陶瓷基底支撑，因此具有更高的稳定性和更好的机械强度[14][15]。通过调整陶瓷基底的厚度，还可以进一步降低上部1�C3区域的聚合物体积分数。这种方法不仅能调控压电复合材料的整体声阻抗，还能保持较高的机电耦合系数，进而提升压电复合材料的整体性能，使其能与空气介质实现更好的声学匹配。关于1�C3�C2压电复合材料，已有众多学者开展了相关研究。在材料制备和性能优化方面，周等人[16]设计了一种新型1�C3�C2多模态压电复合材料，通过非等轴切割技术实现了多模态耦合，使得带宽提升到了28.728 kHz，是传统材料的五倍。王等人[17]则利用PMNT单晶制备了1�C3�C2压电复合材料，虽然该材料实现了较高的机电耦合系数（0.75）和较低的声阻抗（14.9 MRayl），但PMNT单晶本身存在声阻抗高、脆性大以及加工成本高的问题，这些缺陷严重限制了此类复合材料在实际应用中的可靠性和经济性。周等人[18]采用切块填充法，以PZT-4陶瓷、环氧树脂和硅胶为原料制备了1�C3�C2多组分压电复合材料，其厚度方向的机电耦合系数约为53.69%。廖等人[19]同样采用切块填充法，以环氧树脂作为聚合物相，P-41压电陶瓷作为陶瓷相，制备了1�C3�C2压电复合材料，实验测得的声阻抗为20.77 MRayl，机电耦合系数为61.33%。在理论建模和参数影响研究方面，李等人[20]将Chan的1�C3压电复合材料模型与Newnham的复合平行理论相结合，推导出了1�C3�C2压电复合材料的介电常数和压电常数的计算公式。秦雷等人[21]推导出了1�C3�C2复合材料的机械品质因数，并通过切块填充法制备样品，研究了该材料的带宽。李等人[22]研究了压电相体积分数和复合材料厚度与宽度比对其共振特性的影响，他们通过切块填充法制备了相应样品，实验数据与理论计算结果吻合良好。栾等人[23]利用ANSYS仿真分析了1�C3�C2压电复合材料的共振特性，建立了厚度与导纳共振频率之间的关系，实验验证结果与仿真数据一致。在结构创新和性能提升方面，王等人[24]设计并制造了一种新型1�C3�C2压电复合材料，该材料未在陶瓷柱阵列中注入聚合物，且陶瓷柱的上表面覆盖有金属板，这一设计使得厚度方向的振动机电耦合系数提升到了0.66。尽管在上述材料制备、理论建模和结构创新方面已取得了显著进展，但关于1�C3�C2压电复合材料在气耦合超声换能器中的应用研究尚属空白，目前还没有相关报道表明该类材料可在此领域作为传感元件实际应用。为评估1�C3�C2压电复合材料作为气耦合超声换能器传感元件的可行性，本文首次提出了一种专为气耦合超声换能器应用设计的新型1�C3�C2压电复合材料系统。该系统创新性地采用了环氧树脂/空心玻璃微球复合聚合物作为1�C3�C2压电复合结构中的填充材料，从而在保持机械强度的同时全面提升了压电复合材料的整体性能。基于这种材料，研究人员成功开发出了高性能气耦合超声换能器，实现了从材料结构创新到换能器应用的突破。本文第二部分介绍了气耦合超声换能器的整体结构；第三部分基于理论模型系统地分析和优化了1�C3�C2压电复合材料的材料参数，并建立了相应的性能规律；第四部分根据传输线理论和Leach模型确定了梯度阻抗匹配层的参数；第五部分介绍了基于1�C3�C2压电复合材料的气耦合超声换能器的研制过程；第六部分则通过与日本市售探头的对比缺陷检测实验，验证了该换能器的性能。\n\n1�C3-2气耦合超声换能器的结构\n\n图1展示了气耦合超声换能器的结构。其核心传感元件为1�C3�C2压电复合材料，该材料由底部的连续PZT-5A陶瓷基层、上层的PZT-5A压电柱阵列以及填充在柱间隙中的聚合物组成。其中，聚合物为环氧树脂/空心玻璃微球体系，既能降低声阻抗，又能抑制压电柱的横向振动。\n\n图2显示了1�C3�C2压电复合材料的结构。该结构可视为双层结构，上层为传统的1�C3压电复合材料，下层则与连续陶瓷基底串联连接，这种结构为整个系统提供了必要的刚性支撑。根据王等人[25]的研究，为简化计算，mp表示压电材料的有效参数。\n\n本部分基于Leach电路模型和传输线理论，使用PSpice软件模拟了单层匹配层和双层匹配层对气耦合超声换能器的影响。该换能器的第一层匹配层由玻璃微球和环氧树脂的复合材料构成，而第二层匹配层则采用聚丙烯泡沫材料，旨在优化超声波与压电晶圆之间的阻抗匹配，从而提升能量传输效率。\n\n1�C3�C2型压电复合材料的制备参数设定为单元厚度为6.5毫米，陶瓷体积分数为40%，基底厚度为1.0毫米。制备流程如图6所示。首先，沿X轴对7.0毫米厚的PZT-5A压电陶瓷进行等距平行切割，切割深度为6.0毫米，从而使上层的陶瓷体积分数达到40%（此时剩余的陶瓷基底厚度为1.0毫米）。随后，在切割形成的缝隙中……\n\n在超声检测方法中，A扫描是一种单点无损检测技术，通过比较缺陷区域与无缺陷区域之间的信号幅度差异，来识别材料内部的缺陷。在图9所示的测试平台上，使用自行研发的1�C3�C2气耦合超声换能器与日本市售的200kHz探头（0.2 K 14×20 N-TX，日本探头）对含有脱粘缺陷的碳纤维面板进行了对比缺陷检测。\n\n基于串并联理论以及Smith等人的研究成果，建立了1�C3�C2压电复合材料的理论预测模型。该模型研究了不同基底厚度和陶瓷体积分数对1�C3�C2压电复合材料的共振特性、机电耦合系数、声速及阻抗的影响。利用优化后的1�C3�C2压电复合材料，成功制备出了气耦合超声换能器。\n\n周金杰：撰写――审稿与编辑，撰写――初稿，数据整理。贾子良：撰写――审稿与编辑，方法论，实验研究。周鹏飞：验证，实验研究。刘奇云：监督与概念化。利益冲突声明作者声明不存在任何可能影响本文所报告工作的已知财务利益或个人关系。致谢本研究得到了中央政府支持地方科技发展引导资金（YDZJSX2024B006）以及中国国家自然科学基金（NSFC，项目编号62071433）的资助。周金杰于2004年在中国江西景德镇的景德镇陶瓷学院获得机械设计、制造与自动化专业学士学位，2007年在北京机械工业学院的机械设计与理论专业获得硕士学位，2012年在北京工业大学的机械工程专业获得博士学位。他目前是山西恶劣环境智能装备技术重点实验室的教授。",
+    "full_text": "",
     "nature": "线索",
     "verify": "warn",
     "src": "搜狐",
@@ -23789,8 +23879,8 @@
     "source_type": "project",
     "ai": {
       "title_zh": "空心玻璃微球材料的研发与生产",
-      "card_summary": "基于填充有环氧树脂/空心玻璃**微球**聚合物的1�C3-2压电复合材料的新型空气耦合超声换能器的设计与制造 本研究基于改进的1�C3�C2压电复合材料，并引入环氧树脂/空心玻璃微球填充体系，设计了一种新型高效气耦合超声换能器。",
-      "abstract_zh": "基于填充有环氧树脂/空心玻璃微球聚合物的1�C3-2压电复合材料的新型空气耦合超声换能器的设计与制造\n\n《Sensors and Actuators A: Physical》：Design and fabrication of a new air-coupled ultrasonic transducer based on 1�C3-2 piezoelectric composite filled with epoxy resin/hollow glass microsphere polymer\n\n来源：Sensors and Actuators A: Physical 4.1\n\n中国北方工业大学机械工程学院，山西太原030051\n\n本研究基于改进的1�C3�C2压电复合材料，并引入环氧树脂/空心玻璃微球填充体系，设计了一种新型高效气耦合超声换能器。通过理论建模分析了不同基底厚度下陶瓷体积分数对1�C3�C2压电复\n\n中国北方工业大学机械工程学院，山西太原030051\n\n本研究基于改进的1�C3�C2压电复合材料，并引入环氧树脂/空心玻璃微球填充体系，设计了一种新型高效气耦合超声换能器。通过理论建模分析了不同基底厚度下陶瓷体积分数对1�C3�C2压电复合材料声学性能的影响。所制备的复合材料的机电耦合系数为0.7，声阻抗为14.05 MRayl，与理论预测值吻合良好。随后，基于Leach模型和传输线理论建立了1�C3�C2气耦合超声换能器的仿真模型。对比分析表明，双层匹配设计使检测信号幅度相比单层匹配提高了约123.2%，从而确定了最优的匹配层参数。最终，该换能器在与日本市售探头的对比测试中展现出更出色的缺陷检测能力。\n\n在航空航天复合材料、对湿度敏感的材料检测以及工业在线检测领域，由于污染风险、材料腐蚀或操作限制，液体耦合剂往往无法使用[1][2]。而无需耦合剂的气耦合超声技术在这些领域具有显著优势和应用前景。在气耦合超声检测系统中，超声换能器决定了整个系统的能量效率与性能[3]。然而，空气与压电材料之间的巨大声阻抗差异严重限制了气耦合超声换能器的能量传输效率。为突破这一瓶颈，研究人员探索了多种采用低声阻抗材料及新型结构的方案。Viktor等人[4]设计了基于蜂窝结构聚丙烯铁电薄膜的气耦合超声换能器，该材料具有极低的声阻抗和介电损耗。Baborowski等人[5]采用溶胶-凝胶沉积法制备了2μm厚的PZT薄膜，并以此为基础开发出了压电微机械超声换能器，其机电耦合系数为5.3%，空气传输距离可达20厘米。不过，薄膜型敏感元件的机电耦合系数与块状压电陶瓷材料有所不同，且其性能与基底的材料特性及制造工艺密切相关。同时，其他研究人员则致力于开发1�C3压电复合材料，由于其可调的低声阻抗和显著的厚度振动模式，这类材料逐渐成为气耦合换能器中广泛使用的传感元件。周等人[6]提出了用于预测匹配层声学特性的模型，基于该模型，他们使用了1�C3压电复合材料，开发出了具有双层匹配层的平板型气耦合超声换能器。该敏感元件（1�C3压电复合材料）的声阻抗为19.37 MRayl。王等人[7]根据KLM等效电路模型，设计了基于平行层压压电结构的双层匹配层低损耗气耦合超声换能器，其敏感元件（1�C3压电复合材料）的声阻抗在17至18 MRayl之间。徐等人[8]则采用了空心玻璃微球/硅胶复合材料作为匹配层来开发气耦合换能器，其敏感元件为纯PZT陶瓷，声阻抗为30�C35 MRayl。Gomez等人[9]设计了采用聚丙烯泡沫铁电薄膜作为活性匹配层的全新气耦合压电换能器，该换能器的敏感元件为声阻抗为17 MRayl的1�C3压电复合材料。尽管这些研究通过匹配层设计和等效电路方法提升了换能器性能，但敏感材料本身的声阻抗和机电耦合特性仍是其性能提升的根本限制。若要大幅提高声能传输效率，就需要从材料层面入手，通过结构设计优化声阻抗和机电耦合性能。马等人[10]采用纤维定向排列和环氧树脂浇注法制备了1�C3压电复合材料，虽然这些复合材料的声阻抗较低，但其厚度方向的机电耦合系数仍然偏低，还需进一步优化。沈等人[11]采用火花等离子烧结法制备了细晶粒的无铅NKLNT陶瓷，并结合改进的切块填充法制备了NKLNT/环氧树脂1�C3压电复合材料，实验测得的机电耦合系数为0.65。但由于环氧树脂的密度和声阻抗相对较高，因此机电性能的提升较为有限。为优化1�C3压电复合材料的性能，研究人员将空心玻璃微球引入环氧树脂中[12][13]，这不仅可以显著降低复合材料的声阻抗，还能提升机电耦合系数。对于1�C3压电复合材料而言，降低陶瓷相的体积分数可直接降低材料的声阻抗。但陶瓷含量过低会导致压电柱过于脆弱，机械稳定性差；而聚合物相比例过高则会降低整体的机电耦合效率。为解决这一问题，本研究采用了具有连续陶瓷基底的1�C3�C2压电复合结构。这种设计利用连续稳定的基底解决了低陶瓷体积分数下的机械不稳定问题，从而为降低声阻抗创造了条件。与1�C3压电复合材料相比，1�C3�C2压电复合材料的优势在于其三维结构由压电陶瓷基底支撑，因此具有更高的稳定性和更好的机械强度[14][15]。通过调整陶瓷基底的厚度，还可以进一步降低上部1�C3区域的聚合物体积分数。这种方法不仅能调控压电复合材料的整体声阻抗，还能保持较高的机电耦合系数，进而提升压电复合材料的整体性能，使其能与空气介质实现更好的声学匹配。关于1�C3�C2压电复合材料，已有众多学者开展了相关研究。在材料制备和性能优化方面，周等人[16]设计了一种新型1�C3�C2多模态压电复合材料，通过非等轴切割技术实现了多模态耦合，使得带宽提升到了28.728 kHz，是传统材料的五倍。王等人[17]则利用PMNT单晶制备了1�C3�C2压电复合材料，虽然该材料实现了较高的机电耦合系数（0.75）和较低的声阻抗（14.9 MRayl），但PMNT单晶本身存在声阻抗高、脆性大以及加工成本高的问题，这些缺陷严重限制了此类复合材料在实际应用中的可靠性和经济性。周等人[18]采用切块填充法，以PZT-4陶瓷、环氧树脂和硅胶为原料制备了1�C3�C2多组分压电复合材料，其厚度方向的机电耦合系数约为53.69%。廖等人[19]同样采用切块填充法，以环氧树脂作为聚合物相，P-41压电陶瓷作为陶瓷相，制备了1�C3�C2压电复合材料，实验测得的声阻抗为20.77 MRayl，机电耦合系数为61.33%。在理论建模和参数影响研究方面，李等人[20]将Chan的1�C3压电复合材料模型与Newnham的复合平行理论相结合，推导出了1�C3�C2压电复合材料的介电常数和压电常数的计算公式。秦雷等人[21]推导出了1�C3�C2复合材料的机械品质因数，并通过切块填充法制备样品，研究了该材料的带宽。李等人[22]研究了压电相体积分数和复合材料厚度与宽度比对其共振特性的影响，他们通过切块填充法制备了相应样品，实验数据与理论计算结果吻合良好。栾等人[23]利用ANSYS仿真分析了1�C3�C2压电复合材料的共振特性，建立了厚度与导纳共振频率之间的关系，实验验证结果与仿真数据一致。在结构创新和性能提升方面，王等人[24]设计并制造了一种新型1�C3�C2压电复合材料，该材料未在陶瓷柱阵列中注入聚合物，且陶瓷柱的上表面覆盖有金属板，这一设计使得厚度方向的振动机电耦合系数提升到了0.66。尽管在上述材料制备、理论建模和结构创新方面已取得了显著进展，但关于1�C3�C2压电复合材料在气耦合超声换能器中的应用研究尚属空白，目前还没有相关报道表明该类材料可在此领域作为传感元件实际应用。为评估1�C3�C2压电复合材料作为气耦合超声换能器传感元件的可行性，本文首次提出了一种专为气耦合超声换能器应用设计的新型1�C3�C2压电复合材料系统。该系统创新性地采用了环氧树脂/空心玻璃微球复合聚合物作为1�C3�C2压电复合结构中的填充材料，从而在保持机械强度的同时全面提升了压电复合材料的整体性能。基于这种材料，研究人员成功开发出了高性能气耦合超声换能器，实现了从材料结构创新到换能器应用的突破。本文第二部分介绍了气耦合超声换能器的整体结构；第三部分基于理论模型系统地分析和优化了1�C3�C2压电复合材料的材料参数，并建立了相应的性能规律；第四部分根据传输线理论和Leach模型确定了梯度阻抗匹配层的参数；第五部分介绍了基于1�C3�C2压电复合材料的气耦合超声换能器的研制过程；第六部分则通过与日本市售探头的对比缺陷检测实验，验证了该换能器的性能。\n\n1�C3-2气耦合超声换能器的结构\n\n图1展示了气耦合超声换能器的结构。其核心传感元件为1�C3�C2压电复合材料，该材料由底部的连续PZT-5A陶瓷基层、上层的PZT-5A压电柱阵列以及填充在柱间隙中的聚合物组成。其中，聚合物为环氧树脂/空心玻璃微球体系，既能降低声阻抗，又能抑制压电柱的横向振动。\n\n图2显示了1�C3�C2压电复合材料的结构。该结构可视为双层结构，上层为传统的1�C3压电复合材料，下层则与连续陶瓷基底串联连接，这种结构为整个系统提供了必要的刚性支撑。根据王等人[25]的研究，为简化计算，mp表示压电材料的有效参数。\n\n本部分基于Leach电路模型和传输线理论，使用PSpice软件模拟了单层匹配层和双层匹配层对气耦合超声换能器的影响。该换能器的第一层匹配层由玻璃微球和环氧树脂的复合材料构成，而第二层匹配层则采用聚丙烯泡沫材料，旨在优化超声波与压电晶圆之间的阻抗匹配，从而提升能量传输效率。\n\n1�C3�C2型压电复合材料的制备参数设定为单元厚度为6.5毫米，陶瓷体积分数为40%，基底厚度为1.0毫米。制备流程如图6所示。首先，沿X轴对7.0毫米厚的PZT-5A压电陶瓷进行等距平行切割，切割深度为6.0毫米，从而使上层的陶瓷体积分数达到40%（此时剩余的陶瓷基底厚度为1.0毫米）。随后，在切割形成的缝隙中……\n\n在超声检测方法中，A扫描是一种单点无损检测技术，通过比较缺陷区域与无缺陷区域之间的信号幅度差异，来识别材料内部的缺陷。在图9所示的测试平台上，使用自行研发的1�C3�C2气耦合超声换能器与日本市售的200kHz探头（0.2 K 14×20 N-TX，日本探头）对含有脱粘缺陷的碳纤维面板进行了对比缺陷检测。\n\n基于串并联理论以及Smith等人的研究成果，建立了1�C3�C2压电复合材料的理论预测模型。该模型研究了不同基底厚度和陶瓷体积分数对1�C3�C2压电复合材料的共振特性、机电耦合系数、声速及阻抗的影响。利用优化后的1�C3�C2压电复合材料，成功制备出了气耦合超声换能器。\n\n周金杰：撰写――审稿与编辑，撰写――初稿，数据整理。贾子良：撰写――审稿与编辑，方法论，实验研究。周鹏飞：验证，实验研究。刘奇云：监督与概念化。利益冲突声明作者声明不存在任何可能影响本文所报告工作的已知财务利益或个人关系。致谢本研究得到了中央政府支持地方科技发展引导资金（YDZJSX2024B006）以及中国国家自然科学基金（NSFC，项目编号62071433）的资助。周金杰于2004年在中国江西景德镇的景德镇陶瓷学院获得机械设计、制造与自动化专业学士学位，2007年在北京机械工业学院的机械设计与理论专业获得硕士学位，2012年在北京工业大学的机械工程专业获得博士学位。他目前是山西恶劣环境智能装备技术重点实验室的教授。",
+      "card_summary": "基于填充有环氧树脂/空心玻璃微球聚合物的1�C3-2压电复合材料的新型空气耦合超声换能器的设计与制造 本研究基于改进的1�C3�C2压电复合材料，并引入环氧树脂/空心玻璃微球填充体系，设计了一种新型高效气耦合超声换能器。",
+      "abstract_zh": "基于填充有环氧树脂/空心玻璃微球聚合物的1�C3-2压电复合材料的新型空气耦合超声换能器的设计与制造 本研究基于改进的1�C3�C2压电复合材料，并引入环氧树脂/空心玻璃微球填充体系，设计了一种新型高效气耦合超声换能器。",
       "model": "公开来源摘要",
       "tldr": "基于填充有环氧树脂/空心玻璃微球聚合物的1�C3-2压电复合材料的新型空气耦合超声换能器的设计与制造 本研究基于改进的1�C3�C2压电复合材料，并引入环氧树脂/空心玻璃微球填充体系，设计了一种新型高效气耦合超声换能器。"
     },
@@ -23985,7 +24075,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Monodisperse Porous Silica/Polymer Nanocomposite Microspheres with Tunable Silica Loading, Morphology and Porosity",
-    "sum": "重点核对二氧化硅含量、孔隙率与形貌之间的关系。",
+    "sum": "杂化有机/无机纳米复合材料结合了有机聚合物和无机填料的独特性能，从而整体改善了系统性能。 讨论了 SNP 掺入多孔聚合物网络的可能机制。",
     "full_text": "Hybrid organic/inorganic nanocomposites combine the distinct properties of the organic polymer and the inorganic filler, resulting in overall improved system properties. Monodisperse porous hybrid beads consisting of tetraethylene pentamine functionalized poly(glycidyl methacrylate-co-ethylene glycol dimethacrylate) particles and silica nanoparticles (SNPs) were synthesized under Stoeber sol-gel process conditions. A wide range of hybrid organic/silica nanocomposite materials with different material properties was generated. The effects of n(H2O)/n(TEOS) and c(NH3) on the hybrid bead properties particle size, SiO2 content, median pore size, specific surface area, pore volume and size of the SNPs were studied. Quantitative models with a high robustness and predictive power were established using a statistical and systematic approach based on response surface methodology. It was shown that the material properties depend in a complex way on the process factor settings and exhibit non-linear behaviors as well as partly synergistic interactions between the process factors. Thus, the silica content, median pore size, specific surface area, pore volume and size of the SNPs are non-linearly dependent on the water-to-precursor ratio. This is attributed to the effect of the water-to-precursor ratio on the hydrolysis and condensation rates of TEOS. A possible mechanism of SNP incorporation into the porous polymer network is discussed.",
     "nature": "线索",
     "verify": "warn",
@@ -24015,10 +24105,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "多孔二氧化硅与聚合物复合微球的形貌和孔隙调控",
-      "card_summary": "**重点核对二氧化硅含量、孔隙率与形貌之间的关系**。",
-      "abstract_zh": "重点核对二氧化硅含量、孔隙率与形貌之间的关系。",
+      "card_summary": "杂化有机/无机纳米复合材料结合了有机聚合物和无机填料的独特性能，从而整体改善了系统性能。 讨论了 SNP 掺入多孔聚合物网络的可能机制。",
+      "abstract_zh": "杂化有机/无机纳米复合材料结合了有机聚合物和无机填料的独特性能，从而整体改善了系统性能。在Stoeber溶胶-凝胶工艺条件下合成了由四乙烯五胺官能化聚（甲基丙烯酸缩水甘油酯-共聚-乙二醇二甲基丙烯酸酯）颗粒和二氧化硅纳米颗粒（SNP）组成的单分散多孔杂化珠。产生了各种具有不同材料性能的杂化有机/二氧化硅纳米复合材料。研究了n(H2O)/n(TEOS)和c(NH3)对杂化珠性能的影响，粒径、SiO2含量、中值孔径、比表面积、孔体积和SNP尺寸。采用基于响应面法的统计和系统方法建立了具有高稳健性和预测能力的定量模型。结果表明，材料特性以复杂的方式取决于工艺因素设置，并表现出非线性行为以及工艺因素之间的部分协同相互作用。因此，二氧化硅含量、中值孔径、比表面积、孔体积和SNP的尺寸非线性地依赖于水与前体的比率。这是由于水与前体的比例对 TEOS 的水解和缩合速率的影响。讨论了 SNP 掺入多孔聚合物网络的可能机制。",
       "model": "公开来源摘要",
-      "tldr": "重点核对二氧化硅含量、孔隙率与形貌之间的关系。"
+      "tldr": "杂化有机/无机纳米复合材料结合了有机聚合物和无机填料的独特性能，从而整体改善了系统性能。 讨论了 SNP 掺入多孔聚合物网络的可能机制。",
+      "problem": "杂化有机/无机纳米复合材料结合了有机聚合物和无机填料的独特性能，从而整体改善了系统性能。",
+      "method": "在Stoeber溶胶-凝胶工艺条件下合成了由四乙烯五胺官能化聚（甲基丙烯酸缩水甘油酯-共聚-乙二醇二甲基丙烯酸酯）颗粒和二氧化硅纳米颗粒（SNP）组成的单分散多孔杂化珠。 产生了各种具有不同材料性能的杂化有机/二氧化硅纳米复合材料。",
+      "result": "讨论了 SNP 掺入多孔聚合物网络的可能机制。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:17"
     },
     "project": {
       "kind": "paper",
@@ -24039,7 +24134,7 @@
     "fetched_date": "2026-12-14",
     "col": "topic",
     "title": "An integrated system of a microreactor with a Taylor–Couette reactor for 2,2′‐dibenzothiazole disulfide synthesis",
-    "sum": "聚焦“微反应器与泰勒库埃特反应器集成系统”，来自 AIChE Journal。",
+    "sum": "开发了一种微反应器与泰勒-库埃特反应器（TCR）的集成微反应系统，用于连续合成2,2'-二硫化二苯并噻唑，与现有的间歇工艺相比，提高了工艺效率和固体产物生成的稳定性。 该微反应系统长期稳定运行，为固体生成的连续流动过程提供了有效的设计策略。",
     "full_text": "An integrated microreaction system of a microreactor with a Taylor–Couette reactor (TCR) for continuous synthesis of 2,2′‐dibenzothiazole disulfide has been developed, so as to improve the process efficiency and the stability with solid product generation compared with the current batch process. The homogeneous oxidation with hydrogen peroxide catalyzed by phosphotungstic acid was applied. In the microreaction system, two feedstocks can be rapidly mixed through the microreactor; stable particle flow ability and high conversion can be achieved through the TCR, due to the flow characteristics of high shear stress and limited back‐mixing. Under the conditions of stable operation, the conversion can reach over 90%. The purity of the product is over 99%. The space–time yield can reach 160 g L −1 h −1, which is much higher than that in the batch reactor. The microreaction system is stable for long‐term running, which provides an effective design strategy for continuous flow processes with solid generation.",
     "nature": "线索",
     "verify": "warn",
@@ -24069,10 +24164,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "微反应器与泰勒库埃特反应器集成系统",
-      "card_summary": "**聚焦“微反应器与泰勒库埃特反应器集成系统”**，来自 AIChE Journal。",
-      "abstract_zh": "可从设备组合角度比较两种反应器的分工。",
+      "card_summary": "开发了一种微反应器与泰勒-库埃特反应器（TCR）的集成微反应系统，用于连续合成2,2'-二硫化二苯并噻唑，与现有的间歇工艺相比，提高了工艺效率和固体产物生成的稳定性。 该微反应系统长期稳定运行，为固体生成的连续流动过程提供了有效的设计策略。",
+      "abstract_zh": "开发了一种微反应器与泰勒-库埃特反应器（TCR）的集成微反应系统，用于连续合成2,2'-二硫化二苯并噻唑，与现有的间歇工艺相比，提高了工艺效率和固体产物生成的稳定性。采用磷钨酸催化的过氧化氢均相氧化反应。在微反应系统中，两种原料可以通过微反应器快速混合；由于高剪切应力和有限返混的流动特性，TCR 可以实现稳定的颗粒流动能力和高转化率。在稳定运行的情况下，转化率可达90%以上。产品纯度达99%以上。时空产率可达160 g L -1 h -1 ，远高于间歇式反应器。该微反应系统长期稳定运行，为固体生成的连续流动过程提供了有效的设计策略。",
       "model": "公开来源摘要",
-      "tldr": "聚焦“微反应器与泰勒库埃特反应器集成系统”，来自 AIChE Journal。"
+      "tldr": "开发了一种微反应器与泰勒-库埃特反应器（TCR）的集成微反应系统，用于连续合成2,2'-二硫化二苯并噻唑，与现有的间歇工艺相比，提高了工艺效率和固体产物生成的稳定性。 该微反应系统长期稳定运行，为固体生成的连续流动过程提供了有效的设计策略。",
+      "problem": "开发了一种微反应器与泰勒-库埃特反应器（TCR）的集成微反应系统，用于连续合成2,2'-二硫化二苯并噻唑，与现有的间歇工艺相比，提高了工艺效率和固体产物生成的稳定性。",
+      "method": "在微反应系统中，两种原料可以通过微反应器快速混合； 由于高剪切应力和有限返混的流动特性，TCR 可以实现稳定的颗粒流动能力和高转化率。",
+      "result": "该微反应系统长期稳定运行，为固体生成的连续流动过程提供了有效的设计策略。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:18"
     },
     "project": {
       "kind": "paper",
@@ -24205,7 +24305,7 @@
     "fetched_date": "2026-12-14",
     "col": "topic",
     "title": "Continuous deacylation of amides in a high-temperature and high-pressure microreactor",
-    "sum": "关注装置边界和连续运行评价方法。",
+    "sum": "广泛应用于制药工业的酰胺脱酰反应在正常条件下并不是一个快速反应。 该微反应技术进一步应用于多种其他酰胺，以了解取代基和空间位阻对脱酰反应的影响。",
     "full_text": "The deacylation of amides, which is widely employed in the pharmaceutical industry, is not a fast reaction under normal conditions. To intensify this reaction, a high-temperature and high-pressure continuous microreaction technology was developed, whose space-time yield was 49.4 times that of traditional batch reactions. Using the deacylation of acetanilide as a model reaction, the effects of the temperature, pressure, reaction time, molar ratio of reactants, and water composition on acetanilide conversion were carefully studied. Based on the rapid heating and cooling capabilities, the kinetics of acetanilide deacylation at high temperatures were investigated to determine the orders of reactants and activation energy. This microreaction technology was further applied to a variety of other amides to understand the influence of substituents and steric hindrance on the deacylation reaction.",
     "nature": "线索",
     "verify": "warn",
@@ -24235,10 +24335,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "高温高压微反应器中的连续脱酰基研究",
-      "card_summary": "**关注装置边界和连续运行评价方法**。",
-      "abstract_zh": "关注装置边界和连续运行评价方法。",
+      "card_summary": "广泛应用于制药工业的酰胺脱酰反应在正常条件下并不是一个快速反应。 该微反应技术进一步应用于多种其他酰胺，以了解取代基和空间位阻对脱酰反应的影响。",
+      "abstract_zh": "广泛应用于制药工业的酰胺脱酰反应在正常条件下并不是一个快速反应。为了强化该反应，开发了高温高压连续微反应技术，其时空产率是传统间歇反应的49.4倍。以乙酰苯胺脱酰反应为模型反应，仔细研究了温度、压力、反应时间、反应物摩尔比和水组成对乙酰苯胺转化率的影响。基于快速加热和冷却能力，研究了高温下乙酰苯胺脱酰反应的动力学，以确定反应物的级数和活化能。该微反应技术进一步应用于多种其他酰胺，以了解取代基和空间位阻对脱酰反应的影响。",
       "model": "公开来源摘要",
-      "tldr": "关注装置边界和连续运行评价方法。"
+      "tldr": "广泛应用于制药工业的酰胺脱酰反应在正常条件下并不是一个快速反应。 该微反应技术进一步应用于多种其他酰胺，以了解取代基和空间位阻对脱酰反应的影响。",
+      "problem": "广泛应用于制药工业的酰胺脱酰反应在正常条件下并不是一个快速反应。",
+      "method": "为了强化该反应，开发了高温高压连续微反应技术，其时空产率是传统间歇反应的49.4倍。 以乙酰苯胺脱酰反应为模型反应，仔细研究了温度、压力、反应时间、反应物摩尔比和水组成对乙酰苯胺转化率的影响。",
+      "result": "该微反应技术进一步应用于多种其他酰胺，以了解取代基和空间位阻对脱酰反应的影响。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:21"
     },
     "project": {
       "kind": "paper",
@@ -24258,7 +24363,7 @@
     "fetched_date": "2026-12-14",
     "col": "topic",
     "title": "Controllable Fabrication of Monodisperse Poly(vinyl alcohol) Microspheres with Droplet Microfluidics for Embolization",
-    "sum": "聚焦“液滴微流控制备单分散聚乙烯醇栓塞微球”，来自 Industrial & Engineering Chemistry Research。",
+    "sum": "开发了一种基于液滴微流控的新策略，用于轻松制造具有可控尺寸和弹性特性的单分散聚（乙烯醇）（PVA）微球，用于栓塞。 该策略为制备具有可控尺寸和弹性、膨胀、载药和药物释放特性的单分散PVA微球提供了一种简便有效的途径，这些特性对于栓塞治疗的应用来说是非常理想的。",
     "full_text": "A novel strategy based on droplet microfluidics is developed for facile fabrication of monodisperse poly(vinyl alcohol) (PVA) microspheres with controllable sizes and elastic properties for embolization. Monodisperse emulsion droplets are fabricated as templates by dissolving PVA and boric acid in the aqueous disperse phase, and chemical cross-linking between PVA and boric acid inside droplet templates is triggered by adding NaOH into the downstream receiving solution. The cross-linking speed and degree between PVA and boric acid inside droplet templates can be controlled by adjusting the NaOH concentration, height, and rotating speed of the receiving solution. The sizes of droplet templates and resultant cross-linked PVA microspheres can be precisely controlled by adjusting the characteristic dimensions of the microfluidic device as well as the flow rates of disperse and continuous phases. Moreover, the elastic, swelling, and drug-loading properties of PVA microspheres can be controllably regulated by adjusting the ratio of PVA to boric acid in the disperse phase. With an in vitro chip, excellent embolization performances of the fabricated PVA microspheres are visually demonstrated. The proposed strategy provides a facile and efficient route for fabricating monodisperse PVA microspheres with a controllable size and elastic, swelling, drug-loading, and drug-release properties, which are highly desired for applications in embolization therapy.",
     "nature": "线索",
     "verify": "warn",
@@ -24291,10 +24396,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "液滴微流控制备单分散聚乙烯醇栓塞微球",
-      "card_summary": "聚焦“**液滴微流控**制备单分散聚乙烯醇栓塞**微球**”，来自 Industrial & Engineering Chemistry Research。",
-      "abstract_zh": "适合作为液滴成形与微球材料评价的交叉题录。",
+      "card_summary": "开发了一种基于**液滴微流控**的新策略，用于轻松制造具有可控尺寸和弹性特性的单分散聚（乙烯醇）（PVA）**微球**，用于栓塞。 该策略为制备具有可控尺寸和弹性、膨胀、载药和药物释放特性的单分散PVA微球提供了一种简便有效的途径，这些特性对于栓塞治疗的应用来说是非常理想的。",
+      "abstract_zh": "开发了一种基于液滴微流控的新策略，用于轻松制造具有可控尺寸和弹性特性的单分散聚（乙烯醇）（PVA）微球，用于栓塞。通过将 PVA 和硼酸溶解在水分散相中，制备单分散乳液液滴作为模板，并通过向下游接收溶液中添加 NaOH 来触发液滴模板内 PVA 和硼酸之间的化学交联。液滴模板内PVA与硼酸之间的交联速度和程度可以通过调节NaOH浓度、高度和接收溶液的转速来控制。通过调整微流体装置的特征尺寸以及分散相和连续相的流速，可以精确控制液滴模板和所得交联PVA微球的尺寸。此外，通过调节分散相中PVA与硼酸的比例，可以可控地调节PVA微球的弹性、溶胀和载药性能。通过体外芯片，直观地展示了所制备的 PVA 微球优异的栓塞性能。该策略为制备具有可控尺寸和弹性、膨胀、载药和药物释放特性的单分散PVA微球提供了一种简便有效的途径，这些特性对于栓塞治疗的应用来说是非常理想的。",
       "model": "公开来源摘要",
-      "tldr": "聚焦“液滴微流控制备单分散聚乙烯醇栓塞微球”，来自 Industrial & Engineering Chemistry Research。"
+      "tldr": "开发了一种基于液滴微流控的新策略，用于轻松制造具有可控尺寸和弹性特性的单分散聚（乙烯醇）（PVA）微球，用于栓塞。 该策略为制备具有可控尺寸和弹性、膨胀、载药和药物释放特性的单分散PVA微球提供了一种简便有效的途径，这些特性对于栓塞治疗的应用来说是非常理想的。",
+      "problem": "开发了一种基于液滴微流控的新策略，用于轻松制造具有可控尺寸和弹性特性的单分散聚（乙烯醇）（PVA）微球，用于栓塞。",
+      "method": "通过将 PVA 和硼酸溶解在水分散相中，制备单分散乳液液滴作为模板，并通过向下游接收溶液中添加 NaOH 来触发液滴模板内 PVA 和硼酸之间的化学交联。 液滴模板内PVA与硼酸之间的交联速度和程度可以通过调节NaOH浓度、高度和接收溶液的转速来控制。",
+      "result": "该策略为制备具有可控尺寸和弹性、膨胀、载药和药物释放特性的单分散PVA微球提供了一种简便有效的途径，这些特性对于栓塞治疗的应用来说是非常理想的。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:23"
     },
     "project": {
       "kind": "paper",
@@ -24315,7 +24425,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Chiral Metal–Organic Frameworks",
-    "sum": "从结构设计和识别能力入手，区分结构表征与应用验证。",
+    "sum": "在过去的二十年中，由金属离子或簇和有机连接体通过金属配体配位键组装而成的金属有机框架（MOF）或多孔配位聚合物（PCP）因其高结晶度、优异的孔隙率、可调的孔径、高模块化和多样化的功能而引起了重大科学兴趣。",
     "full_text": "In the past two decades, metal-organic frameworks (MOFs) or porous coordination polymers (PCPs) assembled from metal ions or clusters and organic linkers via metal-ligand coordination bonds have captivated significant scientific interest on account of their high crystallinity, exceptional porosity, and tunable pore size, high modularity, and diverse functionality. The opportunity to achieve functional porous materials by design with promising properties, unattainable for solid-state materials in general, distinguishes MOFs from other classes of materials, in particular, traditional porous materials such as activated carbon, silica, and zeolites, thereby leading to complementary properties. Scientists have conducted intense research in the production of chiral MOF (CMOF) materials for specific applications including but not limited to chiral recognition, separation, and catalysis since the discovery of the first functional CMOF (i.e., d- or l-POST-1). At present, CMOFs have become interdisciplinary between chirality chemistry, coordination chemistry, and material chemistry, which involve in many subjects including chemistry, physics, optics, medicine, pharmacology, biology, crystal engineering, environmental science, etc. In this review, we will systematically summarize the recent progress of CMOFs regarding design strategies, synthetic approaches, and cutting-edge applications. In particular, we will highlight the successful implementation of CMOFs in asymmetric catalysis, enantioselective separation, enantioselective recognition, and sensing. We envision that this review will provide readers a good understanding of CMOF chemistry and, more importantly, facilitate research endeavors for the rational design of multifunctional CMOFs and their industrial implementation.",
     "nature": "线索",
     "verify": "warn",
@@ -24343,10 +24453,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "手性金属有机框架",
-      "card_summary": "**从结构设计和识别能力入手**，区分结构表征与应用验证。",
-      "abstract_zh": "从结构设计和识别能力入手，区分结构表征与应用验证。",
+      "card_summary": "**在过去的二十年中**，由金属离子或簇和有机连接体通过金属配体配位键组装而成的金属有机框架（MOF）或多孔配位聚合物（PCP）因其高结晶度、优异的孔隙率、可调的孔径、高模块化和多样化的功能而引起了重大科学兴趣。",
+      "abstract_zh": "在过去的二十年中，由金属离子或簇和有机连接体通过金属配体配位键组装而成的金属有机框架（MOF）或多孔配位聚合物（PCP）因其高结晶度、优异的孔隙率、可调的孔径、高模块化和多样化的功能而引起了重大科学兴趣。通过设计获得功能性多孔材料的机会，使其具有一般固态材料无法实现的有前景的性能，这将 MOF 与其他类别的材料区分开来，特别是活性炭、二氧化硅和沸石等传统多孔材料，从而产生互补的性能。自从发现第一个功能性 CMOF（即 d- 或 l-POST-1）以来，科学家们对用于特定应用的手性 MOF（CMOF）材料的生产进行了深入的研究，包括但不限于手性识别、分离和催化。目前，CMOFs已成为手性化学、配位化学和材料化学之间的交叉学科，涉及化学、物理、光学、医学、药理学、生物学、晶体工程、环境科学等多个学科。本文将系统总结CMOFs在设计策略、合成方法和前沿应用方面的最新进展。\n\n我们将特别强调 CMOF 在不对称催化、对映选择性分离、对映选择性识别和传感领域的成功实施。我们预计这篇综述将使读者对 CMOF 化学有一个很好的理解，更重要的是，促进多功能 CMOF 的合理设计及其工业实施的研究工作。",
       "model": "公开来源摘要",
-      "tldr": "从结构设计和识别能力入手，区分结构表征与应用验证。"
+      "tldr": "在过去的二十年中，由金属离子或簇和有机连接体通过金属配体配位键组装而成的金属有机框架（MOF）或多孔配位聚合物（PCP）因其高结晶度、优异的孔隙率、可调的孔径、高模块化和多样化的功能而引起了重大科学兴趣。",
+      "problem": "在过去的二十年中，由金属离子或簇和有机连接体通过金属配体配位键组装而成的金属有机框架（MOF）或多孔配位聚合物（PCP）因其高结晶度、优异的孔隙率、可调的孔径、高模块化和多样化的功能而引起了重大科学兴趣。",
+      "method": "通过设计获得功能性多孔材料的机会，使其具有一般固态材料无法实现的有前景的性能，这将 MOF 与其他类别的材料区分开来，特别是活性炭、二氧化硅和沸石等传统多孔材料，从而产生互补的性能。 自从发现第一个功能性 CMOF（即 d- 或 l-POST-1）以来，科学家们对用于特定应用的手性 MOF（CMOF）材料的生产进行了深入的研究，包括但不限于手性识别、分离和催化。",
+      "result": "我们预计这篇综述将使读者对 CMOF 化学有一个很好的理解，更重要的是，促进多功能 CMOF 的合理设计及其工业实施的研究工作。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:27"
     },
     "project": {
       "kind": "paper",
@@ -24366,7 +24481,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Conductive Particles in Anisotropic Conductive Films",
-    "sum": "对照粒子结构、分布和压合后导电表现，适合作为封装方向的入门题录。",
+    "sum": "各向异性导电薄膜 (ACF) 是电子封装中细间距互连技术的主要产品，因为它们不易发生高接触电阻和开路/短路故障等电气互连问题。 这项工作可以作为任何对 ACF 研究感兴趣的团体的指南。",
     "full_text": "Anisotropic Conductive Films (ACFs) are the major products used for fine-pitch interconnection technology in electronic packaging because of their low incidence in electrical interconnection issues such as high contact resistance and open/short-circuit failure.ACF are conductive adhesives composed of a suitable binder and electrically Conductive Particles (CP). These CP can be selected from a variety of materials to meet specific applications or requirements. In this Mini Review we describe the different types of conductive particles that can be used in ACF, the advantages and disadvantages of each type, as well as other relevant issues such as particle size, concentration, and capture rate. This work could serve as a guide for any group that is interested in research on ACFs.",
     "nature": "线索",
     "verify": "warn",
@@ -24395,10 +24510,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "各向异性导电膜中的导电粒子",
-      "card_summary": "**对照粒子结构、分布和压合后导电表现**，适合作为封装方向的入门题录。",
-      "abstract_zh": "对照粒子结构、分布和压合后导电表现，适合作为封装方向的入门题录。",
+      "card_summary": "**各向异性导电薄膜** (ACF) 是电子封装中细间距互连技术的主要产品，因为它们不易发生高接触电阻和开路/短路故障等电气互连问题。 这项工作可以作为任何对 ACF 研究感兴趣的团体的指南。",
+      "abstract_zh": "各向异性导电薄膜 (ACF) 是电子封装中细间距互连技术的主要产品，因为它们不易发生高接触电阻和开路/短路故障等电气互连问题。ACF 是由合适的粘合剂和导电颗粒 (CP) 组成的导电粘合剂。这些 CP 可以从多种材料中进行选择，以满足特定的应用或要求。在这篇迷你评论中，我们描述了可用于 ACF 的不同类型的导电颗粒、每种类型的优点和缺点，以及其他相关问题，例如粒径、浓度和捕获率。这项工作可以作为任何对 ACF 研究感兴趣的团体的指南。",
       "model": "公开来源摘要",
-      "tldr": "对照粒子结构、分布和压合后导电表现，适合作为封装方向的入门题录。"
+      "tldr": "各向异性导电薄膜 (ACF) 是电子封装中细间距互连技术的主要产品，因为它们不易发生高接触电阻和开路/短路故障等电气互连问题。 这项工作可以作为任何对 ACF 研究感兴趣的团体的指南。",
+      "problem": "各向异性导电薄膜 (ACF) 是电子封装中细间距互连技术的主要产品，因为它们不易发生高接触电阻和开路/短路故障等电气互连问题。",
+      "method": "ACF 是由合适的粘合剂和导电颗粒 (CP) 组成的导电粘合剂。 这些 CP 可以从多种材料中进行选择，以满足特定的应用或要求。",
+      "result": "这项工作可以作为任何对 ACF 研究感兴趣的团体的指南。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:30"
     },
     "project": {
       "kind": "paper",
@@ -24418,7 +24538,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Vectorial Catalysis in Surface‐Anchored Nanometer‐Sized Metal–Organic Frameworks‐Based Microfluidic Devices",
-    "sum": "关注框架如何固定，比较器件使用前后活性与稳定性证据。",
+    "sum": "矢量催化——以编程顺序并通过微型装置中定义的空间定位来控制多步反应——是仿生催化研究中一个诱人的目标。 催化剂沿微通道固定在指定部分，并进行两步级联反应，30 秒后完全转化，周转频率高 (TOF≈105 h-1)。",
     "full_text": "Vectorial catalysis-controlling multi-step reactions in a programmed sequence and by defined spatial localization in a microscale device-is an enticing goal in bio-inspired catalysis research. However, translating concepts from natural cascade biocatalysis into artificial hierarchical chemical systems remains a challenge. Herein, we demonstrate integration of two different surface-anchored nanometer-sized metal-organic frameworks (MOFs) in a microfluidic device for modelling vectorial catalysis. Catalyst immobilization at defined sections along the microchannel and a two-step cascade reaction was conducted with full conversion after 30 seconds and high turnover frequencies (TOF≈105 h-1).",
     "nature": "线索",
     "verify": "warn",
@@ -24448,10 +24568,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "表面固定纳米金属有机框架的微流控催化器件",
-      "card_summary": "**关注框架如何固定**，比较器件使用前后活性与稳定性证据。",
-      "abstract_zh": "关注框架如何固定，比较器件使用前后活性与稳定性证据。",
+      "card_summary": "矢量催化——以编程顺序并通过微型装置中定义的空间定位来控制多步反应——是仿生催化研究中一个诱人的目标。 催化剂沿**微通道**固定在指定部分，并进行两步级联反应，30 秒后完全转化，周转频率高 (TOF≈105 h-1)。",
+      "abstract_zh": "矢量催化——以编程顺序并通过微型装置中定义的空间定位来控制多步反应——是仿生催化研究中一个诱人的目标。然而，将自然级联生物催化的概念转化为人工分级化学系统仍然是一个挑战。在此，我们展示了两种不同的表面锚定纳米尺寸金属有机框架（MOF）在微流体装置中的集成，用于模拟矢量催化。催化剂沿微通道固定在指定部分，并进行两步级联反应，30 秒后完全转化，周转频率高 (TOF≈105 h-1)。",
       "model": "公开来源摘要",
-      "tldr": "关注框架如何固定，比较器件使用前后活性与稳定性证据。"
+      "tldr": "矢量催化——以编程顺序并通过微型装置中定义的空间定位来控制多步反应——是仿生催化研究中一个诱人的目标。 催化剂沿微通道固定在指定部分，并进行两步级联反应，30 秒后完全转化，周转频率高 (TOF≈105 h-1)。",
+      "problem": "矢量催化——以编程顺序并通过微型装置中定义的空间定位来控制多步反应——是仿生催化研究中一个诱人的目标。",
+      "method": "然而，将自然级联生物催化的概念转化为人工分级化学系统仍然是一个挑战。 在此，我们展示了两种不同的表面锚定纳米尺寸金属有机框架（MOF）在微流体装置中的集成，用于模拟矢量催化。",
+      "result": "催化剂沿微通道固定在指定部分，并进行两步级联反应，30 秒后完全转化，周转频率高 (TOF≈105 h-1)。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:32"
     },
     "project": {
       "kind": "paper",
@@ -24523,7 +24648,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Scalable synthesis of monodisperse and recyclable sulphonated polystyrene microspheres for sustainable elimination of heavy metals in wastewater",
-    "sum": "该文面向吸附应用，适合对照放大证据和回收表现。",
+    "sum": "在此，我们展示了一种可扩展的方法来制造具有丰富磺酸基团和优异重金属去除能力的单分散磺化聚苯乙烯（SPS）微球。 SPS微球具有优异的吸附能力和可重复使用性，可以方便、快速地高效处理污水，满足重金属消除方面的可持续污染处理。",
     "full_text": "Herein, we demonstrate a scalable method for fabricating monodisperse sulphonated polystyrene (SPS) microspheres with abundant sulphonic acid groups and excellent heavy metal removal ability. A comprehensive characterization through SEM, EDS, FT-IR, TG, XRD and XPS confirmed the formation of the SPS microspheres. Take advantage of the abundant sulphonic acid groups on the surface of microspheres, as well as the superior monodisperse properties, adsorption ability of SPS microspheres both in quantity and speed have been enhanced. The adsorption equilibrium obeyed the Langmuir isotherm model with the theoretical maximum capacities of 49.16, 15.38 and 13.89 mg·g-1 for Pb2+, Zn2+ and Cu2+, respectively (30°C, pH = 3.5). Besides, the adsorption equilibriums of Pb2+ onto SPS microspheres can be achieved within only 1 min and the adsorption kinetics can be fitted by a pseudo-second-order kinetics model. More importantly, because of the micron structure of the SPS microspheres, it could overcome the excessive hydrophilia brought by rich sulphonic acid groups and thereby easily separated, which maintain a good recyclable capacity after five regeneration cycles. With the excellent adsorption ability and reusability, SPS microspheres can efficiently handle the polluted water in a convenience and rapid process, which satisfies the sustainable pollution treatment in heavy metals elimination.",
     "nature": "线索",
     "verify": "warn",
@@ -24552,10 +24677,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "可回收磺化聚苯乙烯微球的放大与废水重金属去除",
-      "card_summary": "**该文面向吸附应用**，适合对照放大证据和回收表现。",
-      "abstract_zh": "该文面向吸附应用，适合对照放大证据和回收表现。",
+      "card_summary": "在此，我们展示了一种可扩展的方法来制造具有丰富磺酸基团和优异重金属去除能力的单分散磺化聚苯乙烯（SPS）**微球**。 SPS微球具有优异的吸附能力和可重复使用性，可以方便、快速地高效处理污水，满足重金属消除方面的可持续污染处理。",
+      "abstract_zh": "在此，我们展示了一种可扩展的方法来制造具有丰富磺酸基团和优异重金属去除能力的单分散磺化聚苯乙烯（SPS）微球。通过 SEM、EDS、FT-IR、TG、XRD 和 XPS 的综合表征证实了 SPS 微球的形成。利用微球表面丰富的磺酸基团以及优越的单分散特性，SPS微球的吸附能力在数量和速度上都得到了增强。吸附平衡遵循Langmuir等温线模型，对Pb2+、Zn2+和Cu2+的理论最大容量分别为49.16、15.38和13.89 mg·g-1（30℃，pH = 3.5）。此外，Pb2+在SPS微球上的吸附平衡仅需1分钟即可达到，并且吸附动力学可以通过准二级动力学模型进行拟合。更重要的是，由于SPS微球的微米结构，可以克服丰富的磺酸基团带来的过度亲水性，从而易于分离，在五次再生循环后仍保持良好的可回收能力。 SPS微球具有优异的吸附能力和可重复使用性，可以方便、快速地高效处理污水，满足重金属消除方面的可持续污染处理。",
       "model": "公开来源摘要",
-      "tldr": "该文面向吸附应用，适合对照放大证据和回收表现。"
+      "tldr": "在此，我们展示了一种可扩展的方法来制造具有丰富磺酸基团和优异重金属去除能力的单分散磺化聚苯乙烯（SPS）微球。 SPS微球具有优异的吸附能力和可重复使用性，可以方便、快速地高效处理污水，满足重金属消除方面的可持续污染处理。",
+      "problem": "在此，我们展示了一种可扩展的方法来制造具有丰富磺酸基团和优异重金属去除能力的单分散磺化聚苯乙烯（SPS）微球。",
+      "method": "通过 SEM、EDS、FT-IR、TG、XRD 和 XPS 的综合表征证实了 SPS 微球的形成。 利用微球表面丰富的磺酸基团以及优越的单分散特性，SPS微球的吸附能力在数量和速度上都得到了增强。",
+      "result": "SPS微球具有优异的吸附能力和可重复使用性，可以方便、快速地高效处理污水，满足重金属消除方面的可持续污染处理。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:35"
     },
     "project": {
       "kind": "paper",
@@ -24655,7 +24785,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Stability Improvement Methods and Application Progress of Metal-Organic Frameworks",
-    "sum": "核对不同材料的稳定性测试条件，避免直接比较不同口径的数字。",
+    "sum": "金属有机骨架材料（MOFs）是一种由无机金属中心和桥联有机配体结合而成的产物。 此外，还对MOFs及其在气体分离与储存、催化、医药、传感、可充电电池和电容器生产等应用领域进行了展望。",
     "full_text": "Metal–organic frameworks (MOFs) are a kind of product produced with a combination of an inorganic metal center and a bridged organic ligand. Because of its porosity and high specific surface area, it has attracted much attention. However, due to the metal center and coordination bond is affected readily by other environmental factors, MOFs materials have relatively poor stability, which severely hampers its application in various fields. In this research, two ways of improving stability are summarized, one is via de novo synthesis, and the other is through post-synthetic modification to improve the stability of MOFs. Moreover, MOFs and its application fields, including gas separation and storage, catalysis, medicine, sensing, rechargeable batteries and capacitors production, are prospected.",
     "nature": "线索",
     "verify": "warn",
@@ -24684,10 +24814,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "金属有机框架稳定性改进与应用进展",
-      "card_summary": "**核对不同材料的稳定性测试条件**，避免直接比较不同口径的数字。",
-      "abstract_zh": "核对不同材料的稳定性测试条件，避免直接比较不同口径的数字。",
+      "card_summary": "金属有机骨架材料（MOFs）是一种由无机金属中心和桥联有机配体结合而成的产物。 此外，还对MOFs及其在气体分离与储存、催化、医药、传感、可充电电池和电容器生产等应用领域进行了展望。",
+      "abstract_zh": "金属有机骨架材料（MOFs）是一种由无机金属中心和桥联有机配体结合而成的产物。由于其孔隙率高、比表面积大而备受关注。然而，由于金属中心和配位键容易受到其他环境因素的影响，MOFs材料的稳定性较差，严重制约了其在各个领域的应用。本研究总结了两种提高MOF稳定性的方法，一是通过从头合成，二是通过合成后修饰来提高MOF的稳定性。此外，还对MOFs及其在气体分离与储存、催化、医药、传感、可充电电池和电容器生产等应用领域进行了展望。",
       "model": "公开来源摘要",
-      "tldr": "核对不同材料的稳定性测试条件，避免直接比较不同口径的数字。"
+      "tldr": "金属有机骨架材料（MOFs）是一种由无机金属中心和桥联有机配体结合而成的产物。 此外，还对MOFs及其在气体分离与储存、催化、医药、传感、可充电电池和电容器生产等应用领域进行了展望。",
+      "problem": "金属有机骨架材料（MOFs）是一种由无机金属中心和桥联有机配体结合而成的产物。",
+      "method": "然而，由于金属中心和配位键容易受到其他环境因素的影响，MOFs材料的稳定性较差，严重制约了其在各个领域的应用。 本研究总结了两种提高MOF稳定性的方法，一是通过从头合成，二是通过合成后修饰来提高MOF的稳定性。",
+      "result": "此外，还对MOFs及其在气体分离与储存、催化、医药、传感、可充电电池和电容器生产等应用领域进行了展望。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:37"
     },
     "project": {
       "kind": "paper",
@@ -24707,7 +24842,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Preparation of monodisperse polystyrene microspheres with different functional groups using soap-free emulsion polymerization",
-    "sum": "聚焦“不同官能团单分散聚苯乙烯微球的无皂乳液聚合研究”，来自 Colloid & Polymer Science。",
+    "sum": "具有不同官能团的单分散聚苯乙烯微球在医学和分析领域都有重要的应用。 结果表明，对苯乙烯磺酸钠、丙烯酸、甲基丙烯酸等亲水性共聚单体的加入，显着提高了聚苯乙烯微球的稳定性，促进颗粒成核，导致颗粒聚集较少，微球尺寸更小。",
     "full_text": "Monodisperse polystyrene microspheres with different functional groups have important applications in both the medical and analytical fields. In this study, we prepared monodisperse microspheres with sulfonic acid or carboxyl groups using soap-free emulsion polymerization (SFEP) with potassium persulfate as the initiator. A series of monodisperse polystyrene microspheres with sizes between 100 and 500 nm were successfully prepared by copolymerizing different types of ionic monomers at different concentrations. The microspheres were characterized by using dynamic light scattering (DLS), Zeta potential measurements (ZP), FT-IR spectroscopy, and transmission electron microscopy (TEM). The mechanism of the particle nucleation and growth were studied by combining the changes in particle size and the number of particles. The results showed that the addition of hydrophilic comonomers like sodium p-styrene sulfonate, acrylic acid, and methacrylic acid significantly improved the stability of the polystyrene microspheres and promoted particle nucleation, resulting in less particle aggregation and microspheres with smaller sizes. Graphical abstract",
     "nature": "线索",
     "verify": "warn",
@@ -24736,10 +24871,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "不同官能团单分散聚苯乙烯微球的无皂乳液聚合研究",
-      "card_summary": "聚焦“不同官能团单分散聚苯乙烯**微球**的无皂乳液聚合研究”，来自 Colloid & Polymer Science。",
-      "abstract_zh": "可作为基球表面差异的研究参考。导电性需要另查金属化后的数据。",
+      "card_summary": "具有不同官能团的单分散聚苯乙烯**微球**在医学和分析领域都有重要的应用。 结果表明，对苯乙烯磺酸钠、丙烯酸、甲基丙烯酸等亲水性共聚单体的加入，显着提高了聚苯乙烯微球的稳定性，促进颗粒成核，导致颗粒聚集较少，微球尺寸更小。",
+      "abstract_zh": "具有不同官能团的单分散聚苯乙烯微球在医学和分析领域都有重要的应用。在这项研究中，我们以过硫酸钾为引发剂，采用无皂乳液聚合（SFEP）制备了带有磺酸或羧基的单分散微球。通过不同类型离子单体在不同浓度下的共聚，成功制备了一系列尺寸在100至500 nm之间的单分散聚苯乙烯微球。通过使用动态光散射 (DLS)、Zeta 电位测量 (ZP)、FT-IR 光谱和透射电子显微镜 (TEM) 对微球进行表征。结合颗粒尺寸和颗粒数量的变化研究了颗粒成核和生长的机理。结果表明，对苯乙烯磺酸钠、丙烯酸、甲基丙烯酸等亲水性共聚单体的加入，显着提高了聚苯乙烯微球的稳定性，促进颗粒成核，导致颗粒聚集较少，微球尺寸更小。图文摘要",
       "model": "公开来源摘要",
-      "tldr": "聚焦“不同官能团单分散聚苯乙烯微球的无皂乳液聚合研究”，来自 Colloid & Polymer Science。"
+      "tldr": "具有不同官能团的单分散聚苯乙烯微球在医学和分析领域都有重要的应用。 结果表明，对苯乙烯磺酸钠、丙烯酸、甲基丙烯酸等亲水性共聚单体的加入，显着提高了聚苯乙烯微球的稳定性，促进颗粒成核，导致颗粒聚集较少，微球尺寸更小。",
+      "problem": "具有不同官能团的单分散聚苯乙烯微球在医学和分析领域都有重要的应用。",
+      "method": "在这项研究中，我们以过硫酸钾为引发剂，采用无皂乳液聚合（SFEP）制备了带有磺酸或羧基的单分散微球。 通过不同类型离子单体在不同浓度下的共聚，成功制备了一系列尺寸在100至500 nm之间的单分散聚苯乙烯微球。",
+      "result": "结果表明，对苯乙烯磺酸钠、丙烯酸、甲基丙烯酸等亲水性共聚单体的加入，显着提高了聚苯乙烯微球的稳定性，促进颗粒成核，导致颗粒聚集较少，微球尺寸更小。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:39"
     },
     "project": {
       "kind": "paper",
@@ -24760,7 +24900,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Continuous synthesis of monodisperse silica microspheres over 1 μm size",
-    "sum": "可与间歇方案比较尺寸范围、连续运行时间和产量单位。",
+    "sum": "本研究提出了一种通过 Stöber 方法连续合成二氧化硅微球的稳健且可扩展的方法。 此外，通过视觉流场研究证实，由于液体段中的混合更加强烈，因此可以通过增加分段流中的气/液比来进一步改善二氧化硅微球的单分散性。",
     "full_text": "This study presents a robust and scalable method for synthesizing continuously the silica microspheres via the Stöber method. Owing to the superb mixing accessible with gas-liquid segmented flow in coiled microtube, satisfactory morphology and mono-dispersity of silica spheres was obtained. The continuous method was firstly optimized through investigating the effects of various operation parameters on the morphology, particle size, size distribution and chemical structure of silica spheres. Without the surfactant, the size of silica spheres was limited < 850 nm due to the partial blockage of microchannel when synthesizing larger silica spheres. The addition of surfactant migrated the clogging issue, enabling the reliable synthesis of microspheres with diameters over 1 μm within a four times shorter residence time (30 min). Moreover, the mono-dispersity of silica microspheres could be further improved by increasing the gas/liquid ratio in segmented flow due to the more intensified mixing in liquid segments, as verified in visual flow field investigation.",
     "nature": "线索",
     "verify": "warn",
@@ -24790,10 +24930,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "大于一微米的单分散二氧化硅微球连续合成",
-      "card_summary": "可与间歇方案比较尺寸范围、连续运行时间和产量单位。",
-      "abstract_zh": "可与间歇方案比较尺寸范围、连续运行时间和产量单位。",
+      "card_summary": "本研究提出了一种通过 Stöber 方法连续合成二氧化硅**微球**的稳健且可扩展的方法。 此外，通过视觉流场研究证实，由于液体段中的混合更加强烈，因此可以通过增加分段流中的气/液比来进一步改善二氧化硅微球的单分散性。",
+      "abstract_zh": "本研究提出了一种通过 Stöber 方法连续合成二氧化硅微球的稳健且可扩展的方法。由于在螺旋微管中气液分段流动实现了良好的混合，获得了令人满意的形态和单分散性的二氧化硅球。通过研究各种操作参数对二氧化硅球的形貌、粒径、尺寸分布和化学结构的影响，首先优化了连续法。在没有表面活性剂的情况下，由于合成较大二氧化硅球时微通道部分堵塞，二氧化硅球的尺寸被限制在<850 nm。表面活性剂的添加缓解了堵塞问题，能够在四倍的停留时间（30 分钟）内可靠地合成直径超过 1 μm 的微球。此外，通过视觉流场研究证实，由于液体段中的混合更加强烈，因此可以通过增加分段流中的气/液比来进一步改善二氧化硅微球的单分散性。",
       "model": "公开来源摘要",
-      "tldr": "可与间歇方案比较尺寸范围、连续运行时间和产量单位。"
+      "tldr": "本研究提出了一种通过 Stöber 方法连续合成二氧化硅微球的稳健且可扩展的方法。 此外，通过视觉流场研究证实，由于液体段中的混合更加强烈，因此可以通过增加分段流中的气/液比来进一步改善二氧化硅微球的单分散性。",
+      "problem": "本研究提出了一种通过 Stöber 方法连续合成二氧化硅微球的稳健且可扩展的方法。",
+      "method": "由于在螺旋微管中气液分段流动实现了良好的混合，获得了令人满意的形态和单分散性的二氧化硅球。 通过研究各种操作参数对二氧化硅球的形貌、粒径、尺寸分布和化学结构的影响，首先优化了连续法。",
+      "result": "此外，通过视觉流场研究证实，由于液体段中的混合更加强烈，因此可以通过增加分段流中的气/液比来进一步改善二氧化硅微球的单分散性。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:41"
     },
     "project": {
       "kind": "paper",
@@ -24866,7 +25011,7 @@
     "fetched_date": "2026-12-14",
     "col": "paper",
     "title": "Ordered Mesoporous Microcapsules from Double Emulsion Confined Block Copolymer Self-Assembly",
-    "sum": "重点看壳体孔结构与整体胶囊尺寸分别如何表征。",
+    "sum": "据报道，聚合物微胶囊的壳含有纳米级直径均匀的均匀孔。 此外，我们报告了一种可调的双相分离方法来制造具有分层多孔壳的微胶囊，该微胶囊在海绵状微米级大孔内呈现有序的介孔膜壁，以进一步控制壳的渗透性。",
     "full_text": "Polymeric microcapsules with shells containing homogeneous pores with uniform diameter on the nanometer scale are reported. The mesoporous microcapsules are obtained from confined self-assembly of amphiphilic block copolymers with a selective porogen in the shell of water-in-oil-in-water double emulsion drops. The use of double emulsion drops as a liquid template enables the formation of homogeneous capsules of 100s of microns in diameter, with aqueous cores encapsulated in a shell membrane with a tunable thickness of 100s of nanometers to 10s of microns. Microcapsules with shells that exhibit an ordered gyroidal morphology and three-dimensionally connected mesopores are obtained from the triblock terpolymer poly(isoprene)-block-poly(styrene)-block-poly(4-vinylpyridine) coassembled with pentadecylphenol as a porogen. The bicontinuous shell morphology yields nanoporous paths connecting the inside to the outside of the microcapsule after porogen removal; by contrast, one-dimensional hexagonally packed cylindrical pores, obtained from a traditional diblock copolymer system with parallel alignment to the surface, would block transport through the shell. To enable the mesoporous microcapsules to withstand harsh conditions, such as exposure to organic solvents, without rupture of the shell, we develop a cross-linking method of the nanostructured triblock terpolymer shell after its self-assembly. The microcapsules exhibit pH-responsive permeability to polymeric solutes, demonstrating their potential as a filtration medium for actively tunable macromolecular separation and purification. Furthermore, we report a tunable dual-phase separation method to fabricate microcapsules with hierarchically porous shells that exhibit ordered mesoporous membrane walls within sponge-like micron-sized macropores to further control shell permeability.",
     "nature": "线索",
     "verify": "warn",
@@ -24894,10 +25039,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "双乳液限域自组装形成有序介孔微胶囊",
-      "card_summary": "**重点看壳体孔结构与整体胶囊尺寸分别如何表征**。",
-      "abstract_zh": "重点看壳体孔结构与整体胶囊尺寸分别如何表征。",
+      "card_summary": "据报道，聚合物**微胶囊**的壳含有纳米级直径均匀的均匀孔。 此外，我们报告了一种可调的双相分离方法来制造具有分层多孔壳的微胶囊，该微胶囊在海绵状微米级大孔内呈现有序的介孔膜壁，以进一步控制壳的渗透性。",
+      "abstract_zh": "据报道，聚合物微胶囊的壳含有纳米级直径均匀的均匀孔。介孔微胶囊是通过两亲性嵌段共聚物与选择性致孔剂在水包油包水双乳液滴的壳中进行有限自组装而获得的。使用双乳液滴作为液体模板能够形成直径为数百微米的均质胶囊，水性核心封装在厚度为数百纳米至数十微米的可调厚度的壳膜中。由三嵌段三元共聚物聚(异戊二烯)-嵌段-聚(苯乙烯)-嵌段-聚(4-乙烯基吡啶)与十五烷基苯酚作为致孔剂共组装得到具有有序螺旋形态和三维连接中孔的壳微胶囊。去除致孔剂后，双连续壳形态产生连接微胶囊内部和外部的纳米孔路径；相比之下，由与表面平行排列的传统二嵌段共聚物系统获得的一维六边形堆积的圆柱形孔会阻碍通过壳的传输。为了使介孔微胶囊能够承受恶劣的条件，例如暴露于有机溶剂，而不会使壳破裂，我们开发了一种纳米结构三嵌段三元共聚物壳在自组装后的交联方法。\n\n微胶囊对聚合物溶质表现出 pH 响应性渗透性，展示了它们作为主动可调大分子分离和纯化的过滤介质的潜力。此外，我们报告了一种可调的双相分离方法来制造具有分层多孔壳的微胶囊，该微胶囊在海绵状微米级大孔内呈现有序的介孔膜壁，以进一步控制壳的渗透性。",
       "model": "公开来源摘要",
-      "tldr": "重点看壳体孔结构与整体胶囊尺寸分别如何表征。"
+      "tldr": "据报道，聚合物微胶囊的壳含有纳米级直径均匀的均匀孔。 此外，我们报告了一种可调的双相分离方法来制造具有分层多孔壳的微胶囊，该微胶囊在海绵状微米级大孔内呈现有序的介孔膜壁，以进一步控制壳的渗透性。",
+      "problem": "据报道，聚合物微胶囊的壳含有纳米级直径均匀的均匀孔。",
+      "method": "介孔微胶囊是通过两亲性嵌段共聚物与选择性致孔剂在水包油包水双乳液滴的壳中进行有限自组装而获得的。 使用双乳液滴作为液体模板能够形成直径为数百微米的均质胶囊，水性核心封装在厚度为数百纳米至数十微米的可调厚度的壳膜中。",
+      "result": "此外，我们报告了一种可调的双相分离方法来制造具有分层多孔壳的微胶囊，该微胶囊在海绵状微米级大孔内呈现有序的介孔膜壁，以进一步控制壳的渗透性。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:46"
     },
     "project": {
       "kind": "paper",
@@ -24917,7 +25067,7 @@
     "fetched_date": "2026-12-14",
     "col": "topic",
     "title": "Microfluidic Fabrication of Structure-Controlled Chitosan Microcapsules via Interfacial Cross-Linking of Droplet Templates",
-    "sum": "聚焦“液滴模板界面交联与壳聚糖微胶囊结构控制”，来自 ACS Applied Materials & Interfaces。",
+    "sum": "在这项工作中，开发了一种简单灵活的方法，通过油包水（W/O）乳液模板的界面交联反应制造具有可控结构和功能的壳聚糖微胶囊。 这项工作为通过单一乳液模板可控制备具有设计结构和功能的壳聚糖微胶囊提供了有价值的指导。",
     "full_text": "In this work, a simple and flexible method for the fabrication of chitosan microcapsules with controllable structures and functions via the interfacial cross-linking reaction of the water-in-oil (W/O) emulsion templates is developed. The interfacial cross-linking reactions of chitosan and terephthalaldehyde (TPA) in W/O emulsion templates are comprehensively studied. The interfacial cross-linking reactions of the droplet templates in both batchwise and continuous conditions are studied. A poly(dimethylsiloxane) (PDMS) droplet-capture microfluidic chip is fabricated to investigate the interfacial reaction in continuous conditions online. In this study, the size and shell thickness of the microcapsules are affected by the preparation condition, such as the template size, emulsifier concentration, TPA concentration, and cross-linking time. Moreover, the size and shell thickness changes of chitosan microcapsules prepared in continuous conditions are much faster than those prepared in batchwise conditions. By regulating the preparation parameters, the microcapsules with controllable structures are fabricated in both batchwise and continuous conditions. The drug release behaviors of the microcapsules with controllable structures are studied. Furthermore, by adding magnetic nanoparticles to the aqueous solution, magnetic-responsive microcapsules are fabricated easily. This work provides valuable guidance for the controllable fabrication of chitosan microcapsules with designed structures and functions via single emulsion templates.",
     "nature": "线索",
     "verify": "warn",
@@ -24949,10 +25099,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "液滴模板界面交联与壳聚糖微胶囊结构控制",
-      "card_summary": "聚焦“液滴模板界面交联与壳聚糖**微胶囊**结构控制”，来自 ACS Applied Materials & Interfaces。",
-      "abstract_zh": "可对比成形前液滴和最终胶囊的结构差异。",
+      "card_summary": "在这项工作中，开发了一种简单灵活的方法，通过油包水（W/O）乳液模板的界面交联反应制造具有可控结构和功能的壳聚糖**微胶囊**。 这项工作为通过单一乳液模板可控制备具有设计结构和功能的壳聚糖微胶囊提供了有价值的指导。",
+      "abstract_zh": "在这项工作中，开发了一种简单灵活的方法，通过油包水（W/O）乳液模板的界面交联反应制造具有可控结构和功能的壳聚糖微胶囊。全面研究了W/O乳液模板中壳聚糖和对苯二甲醛(TPA)的界面交联反应。研究了间歇和连续条件下液滴模板的界面交联反应。制造了聚（二甲基硅氧烷）（PDMS）液滴捕获微流控芯片来在线研究连续条件下的界面反应。本研究中，微胶囊的尺寸和壳厚度受到制备条件的影响，如模板尺寸、乳化剂浓度、TPA浓度和交联时间。此外，连续条件下制备的壳聚糖微胶囊的尺寸和壳厚度变化比间歇条件下制备的壳聚糖微胶囊要快得多。通过调节制备参数，可以在间歇和连续条件下制备结构可控的微胶囊。研究了具有可控结构的微胶囊的药物释放行为。此外，通过将磁性纳米颗粒添加到水溶液中，可以轻松制备磁响应微胶囊。\n\n这项工作为通过单一乳液模板可控制备具有设计结构和功能的壳聚糖微胶囊提供了有价值的指导。",
       "model": "公开来源摘要",
-      "tldr": "聚焦“液滴模板界面交联与壳聚糖微胶囊结构控制”，来自 ACS Applied Materials & Interfaces。"
+      "tldr": "在这项工作中，开发了一种简单灵活的方法，通过油包水（W/O）乳液模板的界面交联反应制造具有可控结构和功能的壳聚糖微胶囊。 这项工作为通过单一乳液模板可控制备具有设计结构和功能的壳聚糖微胶囊提供了有价值的指导。",
+      "problem": "在这项工作中，开发了一种简单灵活的方法，通过油包水（W/O）乳液模板的界面交联反应制造具有可控结构和功能的壳聚糖微胶囊。",
+      "method": "全面研究了W/O乳液模板中壳聚糖和对苯二甲醛(TPA)的界面交联反应。 研究了间歇和连续条件下液滴模板的界面交联反应。",
+      "result": "这项工作为通过单一乳液模板可控制备具有设计结构和功能的壳聚糖微胶囊提供了有价值的指导。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:53"
     },
     "project": {
       "kind": "paper",
@@ -25017,7 +25172,7 @@
     "fetched_date": "2026-12-14",
     "col": "topic",
     "title": "Continuous-flow synthesis of (E)-2-Hexenal intermediates using a two-stage microreactor system",
-    "sum": "阅读时区分每级功能、级间衔接和系统总体效率。",
+    "sum": "作为自热 Prins 型反应的一个例子，报道了采用两级微反应器系统的 (E)-2-己烯醛中间体的流动合成方法。 中间体水解后(E)-2-己烯醛的最终产率保持在72%。",
     "full_text": "A flow synthesis method of (E)-2-hexenal intermediates by employing a two-stage microreactor system was reported as an example of autothermal Prins-type reaction. The continuous flow technology not only overcame the low efficiency of batch reactions, it also met the demand for high selectivity and required less consumption of reactants. Temperature monitors of a micro-mixer and a reaction tube covered by thick thermal insulation materials provided an apparent reaction enthalpy of −112 kJ·mol −1 for the generations of hexenal intermediates and by-products. A two-stage reaction platform was therefore developed to enable efficient control of the reaction temperature, which was from 20 °C and 110 °C. Under optimized operating conditions, the yield of (E)-2-hexenal intermediates reached 72%, with a space time yield of 273 kg·h −1 L −1 , which was over 1200 times that of a traditional batch reactor with dripping fed reactants. The final yield of (E)-2-hexenal was maintained at 72% after hydrolysis of the intermediates.",
     "nature": "线索",
     "verify": "warn",
@@ -25047,10 +25202,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "两级微反应器系统中的连续流中间体合成",
-      "card_summary": "**阅读时区分每级功能、级间衔接和系统总体效率**。",
-      "abstract_zh": "阅读时区分每级功能、级间衔接和系统总体效率。",
+      "card_summary": "作为自热 Prins 型反应的一个例子，报道了采用两级微反应器系统的 (E)-2-己烯醛中间体的流动合成方法。 中间体水解后(E)-2-己烯醛的最终产率保持在**72%**。",
+      "abstract_zh": "作为自热 Prins 型反应的一个例子，报道了采用两级微反应器系统的 (E)-2-己烯醛中间体的流动合成方法。连续流技术不仅克服了间歇式反应效率低的问题，而且满足了高选择性和反应物消耗较少的需求。微混合器和覆盖有厚隔热材料的反应管的温度监测仪提供了生成己烯醛中间体和副产物的表观反应焓为-112 kJ·mol -1 。因此，开发了一个两阶段反应平台，以能够有效控制反应温度，即20°C和110°C。在优化的操作条件下，(E)-2-己烯醛中间体收率达到72%，时空收率为273 kg·h -1 L -1 ，是传统滴加反应物间歇式反应器的1200倍以上。中间体水解后(E)-2-己烯醛的最终产率保持在72%。",
       "model": "公开来源摘要",
-      "tldr": "阅读时区分每级功能、级间衔接和系统总体效率。"
+      "tldr": "作为自热 Prins 型反应的一个例子，报道了采用两级微反应器系统的 (E)-2-己烯醛中间体的流动合成方法。 中间体水解后(E)-2-己烯醛的最终产率保持在72%。",
+      "problem": "作为自热 Prins 型反应的一个例子，报道了采用两级微反应器系统的 (E)-2-己烯醛中间体的流动合成方法。",
+      "method": "连续流技术不仅克服了间歇式反应效率低的问题，而且满足了高选择性和反应物消耗较少的需求。 微混合器和覆盖有厚隔热材料的反应管的温度监测仪提供了生成己烯醛中间体和副产物的表观反应焓为-112 kJ·mol -1 。",
+      "result": "中间体水解后(E)-2-己烯醛的最终产率保持在72%。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:57"
     },
     "project": {
       "kind": "paper",
@@ -25070,7 +25230,7 @@
     "fetched_date": "2026-12-14",
     "col": "topic",
     "title": "Kinetics determination of fast exothermic reactions with infrared thermography in a microreactor",
-    "sum": "聚焦“微反应器中快速放热反应的红外热成像测量”，来自 Journal of Flow Chemistry。",
+    "sum": "在本文中，开发了一种与红外热成像集成的微系统来测量快速放热反应的动力学。 图像分析技术可以以更高的效率提供更可靠、更准确的结果。",
     "full_text": "In this paper, a microsystem integrated with infrared thermography is developed to measure the kinetics of fast exothermic reactions. The hydrolysis of ethyl acetate is chosen as the model reaction to verify the technique. The activation energy of this reaction is successfully obtained, which agrees well with the literature value. Except for the general method of collecting data from several typical points of the infrared radiation (IR) picture, a strategy called image analysis is applied to obtain the temperature profiles along the reactor by collecting data from the whole IR picture. With the image analysis, this system can generate time-series kinetic data in a single experiment, which is usually challenging for a continuous flow system. The reaction enthalpy of classic neutralization reaction and kinetic parameter of hydrolysis are determined again using the image analysis, showing fewer deviations from literature values. The image analysis technique could provide much more reliable and accurate results with higher efficiency.",
     "nature": "线索",
     "verify": "warn",
@@ -25100,10 +25260,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "微反应器中快速放热反应的红外热成像测量",
-      "card_summary": "聚焦“微反应器中快速放热反应的红外热成像测量”，来自 Journal of Flow Chemistry。",
-      "abstract_zh": "适合查看温度测量位置与动力学数据的关联。",
+      "card_summary": "在本文中，开发了一种与红外热成像集成的微系统来测量快速放热反应的动力学。 图像分析技术可以以更高的效率提供更可靠、更准确的结果。",
+      "abstract_zh": "在本文中，开发了一种与红外热成像集成的微系统来测量快速放热反应的动力学。选择乙酸乙酯的水解作为模型反应来验证该技术。成功获得了该反应的活化能，与文献值吻合较好。除了从红外辐射 (IR) 图片的几个典型点收集数据的一般方法外，还应用一种称为图像分析的策略，通过从整个 IR 图片收集数据来获得沿反应器的温度分布。通过图像分析，该系统可以在单个实验中生成时间序列动力学数据，这对于连续流系统通常是具有挑战性的。利用图像分析再次确定了经典中和反应的反应焓和水解动力学参数，与文献值的偏差较小。图像分析技术可以以更高的效率提供更可靠、更准确的结果。",
       "model": "公开来源摘要",
-      "tldr": "聚焦“微反应器中快速放热反应的红外热成像测量”，来自 Journal of Flow Chemistry。"
+      "tldr": "在本文中，开发了一种与红外热成像集成的微系统来测量快速放热反应的动力学。 图像分析技术可以以更高的效率提供更可靠、更准确的结果。",
+      "problem": "在本文中，开发了一种与红外热成像集成的微系统来测量快速放热反应的动力学。",
+      "method": "选择乙酸乙酯的水解作为模型反应来验证该技术。 成功获得了该反应的活化能，与文献值吻合较好。",
+      "result": "图像分析技术可以以更高的效率提供更可靠、更准确的结果。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:16:59"
     },
     "project": {
       "kind": "paper",
@@ -25337,7 +25502,7 @@
     "fetched_date": "2026-12-14",
     "col": "topic",
     "title": "Trojan‐Horse‐Like Stimuli‐Responsive Microcapsules",
-    "sum": "聚焦“刺激响应型微胶囊的嵌套结构设计”，来自 Advanced Science。",
+    "sum": "多隔室微胶囊的每个隔室均由独特的刺激响应外壳保护，可实现多功能受控释放，是开发新一代微载体的迫切需要。 所提出的微胶囊为开发用于多样化、高效应用的新一代微载体提供了新颖的先进候选材料。",
     "full_text": "Multicompartment microcapsules, with each compartment protected by a distinct stimuli-responsive shell for versatile controlled release, are highly desired for developing new-generation microcarriers. Although many multicompartmental microcapsules have been created, most cannot combine different release styles to achieve flexible programmed sequential release. Here, one-step template synthesis of controllable Trojan-horse-like stimuli-responsive microcapsules is reported with capsule-in-capsule structures from microfluidic quadruple emulsions for diverse programmed sequential release. The nested inner and outer capsule compartments can separately encapsulate different contents, while their two stimuli-responsive hydrogel shells can individually control the content release from each capsule compartment for versatile sequential release. This is demonstrated by using three types of Trojan-horse-like stimuli-responsive microcapsules, with different combinations of release styles for flexible programmed sequential release. The proposed microcapsules provide novel advanced candidates for developing new-generation microcarriers for diverse, efficient applications.",
     "nature": "线索",
     "verify": "warn",
@@ -25369,10 +25534,15 @@
     "source_type": "crossref",
     "ai": {
       "title_zh": "刺激响应型微胶囊的嵌套结构设计",
-      "card_summary": "聚焦“刺激响应型**微胶囊**的嵌套结构设计”，来自 Advanced Science。",
-      "abstract_zh": "从结构示意、响应条件和释放证据三方面阅读。",
+      "card_summary": "多隔室**微胶囊**的每个隔室均由独特的刺激响应外壳保护，可实现多功能受控释放，是开发新一代微载体的迫切需要。 所提出的微胶囊为开发用于多样化、高效应用的新一代微载体提供了新颖的先进候选材料。",
+      "abstract_zh": "多隔室微胶囊的每个隔室均由独特的刺激响应外壳保护，可实现多功能受控释放，是开发新一代微载体的迫切需要。尽管已经创建了许多多室微胶囊，但大多数不能结合不同的释放方式来实现灵活的程序化顺序释放。在这里，报道了可控特洛伊木马样刺激响应微胶囊的一步模板合成，其具有来自微流体四重乳液的胶囊包胶囊结构，用于多种程序顺序释放。嵌套的内部和外部胶囊隔室可以分别封装不同的内容物，而它们的两个刺激响应水凝胶壳可以单独控制每个胶囊隔室的内容物释放，以实现多功能的顺序释放。这是通过使用三种类型的特洛伊木马样刺激响应微胶囊以及不同的释放方式组合来实现灵活的程序化顺序释放来证明的。所提出的微胶囊为开发用于多样化、高效应用的新一代微载体提供了新颖的先进候选材料。",
       "model": "公开来源摘要",
-      "tldr": "聚焦“刺激响应型微胶囊的嵌套结构设计”，来自 Advanced Science。"
+      "tldr": "多隔室微胶囊的每个隔室均由独特的刺激响应外壳保护，可实现多功能受控释放，是开发新一代微载体的迫切需要。 所提出的微胶囊为开发用于多样化、高效应用的新一代微载体提供了新颖的先进候选材料。",
+      "problem": "多隔室微胶囊的每个隔室均由独特的刺激响应外壳保护，可实现多功能受控释放，是开发新一代微载体的迫切需要。",
+      "method": "尽管已经创建了许多多室微胶囊，但大多数不能结合不同的释放方式来实现灵活的程序化顺序释放。 在这里，报道了可控特洛伊木马样刺激响应微胶囊的一步模板合成，其具有来自微流体四重乳液的胶囊包胶囊结构，用于多种程序顺序释放。",
+      "result": "所提出的微胶囊为开发用于多样化、高效应用的新一代微载体提供了新颖的先进候选材料。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-15T11:17:01"
     },
     "project": {
       "kind": "paper",
