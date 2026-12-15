@@ -8,8 +8,8 @@ import urllib.parse as url
 import xml.etree.ElementTree as ET
 
 CN = dt.timezone(dt.timedelta(hours=8))
-TOPIC = re.compile(r'微流控|器官芯片|液滴微流控|微液滴|微全流控|微通道反应|微反应|微球制备|微球材料|光电微球|超低阿尔法微球|单分散微球|导电微球|导电金球|各向异性导电膜|间隔物微球|聚苯乙烯微球|二氧化硅微球|微胶囊|相变微囊|灭火微囊|金属有机框架|金属有机骨架|MOFs?材料|\bMOFs?\b', re.I)
-BID = re.compile(r'招标|采购|磋商|询价|竞价|中标|中选|比选|成交|更正|终止|废标|流标|失败公告|遴选')
+TOPIC = re.compile(r'微流控|器官芯片|液滴微流控|微液滴|微全流控|微通道反应|微反应|微球制备|微球材料|光电微球|超低阿尔法微球|球形硅微粉|单分散微球|导电微球|导电金球|各向异性导电膜|间隔物微球|聚苯乙烯微球|二氧化硅微球|微胶囊|相变微囊|灭火微囊|全氟己酮|FK-5-1-12|储能消防|金属有机框架|金属有机骨架|MOFs?材料|UiO-66|ZIF-8|\bMOFs?\b', re.I)
+BID = re.compile(r'采购意向|预采购|公开招标|竞争性磋商|竞争性谈判|招标|采购|磋商|询价|竞价|中标|中选|比选|成交|更正|终止|废标|流标|失败公告|遴选')
 APPLICATION = re.compile(r'量产|产业化|投产|生产线|商业化|落地|中试|规模化|供应链|应用于|设备应用|签约|国产化|灭火|热管理|试生产|交付|获批上市|导入客户|国产替代|客户验证|商业供货')
 SKIP = re.compile(r'市场规模|趋势报告|市场展望|论坛|展会预告|手帕|文创|活动预告|综述|招商加盟|培训班|报告会')
 LISTS = [
@@ -105,7 +105,7 @@ def news(raw,today,kind="industry"):
         link=row.findtext('link') or ''
         if not link.startswith('https://news.google.com/') or not TOPIC.search(title):
             continue
-        category = 'funding' if FUNDING.search(title) else 'patent' if PATENT.search(title) else 'industry' if APPLICATION.search(title) else None
+        category = 'bid' if BID.search(title) else 'funding' if FUNDING.search(title) else 'patent' if PATENT.search(title) else 'industry' if APPLICATION.search(title) else None
         if SKIP.search(title) or category != kind:
             continue
         try:

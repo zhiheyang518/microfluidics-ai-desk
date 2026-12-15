@@ -109,11 +109,13 @@ class DeskHandler(SimpleHTTPRequestHandler):
                 items = fetcher.load_items()
                 meta = fetcher.load_meta()
                 companies = fetcher.load_companies()
+                events = fetcher.load_events()
             self._send_json({
                 "ok": True,
                 "items": items,
                 "meta": meta,
                 "companies": companies,
+                "events": events,
                 "config": sanitize_config_for_ui(cfg),
             })
             return

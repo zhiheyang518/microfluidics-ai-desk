@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>AI + 微流控 信息咨询台订阅源</title>
-    <dateCreated>Tue, 15 Dec 2026 05:25:13 GMT</dateCreated>
+    <dateCreated>Tue, 15 Dec 2026 07:01:14 GMT</dateCreated>
   </head>
   <body>
     <outline text="微流控企业与产品动态" title="微流控企业与产品动态">
@@ -39,6 +39,10 @@
     </outline>
     <outline text="预印本" title="预印本">
       <outline type="rss" text="arXiv Fluid Dynamics" title="arXiv Fluid Dynamics" xmlUrl="https://rss.arxiv.org/rss/physics.flu-dyn"/>
+    </outline>
+    <outline text="招采提前预警" title="招采提前预警">
+      <outline type="rss" text="储能消防与全氟己酮招采动态（中文）" title="储能消防与全氟己酮招采动态（中文）" xmlUrl="https://www.bing.com/news/search?q=%E5%85%A8%E6%B0%9F%E5%B7%B1%E9%85%AE+%E6%8B%9B%E6%A0%87&amp;format=rss"/>
+      <outline type="rss" text="MOF与微球设备招采动态（中文）" title="MOF与微球设备招采动态（中文）" xmlUrl="https://www.bing.com/news/search?q=%E9%87%91%E5%B1%9E%E6%9C%89%E6%9C%BA%E6%A1%86%E6%9E%B6+%E9%87%87%E8%B4%AD+%E6%8B%9B%E6%A0%87&amp;format=rss"/>
     </outline>
   </body>
 </opml>

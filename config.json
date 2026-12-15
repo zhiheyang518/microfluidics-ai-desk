@@ -600,6 +600,26 @@
         "tags": ["arXiv", "AI4S"],
         "max_items": 6,
         "fetch_fulltext": false
+      },
+      {
+        "name": "储能消防与全氟己酮招采动态（中文）",
+        "url": "https://www.bing.com/news/search?q=%E5%85%A8%E6%B0%9F%E5%B7%B1%E9%85%AE+%E6%8B%9B%E6%A0%87&format=rss",
+        "col": "company",
+        "category": "招采提前预警",
+        "keywords": ["招标", "采购", "中标", "磋商", "询价", "意向", "预采购"],
+        "tags": ["项目追踪", "采购招标", "微胶囊", "全氟己酮"],
+        "max_items": 8,
+        "fetch_fulltext": true
+      },
+      {
+        "name": "MOF与微球设备招采动态（中文）",
+        "url": "https://www.bing.com/news/search?q=%E9%87%91%E5%B1%9E%E6%9C%89%E6%9C%BA%E6%A1%86%E6%9E%B6+%E9%87%87%E8%B4%AD+%E6%8B%9B%E6%A0%87&format=rss",
+        "col": "company",
+        "category": "招采提前预警",
+        "keywords": ["招标", "采购", "中标", "磋商", "询价", "意向", "预采购"],
+        "tags": ["项目追踪", "采购招标", "MOF"],
+        "max_items": 6,
+        "fetch_fulltext": true
       }
     ]
   },

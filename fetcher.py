@@ -52,6 +52,7 @@ ITEMS_BODIES_JSON = DATA_DIR / "items-bodies.json"
 ITEMS_JS = DATA_DIR / "items.js"
 META_JSON = DATA_DIR / "meta.json"
 COMPANIES_JSON = DATA_DIR / "companies.json"
+EVENTS_JSON = DATA_DIR / "events.json"
 OPML_PATH = DATA_DIR / "feeds.opml"
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) ResearchInfoDesk/2.0 Safari/537.36"
@@ -2721,9 +2722,21 @@ def save_companies(companies: list[dict]) -> None:
     COMPANIES_JSON.write_text(json.dumps(companies, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def load_events() -> list[dict]:
+    if EVENTS_JSON.exists():
+        try:
+            data = json.loads(EVENTS_JSON.read_text(encoding="utf-8"))
+            if isinstance(data, list):
+                return data
+        except Exception:
+            pass
+    return []
+
+
 def save_all_data(items: list[dict], meta: dict, cfg: dict) -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     companies = load_companies()
+    events = load_events()
     ITEMS_JSON.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
     META_JSON.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     OPML_PATH.write_text(generate_opml(cfg), encoding="utf-8")
@@ -2759,8 +2772,8 @@ def save_all_data(items: list[dict], meta: dict, cfg: dict) -> None:
         json.dumps(bodies, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
-    # 同步生成 JS 包装文件，确保直接双击 index.html (file://) 时无 CORS 限制也能加载真实数据与企业库
-    js_payload = json.dumps({"items": items, "meta": meta, "companies": companies}, ensure_ascii=False)
+    # 同步生成 JS 包装文件，确保直接双击 index.html (file://) 时无 CORS 限制也能加载真实数据、企业库与会议日历
+    js_payload = json.dumps({"items": items, "meta": meta, "companies": companies, "events": events}, ensure_ascii=False)
     ITEMS_JS.write_text(f"window.__DESK_DATA__ = {js_payload};\n", encoding="utf-8")
 
 
@@ -3066,6 +3079,14 @@ def _enrich_single_project_item(it: dict) -> bool:
                     m_amt = re.search(r"(?:中标|成交|预算)(?:总)?金额[：:\s]+([^\n；;，,]{2,26})", ft)
                     m_num = re.search(r"项目编号[：:\s]+([A-Za-z0-9\-_]{6,42})", ft)
                     m_gov = re.search(r"(https?://(?:www\.)?ccgp(?:-[a-z]+)?\.gov\.cn/[^\s<>\"']+)", ft)
+                    m_dl = re.search(
+                        r"(?:投标|响应文件提交|递交|报价|开标)(?:截止)?时间[：:\s]*(\d{4})\s*[-年/.]\s*(\d{1,2})\s*[-月/.]\s*(\d{1,2})(?:日)?(?:\s*(\d{1,2}:\d{2}))?",
+                        ft,
+                    )
+                    m_fe = re.search(
+                        r"(?:获取|领取)(?:招标|采购|磋商)?文件(?:截止)?时间[：:\s]*(?:[^0-9\n]{0,18})?(\d{4})\s*[-年/.]\s*(\d{1,2})\s*[-月/.]\s*(\d{1,2})",
+                        ft,
+                    )
                     if m_sup and not proj.get("supplier"):
                         proj["supplier"] = m_sup.group(1).strip()
                     if m_buy and not proj.get("buyer"):
@@ -3076,6 +3097,13 @@ def _enrich_single_project_item(it: dict) -> bool:
                         proj["number"] = m_num.group(1).strip()
                     if m_gov and not proj.get("primary"):
                         proj["primary"] = m_gov.group(1).strip()
+                    if m_dl and not proj.get("deadline"):
+                        dl_s = f"{m_dl.group(1)}-{int(m_dl.group(2)):02d}-{int(m_dl.group(3)):02d}"
+                        if m_dl.group(4):
+                            dl_s += f" {m_dl.group(4)}"
+                        proj["deadline"] = dl_s
+                    if m_fe and not proj.get("fileEnd"):
+                        proj["fileEnd"] = f"{m_fe.group(1)}-{int(m_fe.group(2)):02d}-{int(m_fe.group(3)):02d}"
                 changed = True
         elif "news.google.com" in url:
             ft, real_u = _resolve_gnews_via_bing(it.get("title") or "")
