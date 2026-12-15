@@ -141,8 +141,16 @@ class DeskHandler(SimpleHTTPRequestHandler):
             self.send_error(HTTPStatus.FORBIDDEN, "Forbidden")
             return
 
-        if path in ("/", ""):
-            self.path = "/index.html"
+        if path in ("/", "", "/index.html"):
+            page = (ROOT / "index.html").read_bytes().replace(
+                b'<head>', b'<head><meta name="desk-live" content="1">', 1)
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Content-Length", str(len(page)))
+            self.end_headers()
+            self.wfile.write(page)
+            return
         super().do_GET()
 
     def do_POST(self) -> None:

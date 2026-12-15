@@ -1,5 +1,6 @@
 """公开项目来源。只解析列表中的公开元数据，正文不镜像。"""
 import datetime as dt
+import alerts
 import email.utils
 import gzip
 import html
@@ -131,7 +132,7 @@ def make_item(record,stable_id,now,extra=None):
                 ai={'title_zh':title,'card_summary':note,'abstract_zh':note,'model':'公开来源摘要'},
                 project=meta,created=stamp,updated=stamp)
 
-def collect(get,stable_id,excluded):
+def collect(get,stable_id,excluded,previous=()):
     now=dt.datetime.now(CN)
     today=now.date()
     items,logs=[],[]
@@ -154,6 +155,11 @@ def collect(get,stable_id,excluded):
             if getattr(exc,'code',None):
                 log['error']='高校地域限制（483，国内网络可同步）' if exc.code==483 else ('请求未成功（%s）'%exc.code)
         logs.append(log)
+    hits, log = alerts.energy(get, unpack, today, excluded, previous)
+    logs.append(log)
+    for record, meta in hits:
+        items.append(make_item(record, stable_id, now, meta))
+        seen.add(re.sub(r'\W+', '', record[1]).lower())
     for source in LISTS:
         collect_one(source[0],source[1],lambda raw:listing(raw,source,today))
     for kind,q in [('industry',term) for term in NEWS]+EXTRA_NEWS:

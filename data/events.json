@@ -11,13 +11,14 @@
     "kind": "学术会议",
     "priority": "高",
     "focus": "MOF/COF/HOF 晶态多孔材料合成、气体吸附分离、能源催化与产业应用，适合提前对接国内 MOF 课题组与产业转化团队",
-    "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E9%87%91%E5%B1%9E%E6%9C%89%E6%9C%BA%E6%A1%86%E6%9E%B6%E4%B8%8E%E6%99%B6%E6%80%81%E5%A4%9A%E5%AD%94%E6%9D%90%E6%96%99%E5%89%8D%E6%B2%BF%E5%AD%A6%E6%9C%AF%E7%A0%94%E8%AE%A8%E4%BC%9A",
-    "source": "公开学术会议通知（请以主办方最新日程为准）"
+    "url": "",
+    "source": "待核实",
+    "pending": "未查到主办方本届日程"
   },
   {
     "id": "ev_esie_2027",
     "name": "ESIE 2027 第十五届储能国际峰会暨展览会",
-    "start_date": "2027-03-17",
+    "start_date": "2027-03-16",
     "end_date": "2027-03-19",
     "city": "北京 · 首都国际会展中心",
     "topics": [
@@ -25,9 +26,10 @@
     ],
     "kind": "行业展会",
     "priority": "高",
-    "focus": "中国储能产业顶级展会，集结储能系统集成商、电池厂及全氟己酮/Pack级主动消防安全厂商，是灭火微胶囊对接核心窗口",
-    "url": "https://www.esie-expo.cn/",
-    "source": "ESIE 公开官网"
+    "focus": "峰会 3 月 16–19 日，展览 3 月 17–19 日。提前筛选储能系统集成商与消防展商，预约技术交流。",
+    "url": "https://esiexpo.org/",
+    "source": "ESIE 公开官网",
+    "checked": "2026-12-15"
   },
   {
     "id": "ev_semicon_2027",
@@ -42,8 +44,9 @@
     "kind": "行业展会",
     "priority": "高",
     "focus": "半导体先进封装材料大展，覆盖低 α 球形二氧化硅（EMC 封装填料）、导电粒子/ACF 互连材料与日系龙头展商",
-    "url": "https://www.semiconchina.org/",
-    "source": "SEMICON China 官网"
+    "url": "https://www.semiconchina.org/zh/1",
+    "source": "SEMICON China 官网",
+    "checked": "2026-12-15"
   },
   {
     "id": "ev_cies_2027",
@@ -58,7 +61,8 @@
     "priority": "高",
     "focus": "聚焦电化学储能电站安全标准、热失控预警与灭火方案（全氟己酮/微囊阻燃），华东储能与消防厂商密集参会",
     "url": "https://www.energystorageexpo.cn/",
-    "source": "CIES 公开日程"
+    "source": "待核实",
+    "pending": "会议与展览场地待分别确认"
   },
   {
     "id": "ev_cite_2027",
@@ -74,11 +78,28 @@
     "priority": "中",
     "focus": "覆盖新型显示、电子元器件与封装材料产业链，适合对接显示驱动芯片绑定（ACF/导电微球）与电子填料下游客户",
     "url": "https://www.citeexpo.com/",
-    "source": "CITE 公开官网"
+    "source": "待核实",
+    "pending": "展期待主办方确认"
+  },
+  {
+    "id": "ev_cibf_2027",
+    "name": "CIBF 2027 第十九届深圳国际电池技术交流会暨展览会",
+    "start_date": "2027-05-12",
+    "end_date": "2027-05-14",
+    "city": "广东 · 深圳国际会展中心",
+    "topics": [
+      "cap"
+    ],
+    "kind": "行业展会",
+    "priority": "高",
+    "focus": "提前查看电芯、储能系统和安全防护展商名单，预约电池热失控防护材料的需求交流。",
+    "url": "https://www.cibf.org.cn/",
+    "source": "中国化学与物理电源行业协会",
+    "checked": "2026-12-15"
   },
   {
     "id": "ev_snec_es_2027",
-    "name": "SNEC ES+ 2027 第二十届国际储能和电池技术及装备大会暨展览会",
+    "name": "SNEC PV&ES 2027 第二十届国际光伏储能大会暨展览会",
     "start_date": "2027-06-02",
     "end_date": "2027-06-04",
     "city": "上海 · 国家会展中心（虹桥）",
@@ -88,8 +109,9 @@
     "kind": "行业展会",
     "priority": "高",
     "focus": "全球超大规模光储与电池装备展，储能安全与消防系统专区云集头部电池/集成商，适合灭火与相变微胶囊需求调研",
-    "url": "https://www.snec.org.cn/",
-    "source": "SNEC 公开官网"
+    "url": "https://pv.snec.org.cn/channel/about_snec1?locale=zh-CN",
+    "source": "主办方展览概况",
+    "checked": "2026-12-15"
   },
   {
     "id": "ev_grc_mf_2027",
@@ -105,7 +127,8 @@
     "priority": "中",
     "focus": "聚焦液滴微流控、多相流、微颗粒/微胶囊制备基础与转化前沿（同期 6/5-6/6 举办青年学者 GRS 研讨会）",
     "url": "https://www.grc.org/physics-and-chemistry-of-microfluidics-conference/2027/",
-    "source": "GRC 官网"
+    "source": "GRC 官网",
+    "checked": "2026-12-15"
   },
   {
     "id": "ev_bj_fire_2027",
@@ -119,8 +142,9 @@
     "kind": "专业展会",
     "priority": "高",
     "focus": "垂直消防应急装备展，重点覆盖新能源储能消防、全氟己酮自动灭火装置及新型环保灭火药剂",
-    "url": "https://www.baidu.com/s?wd=2027%E4%B8%AD%E5%9B%BD%E5%8C%97%E4%BA%AC%E5%9B%BD%E9%99%85%E6%B6%88%E9%98%B2%E6%8A%80%E6%9C%AF%E4%B8%8E%E8%AE%BE%E5%A4%87%E5%B1%95%E8%A7%88%E4%BC%9A",
-    "source": "公开会展日程"
+    "url": "",
+    "source": "待核实",
+    "pending": "缺主办方直链"
   },
   {
     "id": "ev_euromof_2027",
@@ -135,7 +159,8 @@
     "priority": "高",
     "focus": "全球 700–1000 位 MOF 学术与工业界专家齐聚，聚焦 MOF 规模化合成、成型工艺与气体分离商业化进展",
     "url": "https://dechema.de/en/EuroMOF2027.html",
-    "source": "DECHEMA 公开日程"
+    "source": "DECHEMA 公开日程",
+    "checked": "2026-12-15"
   },
   {
     "id": "ev_ipb_2027",
@@ -151,8 +176,9 @@
     "kind": "专业展会",
     "priority": "高",
     "focus": "德国 POWTECH 中国子展，国内粉体与微球颗粒制备、分级、干燥及粒径表征仪器核心展会，直接关联硅球与功能微球",
-    "url": "https://www.ipbexpo.com/",
-    "source": "IPB 官网"
+    "url": "https://www.ipbexpo.com/exhibition/about",
+    "source": "IPB 官网",
+    "checked": "2026-12-15"
   },
   {
     "id": "ev_chinafire_2027",
@@ -167,11 +193,12 @@
     "priority": "高",
     "focus": "中国消防协会主办、亚洲规模最大消防展，涵盖储能消防、气体/微囊灭火系统与全国核心消防集成商",
     "url": "https://www.fireexpo.cn/",
-    "source": "中国消防协会公开日程"
+    "source": "待核实",
+    "pending": "届次及场地待核实"
   },
   {
     "id": "ev_ctouch_film_2027",
-    "name": "2027 深圳国际全触与显示展 & 国际薄膜与胶带展（Film & Tape Expo）",
+    "name": "2027 深圳国际薄膜与胶带展",
     "start_date": "2027-10-27",
     "end_date": "2027-10-29",
     "city": "广东 · 深圳国际会展中心（宝安新馆）",
@@ -183,7 +210,8 @@
     "priority": "高",
     "focus": "新型显示面板与功能薄膜/胶粘带核心大展，直接聚集各向异性导电膜（ACF）、导电微球、液晶间隔物微球上下游厂商",
     "url": "https://www.film-expo.com/",
-    "source": "Film & Tape Expo 官网"
+    "source": "Film & Tape Expo 官网",
+    "checked": "2026-12-15"
   },
   {
     "id": "ev_microtas_2027",
@@ -199,7 +227,8 @@
     "priority": "中",
     "focus": "全球微流控与 Lab-on-a-Chip 领域最具影响力年度学术会议",
     "url": "https://www.microtas2027.org/",
-    "source": "MicroTAS 官网"
+    "source": "MicroTAS 官网",
+    "checked": "2026-12-15"
   },
   {
     "id": "ev_mf_sz_2027",
@@ -215,6 +244,7 @@
     "priority": "中",
     "focus": "聚焦国内微流控芯片量产、液滴微球制备、单细胞及仪器产业化应用",
     "url": "https://www.microcontrol-expo.cn/",
-    "source": "公开论坛日程"
+    "source": "待核实",
+    "pending": "同名论坛届次与年份待确认"
   }
 ]

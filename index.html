@@ -546,7 +546,7 @@ body.ai-open .lg-dock{opacity:0;pointer-events:none;transform:translate(-50%,16p
 /* 近期动态与招采行动置顶看板 */
 .pj-pulse{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:16px}
 .pj-pulse-col{padding:13px 15px;border-radius:16px;background:var(--glass-strong);backdrop-filter:blur(24px) saturate(190%);-webkit-backdrop-filter:blur(24px) saturate(190%);border:1px solid var(--glass-border);box-shadow:var(--shadow-card);display:flex;flex-direction:column;gap:8px;min-width:0}
-.pj-pulse-hd{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:12px;font-weight:720;color:var(--ink)}
+.pj-pulse-hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;font-size:12px;font-weight:720;color:var(--ink)}
 .pj-pulse-hd .tag{display:inline-flex;align-items:center;gap:5px}
 .pj-pulse-hd .tag i{width:7px;height:7px;border-radius:50%;display:inline-block}
 .pj-pulse-hd .more{border:0;background:none;color:var(--accent);font-size:11.2px;font-weight:600;cursor:pointer;padding:0}
@@ -1253,7 +1253,7 @@ async function ensureBodiesLoaded(rerender=false){
 
 async function boot(){
   if(location.protocol.startsWith('http')){
-    try{
+    if(document.querySelector('meta[name=desk-live]'))try{
       const r=await fetch('/api/data',{cache:'no-store'});
       if(r.ok){const d=await r.json();if(d.ok){S.live=true;S.items=(d.items||[]).map(normItem);S.meta=d.meta||{};S.companies=d.companies||[];S.events=d.events||[];S.config=d.config||{};S._bodiesLoaded=true;return;}}
     }catch(e){}
@@ -1525,7 +1525,7 @@ const projectTopics={
   all:['全部方向',''],
   mof:['金属有机框架','MOF, 金属有机框架, 金属有机骨架, metal-organic framework, metal organic framework, UiO-66, MOF-801, MOF-74, MIL-53, MIL-101, HKUST-1, ZIF-8, 时空产率, space-time yield'],
   ps:['导电微球','导电微球, 导电金球, 导电粒子, 聚苯乙烯微球, PS微球, PS 微球, conductive particle, 各向异性导电, 异方性导电, anisotropic conductive, polystyrene microsphere, conductive microsphere, 种子溶胀, 积水化学, Sekisui, Resonac, 迪睿合, Dexerials, K10'],
-  cap:['微胶囊','微胶囊, 微囊, 双乳液, 双乳化, microcapsul, double emulsion, phase change capsule, 全氟己酮, FK-5-1-12, Novec 1230, 灭火微囊, 灭火微胶囊, 储能灭火, 热失控, 相变微囊, 触发温度, O/O/W'],
+  cap:['微胶囊','微胶囊, 微囊, 双乳液, 双乳化, microcapsul, double emulsion, phase change capsule, 全氟己酮, FK-5-1-12, Novec 1230, 灭火微囊, 灭火微胶囊, 储能灭火, 储能消防, 热失控, 相变微囊, 触发温度, O/O/W'],
   silica:['二氧化硅微球','二氧化硅微球, 二氧化硅纳米球, 硅胶微球, 间隔物硅球, 硅球, 球形硅微粉, 低阿尔法, 超低α, silica microsphere, silica sphere, silica nanoparticle, silica bead, Stöber, Stober, TEOS, TMOS, SEM粒径统计, Cellpose, OpenCV, scikit-image'],
   beads:['微球材料','超低阿尔法微球, 光电微球, 微球材料, 单分散微球, 微球制备, 聚合物微球, 色谱填料, monodisperse microsphere'],
   equip:['工艺与设备','微通道反应, 微全流控, 器官芯片, 微液滴, 微流控芯片, 微流控组件, 光电微流控, 数字微流控, 微流控器官, 微流控操作, 微流控可视化, 微流控柔性, 微流控流式, 微球制备, 先进微球材料, 微反应, 微混合器, 微流控设备, 微球连续生产, 微球材料中试, 高通量微流控, microreactor, microfluidic production, flow reactor, scale-up']
@@ -1579,7 +1579,7 @@ const projectNorm=s=>String(s).normalize('NFKC').toLowerCase().replace(/[‐‑�
 const splitTerms=s=>[...new Set(String(s).split(/[,，、;；\n]/).map(x=>x.trim()).filter(Boolean))];
 function projectList(counts,opts={}){
   const ignoreSub=!!opts.ignoreSub;
-  const end=Date.parse(today()),start=(opts.days!=null?opts.days:track.days)?end-((opts.days!=null?opts.days:track.days)-1)*864e5:0;
+  const end=Date.parse(cnDay()),start=(opts.days!=null?opts.days:track.days)?end-((opts.days!=null?opts.days:track.days)-1)*864e5:0;
   const wantId=opts.id??track.id,wantKind=opts.kind??track.kind,wantBid=opts.bid??track.bid;
   const rows=[],seen=new Set();
   const groups=Object.keys(projectTopics).filter(id=>id!=='all')
@@ -1617,7 +1617,7 @@ function projectList(counts,opts={}){
     if(seen.has(key))continue;
     seen.add(key);
     const sameTopic=wantId==='all'||topics.includes(wantId);
-    const sameKind=kinds.includes(wantKind)&&(wantKind!==2||wantBid==='all'||bidStatus(it)[0]===wantBid);
+    const sameKind=kinds.includes(wantKind)&&(wantKind!==2||wantBid==='all'||(wantBid==='window'?inBidWindow(it):bidStatus(it)[0]===wantBid));
     if(counts){
       if(sameKind)for(const id of ['all',...topics])counts.ids[id]++;
       if(sameTopic)for(const k of kinds)counts.kinds[k]++;
@@ -1632,7 +1632,7 @@ function projectList(counts,opts={}){
     }
     rows.push({it,hits,kinds,mark,topics});
   }
-  const rank=r=>r.mark==='无关'?-1:wantKind===2&&['check','plan','change'].includes(bidStatus(r.it)[0])?2:0;
+  const rank=r=>r.mark==='无关'?-1:wantKind===2&&['open','check','plan','change'].includes(bidStatus(r.it)[0])?2:0;
   return rows.sort((a,b)=>rank(b)-rank(a)||b.it.date.localeCompare(a.it.date));
 }
 function projectSourceInfo(){
@@ -1640,16 +1640,37 @@ function projectSourceInfo(){
   const errors=logs.filter(r=>r.status!=='ok'),empty=logs.filter(r=>r.status==='ok'&&!r.count).length;
   return logs.length?'项目来源 '+logs.length+' 次查询，空结果 '+empty+' 次，异常 '+errors.length+' 次'+(errors.length?'（'+errors.map(r=>r.source).join('、')+'）':''):'当前快照暂无项目专项抓取日志';
 }
+const cnDay=(now=Date.now())=>new Date(now+28800000).toISOString().slice(0,10);
+function bidTime(value,now){
+  const m=/^(\d{4}-\d\d-\d\d)(?:[ T](\d{1,2}):(\d\d)(?::(\d\d))?)?$/.exec(value||'');
+  if(!m||!Number.isFinite(Date.parse(m[1]))||new Date(m[1]).toISOString().slice(0,10)!==m[1])return null;
+  if(!m[2])return m[1]===cnDay(now)?0:m[1]<cnDay(now)?-1:1;
+  if(+m[2]>23||+m[3]>59||+m[4]>59)return null;
+  return Date.parse(m[1]+'T'+m[2].padStart(2,'0')+':'+m[3]+':'+(m[4]||'00')+'+08:00')<=now?-1:1;
+}
 function bidStatus(it,now=Date.now()){
   const p=it.project||{},t=it.title+' '+zhTitle(it);
-  if(/更正|澄清|变更|延期|补充公告/.test(t))return ['change','更正变更 · 复核原文'];
   if(/终止|流标|废标|撤销|失败公告|取消|暂停/.test(t))return ['closed','终止或流标'];
   if(/中标|中选|成交|结果公告|合同公告/.test(t))return ['result','采购结果 · 非在招'];
+  const end=bidTime(p.deadline,now),file=bidTime(p.fileEnd,now);
+  const old=it.date&&Date.parse(it.date+'T00:00:00+08:00')<now-30*864e5;
+  if(p.reviewChange&&end===-1)return ['closed','变更公告已截止'];
+  if(p.reviewChange||/更正|澄清|变更|延期|补充公告/.test(t))return old?['closed','历史变更']:['change','更正变更 · 复核原文'];
+  if(end===-1)return ['closed','投标已截止'];
+  if(!p.deadline&&old)return ['closed','历史公告'];
   if(/采购意向|征求意见|需求公示|招标预告/.test(t))return ['plan','采购意向 · 待公告'];
-  if(p.deadline&&Date.parse(p.deadline.replace(' ','T')+':00+08:00')<=now)return ['closed','投标已截止'];
-  if(p.fileEnd&&Date.parse(p.fileEnd+'T23:59:59+08:00')<now)return ['closed','文件领取已结束'];
-  if(!p.deadline&&it.date&&Date.parse(it.date+'T00:00:00+08:00')<now-30*864e5)return ['closed','历史公告 · 状态待核'];
-  return ['check','招采线索 · 有效期待核'];
+  if(file===-1)return end===1?['held','仅已领标者 · 请核原文']:['closed','领标已结束'];
+  if(file===0||end===0)return ['check','今日截止时点待核'];
+  if(p.fileStart&&bidTime(p.fileStart,now)!==-1&&!(p.fileStart.length===10&&p.fileStart===cnDay(now)))return ['check','领标开始时间待核'];
+  if(p.checked&&p.checked<cnDay(now-2*864e5))return ['check','公告需重新核验'];
+  if(end===1&&file===1&&p.fileEnd.replace(' ','T')<=p.deadline.replace(' ','T')&&p.origin!=='转载待核'&&p.origin!=='媒体线索')return ['open','领标及投标期限内'];
+  if(end===1)return ['check','领标期限待核'];
+  if(file===1)return ['check','截标时间待核'];
+  return ['check','有效期待核'];
+}
+function inBidWindow(it){
+  const d=daysFromToday(it.project?.deadline);
+  return bidStatus(it)[0]==='open'&&d>=7&&d<=14;
 }
 function projectLabels(it,kinds){
   return kinds.slice(1).map(k=>k===2?bidStatus(it)[1]:projectKinds[k]).join(' / ');
@@ -1814,27 +1835,30 @@ function daysFromToday(isoDate){
   if(!isoDate)return null;
   const m=String(isoDate).match(/(\d{4}-\d{2}-\d{2})/);
   if(!m)return null;
-  const t1=Date.parse(m[1]+'T00:00:00+08:00'),t0=Date.parse(today()+'T00:00:00+08:00');
+  const t1=Date.parse(m[1]+'T00:00:00+08:00'),t0=Date.parse(cnDay()+'T00:00:00+08:00');
   if(!Number.isFinite(t1)||!Number.isFinite(t0))return null;
   return Math.round((t1-t0)/864e5);
 }
 function bidCountdown(it){
-  const dl=it.project?.deadline||it.project?.fileEnd||'';
-  const d=daysFromToday(dl);
-  if(d!=null&&d>=0){
-    const cls=d<=7?'urgent':d<=21?'soon':'ok';
-    return [cls,d===0?'今日截止':`距截止 ${d} 天`,d];
-  }
-  const st=bidStatus(it)[0];
-  if(st==='plan')return ['soon','采购意向·备标',30];
-  if(st==='change')return ['soon','更正变更',25];
-  if(st==='check')return ['ok','有效期待核',45];
-  return null;
+  const [state,label]=bidStatus(it),p=it.project||{};
+  if(['closed','result'].includes(state))return null;
+  if(state==='plan'||state==='change')return ['soon',label,90];
+  const file=daysFromToday(p.fileEnd),end=daysFromToday(p.deadline);
+  const useFile=state!=='held'&&file!=null&&file>=0&&(end==null||file<=end);
+  const d=useFile?file:end;
+  if(d==null||d<0)return ['ok',label,100];
+  return [d<=3?'urgent':d<=14?'soon':'ok',(d===0?'今日':d+' 天后')+(useFile?'领标截止':'截标'),d];
+}
+function bidRows(id){
+  const rows=projectList(null,{id,kind:2,bid:'all',days:0,ignoreSub:true,ignoreSaved:true,ignoreQ:true});
+  return rows.map(r=>({...r,cd:bidCountdown(r.it)})).sort((a,b)=>
+    Number(bidStatus(b.it)[0]==='open')-Number(bidStatus(a.it)[0]==='open')||
+    (a.cd?.[2]??999)-(b.cd?.[2]??999));
 }
 function upcomingEvents(topic='all'){
-  const td=today();
+  const td=cnDay();
   return (S.events||[])
-    .filter(ev=>(ev.end_date||ev.start_date||'')>=td&&(topic==='all'||(ev.topics||[]).includes(topic)))
+    .filter(ev=>!ev.pending&&!ev.dateConflict&&!ev.archived&&(ev.end_date||ev.start_date||'')>=td&&(topic==='all'||(ev.topics||[]).includes(topic)))
     .map(ev=>({...ev,daysLeft:daysFromToday(ev.start_date)}))
     .sort((a,b)=>(a.start_date||'').localeCompare(b.start_date||''));
 }
@@ -1846,58 +1870,110 @@ function targetCompanies(topic='all'){
     .slice()
     .sort((a,b)=>rank(a)-rank(b));
 }
+function csvField(value){
+  const text=String(value??'');
+  return '"'+(/^\s*[=+\-@]/.test(text)?"'":'')+text.replace(/"/g,'""')+'"';
+}
+function exportCalendar(topic,bids=false){
+  const now=Date.now();
+  const stamp=t=>new Date(t).toISOString().replace(/[-:]/g,'').split('.')[0]+'Z';
+  const clean=v=>String(v||'').replace(/\\/g,'\\\\').replace(/[\r\n]+/g,'\\n').replace(/[,;]/g,'\\$&');
+  const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Microfluidics Hub//Alerts//ZH','CALSCALE:GREGORIAN'];
+  const add=(id,title,begin,end,url,desc)=>{
+    const timed=begin.includes(' '),day=begin.slice(0,10);
+    const when=Date.parse(day+'T'+(timed?begin.slice(11,16):'00:00')+':00+08:00');
+    if(!Number.isFinite(when))return;
+    lines.push('BEGIN:VEVENT','UID:'+clean(id)+'@microfluidics-hub','DTSTAMP:'+stamp(now),'SUMMARY:'+clean(title),
+      'DESCRIPTION:'+clean(desc+' '+safeUrl(url)));
+    if(timed)lines.push('DTSTART:'+stamp(when));
+    else lines.push('DTSTART;VALUE=DATE:'+day.replaceAll('-',''),'DTEND;VALUE=DATE:'+cnDay(when+(daysFromToday(end)-daysFromToday(day)+1)*864e5).replaceAll('-',''));
+    for(const n of [14,7,1]){
+      if(when-n*864e5>now)lines.push('BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+clean(title),'TRIGGER:-P'+n+'D','END:VALARM');
+    }
+    lines.push('END:VEVENT');
+  };
+  if(bids){
+    for(const {it} of bidRows(topic)){
+      const state=bidStatus(it)[0],p=it.project||{};
+      if(state!=='open')continue;
+      for(const [key,label] of [['fileEnd','领标截止'],['deadline','投标截止']]){
+        add(it.id+'-'+key,label+' · '+zhTitle(it),p[key],p[key],p.primary||it.url,'北京时间，办理前请核对公告变更。');
+      }
+    }
+  }else{
+    for(const e of upcomingEvents(topic))add(e.id,e.name,e.start_date,e.end_date||e.start_date,e.url,e.city+' · '+e.focus);
+  }
+  if(!lines.includes('BEGIN:VEVENT')){toast('当前方向暂无可导入日历的已核事项',true);return;}
+  lines.push('END:VCALENDAR');
+  const encoder=new TextEncoder();
+  const folded=lines.map(line=>{
+    let out='',n=0;
+    for(const c of line){
+      const size=encoder.encode(c).length;
+      if(n+size>75){out+='\r\n ';n=1;}
+      out+=c;n+=size;
+    }
+    return out;
+  });
+  dl((bids?'备标节点':'会议提醒')+'_'+projectTopics[topic][0]+'.ics',folded.join('\r\n')+'\r\n','text/calendar;charset=utf-8');
+}
+
+
 function exportEventsCsv(topic='all'){
   const list=upcomingEvents(topic);
   if(!list.length){toast('当前方向暂无未来会议',true);return;}
-  const q=s=>'"'+String(s??'').replace(/"/g,'""')+'"';
+  const q=csvField;
   const rows=[['距开幕天数','开始日期','结束日期','会议/展会名称','城市与地点','关联方向','类型','优先级','核心价值与对接建议','官方参考入口'].map(q).join(',')];
   for(const ev of list){
     const tLbl=(ev.topics||[]).map(t=>projectTopics[t]?.[0]||t).join(' / ');
-    rows.push([ev.daysLeft!=null?ev.daysLeft+'天':'—',ev.start_date,ev.end_date||'',ev.name,ev.city,tLbl,ev.kind||'',ev.priority||'',ev.focus||'',ev.url||''].map(q).join(','));
+    rows.push([ev.daysLeft!=null?(ev.daysLeft<=0?'进行中':ev.daysLeft+'天'):'—',ev.start_date,ev.end_date||'',ev.name,ev.city,tLbl,ev.kind||'',ev.priority||'',ev.focus||'',ev.url||''].map(q).join(','));
   }
   dl(`即将召开会议与展会计划_${today()}.csv`,'\uFEFF'+rows.join('\n'),'text/csv;charset=utf-8');
   toast(`已导出 ${list.length} 场即将召开会议/展会 CSV`);
 }
 function exportCompaniesCsv(list,label='全部'){
   if(!list||!list.length){toast('当前没有可导出的企业',true);return;}
-  const q=s=>'"'+String(s??'').replace(/"/g,'""')+'"';
-  const rows=[['企业名称','英文名','对接赛道','地区与定位','核心产品','公开联系电话','公开邮箱/联系入口','官方网站','对接切入点'].map(q).join(',')];
+  const q=csvField;
+  const rows=[['企业名称','英文名','对接赛道','地区与定位','核心产品','公开联系电话','公开邮箱','渠道说明','核验来源','核验日期','官方网站','对接切入点'].map(q).join(',')];
   for(const c of list){
     const prods=(c.products||[]).map(p=>p.name).join('；');
-    rows.push([c.name,c.en_name||'',c.category||'',c.region||'',prods,c.contact?.phone||'见官网',c.contact?.email||'见官网联系页',c.website||'',c.takeaway||c.tagline||''].map(q).join(','));
+    rows.push([c.name,c.en_name||'',c.category||'',c.region||'',prods,c.contact?.phone||'',c.contact?.email||'',c.contact?.note||'待核实',c.contact?.source||'',c.contact?.checked||'',c.website||'',c.takeaway||c.tagline||''].map(q).join(','));
   }
   dl(`目标企业对接名录_${label}_${today()}.csv`,'\uFEFF'+rows.join('\n'),'text/csv;charset=utf-8');
   toast(`已导出 ${list.length} 家企业对接名录 CSV`);
 }
 function renderProjectPulse(){
-  const allProj=projectList(null,{id:'all',kind:0,days:0,ignoreSub:true,ignoreSaved:true,ignoreQ:true});
-  const activeBids=allProj
-    .filter(r=>r.kinds.includes(2)&&['check','plan','change'].includes(bidStatus(r.it)[0]))
-    .map(r=>({...r,cd:bidCountdown(r.it)}))
-    .sort((a,b)=>(a.cd?.[2]??999)-(b.cd?.[2]??999))
-    .slice(0,3);
-  const resBids=allProj.filter(r=>r.kinds.includes(2)&&bidStatus(r.it)[0]==='result').slice(0,2);
+  const bids=bidRows(track.id);
+  const activeBids=bids.filter(r=>r.cd&&bidStatus(r.it)[0]!=='held').slice(0,3);
+  const count=bids.filter(r=>inBidWindow(r.it)).length;
   const evList=upcomingEvents(track.id==='all'?'all':track.id);
-  const evShow=(evList.length?evList:upcomingEvents('all')).slice(0,4);
+  const evShow=evList.slice(0,4);
   const coList=targetCompanies(track.id==='all'?'all':track.id);
-  const coShow=(coList.length?coList:targetCompanies('all')).slice(0,4);
+  const coShow=coList.slice(0,4);
   const rowBtn=(r,sub,cd)=>`<button class="pj-pulse-item" data-act="proj-read" data-id="${esc(r.it.id)}">
     <div style="min-width:0;flex:1"><div class="pt">${esc(zhTitle(r.it))}</div><div class="pm">${esc(sub)}</div></div>
     ${cd?`<span class="ev-cd ${cd[0]}">${esc(cd[1])}</span>`:`<span class="pd">${esc((r.it.date||'').slice(5))}</span>`}
   </button>`;
   return `<section class="pj-pulse" aria-label="应用调研提前预警中心">
     <div class="pj-pulse-col">
-      <div class="pj-pulse-hd"><span class="tag"><i style="background:var(--green)"></i>⏰ 招采提前预警（在招/意向）</span><span style="display:flex;gap:8px"><button class="more" data-act="proj-export-bids">导出备标CSV</button><button class="more" data-act="proj-pulse-bid" data-v="all">全部 →</button></span></div>
+      <div class="pj-pulse-hd"><span class="tag"><i style="background:var(--green)"></i>⏰ 招采提前预警</span><span style="display:flex;gap:8px"><button class="more" data-act="proj-export-bids">备标 CSV</button><button class="more" data-act="proj-pulse-bid" data-v="all">全部 →</button></span></div>
       <div class="pj-pulse-list">
-        ${activeBids.length?activeBids.map(r=>rowBtn(r,`${bidStatus(r.it)[1]} · ${r.it.src}`,r.cd)).join(''):'<div class="muted small" style="padding:4px 2px">当前暂无未截标在招公告，已展示最新中标参考：</div>'+resBids.map(r=>rowBtn(r,[r.it.project?.amount,r.it.project?.supplier,r.it.src].filter(Boolean).join(' · ')||r.it.src,null)).join('')}
+        <div class="pj-quick-pills" style="flex-wrap:wrap">
+          <button data-act="proj-pulse-bid" data-v="window">距截标 7–14 天，可领标 ${count} 条</button>
+          <button data-act="proj-pulse-bid" data-v="held">仅已领标者 ${bids.filter(r=>bidStatus(r.it)[0]==='held').length}</button>
+          <button data-act="proj-bid-ics" title="可领标项目的领标和投标截止节点">备标日历</button>
+          <button data-act="proj-export-allbids">全量 CSV</button>
+        </div>
+        ${activeBids.length?activeBids.map(r=>rowBtn(r,[bidStatus(r.it)[1],r.it.project?.deadline?'截标 '+r.it.project.deadline:'',r.it.src].filter(Boolean).join(' · '),r.cd)).join(''):'<div class="muted small">暂无在招或意向。历史结果请查看全部。</div>'}
         <div style="display:flex;gap:6px;flex-wrap:wrap;padding-top:4px;font-size:11px">
+          <a class="pj-link" href="https://www.chnenergybidding.com.cn/bidweb/001/001002/moreinfo.html" target="_blank" rel="noopener noreferrer">国能 e 招 ↗</a>
           <a class="pj-link" href="https://bulletin.cebpubservice.com/" target="_blank" rel="noopener noreferrer">中国招投标公共服务平台 ↗</a>
           <a class="pj-link" href="https://www.ccgp.gov.cn/" target="_blank" rel="noopener noreferrer">中国政府采购网 ↗</a>
         </div>
       </div>
     </div>
     <div class="pj-pulse-col">
-      <div class="pj-pulse-hd"><span class="tag"><i style="background:var(--accent)"></i>📅 即将召开会议与展会（提前准备）</span><button class="more" data-act="proj-events" data-v="${esc(track.id)}">全部 ${upcomingEvents('all').length} 场 →</button></div>
+      <div class="pj-pulse-hd"><span class="tag"><i style="background:var(--accent)"></i>📅 即将召开会议与展会（提前准备）</span><button class="more" data-act="proj-events" data-v="${esc(track.id)}">查看 ${evList.length} 场 →</button></div>
       <div class="pj-pulse-list">${evShow.length?evShow.map(ev=>{
         const d=ev.daysLeft;const cls=d!=null&&d<=45?'urgent':d!=null&&d<=120?'soon':'ok';
         const tLbl=(ev.topics||[]).map(t=>projectTopics[t]?.[0]||t).slice(0,2).join('·');
@@ -1912,7 +1988,7 @@ function renderProjectPulse(){
       <div class="pj-pulse-list">${coShow.length?coShow.map(c=>`<button class="pj-pulse-item" data-act="open-company" data-id="${esc(c.id)}">
         <div style="min-width:0;flex:1"><div class="pt">${esc(c.name)} <span style="font-weight:400;color:var(--muted)">· ${esc(c.category)}</span></div><div class="pm">${esc(c.contact?.phone?('☎ '+c.contact.phone+(c.contact.email?' · '+c.contact.email:'')):c.tagline)}</div></div>
         <span class="pd">档案→</span>
-      </button>`).join(''):'<div class="muted small">点击查看全部 39 家企业档案</div>'}</div>
+      </button>`).join(''):'<div class="muted small">当前方向暂无企业档案</div>'}</div>
     </div>
   </section>`;
 }
@@ -1925,7 +2001,7 @@ function renderProjects(){
   const logs=(S.meta.sources||[]).filter(r=>r.source?.includes('项目追踪'));
   const okLogs=logs.filter(r=>r.status==='ok').length;
   const lastSync=String(S.meta.project_fetch||S.meta.last_fetch||'').slice(5,16).replace('T',' ');
-  const bidOpts=[['all','全部状态','var(--muted)'],['check','有效期待核','var(--green)'],['plan','采购意向','var(--blue)'],['change','更正变更','var(--amber)'],['result','采购结果','#7c3aed'],['closed','截止与历史','var(--muted-2)']];
+  const bidOpts=[['all','全部状态','var(--muted)'],['window','距截标 7–14 天','var(--green)'],['open','领标期内','var(--green)'],['held','仅已领标者','var(--amber)'],['check','有效期待核','var(--amber)'],['plan','采购意向','var(--blue)'],['change','更正变更','var(--amber)'],['result','采购结果','#7c3aed'],['closed','截止与历史','var(--muted-2)']];
 
   return `<div class="full-scroll"><div class="container proj">
     <header class="pj-hero">
@@ -2346,10 +2422,12 @@ function openToolboxModal(initTab){
 function openEventsModal(initTopic){
   const tid=['all','mof','cap','ps','silica','beads','equip'].includes(initTopic)?initTopic:'all';
   const list=upcomingEvents(tid);
+  const pending=S.events.filter(e=>(e.pending||e.dateConflict)&&e.end_date>=cnDay()&&(tid==='all'||e.topics.includes(tid)));
   const filters=[['all','全部未来场次'],['cap','🔥 灭火微胶囊/储能消防'],['mof','🧪 MOF/多孔材料'],['ps','⚡ PS 导电微球/ACF'],['silica','⚪ 二氧化硅/粉体'],['equip','💧 微流控通用']];
   openModal(`<div class="m-head"><h3>📅 即将召开行业会议与展会预警日历（未来 ${list.length} 场）</h3><button class="ibtn" data-act="close-modal" style="margin-left:auto">${icon('x')}</button></div>
   <div class="m-body">
-    <p class="muted small" style="margin:0 0 10px">专为应用调研提前备展/参会设计：自动过滤已过期场次，按距离开幕天数升序预警（具体日程请以主办方官网最终通知为准）。</p>
+    <p class="muted small" style="margin:0 0 10px">仅对已核日程倒计时。请按主办方最新通知安排出行。</p>
+    ${pending.length?'<details style="margin-bottom:10px"><summary>待核实 '+pending.length+' 场 · 不计入提醒和导出</summary>'+pending.map(e=>'<p>'+esc(e.name)+' · '+esc(e.pending||'日期变更待核')+'</p>').join('')+'</details>':''}
     <div class="tb-tabs">${filters.map(([k,l])=>`<button class="tb-tab ${k===tid?'active':''}" data-act="proj-events" data-v="${k}">${l}</button>`).join('')}</div>
     <div style="overflow:auto;max-height:430px;border:1px solid var(--hairline);border-radius:12px">
       <table class="tb-tbl">
@@ -2370,6 +2448,7 @@ function openEventsModal(initTopic){
     </div>
   </div>
   <div class="m-foot">
+    <button class="btn" data-act="proj-ics" data-v="${esc(tid)}">日历提醒 · 提前 14 / 7 / 1 天</button>
     <button class="btn" data-act="proj-export-events" data-v="${esc(tid)}">📥 导出会议计划 CSV（Excel 直开）</button>
     <button class="btn btn-accent" data-act="close-modal">关闭</button>
   </div>`,'wide');
@@ -2380,7 +2459,7 @@ function openTargetCompaniesModal(initTopic){
   const filters=[['all',`全部 (${(S.companies||[]).length})`],['cap','🔥 灭火微胶囊/储能消防'],['mof','🧪 MOF 产业化'],['ps','⚡ PS 导电微球/ACF'],['silica','⚪ 二氧化硅/封装球硅'],['equip','💧 微流控设备与 AI4S']];
   openModal(`<div class="m-head"><h3>🏢 四大方向目标企业公开对接名录（${list.length} 家）</h3><button class="ibtn" data-act="close-modal" style="margin-left:auto">${icon('x')}</button></div>
   <div class="m-body">
-    <p class="muted small" style="margin:0 0 10px">全部整理自企业官方网站与上市公司公开年报/联系渠道，支持一键导出 Excel/CSV 表用于业务对接（不含未公开私人线索）。</p>
+    <p class="muted small" style="margin:0 0 10px">优先使用有核验日期的公开渠道。投资者关系邮箱仅供信息披露咨询，空白项请到官网复核。</p>
     <div class="tb-tabs">${filters.map(([k,l])=>`<button class="tb-tab ${k===tid?'active':''}" data-act="proj-cos" data-v="${k}">${l}</button>`).join('')}</div>
     <div style="overflow:auto;max-height:430px;border:1px solid var(--hairline);border-radius:12px">
       <table class="tb-tbl">
@@ -2390,8 +2469,8 @@ function openTargetCompaniesModal(initTopic){
           <td style="white-space:nowrap"><span class="pj-hit">${esc(c.category||'')}</span></td>
           <td><div style="font-weight:600;margin-bottom:2px">${esc((c.products||[]).slice(0,2).map(p=>p.name).join('；')||c.tagline)}</div><div class="muted small">${esc((c.takeaway||c.tagline||'').slice(0,85))}</div></td>
           <td style="font-family:var(--mono);white-space:nowrap">${esc(c.contact?.phone||'见官网')}</td>
-          <td style="font-family:var(--mono);font-size:11.2px">${esc(c.contact?.email||'官网联系表单')}</td>
-          <td style="white-space:nowrap">${safeUrl(c.website)?`<a class="pj-link" href="${esc(c.website)}" target="_blank" rel="noopener noreferrer">官网 ↗</a>`:'—'}</td>
+          <td style="font-family:var(--mono);font-size:11.2px">${esc(c.contact?.email||'—')}<div class="muted small">${esc(c.contact?.note||'待核实')} ${safeUrl(c.contact?.source||'')?'<a class="pj-link" target="_blank" rel="noopener noreferrer" href="'+esc(c.contact.source)+'">'+esc(c.contact.checked||'')+' 来源 ↗</a>':''}</div></td>
+          <td style="white-space:nowrap">${safeUrl(c.website)?`<a class="pj-link" href="${esc(c.website)}" target="_blank" rel="noopener noreferrer">${c.id==="yokechem"?"披露页":c.id==="dolomite"?"支持公告":"官网"} ↗</a>`:'—'}</td>
         </tr>`).join(''):'<tr><td colspan="6" class="muted">暂无匹配企业</td></tr>'}</tbody>
       </table>
     </div>
@@ -2406,7 +2485,7 @@ function openK10Modal(){openToolboxModal('ps');}
 function buildTeamBriefMd(topicId){
   const label=projectTopics[topicId]?.[0]||'全部方向';
   const rows=projectList(null,{id:topicId,kind:0,days:0,ignoreSub:true,ignoreSaved:true,ignoreQ:true});
-  const topActive=rows.filter(r=>r.kinds.includes(2)&&['check','plan','change'].includes(bidStatus(r.it)[0])).slice(0,5);
+  const topActive=rows.filter(r=>r.kinds.includes(2)&&['open','check','plan','change'].includes(bidStatus(r.it)[0])).slice(0,5);
   const topRes=rows.filter(r=>r.kinds.includes(2)&&bidStatus(r.it)[0]==='result').slice(0,4);
   const topPats=rows.filter(r=>r.kinds.includes(4)).slice(0,5);
   const topPapers=rows.filter(r=>r.kinds.includes(3)).slice(0,5);
@@ -2503,20 +2582,23 @@ function projectAction(act,id,v){
       copyText(u).then(()=>toast(`已复制「${nm}」专属视图链接，可直接发群试用`));return;
     }
     case 'proj-events':openEventsModal(v||track.id);return;
+    case 'proj-ics':exportCalendar(v||'all');return;
+    case 'proj-bid-ics':exportCalendar(track.id,true);return;
     case 'proj-export-events':exportEventsCsv(v||'all');return;
     case 'proj-cos':openTargetCompaniesModal(v||track.id);return;
     case 'proj-export-cos':{const tid=v||'all';exportCompaniesCsv(targetCompanies(tid),projectTopics[tid]?.[0]||'全部');return;}
+    case 'proj-export-allbids':
     case 'proj-export-bids':{
-      const allB=projectList(null,{id:'all',kind:2,days:0,ignoreSub:true,ignoreSaved:true,ignoreQ:true});
-      if(!allB.length){toast('暂无招采记录',true);return;}
-      const q=s=>'"'+String(s??'').replace(/"/g,'""')+'"';
-      const rows=[['招采状态','倒计时/预警','发布日期','截止日期','公告标题','来源/单位','编号','金额/中标供应商','原文链接'].map(q).join(',')];
-      for(const r of allB){
-        const cd=bidCountdown(r.it);
-        rows.push([bidStatus(r.it)[1],cd?cd[1]:'历史/结果',r.it.date,r.it.project?.deadline||r.it.project?.fileEnd||'',zhTitle(r.it),r.it.project?.buyer||r.it.src,r.it.project?.number||'',[r.it.project?.amount,r.it.project?.supplier].filter(Boolean).join(' / '),r.it.project?.primary||r.it.url||''].map(q).join(','));
+      const all=act==='proj-export-allbids';
+      const list=bidRows(track.id).filter(r=>all||bidStatus(r.it)[0]==='open');
+      if(!list.length){toast('当前方向暂无可领标公告，可导出全量 CSV 核对线索',true);return;}
+      const rows=[['状态','下一节点','7–14 天窗口','领标开始','领标截止','投标截止','发布日期','公告标题','来源/单位','编号','金额/供应商','原文链接']];
+      for(const r of list){
+        const it=r.it,p=it.project||{};
+        rows.push([bidStatus(it)[1],r.cd?.[1]||'',inBidWindow(it)?'是':'',p.fileStart,p.fileEnd,p.deadline,it.date,zhTitle(it),p.buyer||it.src,p.number,[p.amount,p.supplier].filter(Boolean).join(' / '),p.primary||it.url]);
       }
-      dl(`招采备标提前预警清单_${today()}.csv`,'\uFEFF'+rows.join('\n'),'text/csv;charset=utf-8');
-      toast(`已导出 ${allB.length} 条招采备标预警清单 CSV`);return;
+      dl((all?'全部招采':'可领标清单')+'_'+projectTopics[track.id][0]+'_'+cnDay()+'.csv','\uFEFF'+rows.map(row=>row.map(csvField).join(',')).join('\r\n'),'text/csv;charset=utf-8');
+      return;
     }
     case 'proj-read-close':closeModal();S.onlyUnread=false;S.ch='all';S.activeId=id;S.mode='reader';S.projectBack=id;render();return;
     case 'proj-tool':openToolboxModal(v);return;
@@ -2537,7 +2619,8 @@ function projectAction(act,id,v){
       dl(`项目追踪_本机试用反馈_${today()}.csv`,'\uFEFF'+rowsCsv.join('\n'),'text/csv;charset=utf-8');
       toast(`已导出 ${rowsCsv.length-1} 条试用反馈 CSV`);return;
     }
-    case 'proj-pulse-bid':track.id='all';track.sub='all';track.kind=2;track.bid=v||'all';track.days=0;break;
+    case 'proj-focus':
+    case 'proj-pulse-bid':if(act==='proj-focus')track.id='all';track.saved=false;S.q='';$('#q').value='';S.mode='projects';track.sub='all';track.kind=2;track.bid=v||'all';track.days=0;break;
     case 'proj-saved':track.saved=!track.saved;break;
     case 'proj-nonoise':track.noNoise=!track.noNoise;storeProjects();break;
     case 'proj-sources':track.showSources=!track.showSources;break;
@@ -2596,6 +2679,27 @@ function morningScore(it){
   return sc;
 }
 
+function morningAlerts(){
+  const allBids=bidRows('all');
+  const bids=allBids.filter(r=>bidStatus(r.it)[0]==='open');
+  const soon=bids.filter(r=>r.cd&&r.cd[2]<=14);
+  const changes=allBids.filter(r=>bidStatus(r.it)[0]==='change'&&r.it.project?.deadline&&daysFromToday(r.it.project.deadline)<=14);
+  const events=upcomingEvents().filter(e=>e.daysLeft<=14);
+  const next=upcomingEvents().find(e=>e.topics.some(t=>['cap','mof'].includes(t)));
+  return `<section class="editorial-card" style="padding:14px 18px">
+    <strong>未来两周 · 备标与参会</strong>
+    <div class="pj-quick-pills" style="flex-wrap:wrap">
+      <button data-act="proj-focus" data-v="window">距截标 7–14 天可领标 ${bids.filter(r=>inBidWindow(r.it)).length} 条</button>
+      <button data-act="proj-focus" data-v="open">领标期内 ${bids.length} 条</button>
+      <button data-act="proj-events" data-v="all">进行中及两周内开幕 ${events.length} 场</button>
+      <button data-act="proj-cos" data-v="cap">灭火微胶囊企业</button>
+      <button data-act="proj-cos" data-v="mof">MOF 企业</button>
+    </div>
+    ${soon.slice(0,3).map(r=>'<p>'+esc(r.cd[1]+' · '+zhTitle(r.it)+' · 截标 '+r.it.project.deadline)+'</p>').join('')}
+    ${changes.length?'<button class="pj-title" data-act="proj-focus" data-v="change">变更待核 · '+esc(zhTitle(changes[0].it))+' · '+esc(changes[0].it.project.deadline)+'</button>':''}
+    <div class="muted small" style="margin-top:8px">${events.length?events.slice(0,3).map(e=>esc(e.start_date+' · '+e.name)).join('<br>'):next?'下一场储能或 MOF 活动 · '+esc(next.start_date+' '+next.name):'暂未发现近期已核实日程'}</div>
+  </section>`;
+}
 function renderMorning(){
   const all=S.items.filter(i=>matchQ(i,S.q)).sort((a,b)=>morningScore(b)-morningScore(a)||(b.date||'').localeCompare(a.date||'')||(b.updated||0)-(a.updated||0));
   const list=S.morningCat==='all'?all:all.filter(i=>S.morningCat==='ai'?(i.col==='ai'||i.col==='industry'):S.morningCat==='biz'?(i.col==='funding'||i.col==='patent'):i.col===S.morningCat);
@@ -2621,6 +2725,7 @@ function renderMorning(){
         <div class="kpi-num" data-act="ch" data-v="all" title="点击浏览全部收录动态"><strong data-count="${S.items.length}">${S.items.length}</strong><span>收录动态</span></div>
       </div>
     </header>
+    ${morningAlerts()}
     <section class="editorial-card">${renderBriefingBlock(false)}</section>
     <section class="radar-strip">
       <div>
@@ -2689,7 +2794,7 @@ function renderCompanies(){
         <td>${(c.products||[]).slice(0,2).map(p=>`<div>• <strong>${esc(p.name)}</strong></div>`).join('')}</td>
         <td style="font-family:var(--mono);white-space:nowrap">${esc(c.contact?.phone||'见官网')}</td>
         <td style="font-family:var(--mono);font-size:12px">${esc(c.contact?.email||'官网联系页')}</td>
-        <td>${c.website?`<a href="${esc(c.website)}" target="_blank" rel="noopener" data-stop="1">官网 ↗</a>`:'—'}</td>
+        <td>${c.website?`<a href="${esc(c.website)}" target="_blank" rel="noopener" data-stop="1">${c.id==="yokechem"?"披露页":c.id==="dolomite"?"支持公告":"官网"} ↗</a>`:'—'}</td>
       </tr>`).join('')}</tbody></table></div>`:
     `<div class="co-grid">${list.map((c,idx)=>{const news=companyNews(c);return `
       <article class="co-tile spotlight lg-tilt" style="--i:${Math.min(idx,10)}" data-act="open-company" data-id="${esc(c.id)}">
@@ -2702,7 +2807,7 @@ function renderCompanies(){
         ${c.contact?`<div class="co-contact-bar">${c.contact.phone?`<span>☎ ${esc(c.contact.phone)}</span>`:''}${c.contact.email?`<span>✉ ${esc(c.contact.email)}</span>`:''}</div>`:''}
         <div class="co-foot">
           <span>${news.length?`关联动态 <strong style="color:var(--accent)">${news.length}</strong> 条`:'查看完整研判档案'}</span>
-          <span style="display:flex;gap:12px">${c.website?`<a href="${esc(c.website)}" target="_blank" rel="noopener" data-stop="1">官网 ↗</a>`:''}<span style="color:var(--accent);font-weight:600">详情 →</span></span>
+          <span style="display:flex;gap:12px">${c.website?`<a href="${esc(c.website)}" target="_blank" rel="noopener" data-stop="1">${c.id==="yokechem"?"披露页":c.id==="dolomite"?"支持公告":"官网"} ↗</a>`:''}<span style="color:var(--accent);font-weight:600">详情 →</span></span>
         </div>
       </article>`;}).join('')}</div>`}
   </div></div>`;
@@ -2857,7 +2962,7 @@ function openCompanyModal(id){
   openModal(`
     <div class="m-head">
       <h3>${esc(c.name)} <span class="muted small" style="font-weight:400">${esc(c.en_name||'')} · ${esc(c.region)}</span></h3>
-      <div style="margin-left:auto;display:flex;gap:8px">${c.website?`<a class="btn btn-sm btn-accent" href="${esc(c.website)}" target="_blank" rel="noopener">官网 ↗</a>`:''}<button class="ibtn" data-act="close-modal">${icon('x')}</button></div>
+      <div style="margin-left:auto;display:flex;gap:8px">${c.website?`<a class="btn btn-sm btn-accent" href="${esc(c.website)}" target="_blank" rel="noopener">${c.id==="yokechem"?"披露页":c.id==="dolomite"?"支持公告":"官网"} ↗</a>`:''}<button class="ibtn" data-act="close-modal">${icon('x')}</button></div>
     </div>
     <div class="m-body">
       <p style="font-size:15px;line-height:1.75;margin:0 0 14px">${esc(c.tagline)}</p>

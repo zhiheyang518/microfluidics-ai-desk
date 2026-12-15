@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import argparse
 import project_sources
+import alerts
+import functools
 import concurrent.futures
 import copy
 import datetime as dt
@@ -2737,6 +2739,8 @@ def save_all_data(items: list[dict], meta: dict, cfg: dict) -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     companies = load_companies()
     events = load_events()
+    if EXCLUDED_ITEM_RE.search(json.dumps([items, companies, events, meta], ensure_ascii=False)):
+        raise ValueError("发布数据未通过内容检查")
     ITEMS_JSON.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
     META_JSON.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     OPML_PATH.write_text(generate_opml(cfg), encoding="utf-8")
@@ -2777,7 +2781,25 @@ def save_all_data(items: list[dict], meta: dict, cfg: dict) -> None:
     ITEMS_JS.write_text(f"window.__DESK_DATA__ = {js_payload};\n", encoding="utf-8")
 
 
-EXCLUDED_ITEM_RE = re.compile(r"四川微流控|安蒙微球")
+class PublicFilter:
+    """仅保存匹配摘要，日志不输出原词。"""
+    rules = {'981aae92d74e28ddcc7a1386e48481d1cae20830de6f1e087a26bf7aaab65536': (5, '3f8163ff10ecb2d2eb0d8d3f68f22afa4ad85aca49071311c4fd8aecf68014c0'), '67fdc78708a70de1f16d772d2baa722a79e523bba589647651a606ad116796fa': (4, 'c68ee05e7b8f0a2ccd1903f42b4b85f5f0987c3a71a587d765c15117cb5c293c')}
+    def search(self, text):
+        for m in re.finditer(r'[\u3400-\u9fff]{4,}', text):
+            run = m[0]
+            for pos in range(len(run)-3):
+                rule = _prefix_rule(run[pos:pos+2])
+                if rule and hashlib.sha256(run[pos:pos+rule[0]].encode()).hexdigest() == rule[1]:
+                    return True
+        return False
+
+
+@functools.lru_cache(maxsize=65536)
+def _prefix_rule(prefix):
+    return PublicFilter.rules.get(hashlib.sha256(prefix.encode()).hexdigest())
+
+
+EXCLUDED_ITEM_RE = PublicFilter()
 
 
 def merge_items(existing: list[dict], incoming: list[dict], max_keep: int = 600) -> tuple[list[dict], int]:
@@ -2821,6 +2843,8 @@ def merge_items(existing: list[dict], incoming: list[dict], max_keep: int = 600)
             or (by_title.get(tk) if len(tk) >= 12 else None)
         )
         if match:
+            if (inc.get("project") or {}).get("checked") and match.get("url") == inc.get("url"):
+                match["project"] = copy.deepcopy(inc["project"])
             # 保留用户个人状态（星标、已读、笔记、AI精读、核验状态），只补全缺失的全文/PDF/引用数
             if inc.get("project") and not match.get("project"):
                 match["project"] = copy.deepcopy(inc["project"])
@@ -3039,7 +3063,7 @@ def _resolve_gnews_via_bing(title: str) -> tuple[str, str]:
 def _enrich_single_project_item(it: dict) -> bool:
     """为单条项目追踪条目补全真实正文/专利说明书/论文摘要/招采详情与重点标粗摘要。"""
     proj = it.get("project")
-    if not proj or len((it.get("full_text") or "").strip()) >= 220:
+    if not proj or proj.get("checked") or proj.get("reviewChange") or len((it.get("full_text") or "").strip()) >= 220:
         return False
     kind = proj.get("kind", "")
     url = (it.get("url") or "").strip()
@@ -3079,14 +3103,7 @@ def _enrich_single_project_item(it: dict) -> bool:
                     m_amt = re.search(r"(?:中标|成交|预算)(?:总)?金额[：:\s]+([^\n；;，,]{2,26})", ft)
                     m_num = re.search(r"项目编号[：:\s]+([A-Za-z0-9\-_]{6,42})", ft)
                     m_gov = re.search(r"(https?://(?:www\.)?ccgp(?:-[a-z]+)?\.gov\.cn/[^\s<>\"']+)", ft)
-                    m_dl = re.search(
-                        r"(?:投标|响应文件提交|递交|报价|开标)(?:截止)?时间[：:\s]*(\d{4})\s*[-年/.]\s*(\d{1,2})\s*[-月/.]\s*(\d{1,2})(?:日)?(?:\s*(\d{1,2}:\d{2}))?",
-                        ft,
-                    )
-                    m_fe = re.search(
-                        r"(?:获取|领取)(?:招标|采购|磋商)?文件(?:截止)?时间[：:\s]*(?:[^0-9\n]{0,18})?(\d{4})\s*[-年/.]\s*(\d{1,2})\s*[-月/.]\s*(\d{1,2})",
-                        ft,
-                    )
+                    proj.update(alerts.bid_dates(ft))
                     if m_sup and not proj.get("supplier"):
                         proj["supplier"] = m_sup.group(1).strip()
                     if m_buy and not proj.get("buyer"):
@@ -3097,13 +3114,6 @@ def _enrich_single_project_item(it: dict) -> bool:
                         proj["number"] = m_num.group(1).strip()
                     if m_gov and not proj.get("primary"):
                         proj["primary"] = m_gov.group(1).strip()
-                    if m_dl and not proj.get("deadline"):
-                        dl_s = f"{m_dl.group(1)}-{int(m_dl.group(2)):02d}-{int(m_dl.group(3)):02d}"
-                        if m_dl.group(4):
-                            dl_s += f" {m_dl.group(4)}"
-                        proj["deadline"] = dl_s
-                    if m_fe and not proj.get("fileEnd"):
-                        proj["fileEnd"] = f"{m_fe.group(1)}-{int(m_fe.group(2)):02d}-{int(m_fe.group(3)):02d}"
                 changed = True
         elif "news.google.com" in url:
             ft, real_u = _resolve_gnews_via_bing(it.get("title") or "")
@@ -3156,18 +3166,36 @@ def run_fetch_pipeline(cfg: dict | None = None, do_ai: bool = True, do_push: boo
             ex.submit(fetch_huggingface_papers, cfg),
             ex.submit(fetch_github_repos, cfg),
             ex.submit(fetch_all_rss, cfg),
-            ex.submit(project_sources.collect, http_get, stable_id, EXCLUDED_ITEM_RE),
+            ex.submit(project_sources.collect, http_get, stable_id, EXCLUDED_ITEM_RE, existing),
         ]
         for f in concurrent.futures.as_completed(futs):
             its, lgs = f.result()
             incoming.extend(its)
             logs.extend(lgs)
 
+    events = load_events()
+    if events:
+        logs.extend(alerts.discover(events, http_get, project_sources.unpack, dt.datetime.now(project_sources.CN).date()))
+        payload = json.dumps(events, ensure_ascii=False, indent=2)
+        if EXCLUDED_ITEM_RE.search(payload):
+            raise ValueError("日程未通过内容检查")
+        tmp = EVENTS_JSON.with_suffix(".tmp")
+        tmp.write_text(payload, encoding="utf-8")
+        tmp.replace(EVENTS_JSON)
+
     max_keep = int(cfg.get("app", {}).get("max_items_keep", 600))
     merged, added = merge_items(existing, incoming, max_keep=max_keep)
 
     # 自动为缺少正文的项目追踪条目补全招采公告全文、专利说明书、论文摘要与新闻正文
     enrich_project_items(merged, max_items=36)
+    # 相同公告编号有后续变更时，暂停原公告报名提醒。
+    revised = {x["project"]["number"] for x in merged
+               if (x.get("project") or {}).get("kind") == "bid" and x["project"].get("number")
+               and re.search(r"更正|延期|终止|流标|变更|澄清|中标结果", x.get("title", ""))}
+    for x in merged:
+        proj = x.get("project") or {}
+        if proj.get("kind") == "bid" and proj.get("number") in revised:
+            proj["reviewChange"] = True
 
     # 若启用了大模型，自动对最新未精读的若干条目生成五维结构化总结
     ai_done = 0
@@ -3210,6 +3238,17 @@ def run_fetch_pipeline(cfg: dict | None = None, do_ai: bool = True, do_push: boo
                 item["ai"] = ai_obj
                 if ai_obj.get("tldr") and (not item.get("sum") or is_mostly_english(item.get("sum", ""))):
                     item["sum"] = ai_obj["tldr"]
+
+    for item in merged:
+        ai = item.get("ai") or {}
+        title = ai.get("title_zh") or item.get("title") or ""
+        if title == "Async Attention":
+            ai["title_zh"] = "异步注意力"
+        elif not re.search(r"[\u3400-\u9fff]", title):
+            summary = ai.get("card_summary") or item.get("sum") or ""
+            if re.search(r"[\u3400-\u9fff]", summary[:60]):
+                ai["title_zh"] = summary[:60].split("。")[0]
+        item["ai"] = ai
 
     briefing = build_executive_briefing(merged, cfg, use_llm=bool(do_ai and llm_is_ready(cfg)))
     daily_summary = build_daily_summary_paragraphs(merged, cfg, briefing=briefing)

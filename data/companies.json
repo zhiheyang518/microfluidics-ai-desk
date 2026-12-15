@@ -105,7 +105,13 @@
     "takeaway": "芯片表面润湿性与通道一致性直接决定液滴稳定性，工程落地必须重视材料与表面改性工艺积累。",
     "topics": [
       "equip"
-    ]
+    ],
+    "contact": {
+      "email": "sale@dxfluidics.com",
+      "note": "官网销售邮箱",
+      "source": "https://www.dxfluidics.com",
+      "checked": "2026-12-15"
+    }
   },
   {
     "id": "haolitech",
@@ -317,7 +323,7 @@
     "category": "海外智能微流控装备",
     "stage": "全球高速压控与微流控模块化仪器领军者",
     "ai_level": "开放生态（ESI 软件 + Python / MATLAB SDK 便于接入 ML 算法）",
-    "website": "https://www.elveflow.com",
+    "website": "https://elveflow.com/",
     "keywords": [
       "Elveflow",
       "OB1"
@@ -540,7 +546,7 @@
     "category": "微流控装备与芯片",
     "stage": "微流控单细胞测序芯片与自动化建库龙头",
     "ai_level": "中高（单细胞生物信息 AI 分析云平台 + 微孔阵列自动化建库）",
-    "website": "https://www.singleronbio.com",
+    "website": "https://singleron.bio/",
     "keywords": [
       "新格元",
       "Singleron",
@@ -605,7 +611,7 @@
     "category": "海外智能微流控装备",
     "stage": "全球玻璃微流控芯片与并行放大微球装备先驱",
     "ai_level": "中（精密气压流控 + 高速显微成像质控）",
-    "website": "https://www.dolomite-microfluidics.com",
+    "website": "https://go.unchainedlabs.com/Dolomite_EndofSupport",
     "keywords": [
       "Dolomite",
       "Telos",
@@ -628,7 +634,10 @@
     "topics": [
       "beads",
       "equip"
-    ]
+    ],
+    "contact": {
+      "note": "原产品线已停止支持，仅作历史参考"
+    }
   },
   {
     "id": "emulate",
@@ -679,7 +688,9 @@
     "contact": {
       "phone": "400-008-9119",
       "email": "qnxf@jbufa.com",
-      "note": "公开服务热线与官方邮箱"
+      "note": "公开服务热线与官方邮箱",
+      "source": "https://www.jbufa.com/contact.html",
+      "checked": "2026-12-15"
     },
     "keywords": [
       "青鸟消防",
@@ -712,11 +723,13 @@
     ],
     "stage": "新能源电池箱与储能自动灭火领军企业",
     "ai_level": "中高（热失控多参量早期感知 + 定点抑制）",
-    "website": "https://www.gad5119.com",
+    "website": "https://gad5119.com/home/",
     "contact": {
-      "phone": "400-819-5119 / 0592-6772119",
-      "email": "guoanda@5119.com",
-      "note": "官方总机与公开商务邮箱"
+      "phone": "400-819-5119",
+      "email": "global@gad5119.com",
+      "note": "服务热线与国际联系邮箱",
+      "source": "https://gad5119.com/contact-us/",
+      "checked": "2026-12-15"
     },
     "keywords": [
       "国安达",
@@ -753,7 +766,9 @@
     "contact": {
       "phone": "0717-6741877",
       "email": "sales@jad119.com",
-      "note": "官方国内业务电话与邮箱"
+      "note": "官方国内业务电话与邮箱",
+      "source": "https://www.jad119.com/contact.html",
+      "checked": "2026-12-15"
     },
     "keywords": [
       "及安盾",
@@ -788,9 +803,7 @@
     "ai_level": "中（大型化工连续化智造）",
     "website": "http://www.jhgf.com.cn",
     "contact": {
-      "phone": "0570-3091730",
-      "email": "jhgf@juhua.com.cn",
-      "note": "上市公司公开电话与邮箱"
+      "note": "官网访问异常，商务联系方式待核"
     },
     "keywords": [
       "巨化股份",
@@ -827,7 +840,9 @@
     "contact": {
       "phone": "0755-89923768",
       "email": "capchem@capchem.com",
-      "note": "官方总机与公开邮箱"
+      "note": "官方总机与公开邮箱",
+      "source": "https://www.capchem.com/Content.html",
+      "checked": "2026-12-15"
     },
     "keywords": [
       "新宙邦",
@@ -864,7 +879,9 @@
     "contact": {
       "phone": "+44 (0)115 967 8119",
       "email": "info@proparticles.co.uk",
-      "note": "官方公开业务邮箱与电话"
+      "note": "官方公开业务邮箱与电话",
+      "source": "https://prometheanparticles.co.uk/contact/",
+      "checked": "2026-12-15"
     },
     "keywords": [
       "Promethean",
@@ -897,11 +914,13 @@
     ],
     "stage": "商业化 MOF 半导体电子特气存储与分离龙头",
     "ai_level": "高（计算筛选 + 工业级 MOF 成型与特种气体交付）",
-    "website": "https://numat.com",
+    "website": "https://www.numat.com/",
     "contact": {
       "phone": "+1 (847) 929-4186",
       "email": "info@numat.com",
-      "note": "官方公开商务联系邮箱与电话"
+      "note": "官方公开商务联系邮箱与电话",
+      "source": "https://www.numat.com/contact/",
+      "checked": "2026-12-15"
     },
     "keywords": [
       "NuMat",
@@ -936,9 +955,7 @@
     "ai_level": "中高（碳捕集工艺模拟 + 涂布滤波器规模化制造）",
     "website": "https://www.svanteinc.com",
     "contact": {
-      "phone": "见官网",
-      "email": "官网在线商务咨询表单",
-      "note": "https://www.svanteinc.com 商务入口"
+      "note": "请通过官网确认联系入口"
     },
     "keywords": [
       "Svante",
@@ -974,9 +991,7 @@
     "ai_level": "中（MOF 配方筛选与模块化气体装置）",
     "website": "https://syncmof.com",
     "contact": {
-      "phone": "见官网",
-      "email": "官网 Contact 表单入口",
-      "note": "https://syncmof.com 官方咨询通道"
+      "note": "请通过官网确认联系入口"
     },
     "keywords": [
       "SyncMOF",
@@ -1013,7 +1028,9 @@
     "contact": {
       "phone": "400-656-1088",
       "email": "tnkj@carbonenergy.com.cn",
-      "note": "官方公开服务热线与邮箱"
+      "note": "官方公开服务热线与邮箱",
+      "source": "https://www.carbonenergy.com.cn/inquiry",
+      "checked": "2026-12-15"
     },
     "keywords": [
       "碳能科技",
@@ -1052,7 +1069,9 @@
     "contact": {
       "phone": "400-828-1622 / 0512-62956000",
       "email": "info@nanomicro.com",
-      "note": "官方全球客服热线与商务邮箱"
+      "note": "官方全球客服热线与商务邮箱",
+      "source": "https://www.nanomicro.com/about-us/contact-us",
+      "checked": "2026-12-15"
     },
     "keywords": [
       "纳微科技",
@@ -1088,9 +1107,7 @@
     "ai_level": "高（超精密树脂基球力学设计与镀覆工艺）",
     "website": "https://www.sekisuichemical.cn/",
     "contact": {
-      "phone": "见官网中国区联系入口",
-      "email": "https://www.sekisui.com.cn/electronics/",
-      "note": "高机能塑料电子材料官方咨询页"
+      "note": "请通过官网确认联系入口"
     },
     "keywords": [
       "积水化学",
@@ -1126,9 +1143,7 @@
     "ai_level": "高（微粒子阵列排布 ACF 技术领先）",
     "website": "https://www.dexerials.jp/",
     "contact": {
-      "phone": "上海/深圳分公司见官网",
-      "email": "官网 Contact 咨询表单",
-      "note": "https://www.dexerials.jp/ 支持中文切换"
+      "note": "请通过官网确认联系入口"
     },
     "keywords": [
       "迪睿合",
@@ -1165,9 +1180,7 @@
     "ai_level": "高（材料信息学 MI 驱动配方开发）",
     "website": "https://www.resonac.com/",
     "contact": {
-      "phone": "见官网中国区入口",
-      "email": "官网 Contact Us 商务表单",
-      "note": "https://www.resonac.com/ 提供简体中文页"
+      "note": "请通过官网确认联系入口"
     },
     "keywords": [
       "力森诺科",
@@ -1205,7 +1218,9 @@
     "contact": {
       "phone": "0518-85846000",
       "email": "novoinfo@novoray.com",
-      "note": "官方客服总机与公开商务邮箱"
+      "note": "官方客服总机与公开商务邮箱",
+      "source": "https://www.novoray.com",
+      "checked": "2026-12-15"
     },
     "keywords": [
       "联瑞新材",
@@ -1239,11 +1254,9 @@
     ],
     "stage": "半导体封装硅微粉核心厂商（旗下华飞电子）",
     "ai_level": "中（半导体材料严苛品控体系）",
-    "website": "http://www.yokechem.com",
+    "website": "https://www.cninfo.com.cn/new/snapshot/companyDetailCn?code=002409",
     "contact": {
-      "phone": "0510-87126528",
-      "email": "sales@yokechem.com",
-      "note": "母公司雅克科技官方总机与销售邮箱"
+      "note": "链接为上市公司披露页，销售渠道待核"
     },
     "keywords": [
       "雅克科技",
@@ -1280,7 +1293,9 @@
     "contact": {
       "phone": "0552-8220958",
       "email": "IR@estonegroup.com",
-      "note": "公开查询电话与官方邮箱"
+      "note": "投资者关系渠道，非销售咨询",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225509407.PDF#page=7",
+      "checked": "2026-12-15"
     },
     "keywords": [
       "壹石通",
@@ -1316,8 +1331,10 @@
     "website": "https://www.admatechs.co.jp/",
     "contact": {
       "phone": "021-52415523（上海贸易公司公开电话）",
-      "email": "官网 Contact 表单入口",
-      "note": "日本总社与上海子公司公开渠道"
+      "email": "",
+      "note": "上海子公司公开电话",
+      "source": "https://www.admatechs.co.jp/about-group.html",
+      "checked": "2026-12-15"
     },
     "keywords": [
       "Admatechs",
@@ -1356,8 +1373,10 @@
     "website": "https://www.vdobiotech.com.cn",
     "contact": {
       "phone": "0512-80905220",
-      "email": "vdo@vdobiotech.com.cn",
-      "note": "官方公开电话与商务邮箱"
+      "email": "vdo@vdobiotech.com",
+      "note": "官网客服",
+      "source": "https://www.vdobiotech.com.cn",
+      "checked": "2026-12-15"
     },
     "keywords": [
       "为度生物",

@@ -1,5 +1,48 @@
 [
   {
+    "id": "item_6f89a6b361b5",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-15",
+    "col": "company",
+    "title": "新津永商储能电站消防系统维护保养服务 · 询比采购澄清公告",
+    "sum": "响应截止延期至 12 月 18 日 14 时，资格及业绩要求有调整。属于消防维护服务，未确认新增报名资格，仅作下游需求线索。",
+    "full_text": "",
+    "nature": "线索",
+    "verify": "warn",
+    "src": "采招网公开转载",
+    "url": "https://m.bidcenter.com.cn/news-1-459743956.html",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "转载待核",
+    "tags": [
+      "项目追踪",
+      "采购招标"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {},
+    "source_type": "project",
+    "ai": {
+      "title_zh": "新津永商储能电站消防系统维护保养服务 · 询比采购澄清公告",
+      "card_summary": "响应截止延期至 12 月 18 日 14 时，资格及业绩要求有调整。属于消防维护服务，未确认新增报名资格，仅作下游需求线索。",
+      "abstract_zh": "响应截止延期至 12 月 18 日 14 时，资格及业绩要求有调整。属于消防维护服务，未确认新增报名资格，仅作下游需求线索。",
+      "model": "公开来源摘要"
+    },
+    "project": {
+      "kind": "bid",
+      "origin": "转载待核",
+      "topics": [
+        "cap"
+      ],
+      "reviewChange": true,
+      "deadline": "2026-12-18 14:00"
+    },
+    "created": 1797322524385,
+    "updated": 1797322524385
+  },
+  {
     "id": "item_7f38c75b23c3",
     "date": "2026-12-14",
     "fetched_date": "2026-12-14",
@@ -10842,7 +10885,7 @@
       "upvotes": 1
     },
     "ai": {
-      "title_zh": "Async Attention",
+      "title_zh": "异步注意力",
       "abstract_zh": "长上下文 LLM 解码速度缓慢且占用大量内存，因为各层需要等待注意力来读取不断增长的 KV 缓存，从而填充稀缺的 GPU 内存。我们引入了异步注意力（async Attention），它将注意力输出的使用延迟到后面的步骤，将注意力从关键路径上移开。在解码期间，异步注意力可以与后续层并行运行，跨相邻令牌进行批处理以共享 KV 缓存读取，或者在卸载的 KV 缓存/向量数据库上作为 CPU 上的稀疏注意力/检索运行，隐藏其延迟，同时保持 GPU 内存使用恒定。 Prefill and sequence-parallel training are not sped up. We run controlled ablations at a scale of ~12B-parameter MoEs and ~3.5T training tokens.平均准确率下降 0.3 个百分点。作为交换，在 128k-10M 的上下文长度上，异步注意力将注意力解码延迟减少了 1.9-4.9 倍（GPU 上密集）、3.3-7.5 倍（GPU 上稀疏）和至少 52-124 倍（CPU 上稀疏）。",
       "tldr": "长上下文 LLM 解码速度缓慢且占用大量内存，因为各层需要等待注意力来读取不断增长的 KV 缓存，从而填充稀缺的 GPU 内存。 作为交换，在 128k-10M 的上下文长度上，异步注意力将注意力解码延迟减少了 1.9-4.9 倍（GPU 上密集）、3.3-7.5 倍（GPU 上稀疏）和至少 52-124 倍（CPU 上稀疏）。",
       "card_summary": "长上下文 LLM 解码速度缓慢且占用大量内存，因为各层需要等待注意力来读取不断增长的 KV 缓存，从而填充稀缺的 GPU 内存。",

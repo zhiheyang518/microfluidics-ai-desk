@@ -1,7 +1,7 @@
 {
   "last_fetch": "2026-12-14T22:53:10",
   "project_fetch": "2026-12-14T22:53:10+08:00",
-  "total_items": 623,
+  "total_items": 624,
   "new_items": 12,
   "ai_summarized": 0,
   "zh_translated": 9,
@@ -1295,6 +1295,14 @@
       "status": "ok",
       "count": 0,
       "scanned": 34
+    },
+    {
+      "source": "项目追踪 · 国能 e 招",
+      "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/moreinfo.html",
+      "scanned": 75,
+      "count": 0,
+      "status": "ok",
+      "failed": 0
     }
   ],
   "push_results": []
