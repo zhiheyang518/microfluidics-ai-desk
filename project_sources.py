@@ -29,6 +29,8 @@ EXTRA_NEWS = [
     ('industry','金属有机框架 产业化'), ('industry','微反应器 产业化'),
     ('industry','全氟己酮 微胶囊'), ('industry','相变微胶囊 热管理'),
     ('industry','单分散二氧化硅 电子封装'), ('bid','灭火微囊 储能'),
+    ('industry','MOF 连续流 合成'), ('industry','储能 灭火微胶囊'),
+    ('industry','球形硅微粉 低阿尔法'), ('patent','全氟己酮 微胶囊 专利'),
     ('funding','微流控 融资'), ('funding','单分散微球 融资'),
     ('funding','微胶囊 融资'), ('funding','微反应器 融资'),
     ('patent','微流控芯片 专利'), ('patent','导电微球 专利'),

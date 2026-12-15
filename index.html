@@ -571,6 +571,25 @@ body.ai-open .lg-dock{opacity:0;pointer-events:none;transform:translate(-50%,16p
 .k10-presets button:hover{border-color:var(--accent-border);color:var(--accent);background:var(--accent-soft)}
 .k10-summary{padding:12px 15px;border-radius:14px;background:linear-gradient(135deg,var(--accent-soft),var(--glass-strong));border:1px solid var(--accent-border);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:10px 0}
 .k10-summary strong{font-size:20px;color:var(--accent);font-family:var(--mono)}
+.tb-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px;padding-bottom:10px;border-bottom:1px solid var(--hairline)}
+.tb-tab{border:1px solid var(--hairline);background:var(--page-bg);color:var(--ink-2);border-radius:99px;padding:5px 12px;font-size:12px;font-weight:650;cursor:pointer;transition:all .15s}
+.tb-tab:hover{border-color:var(--accent-border);color:var(--accent)}
+.tb-tab.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.tb-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0}
+.tb-kpi{padding:10px 12px;border-radius:12px;background:var(--page-bg);border:1px solid var(--hairline)}
+.tb-kpi span{display:block;font-size:11px;color:var(--muted);margin-bottom:3px}
+.tb-kpi strong{font-size:16px;font-family:var(--mono);color:var(--ink)}
+.tb-kpi.hi{border-color:var(--accent-border);background:var(--accent-soft)}
+.tb-kpi.hi strong{color:var(--accent)}
+.tb-tbl{width:100%;border-collapse:collapse;font-size:12px;margin:8px 0}
+.tb-tbl th,.tb-tbl td{padding:8px 9px;border-bottom:1px solid var(--hairline-soft);text-align:left;vertical-align:top}
+.tb-tbl th{font-size:11px;color:var(--muted);font-weight:650;background:var(--page-bg);white-space:nowrap}
+.tb-tbl tr:hover td{background:var(--hover)}
+.tb-hist{width:100%;height:142px;border-radius:12px;background:var(--page-bg);border:1px solid var(--hairline);padding:8px 10px;margin:10px 0}
+.tb-warn{padding:9px 12px;border-radius:11px;background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.32);color:var(--ink);font-size:12px;line-height:1.55;margin:8px 0}
+.pj-fact.ok{background:rgba(22,163,74,.11);color:#15803d;border-color:rgba(22,163,74,.24)}
+.pj-fact.warn{background:rgba(217,119,6,.12);color:#b45309;border-color:rgba(217,119,6,.28)}
+@media(max-width:640px){.k10-box,.tb-kpis{grid-template-columns:1fr 1fr}}
 .brief-pre{width:100%;min-height:280px;padding:12px 14px;border-radius:12px;border:1px solid var(--hairline);background:var(--page-bg);color:var(--ink);font-family:var(--mono);font-size:12.2px;line-height:1.65;resize:vertical}
 @media(max-width:1180px){.pj-topics{grid-template-columns:repeat(4,minmax(0,1fr))}.pj-src-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pj-pulse{grid-template-columns:1fr}}
 @media(max-width:960px){.pj-grid{grid-template-columns:1fr}.pj-topics{grid-template-columns:repeat(3,minmax(0,1fr))}.pj-src-grid{grid-template-columns:1fr}}
@@ -1495,10 +1514,10 @@ function renderReader(){
 // 项目追踪使用现有条目，个人词表和标记单独存在浏览器，不进入同步或模型请求。
 const projectTopics={
   all:['全部方向',''],
-  mof:['金属有机框架','MOF, 金属有机框架, 金属有机骨架, metal-organic framework, metal organic framework, UiO-66, MOF-74, MIL-53, ZIF-8'],
+  mof:['金属有机框架','MOF, 金属有机框架, 金属有机骨架, metal-organic framework, metal organic framework, UiO-66, MOF-801, MOF-74, MIL-53, MIL-101, HKUST-1, ZIF-8, 时空产率, space-time yield'],
   ps:['导电微球','导电微球, 导电金球, 导电粒子, 聚苯乙烯微球, PS微球, PS 微球, conductive particle, 各向异性导电, 异方性导电, anisotropic conductive, polystyrene microsphere, conductive microsphere, 种子溶胀, 积水化学, Sekisui, Resonac, 迪睿合, Dexerials, K10'],
-  cap:['微胶囊','微胶囊, 微囊, 双乳液, 双乳化, microcapsul, double emulsion, phase change capsule, 全氟己酮, FK-5-1-12, 灭火微囊, 灭火微胶囊, 相变微囊, 触发温度'],
-  silica:['二氧化硅微球','二氧化硅微球, 二氧化硅纳米球, 硅胶微球, 间隔物硅球, 硅球, silica microsphere, silica sphere, silica nanoparticle, silica bead, Stöber, Stober, TEOS, SEM粒径统计, Cellpose'],
+  cap:['微胶囊','微胶囊, 微囊, 双乳液, 双乳化, microcapsul, double emulsion, phase change capsule, 全氟己酮, FK-5-1-12, Novec 1230, 灭火微囊, 灭火微胶囊, 储能灭火, 热失控, 相变微囊, 触发温度, O/O/W'],
+  silica:['二氧化硅微球','二氧化硅微球, 二氧化硅纳米球, 硅胶微球, 间隔物硅球, 硅球, 球形硅微粉, 低阿尔法, 超低α, silica microsphere, silica sphere, silica nanoparticle, silica bead, Stöber, Stober, TEOS, TMOS, SEM粒径统计, Cellpose, OpenCV, scikit-image'],
   beads:['微球材料','超低阿尔法微球, 光电微球, 微球材料, 单分散微球, 微球制备, 聚合物微球, 色谱填料, monodisperse microsphere'],
   equip:['工艺与设备','微通道反应, 微全流控, 器官芯片, 微液滴, 微流控芯片, 微流控组件, 光电微流控, 数字微流控, 微流控器官, 微流控操作, 微流控可视化, 微流控柔性, 微流控流式, 微球制备, 先进微球材料, 微反应, 微混合器, 微流控设备, 微球连续生产, 微球材料中试, 高通量微流控, microreactor, microfluidic production, flow reactor, scale-up']
 };
@@ -1647,17 +1666,37 @@ function projectFacts(it){
   return [p.origin,p.credit,p.doi?'DOI '+p.doi:'',p.number?'编号 '+p.number:'',p.amount,p.fileEnd?'领文件至 '+p.fileEnd:'',p.deadline?'投标截止 '+p.deadline+'（北京时间）':''].filter(Boolean).join('　·　');
 }
 function projectFactsHTML(it){
-  const p=it.project;if(!p)return '';
+  const p=it.project;
   const chips=[];
-  if(p.origin)chips.push(`<span class="pj-fact">${esc(p.origin)}</span>`);
-  if(p.amount)chips.push(`<span class="pj-fact money">💰 ${esc(p.amount)}</span>`);
-  if(p.supplier)chips.push(`<span class="pj-fact">🏢 ${esc(p.supplier)}</span>`);
-  if(p.assignee)chips.push(`<span class="pj-fact">🏛️ ${esc(p.assignee)}</span>`);
-  if(p.deadline)chips.push(`<span class="pj-fact time">⏰ 截止 ${esc(p.deadline)}</span>`);
-  if(p.fileEnd)chips.push(`<span class="pj-fact time">📄 领标至 ${esc(p.fileEnd)}</span>`);
-  if(p.number)chips.push(`<span class="pj-fact mono">编号 ${esc(p.number)}</span>`);
-  if(p.doi)chips.push(`<span class="pj-fact mono">DOI ${esc(p.doi)}</span>`);
-  if(p.credit&&!p.supplier&&!p.assignee)chips.push(`<span class="pj-fact">${esc(p.credit)}</span>`);
+  if(p){
+    if(p.origin)chips.push(`<span class="pj-fact">${esc(p.origin)}</span>`);
+    if(p.amount)chips.push(`<span class="pj-fact money">💰 ${esc(p.amount)}</span>`);
+    if(p.supplier)chips.push(`<span class="pj-fact">🏢 ${esc(p.supplier)}</span>`);
+    if(p.assignee)chips.push(`<span class="pj-fact">🏛️ ${esc(p.assignee)}</span>`);
+    if(p.deadline)chips.push(`<span class="pj-fact time">⏰ 截止 ${esc(p.deadline)}</span>`);
+    if(p.fileEnd)chips.push(`<span class="pj-fact time">📄 领标至 ${esc(p.fileEnd)}</span>`);
+    if(p.number)chips.push(`<span class="pj-fact mono">编号 ${esc(p.number)}</span>`);
+    if(p.doi)chips.push(`<span class="pj-fact mono">DOI ${esc(p.doi)}</span>`);
+    if(p.credit&&!p.supplier&&!p.assignee)chips.push(`<span class="pj-fact">${esc(p.credit)}</span>`);
+  }
+  const sig=zhTitle(it)+' '+it.title+' '+zhCard(it).slice(0,260);
+  if(it.repo&&it.repo.license){
+    const lic=String(it.repo.license).trim();
+    const isPermissive=/^(MIT|BSD|Apache|ISC|Unlicense|0BSD|CC0|Zlib|MPL)/i.test(lic);
+    const isCopyleft=/agpl|gpl/i.test(lic)&&!/lgpl/i.test(lic);
+    const cls=isPermissive?'ok':'warn';
+    const tag=isPermissive?`🟢 ${esc(lic)}（非AGPL商用友好）`:isCopyleft?`⚠ ${esc(lic)}（Copyleft 核对商用）`:`⚠ 许可待核（${esc(lic)}）`;
+    chips.push(`<span class="pj-fact ${cls}">${tag}</span>`);
+  }
+  if((track.id==='mof'||/\bmofs?\b|UiO-66|MOF-801|ZIF-8|金属有机框架/i.test(sig))&&/电池|储能|传感器|电极|超级电容|光催化|吸附|分离膜|battery|sensor|electrode/i.test(sig)&&!/微流控|连续流|连续合成|微反应|微通道|continuous flow|microfluid|space-time yield/i.test(sig)){
+    chips.push(`<span class="pj-fact warn">⚠ 疑似器件应用（核实是否原位合成）</span>`);
+  }
+  if(track.id==='cap'||/微胶囊|微囊|microcapsul/i.test(sig)){
+    if(/全氟己酮|FK-5-1-12|Novec|perfluorohexanone/i.test(sig))chips.push(`<span class="pj-fact ok">🧯 全氟己酮灭火</span>`);
+    if(/触发温度|破壳|热响应|trigger/i.test(sig))chips.push(`<span class="pj-fact time">🌡️ 核对触发 vs 热分解</span>`);
+    if(/相变|phase change|\bPCM\b/i.test(sig))chips.push(`<span class="pj-fact">❄️ 相变 PCM</span>`);
+    if(/UV|光固化|双乳|O\/O\/W|double emulsion/i.test(sig))chips.push(`<span class="pj-fact">⚡ 双乳/UV固化</span>`);
+  }
   return chips.length?`<div class="pj-facts-wrap">${chips.slice(0,5).join('')}</div>`:'';
 }
 function renderProjectDossier(it){
@@ -1818,7 +1857,7 @@ function renderProjects(){
         </div>
         <div class="pj-actions">
           <button class="btn btn-sm" data-act="proj-share-view" title="复制当前项目方向/细分路线的专属链接，方便发给对应研发组">🔗 分享视图</button>
-          <button class="btn btn-sm" data-act="proj-k10" title="PS微球微小压缩模量 K10 与载荷 F 双向换算器">🧮 K10 换算</button>
+          <button class="btn btn-sm" data-act="proj-tool" data-v="" title="4 组痛点专属纯本地工具箱：MOF STY换算 / PS K10+溶胀 / 日系专利表 / 微胶囊规格卡 / SEM粒径CV%统计">🧰 研发工具箱</button>
           <button class="btn btn-sm" data-act="proj-brief" title="一键生成可发给各研发组的专题周报或导出试用反馈">📋 分组周报</button>
           <button class="btn btn-sm" data-act="proj-edit">${icon('target')} 关注词</button>
           <button class="btn btn-sm btn-accent" data-act="proj-export">导出清单</button>
@@ -1871,7 +1910,7 @@ function renderProjects(){
 
     ${projectSourcesPanel()}
     ${productRefs()}
-    ${track.id!=='all'?`<aside class="pj-banner"><div><strong>${esc(projectTopics[track.id][0])} · 阅读要点：</strong>${esc(projectHints[track.id])}</div>${track.id==='ps'?'<button class="pj-link" data-act="proj-k10">🧮 打开 K10 ↔ 载荷换算器</button>':''}</aside>`:''}
+    ${track.id!=='all'?`<aside class="pj-banner"><div><strong>${esc(projectTopics[track.id][0])} · 阅读要点：</strong>${esc(projectHints[track.id])}</div><div style="display:flex;gap:6px;flex-wrap:wrap;flex:none">${track.id==='mof'?'<button class="pj-link" data-act="proj-tool" data-v="mof">🧪 STY 时空产率换算器</button>':track.id==='ps'?'<button class="pj-link" data-act="proj-tool" data-v="ps">🧮 PS 双核计算器（K10+溶胀）</button><button class="pj-link" data-act="proj-tool" data-v="patents">🇯🇵 竞品专利对照表</button>':track.id==='cap'?'<button class="pj-link" data-act="proj-tool" data-v="cap">🔥 下游需求与规格核验卡</button>':track.id==='silica'?'<button class="pj-link" data-act="proj-tool" data-v="sem">📐 本地 SEM 粒径 & CV% 统计器</button>':'<button class="pj-link" data-act="proj-tool" data-v="sem">📐 粒径 & CV% 统计器</button>'}</div></aside>`:''}
 
     <div class="pj-list-bar">
       <div><strong>${rows.length} 条匹配情报</strong> <span style="margin-left:6px">当前展示 ${shown.length} 条 · 同条资料可跨多方向</span></div>
@@ -1920,65 +1959,292 @@ function renderProjects(){
     ${rows.length>shown.length?`<div class="pj-more-wrap"><button class="btn" data-act="proj-more">加载更多（剩余 ${rows.length-shown.length} 条）</button></div>`:''}
   </div></div>`;
 }
-function openK10Modal(){
-  openModal(`<div class="m-head"><h3>🧮 微球微小压缩 K 模量 ↔ 单球载荷换算器</h3><button class="ibtn" data-act="close-modal" style="margin-left:auto">${icon('x')}</button></div>
-  <div class="m-body">
-    <p class="muted small" style="margin:0 0 10px">依据岛津 MCT 系列微小压缩试验公式 <code>K = (3 / √2) · F / (S^(3/2) · R^(1/2))</code>（适用积水化学 WO2025121407A1、日本化学工业 US8124232B2 等导电微球/PS 基球专利口径对照）。</p>
-    <div class="k10-box">
-      <div class="k10-card">
-        <label>微球直径 D（μm）</label>
-        <input id="k10-d" type="number" step="0.1" min="0.1" value="5.0">
-        <div class="k10-presets"><button data-k10-d="3.0">3.0 μm</button><button data-k10-d="5.0">5.0 μm</button><button data-k10-d="10.0">10.0 μm</button></div>
+function openToolboxModal(initTab){
+  const defaultMap={mof:'mof',ps:'ps',cap:'cap',silica:'sem',beads:'sem',equip:'mof'};
+  const tab=['mof','ps','patents','cap','sem'].includes(initTab)?initTab:(defaultMap[track.id]||'ps');
+  const tabs=[
+    ['mof','🧪 MOF 时空产率 STY'],
+    ['ps','⚡ PS 双核（K10+溶胀）'],
+    ['patents','🇯🇵 海外 PS/ACF 竞品专利'],
+    ['cap','🔥 微胶囊规格核验卡'],
+    ['sem','📐 SEM 粒径 & CV% 统计']
+  ];
+  const tabBar=`<div class="tb-tabs">${tabs.map(([k,l])=>`<button class="tb-tab ${k===tab?'active':''}" data-act="proj-tool" data-v="${k}">${l}</button>`).join('')}</div>`;
+
+  if(tab==='mof'){
+    openModal(`<div class="m-head"><h3>🧰 4 组痛点研发工具箱 · MOF 时空产率与停留时间换算</h3><button class="ibtn" data-act="close-modal" style="margin-left:auto">${icon('x')}</button></div>
+    <div class="m-body">${tabBar}
+      <p class="muted small" style="margin:0 0 8px">统一不同 MOF 连续流/微流控文献中的产率口径：停留时间 <code>τ = V / Q</code>，时空产率 <code>STY = (产出干重 / 反应时间) / 有效通道体积</code>（单位 <code>kg·m⁻³·day⁻¹</code>）。</p>
+      <div class="k10-box">
+        <div class="k10-card"><label>有效反应器/通道体积 V（mL）</label><input id="sty-v" type="number" step="0.1" min="0.001" value="1.0"><div class="k10-presets"><button data-sty-v="0.1">0.1 mL</button><button data-sty-v="1.0">1.0 mL</button><button data-sty-v="5.0">5.0 mL</button><button data-sty-v="20">20 mL</button></div></div>
+        <div class="k10-card"><label>总进料体积流速 Q（mL/min）</label><input id="sty-q" type="number" step="0.1" min="0.001" value="1.0"><div class="k10-presets"><button data-sty-q="0.2">0.2</button><button data-sty-q="1.0">1.0</button><button data-sty-q="5.0">5.0</button><button data-sty-q="10">10</button></div></div>
+        <div class="k10-card"><label>进料理论产物浓度 C（g/L）</label><input id="sty-c" type="number" step="1" min="0.1" value="25"><div class="k10-presets"><button data-sty-c="10">10 g/L</button><button data-sty-c="25">25 g/L</button><button data-sty-c="50">50 g/L</button><button data-sty-c="100">100 g/L</button></div></div>
+        <div class="k10-card"><label>实测活化干重收率 η（%）</label><input id="sty-y" type="number" step="1" min="1" max="100" value="80"><div class="k10-presets"><button data-sty-y="50">50%</button><button data-sty-y="75">75%</button><button data-sty-y="85">85%</button><button data-sty-y="95">95%</button></div></div>
       </div>
-      <div class="k10-card">
-        <label>压缩形变率 ε（%）</label>
-        <input id="k10-e" type="number" step="1" min="1" max="60" value="10">
-        <div class="k10-presets"><button data-k10-e="10">10% (K10)</button><button data-k10-e="20">20% (K20)</button><button data-k10-e="30">30% (K30)</button></div>
+      <div class="tb-kpis">
+        <div class="tb-kpi"><span>停留时间 τ</span><strong id="sty-tau">60.0 s (1.00 min)</strong></div>
+        <div class="tb-kpi"><span>小时产率</span><strong id="sty-ph">1.20 g/h</strong></div>
+        <div class="tb-kpi"><span>日产率 (24h)</span><strong id="sty-pd">28.8 g/d</strong></div>
+        <div class="tb-kpi hi"><span>时空产率 STY</span><strong id="sty-val">28,800 kg/m³·d</strong></div>
       </div>
-      <div class="k10-card">
-        <label>压缩弹性模量 K（MPa = N/mm²）</label>
-        <input id="k10-k" type="number" step="100" min="0" value="4000">
-        <div class="k10-presets"><button data-k10-k="2500">2500</button><button data-k10-k="4000">4000</button><button data-k10-k="8000">8000</button><button data-k10-k="16000">16000</button></div>
+      <div class="pj-d-hint"><strong>MOF 文献口径核验要点：</strong>① 确认文献是<strong>连续流原位合成 MOF</strong>，而非买现成 MOF 做器件/传感；② 核对分母体积是<strong>微通道有效容积</strong>还是含预热/收集罐体积；③ 核对产出是否为<strong>洗涤活化后干重</strong>，并同步检查 XRD 结晶度与 BET 比表面积是否退化。</div>
+    </div>
+    <div class="m-foot"><button class="btn" id="sty-copy">📋 复制换算结果</button><button class="btn btn-accent" data-act="close-modal">关闭</button></div>`,'wide');
+    const calc=()=>{
+      const V=Math.max(1e-4,parseFloat($('#sty-v')?.value)||1);
+      const Q=Math.max(1e-4,parseFloat($('#sty-q')?.value)||1);
+      const C=Math.max(0,parseFloat($('#sty-c')?.value)||25);
+      const Y=Math.max(0,Math.min(100,parseFloat($('#sty-y')?.value)||80));
+      const tauMin=V/Q,tauSec=tauMin*60;
+      const ph=Q*60*(C/1000)*(Y/100);
+      const pd=ph*24;
+      const sty=(pd/V)*1000;
+      if($('#sty-tau'))$('#sty-tau').textContent=tauSec<120?`${tauSec.toFixed(1)} s (${tauMin.toFixed(2)} min)`:`${tauMin.toFixed(2)} min`;
+      if($('#sty-ph'))$('#sty-ph').textContent=`${ph.toFixed(2)} g/h`;
+      if($('#sty-pd'))$('#sty-pd').textContent=`${pd.toFixed(1)} g/d`;
+      if($('#sty-val'))$('#sty-val').textContent=`${Math.round(sty).toLocaleString()} kg/m³·d`;
+    };
+    ['sty-v','sty-q','sty-c','sty-y'].forEach(i=>$('#'+i)?.addEventListener('input',calc));
+    $$('[data-sty-v]').forEach(b=>b.onclick=()=>{$('#sty-v').value=b.dataset.styV;calc();});
+    $$('[data-sty-q]').forEach(b=>b.onclick=()=>{$('#sty-q').value=b.dataset.styQ;calc();});
+    $$('[data-sty-c]').forEach(b=>b.onclick=()=>{$('#sty-c').value=b.dataset.styC;calc();});
+    $$('[data-sty-y]').forEach(b=>b.onclick=()=>{$('#sty-y').value=b.dataset.styY;calc();});
+    $('#sty-copy').onclick=()=>{
+      const txt=`【MOF 连续流 STY 换算】V=${$('#sty-v').value} mL | Q=${$('#sty-q').value} mL/min | C=${$('#sty-c').value} g/L | η=${$('#sty-y').value}% → τ=${$('#sty-tau').textContent} | 产率=${$('#sty-ph').textContent} (${$('#sty-pd').textContent}) | STY=${$('#sty-val').textContent}`;
+      copyText(txt).then(()=>toast('已复制 MOF STY 换算结果'));
+    };
+    calc();
+    return;
+  }
+
+  if(tab==='ps'){
+    openModal(`<div class="m-head"><h3>🧰 4 组痛点研发工具箱 · PS 微球双核计算器（K10 压缩 + 种子溶胀）</h3><button class="ibtn" data-act="close-modal" style="margin-left:auto">${icon('x')}</button></div>
+    <div class="m-body">${tabBar}
+      <p class="muted small" style="margin:0 0 8px"><strong>模块一 · 微小压缩模量 K ↔ 单球载荷 F：</strong>依据岛津 MCT 公式 <code>K = (3 / √2) · F / (S^(3/2) · R^(1/2))</code>（适用积水/日本化学工业等导电微球专利口径对照）。</p>
+      <div class="k10-box">
+        <div class="k10-card"><label>微球直径 D（μm）</label><input id="k10-d" type="number" step="0.1" min="0.1" value="5.0"><div class="k10-presets"><button data-k10-d="3.0">3.0 μm</button><button data-k10-d="5.0">5.0 μm</button><button data-k10-d="10.0">10.0 μm</button></div></div>
+        <div class="k10-card"><label>压缩形变率 ε（%）</label><input id="k10-e" type="number" step="1" min="1" max="60" value="10"><div class="k10-presets"><button data-k10-e="10">10% (K10)</button><button data-k10-e="20">20% (K20)</button><button data-k10-e="30">30% (K30)</button></div></div>
+        <div class="k10-card"><label>压缩弹性模量 K（MPa = N/mm²）</label><input id="k10-k" type="number" step="100" min="0" value="4000"><div class="k10-presets"><button data-k10-k="2500">2500</button><button data-k10-k="4000">4000</button><button data-k10-k="8000">8000</button><button data-k10-k="16000">16000</button></div></div>
+        <div class="k10-card"><label>对应定形变压缩载荷 F（mN）</label><input id="k10-f" type="number" step="0.05" min="0" value="1.054"><div class="k10-presets"><button data-k10-f="4.0">4.0 mN</button><button data-k10-f="10.0">10.0 mN</button><button data-k10-f="15.0">15.0 mN</button></div></div>
       </div>
-      <div class="k10-card">
-        <label>对应定形变压缩载荷 F（mN）</label>
-        <input id="k10-f" type="number" step="0.05" min="0" value="1.054">
-        <div class="k10-presets"><button data-k10-f="4.0">4.0 mN</button><button data-k10-f="10.0">10.0 mN</button><button data-k10-f="15.0">15.0 mN</button></div>
+      <div class="k10-summary">
+        <div><div class="muted small">当前形变位移 S & 换算结果</div><strong id="k10-out">F = 1.054 mN　(S = 0.500 μm)</strong></div>
+        <div class="muted small" id="k10-coef">系数：F(mN) = 0.00026352 × K(MPa)</div>
+      </div>
+
+      <p class="muted small" style="margin:14px 0 6px"><strong>模块二 · 种子溶胀倍率 & 理论单体投料估算：</strong>按体积比 <code>Mv = (d₁/d₀)³</code> 评估大倍率溶胀（如 3→10 μm）的异形/皱缩与二次成核风险。</p>
+      <div class="k10-box">
+        <div class="k10-card"><label>种子微球粒径 d₀（μm）</label><input id="sw-d0" type="number" step="0.1" min="0.1" value="3.0"><div class="k10-presets"><button data-sw-d0="1.5">1.5 μm</button><button data-sw-d0="3.0">3.0 μm</button><button data-sw-d0="5.0">5.0 μm</button></div></div>
+        <div class="k10-card"><label>目标微球粒径 d₁（μm）</label><input id="sw-d1" type="number" step="0.1" min="0.1" value="10.0"><div class="k10-presets"><button data-sw-d1="5.0">5.0 μm</button><button data-sw-d1="10.0">10.0 μm</button><button data-sw-d1="15.0">15.0 μm</button></div></div>
+        <div class="k10-card"><label>种子干重 m₀（g）</label><input id="sw-m0" type="number" step="1" min="0.1" value="10"></div>
+        <div class="k10-card"><label>单体有效聚合转化率 η（%）</label><input id="sw-y" type="number" step="1" min="10" max="100" value="92"></div>
+      </div>
+      <div class="tb-kpis">
+        <div class="tb-kpi"><span>线性放大倍率</span><strong id="sw-rl">3.33×</strong></div>
+        <div class="tb-kpi hi"><span>体积溶胀倍数 Mv</span><strong id="sw-mv">37.0×</strong></div>
+        <div class="tb-kpi"><span>理论需补单体质量</span><strong id="sw-mm">391.7 g</strong></div>
+        <div class="tb-kpi"><span>单体 / 种子质量比</span><strong id="sw-rat">39.2 : 1</strong></div>
+      </div>
+      <div id="sw-warn" class="tb-warn" style="display:none"></div>
+      <div class="pj-d-hint"><strong>口径核验提醒：</strong>① 严格区分<strong>未镀覆裸 PS 母球</strong>与<strong>带金属镀层导电球</strong>；② <strong>定形变载荷 Fε</strong> 与 <strong>破碎点载荷 Fb</strong> 属于不同物理事件，不可直接线性外推。</div>
+    </div>
+    <div class="m-foot"><button class="btn btn-accent" data-act="close-modal">关闭</button></div>`,'wide');
+    const calc=(src)=>{
+      const D=Math.max(0.05,parseFloat($('#k10-d')?.value)||5);
+      const eps=Math.max(0.5,parseFloat($('#k10-e')?.value)||10)/100;
+      const R=(D/2)/1000, Smm=(D*eps)/1000;
+      const coef=(Math.SQRT2/3)*Math.pow(Smm,1.5)*Math.pow(R,0.5)*1000;
+      if(src==='f'){
+        const F=Math.max(0,parseFloat($('#k10-f')?.value)||0);
+        const K=coef>0?F/coef:0;
+        if($('#k10-k'))$('#k10-k').value=Math.round(K);
+        if($('#k10-out'))$('#k10-out').textContent=`K = ${Math.round(K).toLocaleString()} MPa　(S = ${(D*eps).toFixed(3)} μm)`;
+      }else{
+        const K=Math.max(0,parseFloat($('#k10-k')?.value)||0);
+        const F=K*coef;
+        if($('#k10-f'))$('#k10-f').value=F.toFixed(3);
+        if($('#k10-out'))$('#k10-out').textContent=`F = ${F.toFixed(3)} mN　(S = ${(D*eps).toFixed(3)} μm)`;
+      }
+      if($('#k10-coef'))$('#k10-coef').textContent=`当前换算系数：F(mN) = ${coef.toFixed(8)} × K(MPa)`;
+    };
+    const calcSw=()=>{
+      const d0=Math.max(0.05,parseFloat($('#sw-d0')?.value)||3);
+      const d1=Math.max(0.05,parseFloat($('#sw-d1')?.value)||10);
+      const m0=Math.max(0.01,parseFloat($('#sw-m0')?.value)||10);
+      const y=Math.max(10,Math.min(100,parseFloat($('#sw-y')?.value)||92))/100;
+      const rl=d1/d0, mv=Math.pow(rl,3);
+      const mm=mv>1?m0*(mv-1)/y:0;
+      const rat=m0>0?mm/m0:0;
+      if($('#sw-rl'))$('#sw-rl').textContent=`${rl.toFixed(2)}×`;
+      if($('#sw-mv'))$('#sw-mv').textContent=`${mv.toFixed(1)}×`;
+      if($('#sw-mm'))$('#sw-mm').textContent=`${mm.toFixed(1)} g`;
+      if($('#sw-rat'))$('#sw-rat').textContent=`${rat.toFixed(1)} : 1`;
+      const w=$('#sw-warn');
+      if(w){
+        if(mv>20){w.style.display='block';w.innerHTML=`<strong>⚠ 高倍率溶胀风险提示（Mv = ${mv.toFixed(1)}× > 20×）：</strong>单步溶胀极易引发微球异形、表面皱缩或水相二次成核，建议核查两步溶胀（含助溶胀剂/抑制剂）、交联单体梯度补加与聚合升温曲线。`;}
+        else if(mv<=1){w.style.display='block';w.innerHTML=`<strong>提示：</strong>目标粒径 d₁ 需大于种子粒径 d₀。`;}
+        else{w.style.display='none';}
+      }
+    };
+    ['k10-d','k10-e','k10-k'].forEach(i=>$('#'+i)?.addEventListener('input',()=>calc('k')));
+    $('#k10-f')?.addEventListener('input',()=>calc('f'));
+    $$('[data-k10-d]').forEach(b=>b.onclick=()=>{$('#k10-d').value=b.dataset.k10D;calc('k');});
+    $$('[data-k10-e]').forEach(b=>b.onclick=()=>{$('#k10-e').value=b.dataset.k10E;calc('k');});
+    $$('[data-k10-k]').forEach(b=>b.onclick=()=>{$('#k10-k').value=b.dataset.k10K;calc('k');});
+    $$('[data-k10-f]').forEach(b=>b.onclick=()=>{$('#k10-f').value=b.dataset.k10F;calc('f');});
+    ['sw-d0','sw-d1','sw-m0','sw-y'].forEach(i=>$('#'+i)?.addEventListener('input',calcSw));
+    $$('[data-sw-d0]').forEach(b=>b.onclick=()=>{$('#sw-d0').value=b.dataset.swD0;calcSw();});
+    $$('[data-sw-d1]').forEach(b=>b.onclick=()=>{$('#sw-d1').value=b.dataset.swD1;calcSw();});
+    calc('k');calcSw();
+    return;
+  }
+
+  if(tab==='patents'){
+    const reOv=/海外竞品|积水|Sekisui|Resonac|日立化成|日本化学|迪睿合|Dexerials|WO20|US\d{7}/i;
+    const pats=S.items.filter(it=>(it.project?.kind==='patent'||it.col==='patent'||/专利|\bpatent\b/i.test(it.title))&&reOv.test(it.title+' '+zhTitle(it)+' '+(it.project?.origin||'')+' '+(it.project?.assignee||'')+' '+(it.project?.number||'')));
+    const mdRows=['| 专利号 | 申请人/厂商 | 公开日期 | 中文标题与技术要点 | 原文 |','| :--- | :--- | :--- | :--- | :--- |',
+      ...pats.map(it=>`| ${it.project?.number||'—'} | ${it.project?.assignee||it.src||'—'} | ${it.date} | ${zhTitle(it).replace(/\|/g,'/')} | ${it.url||''} |`)].join('\n');
+    openModal(`<div class="m-head"><h3>🧰 4 组痛点研发工具箱 · 海外 PS/ACF 竞品专利一屏对照（${pats.length} 篇）</h3><button class="ibtn" data-act="close-modal" style="margin-left:auto">${icon('x')}</button></div>
+    <div class="m-body">${tabBar}
+      <p class="muted small" style="margin:0 0 8px">汇总站内已收录的日系/国际导电微球与 ACF 核心公开专利（积水化学、力森诺科/日立化成、迪睿合、日本化学工业等），点击标题可进入站内中文精读与权利要求核验。</p>
+      <div style="overflow:auto;max-height:420px;border:1px solid var(--hairline);border-radius:12px">
+        <table class="tb-tbl">
+          <thead><tr><th>专利号</th><th>申请人</th><th>日期</th><th>标题与核心要点</th><th>操作</th></tr></thead>
+          <tbody>${pats.length?pats.map(it=>`<tr>
+            <td style="font-family:var(--mono);white-space:nowrap;font-weight:650">${esc(it.project?.number||'—')}</td>
+            <td style="white-space:nowrap">${esc(it.project?.assignee||it.src||'—')}</td>
+            <td style="font-family:var(--mono);white-space:nowrap">${esc(it.date)}</td>
+            <td><div style="font-weight:650;margin-bottom:3px">${esc(zhTitle(it))}</div><div class="muted small">${esc(zhCard(it).replace(/\*\*/g,'').slice(0,95))}…</div></td>
+            <td style="white-space:nowrap"><button class="pj-link" data-act="proj-read-close" data-id="${esc(it.id)}">精读</button> ${it.url?`<a class="pj-link" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">原文↗</a>`:''}</td>
+          </tr>`).join(''):'<tr><td colspan="5" class="muted">暂无匹配的海外竞品专利</td></tr>'}</tbody>
+        </table>
       </div>
     </div>
-    <div class="k10-summary">
-      <div><div class="muted small">当前形变位移 S & 换算结果</div><strong id="k10-out">F = 1.054 mN　(S = 0.500 μm)</strong></div>
-      <div class="muted small" id="k10-coef">系数：F(mN) = 0.00026352 × K(MPa)</div>
+    <div class="m-foot"><button class="btn" id="pat-copy-md">📋 复制 Markdown 对照表</button><button class="btn btn-accent" data-act="close-modal">关闭</button></div>`,'wide');
+    $('#pat-copy-md').onclick=()=>copyText(mdRows).then(()=>toast(`已复制 ${pats.length} 篇海外竞品专利 Markdown 对照表`));
+    return;
+  }
+
+  if(tab==='cap'){
+    const presets={
+      fire:{scene:'储能电池包 / 锂电热失控主动灭火',core:'全氟己酮（FK-5-1-12 / Novec 1230）',shell:'脲醛树脂 / 三聚氰胺-甲醛 / 聚氨酯改性壳层',size:'50–200 μm（单分散 CV 待核）',encap:'≥ 75%–85%（待测核验）',trig:'110–140 °C（实测破壳/热释放触发温度，严禁填 TGA 数值）',tga:'210–260 °C（仅反映壁材自身热分解，不可替代触发温度）',cost:'公开竞品参考区间待核（需按芯材单价+包封率反推）',gap:'缺：下游具体模组温升速率标准、长期耐老化挥发率测试条件'},
+      pcm:{scene:'电子芯片热管理 / 建筑蓄热调温（PCM）',core:'石蜡 / 脂肪酸酯类相变材料（潜热 ≥ 140 J/g）',shell:'密胺树脂 / 二氧化硅 / PMMA 致密壳层',size:'5–50 μm（按涂覆/注塑工艺匹配）',encap:'≥ 70%–80%（DSC 潜热法核验）',trig:'相变温度区间 28–45 °C（无破壳释放，核对过冷度 ΔT）',tga:'≥ 220 °C（热循环 500 次失重率 < 3%）',cost:'公开行业报价区间待核',gap:'缺：导热增强填料配伍性、长期热循环防渗漏测试报告'},
+      uv:{scene:'同轴微流控 O/O/W 双乳液 UV 光固化核壳微胶囊',core:'疏水活性芯材 / 氟化液 / 功能油相',shell:'丙烯酸酯 / 聚氨酯丙烯酸酯光敏预聚物壳层',size:'100–500 μm（目标 CV < 5%）',encap:'≥ 85%（核壳同心度与壁厚可控）',trig:'按机械挤压或设定热阈值触发（待实测）',tga:'待 TGA 实测（单独记录，不替代触发温度）',cost:'光引发剂与通量放大折旧待核算',gap:'缺：UV 通道防粘壁时长、连续生产通量（g/h）与溶剂残留数据'}
+    };
+    openModal(`<div class="m-head"><h3>🧰 4 组痛点研发工具箱 · 微胶囊下游需求与规格核验卡</h3><button class="ibtn" data-act="close-modal" style="margin-left:auto">${icon('x')}</button></div>
+    <div class="m-body">${tabBar}
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">
+        <span class="muted small" style="line-height:26px">快速套用公开场景模板：</span>
+        <button class="pj-bid-pill" data-cap-p="fire">🧯 储能全氟己酮灭火</button>
+        <button class="pj-bid-pill" data-cap-p="pcm">❄️ 相变热管理 PCM</button>
+        <button class="pj-bid-pill" data-cap-p="uv">⚡ 同轴 O/O/W UV固化</button>
+      </div>
+      <div class="k10-box">
+        <div class="k10-card"><label>下游应用场景（公开口径）</label><input id="cap-scene" type="text" style="font-size:13px;font-family:var(--font)"></div>
+        <div class="k10-card"><label>芯材体系 & 目标包封率</label><input id="cap-core" type="text" style="font-size:13px;font-family:var(--font)"></div>
+        <div class="k10-card"><label>壁材体系 & 目标粒径 / CV%</label><input id="cap-shell" type="text" style="font-size:13px;font-family:var(--font)"></div>
+        <div class="k10-card"><label>公开成本边界 & 参考来源</label><input id="cap-cost" type="text" style="font-size:13px;font-family:var(--font)"></div>
+        <div class="k10-card" style="border-color:rgba(220,38,38,.35)"><label style="color:#dc2626">🔴 实际触发 / 释放温度（°C）</label><input id="cap-trig" type="text" style="font-size:13px;font-family:var(--font)"></div>
+        <div class="k10-card" style="border-color:rgba(217,119,6,.35)"><label style="color:#b45309">🟡 壁材 TGA 热分解温度（°C · 不可替代触发温度）</label><input id="cap-tga" type="text" style="font-size:13px;font-family:var(--font)"></div>
+      </div>
+      <div class="k10-card"><label>缺项 / 待核验清单（如实记录，不臆测补全）</label><input id="cap-gap" type="text" style="font-size:13px;font-family:var(--font)"></div>
+      <div class="pj-d-hint"><strong>核验红线：</strong>① <strong>TGA 热分解温度 ≠ 实际灭火/破壳触发温度</strong>，两者必须分栏记录并注明测试方法（如密闭升温破壳法 vs 氮气氛围 TGA）；② 本卡纯本地编辑与导出，请勿填入未公开客户内部线索。</div>
     </div>
-    <div class="pj-d-hint"><strong>口径核验提醒：</strong>① 必须严格区分<strong>未镀覆裸 PS 母球</strong>与<strong>带金属镀层导电球</strong>；② <strong>定形变载荷 Fε</strong> 与 <strong>破碎点载荷 Fb</strong> 属于不同物理事件，不可直接用 K10 线性外推 20%/30% 或破碎载荷；③ 压至仪器上限未碎属于右删失值。</div>
+    <div class="m-foot"><button class="btn btn-accent" id="cap-copy">📋 复制需求核验卡 Markdown</button><button class="btn" data-act="close-modal">关闭</button></div>`,'wide');
+    const fill=(k)=>{
+      const p=presets[k]||presets.fire;
+      $('#cap-scene').value=p.scene;$('#cap-core').value=`${p.core}｜包封率 ${p.encap}`;
+      $('#cap-shell').value=`${p.shell}｜${p.size}`;$('#cap-cost').value=p.cost;
+      $('#cap-trig').value=p.trig;$('#cap-tga').value=p.tga;$('#cap-gap').value=p.gap;
+    };
+    $$('[data-cap-p]').forEach(b=>b.onclick=()=>fill(b.dataset.capP));
+    $('#cap-copy').onclick=()=>{
+      const md=[
+        `### 微胶囊公开需求与规格核验卡（${today()}）`,
+        `- **应用场景**：${$('#cap-scene').value.trim()||'待核'}`,
+        `- **芯材与包封率**：${$('#cap-core').value.trim()||'待核'}`,
+        `- **壁材与粒径规格**：${$('#cap-shell').value.trim()||'待核'}`,
+        `- **实际触发/释放温度**：${$('#cap-trig').value.trim()||'待核'}`,
+        `- **壁材 TGA 热分解温度（不替代触发温度）**：${$('#cap-tga').value.trim()||'待核'}`,
+        `- **公开成本边界**：${$('#cap-cost').value.trim()||'待核'}`,
+        `- **缺项/待核验清单**：${$('#cap-gap').value.trim()||'无'}`
+      ].join('\n');
+      copyText(md).then(()=>toast('已复制微胶囊规格核验卡 Markdown'));
+    };
+    fill('fire');
+    return;
+  }
+
+  // tab === 'sem': 纯本地 SEM 粒径分布 & CV% 统计器
+  openModal(`<div class="m-head"><h3>🧰 4 组痛点研发工具箱 · 纯本地微球粒径分布 & CV% 统计器</h3><button class="ibtn" data-act="close-modal" style="margin-left:auto">${icon('x')}</button></div>
+  <div class="m-body">${tabBar}
+    <p class="muted small" style="margin:0 0 8px">🔒 <strong>100% 浏览器本地计算、绝不上传任何数据</strong>。直接粘贴 ImageJ / Cellpose / Excel 单列粒径数值（支持空格、逗号、换行、制表符），秒算均值、标准差、CV% 与 D10/D50/D90。</p>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px">
+      <button class="pj-bid-pill" data-sem-p="ps5">示例：5 μm 导电微球</button>
+      <button class="pj-bid-pill" data-sem-p="si120">示例：120 μm 大尺寸硅球</button>
+      <button class="pj-bid-pill" data-sem-p="si450">示例：450 nm 纳米硅球</button>
+      <select id="sem-unit" class="input" style="width:auto;padding:3px 8px;height:28px;font-size:12px"><option value="μm">单位：μm</option><option value="nm">单位：nm</option></select>
+    </div>
+    <textarea id="sem-raw" class="brief-pre" style="min-height:92px" placeholder="粘贴粒径测量数据，如：4.92, 5.05, 4.98, 5.11 ..."></textarea>
+    <div class="tb-kpis">
+      <div class="tb-kpi"><span>样本数 N / 极差</span><strong id="sem-n">—</strong></div>
+      <div class="tb-kpi"><span>均值 d̄ ± σ</span><strong id="sem-mean">—</strong></div>
+      <div class="tb-kpi hi"><span>变异系数 CV%</span><strong id="sem-cv">—</strong></div>
+      <div class="tb-kpi"><span>D50 / Span</span><strong id="sem-d50">—</strong></div>
+    </div>
+    <div class="muted small" id="sem-qline" style="margin-bottom:4px;font-family:var(--mono)">D10 / D50 / D90：—</div>
+    <div class="tb-hist" id="sem-hist"></div>
+    <div class="pj-d-hint"><strong>单分散判定参考：</strong><code>CV &lt; 3%</code>（极佳单分散，适合导电金球/色谱填料）｜<code>3%–5%</code>（良好单分散）｜<code>&gt; 5%</code>（多分散，需核查液滴剪切稳定性或二次成核）。开源 SEM 自动分割推荐 <strong>Cellpose (BSD-3)</strong>、<strong>scikit-image (BSD)</strong>、<strong>OpenCV (Apache-2.0)</strong>，均属非 AGPL 商用友好许可。</div>
   </div>
-  <div class="m-foot"><button class="btn btn-accent" data-act="close-modal">关闭</button></div>`,'wide');
-  const calc=(src)=>{
-    const D=Math.max(0.05,parseFloat($('#k10-d')?.value)||5);
-    const eps=Math.max(0.5,parseFloat($('#k10-e')?.value)||10)/100;
-    const R=(D/2)/1000, Smm=(D*eps)/1000;
-    const coef=(Math.SQRT2/3)*Math.pow(Smm,1.5)*Math.pow(R,0.5)*1000; // F(mN)/K(MPa)
-    if(src==='f'){
-      const F=Math.max(0,parseFloat($('#k10-f')?.value)||0);
-      const K=coef>0?F/coef:0;
-      if($('#k10-k'))$('#k10-k').value=Math.round(K);
-      if($('#k10-out'))$('#k10-out').textContent=`K = ${Math.round(K).toLocaleString()} MPa　(S = ${(D*eps).toFixed(3)} μm)`;
-    }else{
-      const K=Math.max(0,parseFloat($('#k10-k')?.value)||0);
-      const F=K*coef;
-      if($('#k10-f'))$('#k10-f').value=F.toFixed(3);
-      if($('#k10-out'))$('#k10-out').textContent=`F = ${F.toFixed(3)} mN　(S = ${(D*eps).toFixed(3)} μm)`;
-    }
-    if($('#k10-coef'))$('#k10-coef').textContent=`当前换算系数：F(mN) = ${coef.toFixed(8)} × K(MPa)`;
+  <div class="m-foot"><button class="btn" id="sem-copy">📋 复制粒径统计报告</button><button class="btn btn-accent" data-act="close-modal">关闭</button></div>`,'wide');
+  const samples={
+    ps5:{u:'μm',d:'4.96, 5.02, 4.91, 5.08, 5.01, 4.95, 5.04, 4.99, 5.12, 4.89, 5.03, 4.97, 5.06, 5.00, 4.94, 5.09, 4.98, 5.01, 4.93, 5.05, 5.02, 4.96, 5.07, 4.99, 5.00'},
+    si120:{u:'μm',d:'118.4, 121.2, 119.8, 122.5, 117.9, 120.4, 121.0, 119.1, 123.1, 118.7, 120.2, 119.5, 121.8, 120.6, 117.5, 122.0, 119.9, 120.8, 118.9, 121.3'},
+    si450:{u:'nm',d:'442, 456, 449, 461, 438, 452, 447, 458, 445, 451, 464, 440, 453, 448, 455, 446, 459, 444, 450, 457'}
   };
-  ['k10-d','k10-e','k10-k'].forEach(id=>$('#'+id)?.addEventListener('input',()=>calc('k')));
-  $('#k10-f')?.addEventListener('input',()=>calc('f'));
-  $$('[data-k10-d]').forEach(b=>b.onclick=()=>{$('#k10-d').value=b.dataset.k10D;calc('k');});
-  $$('[data-k10-e]').forEach(b=>b.onclick=()=>{$('#k10-e').value=b.dataset.k10E;calc('k');});
-  $$('[data-k10-k]').forEach(b=>b.onclick=()=>{$('#k10-k').value=b.dataset.k10K;calc('k');});
-  $$('[data-k10-f]').forEach(b=>b.onclick=()=>{$('#k10-f').value=b.dataset.k10F;calc('f');});
-  calc('k');
+  let lastReport='';
+  const calcSem=()=>{
+    const unit=$('#sem-unit')?.value||'μm';
+    const vals=(($('#sem-raw')?.value||'').match(/\d+(?:\.\d+)?/g)||[]).map(Number).filter(v=>Number.isFinite(v)&&v>0).sort((a,b)=>a-b);
+    const n=vals.length;
+    if(!n){
+      $('#sem-n').textContent='0';$('#sem-mean').textContent='—';$('#sem-cv').textContent='—';$('#sem-d50').textContent='—';
+      $('#sem-qline').textContent='请输入至少 2 个有效粒径数值';$('#sem-hist').innerHTML='';lastReport='';return;
+    }
+    const mean=vals.reduce((a,b)=>a+b,0)/n;
+    const sd=n>1?Math.sqrt(vals.reduce((a,b)=>a+(b-mean)*(b-mean),0)/(n-1)):0;
+    const cv=mean>0?(sd/mean)*100:0;
+    const q=p=>{const idx=p*(n-1),lo=Math.floor(idx),hi=Math.ceil(idx);return vals[lo]+(vals[hi]-vals[lo])*(idx-lo);};
+    const d10=q(0.1),d50=q(0.5),d90=q(0.9),span=d50>0?(d90-d10)/d50:0;
+    const grade=cv<3?'极佳单分散':cv<=5?'良好单分散':'多分散待优';
+    const dec=mean>=100?1:2;
+    $('#sem-n').textContent=`${n} 颗 (${vals[0].toFixed(dec)}–${vals[n-1].toFixed(dec)})`;
+    $('#sem-mean').textContent=`${mean.toFixed(dec)} ± ${sd.toFixed(dec)} ${unit}`;
+    $('#sem-cv').textContent=`${cv.toFixed(2)}% · ${grade}`;
+    $('#sem-d50').textContent=`${d50.toFixed(dec)} ${unit} / ${span.toFixed(3)}`;
+    $('#sem-qline').textContent=`D10 = ${d10.toFixed(dec)} ${unit}  ｜  D50 = ${d50.toFixed(dec)} ${unit}  ｜  D90 = ${d90.toFixed(dec)} ${unit}  ｜  Span = ${span.toFixed(3)}`;
+    // 12-bin SVG histogram
+    const bins=12,mn=vals[0],mx=vals[n-1],w=mx>mn?(mx-mn)/bins:1;
+    const cnts=new Array(bins).fill(0);
+    for(const v of vals){const bi=Math.min(bins-1,Math.max(0,Math.floor((v-mn)/w)));cnts[bi]++;}
+    const maxC=Math.max(1,...cnts);
+    const svgW=600,svgH=118,padB=18,barW=(svgW-20)/bins;
+    const bars=cnts.map((c,i)=>{
+      const bh=Math.round((c/maxC)*(svgH-padB-12));
+      const x=10+i*barW+2,y=svgH-padB-bh;
+      return `<rect x="${x.toFixed(1)}" y="${y}" width="${Math.max(4,barW-4).toFixed(1)}" height="${bh}" rx="4" fill="var(--accent)" fill-opacity="${c?0.78:0.12}"><title>${(mn+i*w).toFixed(dec)}–${(mn+(i+1)*w).toFixed(dec)} ${unit}: ${c} 颗</title></rect>`;
+    }).join('');
+    const meanX=mx>mn?(10+((mean-mn)/(mx-mn))*(svgW-20)):svgW/2;
+    $('#sem-hist').innerHTML=`<svg viewBox="0 0 ${svgW} ${svgH}" width="100%" height="100%" preserveAspectRatio="none">${bars}<line x1="${meanX.toFixed(1)}" y1="4" x2="${meanX.toFixed(1)}" y2="${svgH-padB}" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="4 3"/><text x="10" y="${svgH-3}" font-size="11" fill="var(--muted)">${mn.toFixed(dec)} ${unit}</text><text x="${(svgW/2).toFixed(0)}" y="${svgH-3}" text-anchor="middle" font-size="11" fill="var(--ink)">均值 ${mean.toFixed(dec)} ${unit}（CV=${cv.toFixed(2)}%）</text><text x="${svgW-10}" y="${svgH-3}" text-anchor="end" font-size="11" fill="var(--muted)">${mx.toFixed(dec)} ${unit}</text></svg>`;
+    lastReport=`【微球粒径分布统计（本地计算）】N=${n} | 均值=${mean.toFixed(dec)}±${sd.toFixed(dec)} ${unit} | CV=${cv.toFixed(2)}%（${grade}） | D10=${d10.toFixed(dec)} / D50=${d50.toFixed(dec)} / D90=${d90.toFixed(dec)} ${unit} | Span=${span.toFixed(3)}`;
+  };
+  $('#sem-raw').addEventListener('input',calcSem);
+  $('#sem-unit').addEventListener('change',calcSem);
+  $$('[data-sem-p]').forEach(b=>b.onclick=()=>{const sp=samples[b.dataset.semP];$('#sem-unit').value=sp.u;$('#sem-raw').value=sp.d;calcSem();});
+  $('#sem-copy').onclick=()=>{if(!lastReport){toast('请先输入粒径数据',true);return;}copyText(lastReport).then(()=>toast('已复制粒径统计报告'));};
+  $('#sem-unit').value=samples.ps5.u;$('#sem-raw').value=samples.ps5.d;calcSem();
 }
+function openK10Modal(){openToolboxModal('ps');}
 function buildTeamBriefMd(topicId){
   const label=projectTopics[topicId]?.[0]||'全部方向';
   const rows=projectList(null,{id:topicId,kind:0,days:0,ignoreSub:true,ignoreSaved:true,ignoreQ:true});
@@ -2078,6 +2344,8 @@ function projectAction(act,id,v){
       const nm=projectTopics[track.id]?.[0]||'全部方向';
       copyText(u).then(()=>toast(`已复制「${nm}」专属视图链接，可直接发群试用`));return;
     }
+    case 'proj-read-close':closeModal();S.onlyUnread=false;S.ch='all';S.activeId=id;S.mode='reader';S.projectBack=id;render();return;
+    case 'proj-tool':openToolboxModal(v);return;
     case 'proj-k10':openK10Modal();return;
     case 'proj-brief':openTeamBriefModal(track.id);return;
     case 'proj-brief-pick':openTeamBriefModal(v);return;

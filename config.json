@@ -15,13 +15,38 @@
           "metal-organic framework",
           "metal organic framework",
           "uio-66",
-          "mof-74"
+          "mof-801",
+          "mof-74",
+          "zif-8",
+          "hkust-1",
+          "mil-101"
         ],
         "col": "paper",
         "tags": [
-          "项目追踪"
+          "项目追踪",
+          "MOF"
         ],
-        "per_page": 3,
+        "per_page": 6,
+        "crossref_fallback": true
+      },
+      {
+        "name": "项目追踪 · MOF-801/UiO-66/ZIF-8 微流控合成与时空产率",
+        "query": "UiO-66 OR MOF-801 OR ZIF-8 microfluidic continuous flow space-time yield",
+        "must_any": [
+          "uio-66",
+          "mof-801",
+          "zif-8",
+          "hkust-1",
+          "metal-organic framework",
+          "space-time yield"
+        ],
+        "col": "paper",
+        "tags": [
+          "项目追踪",
+          "MOF",
+          "连续流合成"
+        ],
+        "per_page": 6,
         "crossref_fallback": true
       },
       {
@@ -189,6 +214,45 @@
         ],
         "per_page": 5,
         "crossref_fallback": true
+      },
+      {
+        "name": "项目追踪 · 全氟己酮与储能灭火微胶囊",
+        "query": "perfluorohexanone microcapsule OR fire extinguishing microcapsule lithium battery OR coaxial UV double emulsion microcapsule",
+        "must_any": [
+          "perfluorohexanone",
+          "fire extinguishing",
+          "microcapsule",
+          "double emulsion",
+          "thermal runaway"
+        ],
+        "col": "paper",
+        "tags": [
+          "项目追踪",
+          "微胶囊",
+          "灭火"
+        ],
+        "per_page": 6,
+        "crossref_fallback": true
+      },
+      {
+        "name": "项目追踪 · 大尺寸微流控硅球与电子封装球硅",
+        "query": "microfluidic silica microsphere OR spherical silica packaging OR sol-gel silica microsphere",
+        "must_any": [
+          "silica",
+          "microsphere",
+          "stober",
+          "microfluidic",
+          "packaging",
+          "sol-gel"
+        ],
+        "col": "paper",
+        "tags": [
+          "项目追踪",
+          "二氧化硅微球",
+          "防开裂"
+        ],
+        "per_page": 6,
+        "crossref_fallback": true
       }
     ],
     "openalex_scholars": [
@@ -309,6 +373,13 @@
         "col": "tool",
         "tags": ["GitHub开源", "SEM粒径统计", "二氧化硅微球", "项目追踪"],
         "per_page": 5
+      },
+      {
+        "name": "SEM 粒径分布与微球图像分析开源库",
+        "query": "particle-size OR nanoparticle-segmentation OR sem-image stars:>10",
+        "col": "tool",
+        "tags": ["GitHub开源", "SEM粒径统计", "二氧化硅微球", "项目追踪"],
+        "per_page": 6
       }
     ],
     "pubmed": {
