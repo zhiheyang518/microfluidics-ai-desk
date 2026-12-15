@@ -21,6 +21,10 @@
           "hkust-1",
           "mil-101"
         ],
+        "must_all_groups": [
+          ["metal-organic framework", "metal organic framework", "uio-66", "mof-801", "mof-74", "zif-8", "hkust-1", "mil-101", "utsa-16"],
+          ["continuous flow", "continuous synthesis", "microfluid", "microreactor", "microchannel", "space-time yield", "flow synthesis", "flow reactor"]
+        ],
         "col": "paper",
         "tags": [
           "项目追踪",
@@ -31,7 +35,7 @@
       },
       {
         "name": "项目追踪 · MOF-801/UiO-66/ZIF-8 微流控合成与时空产率",
-        "query": "UiO-66 OR MOF-801 OR ZIF-8 microfluidic continuous flow space-time yield",
+        "query": "microfluidic synthesis metal-organic framework continuous flow",
         "must_any": [
           "uio-66",
           "mof-801",
@@ -39,6 +43,10 @@
           "hkust-1",
           "metal-organic framework",
           "space-time yield"
+        ],
+        "must_all_groups": [
+          ["uio-66", "mof-801", "zif-8", "hkust-1", "mil-101", "metal-organic framework", "metal organic framework"],
+          ["microfluid", "continuous flow", "microreactor", "microchannel", "space-time yield", "flow synthesis", "droplet"]
         ],
         "col": "paper",
         "tags": [
@@ -198,13 +206,17 @@
       },
       {
         "name": "项目追踪 · 种子溶胀与微球力学",
-        "query": "seeded swelling polymerization polystyrene microsphere OR compression modulus conductive particle",
+        "query": "seeded swelling polymerization polystyrene microsphere compression modulus",
         "must_any": [
           "polystyrene",
           "swelling",
           "microsphere",
           "conductive",
           "crosslink"
+        ],
+        "must_all_groups": [
+          ["polystyrene", "microsphere", "conductive particle", "anisotropic conductive", "polymer bead"],
+          ["swelling", "compression", "modulus", "crosslink", "monodisperse", "anisotropic conductive"]
         ],
         "col": "paper",
         "tags": [
@@ -225,6 +237,10 @@
           "double emulsion",
           "thermal runaway"
         ],
+        "must_all_groups": [
+          ["microcapsule", "microcapsul", "double emulsion", "core-shell"],
+          ["perfluorohexanone", "c6f12o", "fire", "extinguish", "thermal runaway", "phase change", "coaxial", "uv"]
+        ],
         "col": "paper",
         "tags": [
           "项目追踪",
@@ -244,6 +260,10 @@
           "microfluidic",
           "packaging",
           "sol-gel"
+        ],
+        "must_all_groups": [
+          ["silica", "sio2", "stober", "stöber", "teos", "tmos"],
+          ["microsphere", "microbead", "spherical silica", "monodisperse", "microfluid", "droplet", "packaging"]
         ],
         "col": "paper",
         "tags": [
@@ -370,13 +390,21 @@
       {
         "name": "SEM 与显微微球自动粒径统计工具",
         "query": "cellpose OR microsphere segmentation OR particle size microscopy stars:>25",
+        "must_all_groups": [
+          ["cellpose", "electron microscop", "microscopy", "particle", "microsphere", "nanoparticle"],
+          ["cellpose", "segment", "size", "detect", "measure", "distribution", "microsphere", "nanoparticle"]
+        ],
         "col": "tool",
         "tags": ["GitHub开源", "SEM粒径统计", "二氧化硅微球", "项目追踪"],
         "per_page": 5
       },
       {
         "name": "SEM 粒径分布与微球图像分析开源库",
-        "query": "particle-size OR nanoparticle-segmentation OR sem-image stars:>10",
+        "query": "particle-size-distribution OR nanoparticle-size OR microsphere-detection stars:>10",
+        "must_all_groups": [
+          ["electron microscop", "microscopy", "particle", "microsphere", "nanoparticle", "powder"],
+          ["size", "segment", "detect", "measure", "distribution", "count", "analysis"]
+        ],
         "col": "tool",
         "tags": ["GitHub开源", "SEM粒径统计", "二氧化硅微球", "项目追踪"],
         "per_page": 6

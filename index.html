@@ -587,8 +587,8 @@ body.ai-open .lg-dock{opacity:0;pointer-events:none;transform:translate(-50%,16p
 .tb-tbl tr:hover td{background:var(--hover)}
 .tb-hist{width:100%;height:142px;border-radius:12px;background:var(--page-bg);border:1px solid var(--hairline);padding:8px 10px;margin:10px 0}
 .tb-warn{padding:9px 12px;border-radius:11px;background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.32);color:var(--ink);font-size:12px;line-height:1.55;margin:8px 0}
-.pj-fact.ok{background:rgba(22,163,74,.11);color:#15803d;border-color:rgba(22,163,74,.24)}
-.pj-fact.warn{background:rgba(217,119,6,.12);color:#b45309;border-color:rgba(217,119,6,.28)}
+.pj-fact.ok{background:var(--green-soft);color:var(--green);border-color:color-mix(in srgb,var(--green) 28%,transparent)}
+.pj-fact.warn{background:var(--amber-soft);color:var(--amber);border-color:color-mix(in srgb,var(--amber) 32%,transparent)}
 @media(max-width:640px){.k10-box,.tb-kpis{grid-template-columns:1fr 1fr}}
 .brief-pre{width:100%;min-height:280px;padding:12px 14px;border-radius:12px;border:1px solid var(--hairline);background:var(--page-bg);color:var(--ink);font-family:var(--mono);font-size:12.2px;line-height:1.65;resize:vertical}
 @media(max-width:1180px){.pj-topics{grid-template-columns:repeat(4,minmax(0,1fr))}.pj-src-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pj-pulse{grid-template-columns:1fr}}
@@ -1680,12 +1680,12 @@ function projectFactsHTML(it){
     if(p.credit&&!p.supplier&&!p.assignee)chips.push(`<span class="pj-fact">${esc(p.credit)}</span>`);
   }
   const sig=zhTitle(it)+' '+it.title+' '+zhCard(it).slice(0,260);
-  if(it.repo&&it.repo.license){
-    const lic=String(it.repo.license).trim();
+  if(it.repo){
+    const lic=String(it.repo.license||'').trim();
     const isPermissive=/^(MIT|BSD|Apache|ISC|Unlicense|0BSD|CC0|Zlib|MPL)/i.test(lic);
     const isCopyleft=/agpl|gpl/i.test(lic)&&!/lgpl/i.test(lic);
     const cls=isPermissive?'ok':'warn';
-    const tag=isPermissive?`🟢 ${esc(lic)}（非AGPL商用友好）`:isCopyleft?`⚠ ${esc(lic)}（Copyleft 核对商用）`:`⚠ 许可待核（${esc(lic)}）`;
+    const tag=!lic?'⚠ 未声明开源许可（商用需核实）':isPermissive?`🟢 ${esc(lic)}（非AGPL商用友好）`:isCopyleft?`⚠ ${esc(lic)}（Copyleft 核对商用）`:`⚠ 许可待核（${esc(lic)}）`;
     chips.push(`<span class="pj-fact ${cls}">${tag}</span>`);
   }
   if((track.id==='mof'||/\bmofs?\b|UiO-66|MOF-801|ZIF-8|金属有机框架/i.test(sig))&&/电池|储能|传感器|电极|超级电容|光催化|吸附|分离膜|battery|sensor|electrode/i.test(sig)&&!/微流控|连续流|连续合成|微反应|微通道|continuous flow|microfluid|space-time yield/i.test(sig)){
@@ -2144,8 +2144,8 @@ function openToolboxModal(initTab){
         <div class="k10-card"><label>芯材体系 & 目标包封率</label><input id="cap-core" type="text" style="font-size:13px;font-family:var(--font)"></div>
         <div class="k10-card"><label>壁材体系 & 目标粒径 / CV%</label><input id="cap-shell" type="text" style="font-size:13px;font-family:var(--font)"></div>
         <div class="k10-card"><label>公开成本边界 & 参考来源</label><input id="cap-cost" type="text" style="font-size:13px;font-family:var(--font)"></div>
-        <div class="k10-card" style="border-color:rgba(220,38,38,.35)"><label style="color:#dc2626">🔴 实际触发 / 释放温度（°C）</label><input id="cap-trig" type="text" style="font-size:13px;font-family:var(--font)"></div>
-        <div class="k10-card" style="border-color:rgba(217,119,6,.35)"><label style="color:#b45309">🟡 壁材 TGA 热分解温度（°C · 不可替代触发温度）</label><input id="cap-tga" type="text" style="font-size:13px;font-family:var(--font)"></div>
+        <div class="k10-card" style="border-color:color-mix(in srgb,var(--red) 35%,transparent)"><label style="color:var(--red)">🔴 实际触发 / 释放温度（°C）</label><input id="cap-trig" type="text" style="font-size:13px;font-family:var(--font)"></div>
+        <div class="k10-card" style="border-color:color-mix(in srgb,var(--amber) 35%,transparent)"><label style="color:var(--amber)">🟡 壁材 TGA 热分解温度（°C · 不可替代触发温度）</label><input id="cap-tga" type="text" style="font-size:13px;font-family:var(--font)"></div>
       </div>
       <div class="k10-card"><label>缺项 / 待核验清单（如实记录，不臆测补全）</label><input id="cap-gap" type="text" style="font-size:13px;font-family:var(--font)"></div>
       <div class="pj-d-hint"><strong>核验红线：</strong>① <strong>TGA 热分解温度 ≠ 实际灭火/破壳触发温度</strong>，两者必须分栏记录并注明测试方法（如密闭升温破壳法 vs 氮气氛围 TGA）；② 本卡纯本地编辑与导出，请勿填入未公开客户内部线索。</div>
@@ -2205,11 +2205,18 @@ function openToolboxModal(initTab){
   let lastReport='';
   const calcSem=()=>{
     const unit=$('#sem-unit')?.value||'μm';
-    const vals=(($('#sem-raw')?.value||'').match(/\d+(?:\.\d+)?/g)||[]).map(Number).filter(v=>Number.isFinite(v)&&v>0).sort((a,b)=>a-b);
+    const rawTokens=($('#sem-raw')?.value||'').split(/[\s,，;；\t\r\n]+/).filter(Boolean);
+    const numRe=/^\+?(?:\d+(?:\.\d+)?|\.\d+)(?:e[+-]?\d+)?$/i;
+    const vals=[];let ignored=0;
+    for(const tk of rawTokens){
+      if(numRe.test(tk)){const v=Number(tk);if(Number.isFinite(v)&&v>0)vals.push(v);else ignored++;}
+      else ignored++;
+    }
+    vals.sort((a,b)=>a-b);
     const n=vals.length;
     if(!n){
       $('#sem-n').textContent='0';$('#sem-mean').textContent='—';$('#sem-cv').textContent='—';$('#sem-d50').textContent='—';
-      $('#sem-qline').textContent='请输入至少 2 个有效粒径数值';$('#sem-hist').innerHTML='';lastReport='';return;
+      $('#sem-qline').textContent=ignored?`未识别到有效正数粒径（已自动忽略 ${ignored} 项表头/非正数）`:'请输入至少 2 个有效粒径数值';$('#sem-hist').innerHTML='';lastReport='';return;
     }
     const mean=vals.reduce((a,b)=>a+b,0)/n;
     const sd=n>1?Math.sqrt(vals.reduce((a,b)=>a+(b-mean)*(b-mean),0)/(n-1)):0;
@@ -2222,7 +2229,7 @@ function openToolboxModal(initTab){
     $('#sem-mean').textContent=`${mean.toFixed(dec)} ± ${sd.toFixed(dec)} ${unit}`;
     $('#sem-cv').textContent=`${cv.toFixed(2)}% · ${grade}`;
     $('#sem-d50').textContent=`${d50.toFixed(dec)} ${unit} / ${span.toFixed(3)}`;
-    $('#sem-qline').textContent=`D10 = ${d10.toFixed(dec)} ${unit}  ｜  D50 = ${d50.toFixed(dec)} ${unit}  ｜  D90 = ${d90.toFixed(dec)} ${unit}  ｜  Span = ${span.toFixed(3)}`;
+    $('#sem-qline').textContent=`D10 = ${d10.toFixed(dec)} ${unit}  ｜  D50 = ${d50.toFixed(dec)} ${unit}  ｜  D90 = ${d90.toFixed(dec)} ${unit}  ｜  Span = ${span.toFixed(3)}`+(ignored?`  （已自动忽略 ${ignored} 项表头/非正数）`:'');
     // 12-bin SVG histogram
     const bins=12,mn=vals[0],mx=vals[n-1],w=mx>mn?(mx-mn)/bins:1;
     const cnts=new Array(bins).fill(0);

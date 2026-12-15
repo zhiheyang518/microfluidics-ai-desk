@@ -1377,6 +1377,16 @@ def fetch_openalex_queries(cfg: dict) -> tuple[list[dict], list[dict]]:
                     hay = f"{it['title']} {it['full_text']}".lower()
                     if not any(k in hay for k in must_any):
                         continue
+                must_groups = q.get("must_all_groups") or []
+                if must_groups:
+                    hay = f"{it['title']} {it['full_text']}".lower()
+                    if not all(any(k.lower() in hay for k in grp if k) for grp in must_groups if grp):
+                        continue
+                excl_any = [k.lower() for k in (q.get("exclude_any") or []) if k]
+                if excl_any:
+                    hay_t = f"{it['title']}".lower()
+                    if any(k in hay_t for k in excl_any):
+                        continue
                 items.append(it)
                 cnt += 1
             logs.append({"source": f"OpenAlex: {name}", "status": "ok", "count": cnt})
@@ -1503,6 +1513,13 @@ def fetch_github_repos(cfg: dict) -> tuple[list[dict], list[dict]]:
                 forks = int(repo.get("forks_count") or 0)
                 lang = repo.get("language") or "多语言"
                 topics = [str(t) for t in (repo.get("topics") or [])[:6]]
+                gh_hay = f"{full_name} {desc} {' '.join(topics)}".lower()
+                gh_must_any = [k.lower() for k in (gq.get("must_any") or []) if k]
+                if gh_must_any and not any(k in gh_hay for k in gh_must_any):
+                    continue
+                gh_groups = gq.get("must_all_groups") or []
+                if gh_groups and not all(any(k.lower() in gh_hay for k in grp if k) for grp in gh_groups if grp):
+                    continue
                 lic = ((repo.get("license") or {}).get("spdx_id")) or ""
                 pushed = (repo.get("pushed_at") or repo.get("updated_at") or today_str())[:10]
                 if pushed > today_str():
