@@ -120,16 +120,17 @@ def news(raw,today,kind="industry"):
 def make_item(record,stable_id,now,extra=None):
     day,title,src,link,kind,origin=record
     meta={'kind':kind,'origin':origin,**(extra or {})}
+    body=meta.pop('_body','')
     note=meta.pop('summary','') or ('按公告标题收录。预算、投标截止时间和后续变更请核对原发布页。'
                                   if kind=='bid' else '应用线索，点击原文核对实际产品、应用对象及量产阶段。')
     if origin=='媒体线索' and kind in ('funding','patent') and not extra:
         note = ('融资报道，轮次和资金用途请查公司披露。' if kind=='funding' else '专利报道，申请、公开与授权请查专利原文。')
     stamp=int(now.timestamp()*1000)
     return dict(id=stable_id(link),date=day,fetched_date=now.date().isoformat(),col=kind if kind in ('patent','funding') else 'company',
-                title=title,sum=note,full_text='',nature='线索',verify='warn',src=src,url=link,
+                title=title,sum=note,full_text=body,nature='线索',verify='warn',src=src,url=link,
                 pdf_url='',code_url='',rel=origin,tags=['项目追踪',LABELS[kind]],
                 star=False,read=False,done=False,notes='',paper={},source_type='project',
-                ai={'title_zh':title,'card_summary':note,'abstract_zh':note,'model':'公开来源摘要'},
+                ai={'title_zh':title,'card_summary':note,'abstract_zh':body or note,'model':'公开来源摘要'},
                 project=meta,created=stamp,updated=stamp)
 
 def collect(get,stable_id,excluded,previous=()):
@@ -160,6 +161,13 @@ def collect(get,stable_id,excluded,previous=()):
     for record, meta in hits:
         items.append(make_item(record, stable_id, now, meta))
         seen.add(re.sub(r'\W+', '', record[1]).lower())
+    ccgp_hits, ccgp_log = alerts.ccgp(get, unpack, today, excluded, previous)
+    logs.append(ccgp_log)
+    for record, meta in ccgp_hits:
+        key = re.sub(r'\W+', '', record[1]).lower()
+        if key not in seen:
+            items.append(make_item(record, stable_id, now, meta))
+            seen.add(key)
     for source in LISTS:
         collect_one(source[0],source[1],lambda raw:listing(raw,source,today))
     for kind,q in [('industry',term) for term in NEWS]+EXTRA_NEWS:

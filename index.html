@@ -1617,7 +1617,7 @@ function projectList(counts,opts={}){
     if(seen.has(key))continue;
     seen.add(key);
     const sameTopic=wantId==='all'||topics.includes(wantId);
-    const sameKind=kinds.includes(wantKind)&&(wantKind!==2||wantBid==='all'||(wantBid==='window'?inBidWindow(it):bidStatus(it)[0]===wantBid));
+    const sameKind=kinds.includes(wantKind)&&(wantKind!==2||wantBid==='all'||(wantBid==='window'?inBidWindow(it):wantBid==='active'?!['closed','result'].includes(bidStatus(it)[0]):bidStatus(it)[0]===wantBid));
     if(counts){
       if(sameKind)for(const id of ['all',...topics])counts.ids[id]++;
       if(sameTopic)for(const k of kinds)counts.kinds[k]++;
@@ -1632,7 +1632,7 @@ function projectList(counts,opts={}){
     }
     rows.push({it,hits,kinds,mark,topics});
   }
-  const rank=r=>r.mark==='无关'?-1:wantKind===2&&['open','check','plan','change'].includes(bidStatus(r.it)[0])?2:0;
+  const rank=r=>{if(r.mark==='无关')return -1;if(wantKind!==2)return 0;const st=bidStatus(r.it)[0];return st==='open'?3:['check','plan','change'].includes(st)?2:st==='held'?1:0;};
   return rows.sort((a,b)=>rank(b)-rank(a)||b.it.date.localeCompare(a.it.date));
 }
 function projectSourceInfo(){
@@ -1944,7 +1944,9 @@ function exportCompaniesCsv(list,label='全部'){
 }
 function renderProjectPulse(){
   const bids=bidRows(track.id);
-  const activeBids=bids.filter(r=>r.cd&&bidStatus(r.it)[0]!=='held').slice(0,3);
+  const openCnt=bids.filter(r=>bidStatus(r.it)[0]==='open').length;
+  const ongoingBids=bids.filter(r=>r.cd);
+  const activeBids=ongoingBids.slice(0,4);
   const count=bids.filter(r=>inBidWindow(r.it)).length;
   const evList=upcomingEvents(track.id==='all'?'all':track.id);
   const evShow=evList.slice(0,4);
@@ -1956,15 +1958,16 @@ function renderProjectPulse(){
   </button>`;
   return `<section class="pj-pulse" aria-label="应用调研提前预警中心">
     <div class="pj-pulse-col">
-      <div class="pj-pulse-hd"><span class="tag"><i style="background:var(--green)"></i>⏰ 招采提前预警</span><span style="display:flex;gap:8px"><button class="more" data-act="proj-export-bids">备标 CSV</button><button class="more" data-act="proj-pulse-bid" data-v="all">全部 →</button></span></div>
+      <div class="pj-pulse-hd"><span class="tag"><i style="background:var(--green)"></i>⏰ 招采提前预警（在招 ${ongoingBids.length}）</span><span style="display:flex;gap:8px"><button class="more" data-act="proj-export-bids">备标 CSV</button><button class="more" data-act="proj-pulse-bid" data-v="all">全部 →</button></span></div>
       <div class="pj-pulse-list">
         <div class="pj-quick-pills" style="flex-wrap:wrap">
-          <button data-act="proj-pulse-bid" data-v="window">距截标 7–14 天，可领标 ${count} 条</button>
-          <button data-act="proj-pulse-bid" data-v="held">仅已领标者 ${bids.filter(r=>bidStatus(r.it)[0]==='held').length}</button>
+          <button class="${openCnt?'accent':''}" data-act="proj-pulse-bid" data-v="open">🟢 领标期内 ${openCnt} 条</button>
+          <button data-act="proj-pulse-bid" data-v="window">距截标 7–14 天 ${count} 条</button>
+          <button data-act="proj-pulse-bid" data-v="active">全部未截标 ${ongoingBids.length} 条</button>
           <button data-act="proj-bid-ics" title="可领标项目的领标和投标截止节点">备标日历</button>
           <button data-act="proj-export-allbids">全量 CSV</button>
         </div>
-        ${activeBids.length?activeBids.map(r=>rowBtn(r,[bidStatus(r.it)[1],r.it.project?.deadline?'截标 '+r.it.project.deadline:'',r.it.src].filter(Boolean).join(' · '),r.cd)).join(''):'<div class="muted small">暂无在招或意向。历史结果请查看全部。</div>'}
+        ${activeBids.length?activeBids.map(r=>rowBtn(r,[bidStatus(r.it)[1],r.it.project?.amount,r.it.project?.deadline?'截标 '+r.it.project.deadline:'',r.it.src].filter(Boolean).join(' · '),r.cd)).join(''):'<div class="muted small">当前方向暂无未截标在招公告，可切至「全部方向」或点右上角查看历史中标参考。</div>'}
         <div style="display:flex;gap:6px;flex-wrap:wrap;padding-top:4px;font-size:11px">
           <a class="pj-link" href="https://www.chnenergybidding.com.cn/bidweb/001/001002/moreinfo.html" target="_blank" rel="noopener noreferrer">国能 e 招 ↗</a>
           <a class="pj-link" href="https://bulletin.cebpubservice.com/" target="_blank" rel="noopener noreferrer">中国招投标公共服务平台 ↗</a>
@@ -2001,7 +2004,7 @@ function renderProjects(){
   const logs=(S.meta.sources||[]).filter(r=>r.source?.includes('项目追踪'));
   const okLogs=logs.filter(r=>r.status==='ok').length;
   const lastSync=String(S.meta.project_fetch||S.meta.last_fetch||'').slice(5,16).replace('T',' ');
-  const bidOpts=[['all','全部状态','var(--muted)'],['window','距截标 7–14 天','var(--green)'],['open','领标期内','var(--green)'],['held','仅已领标者','var(--amber)'],['check','有效期待核','var(--amber)'],['plan','采购意向','var(--blue)'],['change','更正变更','var(--amber)'],['result','采购结果','#7c3aed'],['closed','截止与历史','var(--muted-2)']];
+  const bidOpts=[['all','全部状态','var(--muted)'],['active','全部未截标','var(--green)'],['open','领标期内','var(--green)'],['window','距截标 7–14 天','var(--green)'],['held','仅已领标者','var(--amber)'],['change','更正变更','var(--amber)'],['plan','采购意向','var(--blue)'],['check','有效期待核','var(--amber)'],['result','采购结果','#7c3aed'],['closed','截止与历史','var(--muted-2)']];
 
   return `<div class="full-scroll"><div class="container proj">
     <header class="pj-hero">
@@ -2682,22 +2685,32 @@ function morningScore(it){
 function morningAlerts(){
   const allBids=bidRows('all');
   const bids=allBids.filter(r=>bidStatus(r.it)[0]==='open');
-  const soon=bids.filter(r=>r.cd&&r.cd[2]<=14);
-  const changes=allBids.filter(r=>bidStatus(r.it)[0]==='change'&&r.it.project?.deadline&&daysFromToday(r.it.project.deadline)<=14);
+  const winCnt=bids.filter(r=>inBidWindow(r.it)).length;
+  const ongoing=allBids.filter(r=>r.cd);
   const events=upcomingEvents().filter(e=>e.daysLeft<=14);
   const next=upcomingEvents().find(e=>e.topics.some(t=>['cap','mof'].includes(t)));
-  return `<section class="editorial-card" style="padding:14px 18px">
-    <strong>未来两周 · 备标与参会</strong>
-    <div class="pj-quick-pills" style="flex-wrap:wrap">
-      <button data-act="proj-focus" data-v="window">距截标 7–14 天可领标 ${bids.filter(r=>inBidWindow(r.it)).length} 条</button>
-      <button data-act="proj-focus" data-v="open">领标期内 ${bids.length} 条</button>
-      <button data-act="proj-events" data-v="all">进行中及两周内开幕 ${events.length} 场</button>
-      <button data-act="proj-cos" data-v="cap">灭火微胶囊企业</button>
-      <button data-act="proj-cos" data-v="mof">MOF 企业</button>
+  return `<section class="editorial-card" style="padding:15px 18px">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+      <strong>⏰ 正在招标 / 近期备标与参会预警</strong>
+      <button class="pj-link" data-act="proj-focus" data-v="active">查看全部在招与招采（${allBids.length} 条）→</button>
     </div>
-    ${soon.slice(0,3).map(r=>'<p>'+esc(r.cd[1]+' · '+zhTitle(r.it)+' · 截标 '+r.it.project.deadline)+'</p>').join('')}
-    ${changes.length?'<button class="pj-title" data-act="proj-focus" data-v="change">变更待核 · '+esc(zhTitle(changes[0].it))+' · '+esc(changes[0].it.project.deadline)+'</button>':''}
-    <div class="muted small" style="margin-top:8px">${events.length?events.slice(0,3).map(e=>esc(e.start_date+' · '+e.name)).join('<br>'):next?'下一场储能或 MOF 活动 · '+esc(next.start_date+' '+next.name):'暂未发现近期已核实日程'}</div>
+    <div class="pj-quick-pills" style="flex-wrap:wrap;margin-bottom:8px">
+      <button class="${bids.length?'accent':''}" data-act="proj-focus" data-v="open">🟢 领标及投标期内 ${bids.length} 条</button>
+      <button data-act="proj-focus" data-v="window">距截标 7–14 天可领标 ${winCnt} 条</button>
+      <button data-act="proj-focus" data-v="active">全部未截标在招 ${ongoing.length} 条</button>
+      <button data-act="proj-events" data-v="all">📅 两周内开幕 ${events.length} 场</button>
+      <button data-act="proj-cos" data-v="cap">🔥 灭火微胶囊企业</button>
+      <button data-act="proj-cos" data-v="mof">🧪 MOF 企业</button>
+    </div>
+    ${ongoing.length?`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:8px;margin-top:6px">${ongoing.slice(0,4).map(r=>{
+      const p=r.it.project||{},st=bidStatus(r.it);
+      const sub=[st[1],p.amount,p.fileEnd?'领标至 '+p.fileEnd:'',p.deadline?'截标 '+p.deadline:'',r.it.src].filter(Boolean).join(' · ');
+      return `<button class="pj-pulse-item" data-act="proj-read" data-id="${esc(r.it.id)}">
+        <div style="min-width:0;flex:1"><div class="pt">${esc(zhTitle(r.it))}</div><div class="pm">${esc(sub)}</div></div>
+        ${r.cd?`<span class="ev-cd ${r.cd[0]}">${esc(r.cd[1])}</span>`:''}
+      </button>`;
+    }).join('')}</div>`:''}
+    <div class="muted small" style="margin-top:8px">${events.length?events.slice(0,3).map(e=>esc('📅 '+e.start_date+' · '+e.name+'（'+e.city.split('（')[0]+'）')).join('　｜　'):next?'📅 下一场重点活动：'+esc(next.start_date+' · '+next.name+'（还有 '+next.daysLeft+' 天）'):'暂未发现近期已核实日程'}</div>
   </section>`;
 }
 function renderMorning(){

@@ -2,10 +2,13 @@
 import datetime as dt
 import html
 import re
+import time
+import urllib.parse
 from urllib.parse import urljoin
 
-DATE = re.compile(r'(20\d\d)\s*[-年/.]\s*(\d{1,2})\s*[-月/.]\s*(\d{1,2})日?(?:\s*(上午|下午)?\s*(\d{1,2})\s*[:：点时]\s*(\d{1,2})分?)?')
-BID = re.compile(r'(?:提交投标文件|投标文件(?:提交|递交)?|响应文件(?:提交|递交)?|递交响应文件|提交响应文件|投标|报价|响应|递交)(?:的)?截止(?:时间|日期)?')
+DATE = re.compile(r'(20\d\d)\s*[-年/.]\s*(\d{1,2})\s*[-月/.]\s*(\d{1,2})\s*日?(?:\s*(上午|下午)?\s*(\d{1,2})\s*[:：点时]\s*(\d{1,2})\s*分?(?:\s*\d{1,2}\s*秒)?)?')
+BID = re.compile(r'(?:提交投标文件|投标文件(?:提交|递交)?|响应文件(?:提交|递交)?|递交响应文件|提交响应文件|投标|报价|响应|递交)(?:的)?\s*截止(?:时间|日期)?')
+BID_CLAUSE = re.compile(r'并于\s*' + DATE.pattern + r'\s*(?:[（(]北京时间[）)])?\s*前\s*(?:提交|递交)(?:投标|响应)文件')
 FILES = re.compile(r'(?:(?:获取|领取|申领|购买|下载|发售)(?:招标|采购|询价|磋商|谈判)?文件|(?:招标|采购|磋商)文件(?:获取|领取|申领|购买|下载|发售)|报名)(?:的)?(?:截止时间|截止日期|时间|期限|截止)')
 SEP = r'[\s：:，,、为自从起至到（()）]*'
 
@@ -44,6 +47,10 @@ def bid_dates(text):
                 m = n
             result[key] = stamp(m)
             break
+    if 'deadline' not in result:
+        mc = BID_CLAUSE.search(text)
+        if mc and stamp(mc):
+            result['deadline'] = stamp(mc)
     return result
 
 BASE = 'https://www.chnenergybidding.com.cn/bidweb/001/001002/'
@@ -119,6 +126,123 @@ def energy(get, decode, today, excluded, previous=()):
             errors += 1
     return hits,dict(source='项目追踪 · 国能 e 招',url=ENERGY,scanned=len(links),
                      count=len(hits),status='error' if errors else 'ok',failed=errors)
+
+
+CCGP_SEARCH = 'http://search.ccgp.gov.cn/bxsearch'
+CCGP_HEADERS = {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+    'Accept': 'text/html,application/xhtml+xml,*/*;q=0.8',
+    'Accept-Language': 'zh-CN,zh;q=0.9',
+}
+CCGP_KEYWORDS = [
+    ('微流控', 2, ['equip'], r'微流控|微液滴|器官芯片|数字\s*PCR'),
+    ('全氟己酮', 1, ['cap'], r'全氟己酮|FK-5-1-12|灭火微[胶囊]|储能.{0,18}(?:消防|灭火)'),
+    ('金属有机框架', 1, ['mof'], r'金属有机[骨框]架|\bMOFs?\b|UiO-66|ZIF-8'),
+    ('纳米粒度仪', 1, ['silica', 'beads'], r'纳米粒度|微球|二氧化硅|Zeta'),
+]
+
+def _ccgp_get(get, decode, url, timeout=18):
+    try:
+        raw = get(url, timeout=timeout, headers=CCGP_HEADERS)
+    except TypeError:
+        raw = get(url, timeout=timeout)
+    if isinstance(raw, str):
+        return raw
+    try:
+        return decode(raw)
+    except UnicodeDecodeError:
+        return raw.decode('gb18030', errors='replace')
+
+def ccgp(get, decode, today, excluded, previous=()):
+    """按关键词检索中国政府采购网近 16 天公开招标/磋商/谈判及近期结果，自动解析领标与投标截止时间。"""
+    start_s = (today - dt.timedelta(days=16)).strftime('%Y:%m:%d')
+    end_s = today.strftime('%Y:%m:%d')
+    candidates = {}
+    scanned = 0
+    errors = 0
+    req_idx = 0
+    for kw, max_pg, def_topics, must_pat in CCGP_KEYWORDS:
+        for pg in range(1, max_pg + 1):
+            if req_idx > 0:
+                time.sleep(4.5)
+            req_idx += 1
+            q_url = (
+                f"{CCGP_SEARCH}?searchtype=2&page_index={pg}&bidSort=0&buyerName=&projectId="
+                f"&pinMu=0&bidType=0&dbselect=bidx&kw={urllib.parse.quote(kw)}"
+                f"&start_time={urllib.parse.quote(start_s)}&end_time={urllib.parse.quote(end_s)}&timeType=2"
+            )
+            try:
+                html_s = _ccgp_get(get, decode, q_url, timeout=18)
+                blocks = re.findall(
+                    r'<li>\s*<a[^>]+href=["\x27](https?://[^"\x27]*ccgp\.gov\.cn/cggg/[^"\x27]+)["\x27][^>]*>(.*?)</a>(.*?)</li>',
+                    html_s,
+                    re.S | re.I,
+                )
+                scanned += len(blocks)
+                for lk, tt, rest in blocks[:12]:
+                    title = re.sub(r'(?<=[\u4e00-\u9fff])\s+(?=[\u4e00-\u9fff])', '', plain(tt))
+                    snippet = plain(rest)
+                    if excluded.search(title + ' ' + snippet):
+                        continue
+                    if not re.search(must_pat, title + ' ' + snippet, re.I):
+                        continue
+                    is_res = bool(re.search(r'/zbgg/|/cjgg/|/fbgg/|/htgg/|中标|成交|结果|废标|终止', lk + ' ' + title))
+                    candidates.setdefault(lk, (title, def_topics, is_res))
+            except Exception:
+                errors += 1
+
+    # 优先处理在招/磋商/谈判公告，其次处理最新中标结果
+    ordered = sorted(candidates.items(), key=lambda kv: kv[1][2])[:10]
+    hits = []
+    for i, (lk, (title, def_topics, is_res)) in enumerate(ordered):
+        if i > 0:
+            time.sleep(1.8)
+        m_day = re.search(r'/t(20\d\d)(\d\d)(\d\d)_', lk)
+        day_iso = f"{m_day[1]}-{m_day[2]}-{m_day[3]}" if m_day else today.isoformat()
+        try:
+            text = plain(_ccgp_get(get, decode, lk, timeout=18))
+            if excluded.search(text) or len(text) < 120:
+                continue
+            meta = bid_dates(text) if not is_res else {}
+            m_num = re.search(r'项目编号[：:\s]+([A-Za-z0-9\[\]（）()\-_]{5,42})', text)
+            m_buy = re.search(r'(?:采购人(?:信息)?|采购单位)(?:[：:\s]*名称)?[：:\s]+([^\s；;，,。]{3,32})', text)
+            m_amt = re.search(r'(?:预算金额|中标（成交）金额|中标金额|成交金额)[：:\s]*([0-9,.]+\s*(?:万元|元))', text)
+            m_sup = re.search(r'供应商名称[：:\s]+([^\s；;，,。]{3,36})', text) if is_res else None
+            if m_num:
+                meta['number'] = m_num[1].strip()
+            if m_buy:
+                meta['buyer'] = m_buy[1].strip()
+            if m_amt:
+                prefix = '中标 ' if is_res else '预算 '
+                meta['amount'] = prefix + m_amt[1].strip()
+            if m_sup:
+                meta['supplier'] = m_sup[1].strip()
+            topics = list(def_topics)
+            for tk, pat in TOPICS.items():
+                if tk not in topics and re.search(pat, title + ' ' + text[:3500], re.I):
+                    topics.append(tk)
+            meta.update(topics=topics, primary=lk, checked=today.isoformat())
+            # 构造简明摘要用于卡片直接展示
+            summary_parts = []
+            if meta.get('buyer'):
+                summary_parts.append('采购单位：' + meta['buyer'])
+            if meta.get('amount'):
+                summary_parts.append(meta['amount'])
+            if meta.get('fileEnd'):
+                summary_parts.append('领标截止：' + meta['fileEnd'])
+            if meta.get('deadline'):
+                summary_parts.append('投标/响应截止：' + meta['deadline'])
+            if meta.get('supplier'):
+                summary_parts.append('成交供应商：' + meta['supplier'])
+            if summary_parts:
+                meta['summary'] = ' ｜ '.join(summary_parts) + '。'
+            meta['_body'] = text[:4800]
+            hits.append(((day_iso, title, '中国政府采购网', lk, 'bid', '中国政府采购网'), meta))
+        except Exception:
+            errors += 1
+
+    status = 'ok' if (hits or errors == 0) else 'error'
+    return hits, dict(source='项目追踪 · 中国政府采购网检索', url='https://www.ccgp.gov.cn/', scanned=scanned, count=len(hits), status=status, failed=errors)
 
 # 仅从系列会议自己的固定入口识别下一届，避免将同页新闻或往届日期当作新场次。
 SERIES = {
