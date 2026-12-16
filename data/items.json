@@ -1,5 +1,50 @@
 [
   {
+    "id": "item_bf864d58ac1f",
+    "date": "2026-12-16",
+    "fetched_date": "2026-12-16",
+    "col": "paper",
+    "title": "Automated Optimisation of Bioprocesses Using Machine Learning and Sequential Steady States in Perfusion Culture",
+    "sum": "灌注细胞培养比分批补料工艺具有时空产量优势，但其复杂的操作使代表性缩小模型的有效筛选变得复杂。 这些结果凸显了迭代机器学习引导的生物过程优化的潜力，强调如果没有快速数据集成和快速分析反馈，仅靠预测模型不足以将新信息转化为及时的运营决策。",
+    "full_text": "Perfusion cell culture offers space-time yield advantages over fed-batch processes, but its complex operation complicates efficient screening with representative scale-down models. Here, we present a machine learning-aided optimisation framework combining sequential steady-state perfusion opera-tion, automated data integration, and iterative model retraining to accelerate bioprocess develop-ment, named Experiment-Capture-Model-Optimise (ECMO). The approach was implemented on a 24-parallel Sartorius Ambr 250 perfusion bioreactor platform and demonstrated on two CHO cell lines producing monoclonal antibodies. The framework integrated online and offline process data into a unified database, generating steady-state descriptors from each operating period. Predictive ML models were retrained after each steady state using historical and new data, recommending bet-ter-performing operating conditions. Nine controllable variables (pH, temperature, perfusion rate, and six media supplements) were optimised across four consecutive steady-state phases. Unlike conventional DOE strategies, the method continuously updated process knowledge during experi-mentation, enabling adaptive navigation of the process landscape within a single bioreactor cam-paign. This approach achieved a cell-specific productivity increase of up to 4-fold and 3-fold for the two cell lines. Independent validation experiments reproduced these gains under constant oper-ating conditions, confirming that improvements stemmed from optimised settings rather than ac-cumulated shift in culture behaviour. These results highlight the potential of iterative ML-guided bioprocess optimisation, underscoring that predictive modelling alone is insufficient, without rapid data integration and fast analytical feedback, to translate new information into timely operating decisions.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "bioRxiv Bioengineering（免费预印本）",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773998v1?rss=1",
+    "pdf_url": "",
+    "code_url": "",
+    "rel": "免费预印本",
+    "tags": [
+      "bioRxiv",
+      "OA全文"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Planchestainer, M., Briat, C., Liu, C., Waechter, P., Berisha, R., Bianchini, N., Park, H., Cornish, I., Arora, S., Dean, A., Jacques, C., Villiger, T.",
+      "journal": "bioRxiv Bioengineering（免费预印本）",
+      "year": "2026",
+      "doi": "10.64898/2026.12.14.773998v1?rss=1"
+    },
+    "ai": {
+      "title_zh": "在灌注培养中使用机器学习和顺序稳态自动优化生物过程",
+      "abstract_zh": "灌注细胞培养比分批补料工艺具有时空产量优势，但其复杂的操作使代表性缩小模型的有效筛选变得复杂。在这里，我们提出了一种机器学习辅助优化框架，该框架结合了顺序稳态灌注操作、自动数据集成和迭代模型再训练来加速生物工艺开发，称为实验-捕获-模型-优化（ECMO）。该方法在 24 并行 Sartorius Ambr 250 灌注生物反应器平台上实施，并在两种产生单克隆抗体的 CHO 细胞系上进行了验证。该框架将在线和离线过程数据集成到一个统一的数据库中，从每个操作周期生成稳态描述符。在每个稳定状态后，使用历史数据和新数据重新训练预测机器学习模型，推荐性能更好的操作条件。九个可控变量（pH、温度、灌注速率和六种培养基补充剂）在四个连续稳态阶段进行了优化。与传统的 DOE 策略不同，该方法在实验过程中不断更新过程知识，从而能够在单个生物反应器活动中实现过程景观的自适应导航。这种方法使两种细胞系的细胞特异性生产力分别提高了 4 倍和 3 倍。\n\n独立验证实验在恒定的操作条件下重现了这些收益，证实了改进源于优化设置，而不是培养行为的累积变化。这些结果凸显了迭代机器学习引导的生物过程优化的潜力，强调如果没有快速数据集成和快速分析反馈，仅靠预测模型不足以将新信息转化为及时的运营决策。",
+      "tldr": "灌注细胞培养比分批补料工艺具有时空产量优势，但其复杂的操作使代表性缩小模型的有效筛选变得复杂。 这些结果凸显了迭代机器学习引导的生物过程优化的潜力，强调如果没有快速数据集成和快速分析反馈，仅靠预测模型不足以将新信息转化为及时的运营决策。",
+      "card_summary": "灌注细胞培养比分批补料工艺具有时空产量优势，但其复杂的操作使代表性缩小模型的有效筛选变得复杂。 这些结果凸显了迭代**机器学习**引导的生物过程优化的潜力，强调如果没有快速数据集成和快速分析反馈，仅靠预测模型不足以将新信息转化为及时的运营决策。",
+      "problem": "灌注细胞培养比分批补料工艺具有时空产量优势，但其复杂的操作使代表性缩小模型的有效筛选变得复杂。",
+      "method": "在这里，我们提出了一种机器学习辅助优化框架，该框架结合了顺序稳态灌注操作、自动数据集成和迭代模型再训练来加速生物工艺开发，称为实验-捕获-模型-优化（ECMO）。 该方法在 24 并行 Sartorius Ambr 250 灌注生物反应器平台上实施，并在两种产生单克隆抗体的 CHO 细胞系上进行了验证。",
+      "result": "这些结果凸显了迭代机器学习引导的生物过程优化的潜力，强调如果没有快速数据集成和快速分析反馈，仅靠预测模型不足以将新信息转化为及时的运营决策。",
+      "insight": "涉及方向：机器学习 / 代理模型。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T17:59:34"
+    },
+    "source_type": "rss",
+    "created": 1797415067273,
+    "updated": 1797415067273
+  },
+  {
     "id": "item_236193a1a77a",
     "date": "2026-12-16",
     "fetched_date": "2026-12-16",
@@ -563,6 +608,196 @@
     "source_type": "rss",
     "created": 1797402730957,
     "updated": 1797402730957
+  },
+  {
+    "id": "item_82f51840ec08",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-16",
+    "col": "topic",
+    "title": "Enhancing stability of double emulsion–templated lipid vesicles by selective extraction of good solvent-rich residues",
+    "sum": "脂质囊泡由脂质双层膜包裹，由于其生物相容性而被广泛用作细胞模型和药物递送载体。 这些发现将选择性溶剂保留确定为不稳定的关键来源，并为快速、稳健和可扩展的微流体囊泡生产提供了一条实用途径。",
+    "full_text": "Lipid vesicles, enclosed by lipid bilayer membranes, are widely used as cell models and drug delivery carriers due to their biocompatibility. Microfluidic production of lipid vesicles via water-in-oil-in-water (W/O/W) double emulsion droplets offers precise control and high throughput, but remains limited by the fragility of lipid membranes and the difficulty of rapidly removing organic solvents. Incomplete solvent extraction leads to droplet rupture and low vesicle yield, undermining the advantages of microfluidics. Here, we investigate the mechanism underlying premature rupture of double emulsion droplets during solvent removal. Fluorescence imaging with dyes that preferentially partition into different solvent phases reveals that residual oil pockets persist after macroscopic dewetting and remain enriched in a lipid-dissolving (good) solvent. The retained good solvent is extracted only at a late stage, weakening lipid layer adhesion and causing premature rupture before complete bilayer formation. Increasing the aqueous solubility of the good solvent promotes its preferential extraction from the residual oil pockets, thereby accelerating solvent removal and improving vesicle stability. These findings identify selective solvent retention as a key source of instability and provide a practical route toward rapid, robust, and scalable microfluidic vesicle production.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Proceedings of the National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.2602635123",
+    "pdf_url": "https://doi.org/10.1073/pnas.2602635123",
+    "code_url": "",
+    "rel": "学者追踪 · David A. Weitz 教授（哈佛液滴微流控）",
+    "tags": [
+      "David Weitz",
+      "国际泰斗",
+      "学者追踪"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Junil Ryu, Anqi Chen, Inkyu Park, David A. Weitz, Hyoungsoo Kim",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "year": "2026",
+      "doi": "10.1073/pnas.2602635123",
+      "cited_by": 0,
+      "is_oa": true
+    },
+    "ai": {
+      "title_zh": "通过选择性提取富含溶剂的残留物来增强双乳液模板脂质囊泡的稳定性",
+      "abstract_zh": "脂质囊泡由脂质双层膜包裹，由于其生物相容性而被广泛用作细胞模型和药物递送载体。通过水包油包水（W/O/W）双乳液液滴微流体生产脂质囊泡提供了精确的控制和高通量，但仍然受到脂质膜的脆弱性和快速去除有机溶剂的困难的限制。不完全的溶剂萃取会导致液滴破裂和囊泡产量低，从而削弱了微流控的优势。在这里，我们研究了溶剂去除过程中双乳液液滴过早破裂的机制。使用优先分配到不同溶剂相的染料进行的荧光成像显示，残留油穴在宏观去湿后仍然存在，并且在脂质溶解（良好）溶剂中保持富集。保留的良溶剂仅在后期才被提取，削弱了脂质层的粘附力并导致在完全双层形成之前过早破裂。提高良溶剂的水溶性可促进其从残余油穴中优先萃取，从而加速溶剂去除并提高囊泡稳定性。这些发现将选择性溶剂保留确定为不稳定的关键来源，并为快速、稳健和可扩展的微流体囊泡生产提供了一条实用途径。",
+      "tldr": "脂质囊泡由脂质双层膜包裹，由于其生物相容性而被广泛用作细胞模型和药物递送载体。 这些发现将选择性溶剂保留确定为不稳定的关键来源，并为快速、稳健和可扩展的微流体囊泡生产提供了一条实用途径。",
+      "card_summary": "**脂质囊泡由脂质双层膜包裹**，由于其生物相容性而被广泛用作细胞模型和药物递送载体。 这些发现将选择性溶剂保留确定为不稳定的关键来源，并为快速、稳健和可扩展的微流体囊泡生产提供了一条实用途径。",
+      "problem": "脂质囊泡由脂质双层膜包裹，由于其生物相容性而被广泛用作细胞模型和药物递送载体。",
+      "method": "通过水包油包水（W/O/W）双乳液液滴微流体生产脂质囊泡提供了精确的控制和高通量，但仍然受到脂质膜的脆弱性和快速去除有机溶剂的困难的限制。 不完全的溶剂萃取会导致液滴破裂和囊泡产量低，从而削弱了微流控的优势。",
+      "result": "这些发现将选择性溶剂保留确定为不稳定的关键来源，并为快速、稳健和可扩展的微流体囊泡生产提供了一条实用途径。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T17:59:32"
+    },
+    "source_type": "openalex",
+    "created": 1797415070306,
+    "updated": 1797415070306
+  },
+  {
+    "id": "item_1d59d20c4229",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-16",
+    "col": "paper",
+    "title": "AI-Driven Smart Drug Delivery Systems: From Formulation Design and Optimisation to Personalised Therapy",
+    "sum": "先进的药物输送系统旨在提高药物的溶解度、稳定性、生物利用度、控释和组织靶向性。 总体而言，人工智能被认为是一种有价值的决策支持工具，可以补充制药科学家，并可能加速开发更安全、更有效、以患者为中心的药物输送系统。",
+    "full_text": "Advanced drug delivery systems aim to improve drug solubility, stability, bioavailability, controlled release, and tissue targeting. However, their development remains challenging because drug properties, excipients, manufacturing process parameters, and patient-related factors interact in complex ways. Conventional trial-and-error approaches are often time-consuming, costly, and resource-intensive. Artificial intelligence (AI), particularly machine learning (ML), offers a promising data-driven alternative for overcoming these challenges. AI can establish relationships between formulation variables and critical quality attributes, predict drug release profiles, identify suitable excipients, and optimize nanocarrier formulations while reducing the number of experimental trials. Techniques such as Bayesian optimization, active learning, and deep learning enable iterative and potentially autonomous formulation optimization, with applications in tablets, nanoparticles, liposomes, and lipid nanoparticles. Furthermore, integration with stimuli-responsive drug delivery systems, biosensors, wearable devices, three-dimensional printing, and pharmacokinetic modelling may facilitate personalized and adaptive drug delivery approaches. Despite these advancements, clinical translation remains challenging due to limitations in data quality, model interpretability, external validation, reproducibility, cybersecurity, ethical considerations, and regulatory uncertainty. This review explores the applications of AI throughout the drug delivery development pathway, from initial formulation design and optimization to personalized therapy. It also highlights the role of Quality by Design (QbD), model validation, regulatory expectations, and emerging self-driving laboratories in advancing pharmaceutical research. Overall, AI is considered a valuable decision-support tool that complements pharmaceutical scientists and may accelerate the development of safer, more effective, and patient-centred drug delivery systems. Keywords: Artificial intelligence; Machine learning; Drug delivery; Formulation optimization; Quality by Design.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Journal of Drug Delivery and Therapeutics",
+    "url": "http://jddtonline.info/index.php/jddt/article/view/8076",
+    "pdf_url": "http://jddtonline.info/index.php/jddt/article/view/8076",
+    "code_url": "",
+    "rel": "OpenAlex · 自驱动流体实验室 / LNP",
+    "tags": [
+      "SDL",
+      "LNP"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Akshit Choudhary, Mohit Salaria, Tushar Sharma, Ronit Kumar, Ritika Gupta, Praveen Kumar",
+      "journal": "Journal of Drug Delivery and Therapeutics",
+      "year": "2026",
+      "doi": "10.22270/jddt.v16i12.8076",
+      "cited_by": 0,
+      "is_oa": true
+    },
+    "ai": {
+      "title_zh": "人工智能驱动的智能给药系统：从配方设计和优化到个性化治疗",
+      "abstract_zh": "先进的药物输送系统旨在提高药物的溶解度、稳定性、生物利用度、控释和组织靶向性。然而，它们的开发仍然具有挑战性，因为药物特性、赋形剂、制造工艺参数和患者相关因素以复杂的方式相互作用。传统的试错方法通常耗时、昂贵且占用资源。人工智能 (AI)，特别是机器学习 (ML)，为克服这些挑战提供了一种有前景的数据驱动替代方案。人工智能可以建立配方变量和关键质量属性之间的关系，预测药物释放曲线，识别合适的赋形剂，并优化纳米载体配方，同时减少实验试验的数量。贝叶斯优化、主动学习和深度学习等技术可实现迭代和潜在的自主配方优化，并应用于片剂、纳米颗粒、脂质体和脂质纳米颗粒。此外，与刺激响应药物输送系统、生物传感器、可穿戴设备、三维打印和药代动力学模型的集成可以促进个性化和适应性药物输送方法。尽管取得了这些进步，但由于数据质量、模型可解释性、外部验证、可重复性、网络安全、伦理考虑和监管不确定性方面的限制，临床翻译仍然具有挑战性。\n\n本综述探讨了人工智能在整个药物输送开发路径中的应用，从最初的配方设计和优化到个性化治疗。它还强调了质量源于设计 (QbD)、模型验证、监管期望和新兴自动驾驶实验室在推进药物研究中的作用。总体而言，人工智能被认为是一种有价值的决策支持工具，可以补充制药科学家，并可能加速开发更安全、更有效、以患者为中心的药物输送系统。关键词：人工智能；机器学习；药物输送；配方优化；品质源于设计。",
+      "tldr": "先进的药物输送系统旨在提高药物的溶解度、稳定性、生物利用度、控释和组织靶向性。 总体而言，人工智能被认为是一种有价值的决策支持工具，可以补充制药科学家，并可能加速开发更安全、更有效、以患者为中心的药物输送系统。",
+      "card_summary": "先进的药物输送系统旨在提高药物的溶解度、稳定性、生物利用度、控释和组织靶向性。 总体而言，人工智能被认为是一种有价值的决策支持工具，可以补充制药科学家，并可能加速开发更安全、更有效、以患者为中心的药物输送系统。",
+      "problem": "先进的药物输送系统旨在提高药物的溶解度、稳定性、生物利用度、控释和组织靶向性。",
+      "method": "然而，它们的开发仍然具有挑战性，因为药物特性、赋形剂、制造工艺参数和患者相关因素以复杂的方式相互作用。 人工智能 (AI)，特别是机器学习 (ML)，为克服这些挑战提供了一种有前景的数据驱动替代方案。",
+      "result": "总体而言，人工智能被认为是一种有价值的决策支持工具，可以补充制药科学家，并可能加速开发更安全、更有效、以患者为中心的药物输送系统。",
+      "insight": "涉及方向：深度学习 / CNN / 神经网络、机器学习 / 代理模型、贝叶斯优化 / 主动学习、液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T17:59:34"
+    },
+    "source_type": "openalex",
+    "created": 1797415068183,
+    "updated": 1797415068183
+  },
+  {
+    "id": "item_22d02aa2561a",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-16",
+    "col": "paper",
+    "title": "Microfluidic anti-dsDNA immunoassay with smartphone colour readout: device-image dataset and code",
+    "sum": "该记录随附文章“使用智能设备通过基于机器学习的定量比色分析进行抗 dsDNA 抗体的微流体检测”（已提交给 Microsystems & Nanoengineering）。 有关文件结构、列定义和预处理步骤，请参阅每个存档内的 README.md。",
+    "full_text": "This record accompanies the article \"Microfluidic Detection of Anti-dsDNA Antibodies with Machine Learning-Based Quantitative Colorimetric Analysis Using Smart Devices\" (submitted to Microsystems & Nanoengineering). It contains two archives. 1. anti-dsDNA-device-image-dataset.zip (CC BY 4.0). 161 photographs of 58 specimens taken with a polydimethylsiloxane microfluidic anti-dsDNA immunoassay in a light-isolated imaging kit. Each photograph is given as the original device crop and as the operator-annotated copy, with the recovered marker regions (polygons), the colour of every marker as measured by the web application (578 markers; the values the model was trained on), the von Kries-normalised colour features, the development/test partition (46 specimens and 128 photographs / 12 specimens and 33 photographs), and the Reference ELISA optical density at 450 nm paired with each photograph (0.0006 to 1.588). Identifiers are pseudonymous, and image metadata were removed; no participant age, sex, hospital, collection date, or operator information is included. preprocess.py rebuilds the features with the code in the second archive. 2. anti-dsDNA-smart-readout.zip (MIT). Python pipeline for colour processing, specimen-grouped cross-validation of 34 models and a mean-predictor baseline, export of the deployed model (deep multilayer perceptron) to Google Apps Script, the web application, tests, and the figure notebook (outputs cleared). Ethics: The study was approved by the Departmental Ethical Review Board, Department of Biomedical Engineering, Military Institute of Science and Technology (certificate no. BME-REC-2026-08-01); written informed consent was obtained from all participants (for participants aged 13 years, from a parent or legal guardian with the participant's assent). See README.md inside each archive for the file structure, column definitions, and preprocessing steps.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.25246734",
+    "pdf_url": "https://doi.org/10.5281/zenodo.25246734",
+    "code_url": "",
+    "rel": "OpenAlex · AI + 微流控核心研究",
+    "tags": [
+      "AI+微流控",
+      "液滴"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Sagor Das, Sanzida Afrin, Fariha Binta Sadeque, Md Ushama Shafoyat, Md. Tobibul Islam, Akid Ornob, Md Sarker, Shoaib Momen, Abu Syed Md. Mosaddek, Syed Rashedul Haque et al.",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "year": "2026",
+      "doi": "10.5281/zenodo.25246734",
+      "cited_by": 0,
+      "is_oa": true
+    },
+    "ai": {
+      "title_zh": "具有智能手机颜色读数的微流控抗 dsDNA 免疫分析：设备图像数据集和代码",
+      "abstract_zh": "该记录随附文章“使用智能设备通过基于机器学习的定量比色分析进行抗 dsDNA 抗体的微流体检测”（已提交给 Microsystems & Nanoengineering）。它包含两个档案。 1. anti-dsDNA-device-image-dataset.zip（CC BY 4.0）。使用聚二甲基硅氧烷微流体抗 dsDNA 免疫分析在光隔离成像套件中拍摄的 58 个样本的 161 张照片。每张照片均作为原始设备裁剪和操作员注释的副本提供，其中包含恢复的标记区域（多边形）、网络应用程序测量的每个标记的颜色（578 个标记；模型训练的值）、von Kries 归一化颜色特征、开发/测试分区（46 个样本和 128 张照片/12 个样本和 33 张照片）以及与每张照片配对的 450 nm 处参考 ELISA 光密度（0.0006 至 1.588）。标识符是假名的，图像元数据已被删除；不包括参与者的年龄、性别、医院、收集日期或操作员信息。 preprocess.py 使用第二个存档中的代码重建功能。 2. anti-dsDNA-smart-readout.zip（麻省理工学院）。用于颜色处理的 Python 管道、34 个模型的样本分组交叉验证和平均预测器基线、将部署的模型（深层多层感知器）导出到 Google Apps 脚本、Web 应用程序、测试和图形笔记本（清除输出）。\n\n伦理：本研究经军事科技学院生物医学工程系伦理审查委员会批准（证书编号：BME-REC-2026-08-01）；已获得所有参与者的书面知情同意书（对于 13 岁的参与者，需经父母或法定监护人同意）。有关文件结构、列定义和预处理步骤，请参阅每个存档内的 README.md。",
+      "tldr": "该记录随附文章“使用智能设备通过基于机器学习的定量比色分析进行抗 dsDNA 抗体的微流体检测”（已提交给 Microsystems & Nanoengineering）。 有关文件结构、列定义和预处理步骤，请参阅每个存档内的 README.md。",
+      "card_summary": "该记录随附文章“使用智能设备通过基于**机器学习**的定量比色分析进行抗 dsDNA 抗体的微流体检测”（已提交给 Microsystems & Nanoengineering）。 有关文件结构、列定义和预处理步骤，请参阅每个存档内的 README.md。",
+      "problem": "该记录随附文章“使用智能设备通过基于机器学习的定量比色分析进行抗 dsDNA 抗体的微流体检测”（已提交给 Microsystems & Nanoengineering）。",
+      "method": "1. anti-dsDNA-device-image-dataset.zip（CC BY 4.0）。 使用聚二甲基硅氧烷微流体抗 dsDNA 免疫分析在光隔离成像套件中拍摄的 58 个样本的 161 张照片。",
+      "result": "有关文件结构、列定义和预处理步骤，请参阅每个存档内的 README.md。",
+      "insight": "涉及方向：机器学习 / 代理模型。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T17:59:38"
+    },
+    "source_type": "openalex",
+    "created": 1797415067515,
+    "updated": 1797415067515
+  },
+  {
+    "id": "item_4d3350654644",
+    "date": "2026-12-15",
+    "fetched_date": "2026-12-16",
+    "col": "paper",
+    "title": "Digital twins and autonomous platforms for nanomaterials synthesis and discovery",
+    "sum": "本综述使用六级成熟度框架和基于证据的验证清单，严格评估了十二个代表性案例条目，包括自主纳米材料合成平台、实验工作流程和相关技术方法。 这些发现为开发更可靠、状态感知、可审计和可转移的纳米材料合成数字孪生提供了基于证据的路线图。",
+    "full_text": "This review critically assesses twelve representative case entries encompassing autonomous nanomaterials synthesis platforms, experimental workflows, and related technological approaches using a six-level maturity framework and an evidence-based validation checklist. The analysis covers robotic and microfluidic synthesis, in-line spectroscopy, machine-learning-guided optimization, and workflows involving metallic nanoparticles, colloidal nanocrystals, quantum dots, and perovskite nanomaterials. Most platforms demonstrate closed-loop recipe optimization, whereas only a minority exhibit partial process-state awareness. None of the reviewed studies reports the cross-reactor or cross-laboratory revalidation needed to establish transferability. Recurring limitations include insufficient estimation of hidden process states, limited uncertainty calibration, inadequate monitoring of sensor drift and reagent histories, and incomplete reporting of failed experiments. The review identifies priorities for advancing these systems, including multimodal characterization, hybrid mechanistic and data-driven modeling, traceable metadata, uncertainty-aware decision-making, and human oversight. These findings provide an evidence-based roadmap for developing more reliable, state-aware, auditable, and transferable digital twins for nanomaterials synthesis. Clinical trial number: Not applicable. This review article does not involve a clinical trial.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "Discover Nano",
+    "url": "https://doi.org/10.1186/s11671-026-05192-3",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1186/s11671-026-05192-3.pdf",
+    "code_url": "",
+    "rel": "OpenAlex · AI + 微流控核心研究",
+    "tags": [
+      "AI+微流控",
+      "液滴",
+      "Discover Nano"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Aydin Bordbar-Khiabani, Siavash H. Khajavi, Zixuan Liu",
+      "journal": "Discover Nano",
+      "year": "2026",
+      "doi": "10.1186/s11671-026-05192-3",
+      "cited_by": 0,
+      "is_oa": true
+    },
+    "ai": {
+      "title_zh": "用于纳米材料合成和发现的数字孪生和自主平台",
+      "abstract_zh": "本综述使用六级成熟度框架和基于证据的验证清单，严格评估了十二个代表性案例条目，包括自主纳米材料合成平台、实验工作流程和相关技术方法。该分析涵盖机器人和微流体合成、在线光谱学、机器学习引导的优化以及涉及金属纳米颗粒、胶体纳米晶体、量子点和钙钛矿纳米材料的工作流程。大多数平台都展示了闭环配方优化，而只有少数平台展示了部分过程状态感知。所审查的研究均未报告建立可转移性所需的跨反应器或跨实验室重新验证。反复出现的限制包括对隐藏过程状态的估计不足、不确定性校准有限、对传感器漂移和试剂历史记录的监测不充分以及失败实验的报告不完整。该审查确定了推进这些系统的优先事项，包括多模式表征、混合机械和数据驱动建模、可追踪元数据、不确定性感知决策和人工监督。这些发现为开发更可靠、状态感知、可审计和可转移的纳米材料合成数字孪生提供了基于证据的路线图。临床试验编号：不适用。本综述文章不涉及临床试验。",
+      "tldr": "本综述使用六级成熟度框架和基于证据的验证清单，严格评估了十二个代表性案例条目，包括自主纳米材料合成平台、实验工作流程和相关技术方法。 这些发现为开发更可靠、状态感知、可审计和可转移的纳米材料合成数字孪生提供了基于证据的路线图。",
+      "card_summary": "**本综述使用六级成熟度框架和基于证据的验证清单**，严格评估了十二个代表性案例条目，包括自主纳米材料合成平台、实验工作流程和相关技术方法。 这些发现为开发更可靠、状态感知、可审计和可转移的纳米材料合成数字孪生提供了基于证据的路线图。",
+      "problem": "本综述使用六级成熟度框架和基于证据的验证清单，严格评估了十二个代表性案例条目，包括自主纳米材料合成平台、实验工作流程和相关技术方法。",
+      "method": "该分析涵盖机器人和微流体合成、在线光谱学、机器学习引导的优化以及涉及金属纳米颗粒、胶体纳米晶体、量子点和钙钛矿纳米材料的工作流程。 大多数平台都展示了闭环配方优化，而只有少数平台展示了部分过程状态感知。",
+      "result": "这些发现为开发更可靠、状态感知、可审计和可转移的纳米材料合成数字孪生提供了基于证据的路线图。",
+      "insight": "涉及方向：贝叶斯优化 / 主动学习、大语言模型 / Agent。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T17:59:36"
+    },
+    "source_type": "openalex",
+    "created": 1797415067514,
+    "updated": 1797415067514
   },
   {
     "id": "item_d766d9cff730",
@@ -1892,6 +2127,51 @@
     },
     "created": 1797328330035,
     "updated": 1797328330035
+  },
+  {
+    "id": "item_a1f38f092163",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-16",
+    "col": "ai",
+    "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
+    "sum": "基础模型越来越多地用作地球观测中密集预测任务的预训练主干，例如分割，其中下游适应通常通过将大型分层解码器（例如 UPerNet）附加到主干特征来执行。 虽然通常有效，但这种设计继承了经典分割流程的假设，即提取的特征已经非常适合下游任务。",
+    "full_text": "Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such as segmentation, where downstream adaptation is commonly performed by attaching large hierarchical decoders, such as UPerNet, to backbone features. While often effective, this design inherits assumptions from classical segmentation pipelines, namely that the extracted features are already well-suited to the downstream task. In this work, we show that this is not always the case across diverse Earth observation semantic segmentation tasks. We therefore revisit the downstream adaptation stage of foundation models for Earth observation segmentation and investigate whether such heavy decoder architectures are necessary. We propose a lightweight adaptation framework that augments the backbone with a detail-oriented input encoding module and an efficient segmentation head that integrates these features with pretrained foundation model representations. Compared with commonly used decoder-based approaches, the proposed design requires significantly fewer additional parameters while maintaining strong computational efficiency. Extensive experiments across seven optical and multispectral Earth observation segmentation datasets and multiple backbone architectures show that the proposed approach consistently outperforms standard UPerNet-based fine-tuning while requiring substantially less memory and compute. These results suggest that effective adaptation of foundation models for Earth observation should prioritize efficient feature upsampling and detail-oriented input encoding over increasingly complex decoder architectures. Code: https://github.com/wolfilip/FMRefineSeg.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "HuggingFace Daily Papers（▲1）",
+    "url": "https://huggingface.co/papers/2612.24482",
+    "pdf_url": "https://arxiv.org/pdf/2612.24482.pdf",
+    "code_url": "https://github.com/wolfilip/FMRefineSeg",
+    "rel": "AI 圈每日精选论文",
+    "tags": [
+      "HF精选",
+      "AI前沿",
+      "foundation models",
+      "pretrained backbones",
+      "dense prediction"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Filip Wolf, Blaž Rolih, Luka Čehovin Zajc",
+      "journal": "arXiv / HF Daily",
+      "year": "2026",
+      "doi": "",
+      "arxiv_id": "2612.24482",
+      "upvotes": 1
+    },
+    "ai": {
+      "tldr": "基础模型越来越多地用作地球观测中密集预测任务的预训练主干，例如分割，其中下游适应通常通过将大型分层解码器（例如 UPerNet）附加到主干特征来执行。 虽然通常有效，但这种设计继承了经典分割流程的假设，即提取的特征已经非常适合下游任务。",
+      "model": "HuggingFace Daily",
+      "title_zh": "重新思考地球观测基础模型的语义分割策略",
+      "abstract_zh": "基础模型越来越多地用作地球观测中密集预测任务的预训练主干，例如分割，其中下游适应通常通过将大型分层解码器（例如 UPerNet）附加到主干特征来执行。虽然通常有效，但这种设计继承了经典分割流程的假设，即提取的特征已经非常适合下游任务。在这项工作中，我们表明，在不同的地球观测语义分割任务中情况并不总是如此。因此，我们重新审视地球观测分割基础模型的下游适应阶段，并研究是否需要如此繁重的解码器架构。我们提出了一种轻量级适应框架，通过面向细节的输入编码模块和高效的分割头来增强主干，该分割头将这些功能与预训练的基础模型表示相集成。与常用的基于解码器的方法相比，所提出的设计需要显着更少的额外参数，同时保持强大的计算效率。跨七个光学和多光谱地球观测分割数据集和多个骨干架构的广泛实验表明，所提出的方法始终优于标准的基于 UPerNet 的微调，同时需要更少的内存和计算。\n\n这些结果表明，地球观测基础模型的有效适应应优先考虑高效的特征上采样和面向细节的输入编码，而不是日益复杂的解码器架构。代码：https://github.com/wolfilip/FMRefineSeg。",
+      "card_summary": "基础模型越来越多地用作地球观测中密集预测任务的预训练主干，例如分割，其中下游适应通常通过将大型分层解码器（例如 UPerNet）附加到主干特征来执行。 虽然通常有效，但这种设计继承了经典分割流程的假设，即提取的特征已经非常适合下游任务。"
+    },
+    "source_type": "huggingface",
+    "created": 1797415065520,
+    "updated": 1797415065520
   },
   {
     "id": "item_3a57fcffbbfb",
@@ -3653,6 +3933,51 @@
     "updated": 1797243166808
   },
   {
+    "id": "item_8c8b09ab3291",
+    "date": "2026-12-13",
+    "fetched_date": "2026-12-16",
+    "col": "ai",
+    "title": "Fish Audio Automatic Turn Detection Technical Report",
+    "sum": "它将用户的音频以 320 毫秒的块与二进制辅助状态令牌一起进行流式传输，在单次前向传递中预测每个块的轮次令牌。 在一台 NVIDIA H200 上，我们的内部多会话服务引擎在持续负载下，单个会话的每块延迟中值达到 7.5 毫秒，并且在 640 个并发实时会话中达到 53.3 毫秒的 99% 延迟。",
+    "full_text": "Natural spoken interaction with a voice agent requires knowing when to speak, wait, and yield the floor based on semantics, prosody, and conversational context. To enable this, we introduce Fish Audio Automatic Turn Detection (ATD), an open-weight multilingual streaming turn detector built to drop cleanly into modular voice-agent pipelines. Across multiple languages, ATD triggers revocable speculative reply drafting after semantically complete utterances and waits through brief mid-sentence pauses. During assistant playback, it separates backchannels such as \"mm-hmm\" from true barge-ins while filtering out third-party voices and background sounds. ATD combines a causal audio encoder with a 4B-parameter hybrid language-model backbone. It streams the user's audio in 320 ms chunks alongside a binary assistant-state token, predicting a turn token per chunk in a single forward pass. On one NVIDIA H200, our internal multi-session serving engine reaches 7.5 ms median per-chunk latency for a single session and 53.3 ms 99th-percentile latency across 640 concurrent real-time sessions under sustained load. We release ATD's model weights on Hugging Face (https://huggingface.co/fishaudio/realtime1-mini-atd). Readers can also explore and build voice agents at https://fish.ai.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "HuggingFace Daily Papers（▲2）",
+    "url": "https://huggingface.co/papers/2612.21921",
+    "pdf_url": "https://arxiv.org/pdf/2612.21921.pdf",
+    "code_url": "",
+    "rel": "AI 圈每日精选论文",
+    "tags": [
+      "HF精选",
+      "AI前沿",
+      "automatic turn detection",
+      "streaming turn detector",
+      "voice-agent pipelines"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Yifan Cheng, Shijia Liao, Jiahua Liu, Qingzheng Wang, Chang Zeng, Haoyang Zhang, Xiangyu Zhang, Xin Chen",
+      "journal": "arXiv / HF Daily",
+      "year": "2026",
+      "doi": "",
+      "arxiv_id": "2612.21921",
+      "upvotes": 2
+    },
+    "ai": {
+      "tldr": "它将用户的音频以 320 毫秒的块与二进制辅助状态令牌一起进行流式传输，在单次前向传递中预测每个块的轮次令牌。 在一台 NVIDIA H200 上，我们的内部多会话服务引擎在持续负载下，单个会话的每块延迟中值达到 7.5 毫秒，并且在 640 个并发实时会话中达到 53.3 毫秒的 99% 延迟。",
+      "model": "HuggingFace Daily",
+      "title_zh": "鱼音自动转向检测技术报告",
+      "abstract_zh": "与语音代理的自然语音交互需要根据语义、韵律和对话上下文知道何时说话、等待和让出发言权。为了实现这一点，我们引入了 Fish Audio 自动转弯检测 (ATD)，这是一种开放式多语言流式转弯检测器，旨在干净地放入模块化语音代理管道中。在多种语言中，ATD 在语义完整的话语后触发可撤销的推测性回复起草，并等待短暂的句子中间停顿。在助理播放期间，它将“mm-hmm”等反向通道与真正的插入声音分开，同时过滤掉第三方声音和背景声音。 ATD 将因果音频编码器与 4B 参数混合语言模型主干相结合。它将用户的音频以 320 毫秒的块与二进制辅助状态令牌一起进行流式传输，在单次前向传递中预测每个块的轮次令牌。在一台 NVIDIA H200 上，我们的内部多会话服务引擎在持续负载下，单个会话的每块延迟中值达到 7.5 毫秒，并且在 640 个并发实时会话中达到 53.3 毫秒的 99% 延迟。我们在 Hugging Face 上发布了 ATD 的模型权重 (https://huggingface.co/fishaudio/realtime1-mini-atd)。读者还可以在 https://fish.ai 上探索和构建语音代理。",
+      "card_summary": "它将用户的音频以 **320 毫秒**的块与二进制辅助状态令牌一起进行流式传输，在单次前向传递中预测每个块的轮次令牌。"
+    },
+    "source_type": "huggingface",
+    "created": 1797415065520,
+    "updated": 1797415065520
+  },
+  {
     "id": "item_4d92a16c5f26",
     "date": "2026-12-13",
     "fetched_date": "2026-12-16",
@@ -4825,6 +5150,93 @@
     "source_type": "rss",
     "created": 1797076696244,
     "updated": 1797076696244
+  },
+  {
+    "id": "item_d28bcc9e5f32",
+    "date": "2026-12-11",
+    "fetched_date": "2026-12-16",
+    "col": "ai",
+    "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+    "sum": "当模型误读绘图时，它应该以更高分辨率检查图例还是花更多时间推理曲线？ 我们的调查借鉴了 48 个选定的基础著作、2026 年 5 月至 11 月索引的 991 个预印本以及 127 个开源存储库。",
+    "full_text": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it uses that evidence. We survey visual reasoning as compute-constrained active perceptual inference, a sequence of decisions about what to observe, what to retain, and when to answer. This perspective connects five areas of research across multimodal training, latent reasoning, agentic vision, video understanding, and inference efficiency. We analyze how training signals can favor shortcuts, when latent states lose visual information, what bounded memory can preserve for future queries, and when another reasoning step can reduce accuracy. Our survey draws on 48 selected foundational works, 991 preprints indexed from May to November 2026, and 127 open-source repositories. Across 20 benchmarks, we distinguish tests of text-only performance from comparisons that change the visual evidence while keeping the question fixed. We propose measuring whether predictions respond correctly to changes in visual evidence and comparing methods under matched compute budgets. We close with six testable research questions for 2026-2028 and beyond, including when adaptive allocation of compute outperforms a tuned fixed policy. The corpus and analysis tools are available at https://github.com/isLinXu/awesome-visual-reasoning.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "HuggingFace Daily Papers",
+    "url": "https://huggingface.co/papers/2612.20089",
+    "pdf_url": "https://arxiv.org/pdf/2612.20089.pdf",
+    "code_url": "https://github.com/isLinXu/awesome-visual-reasoning",
+    "rel": "AI 圈每日精选论文",
+    "tags": [
+      "HF精选",
+      "AI前沿",
+      "visual reasoning",
+      "compute-constrained active perceptual inference",
+      "multimodal training"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Xu Lin, Zhifeng Shen, Weifu Fu, Jinlong Peng, Zixu Wang, Zehai Niu, Yanfei Zhang, Ming Ma",
+      "journal": "arXiv / HF Daily",
+      "year": "2026",
+      "doi": "",
+      "arxiv_id": "2612.20089",
+      "upvotes": 0
+    },
+    "ai": {
+      "tldr": "当模型误读绘图时，它应该以更高分辨率检查图例还是花更多时间推理曲线？ 我们的调查借鉴了 48 个选定的基础著作、2026 年 5 月至 11 月索引的 991 个预印本以及 127 个开源存储库。",
+      "model": "HuggingFace Daily",
+      "title_zh": "基础模型中的视觉推理：统一的决策理论框架、实证分析和研究路线图",
+      "abstract_zh": "当模型误读绘图时，它应该以更高分辨率检查图例还是花更多时间推理曲线？答案取决于模型保留了哪些证据以及它如何使用这些证据。我们将视觉推理视为计算约束的主动感知推理，即一系列关于观察什么、保留什么以及何时回答的决策。这一观点将多模态训练、潜在推理、代理视觉、视频理解和推理效率等五个研究领域联系起来。我们分析训练信号如何有利于捷径，当潜在状态丢失视觉信息时，有界内存可以为未来的查询保留什么，以及另一个推理步骤何时会降低准确性。我们的调查借鉴了 48 个选定的基础著作、2026 年 5 月至 11 月索引的 991 个预印本以及 127 个开源存储库。在 20 个基准测试中，我们将纯文本性能测试与在保持问题固定的情况下改变视觉证据的比较区分开来。我们建议衡量预测是否正确响应视觉证据的变化，并比较匹配计算预算下的方法。我们以 2026 年至 2028 年及以后的六个可测试研究问题作为结束语，包括计算的自适应分配何时优于调整后的固定策略。语料库和分析工具可在 https://github.com/isLinXu/awesome-visual-reasoning 获取。",
+      "card_summary": "当模型误读绘图时，它应该以更高分辨率检查图例还是花更多时间推理曲线？ 我们的调查借鉴了 48 个选定的基础著作、2026 年 5 月至 11 月索引的 991 个预印本以及 127 个**开源**存储库。"
+    },
+    "source_type": "huggingface",
+    "created": 1797415065520,
+    "updated": 1797415065520
+  },
+  {
+    "id": "item_702503daa42f",
+    "date": "2026-12-11",
+    "fetched_date": "2026-12-16",
+    "col": "ai",
+    "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+    "sum": "机器人和增强现实系统必须在相机移动时跟踪物体。 我们推出了 EgoShift，这是模拟室内场景中 12,786 个问题的基准。",
+    "full_text": "Robots and augmented-reality systems must track objects as their cameras move. A model may name an object correctly yet place it in the wrong direction after the camera turns. Recent benchmarks test this ability. They report one pooled accuracy per model, and guard against guessing with balanced answers, human references and text-only controls. By that measure the strongest models look close to solving the task. We show that a pooled score hides a failure those guards do not catch. These benchmarks ask where an object will be after a stated camera turn, and that turn alone rules out some answers. A model can therefore score well from the turn and never use the image. We call this an action-only shortcut. We present EgoShift, a benchmark of 12,786 questions in simulated indoor scenes. A model must match an object across two views, say where it lies after a stated turn, and judge whether it is visible, out of view, or hidden. Our main contribution is a test for the shortcut. The camera geometry determines which answers each turn can produce. We compute the highest score the shortcut can reach, then build every turn to sit exactly there. The test catches what the usual guards miss. An earlier version of our data looked balanced, yet a system that saw only the stated turn scored 72.3%. Across 36 systems, accuracy does not fall as the turn grows larger. At 90^circ and 180^circ no frontier configuration scores above 50%, and most give the same answer they give with no image. Trained annotators score far higher. A benchmark whose questions state an action should report accuracy per action. A pooled number reports progress that has not happened. The benchmark, model responses and audit code are public at https://github.com/UTSA-VIRLab/EgoShift.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "HuggingFace Daily Papers",
+    "url": "https://huggingface.co/papers/2612.20218",
+    "pdf_url": "https://arxiv.org/pdf/2612.20218.pdf",
+    "code_url": "https://github.com/UTSA-VIRLab/EgoShift",
+    "rel": "AI 圈每日精选论文",
+    "tags": [
+      "HF精选",
+      "AI前沿"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Faisal Ahmed, John Quarles, Kevin Desai",
+      "journal": "arXiv / HF Daily",
+      "year": "2026",
+      "doi": "",
+      "arxiv_id": "2612.20218",
+      "upvotes": 0
+    },
+    "ai": {
+      "title_zh": "EgoShift：限制视觉语言模型以自我为中心的空间更新中仅采取行动的捷径",
+      "abstract_zh": "机器人和增强现实系统必须在相机移动时跟踪物体。模型可能会正确命名一个物体，但在相机转动后将其放置在错误的方向。最近的基准测试测试了这种能力。他们报告每个模型的汇总准确性，并通过平衡答案、人工参考和纯文本控件来防止猜测。通过这种衡量标准，最强大的模型看起来已经接近解决该任务。我们证明，综合得分隐藏了那些后卫没有发现的失败。这些基准测试询问一个物体在指定的相机转动后将在哪里，而仅该转动就排除了一些答案。因此，模型可以从转弯处获得很好的分数，并且无需使用该图像。我们称其为仅执行操作的快捷方式。我们推出了 EgoShift，这是模拟室内场景中 12,786 个问题的基准。模型必须在两个视图中匹配一个对象，说出在规定的转弯后它所在的位置，并判断它是可见的、在视图之外还是隐藏的。我们的主要贡献是对快捷方式的测试。相机的几何形状决定了每个回合可以产生哪些答案。我们计算捷径可以达到的最高分，然后在每个转弯处都准确地坐在那里。该测试抓住了通常警卫所错过的东西。我们的数据的早期版本看起来很平衡，但仅看到规定转弯的系统得分为 72.3%。在 36 个系统中，精度不会随着转弯变大而下降。在 90^circ 和 180^circ 处，没有边界配置得分超过 50%，并且大多数人给出的答案与没有图像时给出的答案相同。\n\n训练有素的注释者得分要高得多。其问题陈述某项操作的基准测试应报告每个操作的准确性。汇总数字报告尚未发生的进展。基准、模型响应和审计代码在 https://github.com/UTSA-VIRLab/EgoShift 上公开。",
+      "tldr": "机器人和增强现实系统必须在相机移动时跟踪物体。 我们推出了 EgoShift，这是模拟室内场景中 12,786 个问题的基准。",
+      "card_summary": "**机器人和增强现实系统必须在相机移动时跟踪物体**。 我们推出了 EgoShift，这是模拟室内场景中 12,786 个问题的基准。",
+      "model": "自动中文编译"
+    },
+    "source_type": "huggingface",
+    "created": 1797415065520,
+    "updated": 1797415065520
   },
   {
     "id": "item_daa0d212f3cc",
@@ -6183,6 +6595,51 @@
     },
     "created": 1797076695315,
     "updated": 1797076695315
+  },
+  {
+    "id": "item_d0df146a8ff6",
+    "date": "2026-12-10",
+    "fetched_date": "2026-12-16",
+    "col": "ai",
+    "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+    "sum": "对于没有本机引擎支持的模型，InferGen 的吞吐量比编译的全前缀执行提高了 789.1 倍。 相同的编译计划还转移到 SGLang 和 Transformers，将原生 Qwen3-8B 跟踪在 1% 以内，并在混合 LFM2-2.6B 上达到原生 SGLang 吞吐量的 1.09 倍至 1.18 倍。",
+    "full_text": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing inference engines rely on model-specific implementations that struggle to keep pace with rapidly evolving model architectures, leaving many models without efficient inference support even when their definitions and trained weights are available. This calls for ad hoc inference: the ability to run efficient inference on demand without developing a dedicated inference implementation for each model.\n\nWe present InferGen, a compiler and runtime for model-agnostic ad hoc inference. By analyzing operator semantics and dependencies, InferGen automatically transforms the forward computation used for training into incremental execution, derives state management semantics, and lowers the resulting program to existing inference engines including vLLM, SGLang, and HuggingFace Transformers, as well as a standalone native runtime. InferGen requires no modifications to the original model implementation. Across nine diverse models, InferGen generates efficient inference implementations in under 30 seconds. For models without native engine support, InferGen improves throughput by up to 789.1x over compiled full-prefix execution. For models already supported by vLLM, InferGen achieves 1.00x native vLLM throughput on geometric average; the same compiled plans also transfer to SGLang and Transformers, tracking native Qwen3-8B within 1% and reaching 1.09x-1.18x native SGLang throughput on hybrid LFM2-2.6B.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "HuggingFace Daily Papers",
+    "url": "https://huggingface.co/papers/2612.18018",
+    "pdf_url": "https://arxiv.org/pdf/2612.18018.pdf",
+    "code_url": "",
+    "rel": "AI 圈每日精选论文",
+    "tags": [
+      "HF精选",
+      "AI前沿",
+      "large language models (LLMs)",
+      "inference engines",
+      "model-agnostic ad hoc inference"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Ting Sun, Yixuan Qiu, Yanru Li, Quzhe Huang, Miaolei Zhang, Guangrong He, Xupeng Miao, ChonLam Lao",
+      "journal": "arXiv / HF Daily",
+      "year": "2026",
+      "doi": "",
+      "arxiv_id": "2612.18018",
+      "upvotes": 0
+    },
+    "ai": {
+      "tldr": "对于没有本机引擎支持的模型，InferGen 的吞吐量比编译的全前缀执行提高了 789.1 倍。 相同的编译计划还转移到 SGLang 和 Transformers，将原生 Qwen3-8B 跟踪在 1% 以内，并在混合 LFM2-2.6B 上达到原生 SGLang 吞吐量的 1.09 倍至 1.18 倍。",
+      "model": "HuggingFace Daily",
+      "title_zh": "不再需要引擎支持：将任何 PyTorch 模型转变为快速 LLM 推理",
+      "abstract_zh": "高效推理对于开发和部署大型语言模型 (LLM) 至关重要。然而，现有的推理引擎依赖于特定于模型的实现，这些实现很难跟上快速发展的模型架构的步伐，导致许多模型即使在定义和训练权重可用的情况下也无法获得有效的推理支持。这就需要临时推理：能够按需运行高效推理，而无需为每个模型开发专用的推理实现。我们推出了 InferGen，一个用于与模型无关的临时推理的编译器和运行时。通过分析运算符语义和依赖性，InferGen 自动将用于训练的前向计算转换为增量执行，派生状态管理语义，并将生成的程序降低为现有推理引擎（包括 vLLM、SGLang 和 HuggingFace Transformers）以及独立的本机运行时。 InferGen 不需要对原始模型实现进行任何修改。 InferGen 在 9 种不同的模型中在 30 秒内生成高效的推理实现。对于没有本机引擎支持的模型，InferGen 的吞吐量比编译的全前缀执行提高了 789.1 倍。\n\n对于 vLLM 已经支持的模型，InferGen 的几何平均吞吐量达到原生 vLLM 的 1.00 倍；相同的编译计划还转移到 SGLang 和 Transformers，将原生 Qwen3-8B 跟踪在 1% 以内，并在混合 LFM2-2.6B 上达到原生 SGLang 吞吐量的 1.09 倍至 1.18 倍。",
+      "card_summary": "对于没有本机引擎支持的模型，InferGen 的吞吐量比编译的全前缀执行提高了 **789.1 倍**。 相同的编译计划还转移到 SGLang 和 Transformers，将原生 Qwen3-8B 跟踪在 **1%** 以内，并在混合 LFM2-2.6B 上达到原生 SGLang 吞吐量的…"
+    },
+    "source_type": "huggingface",
+    "created": 1797415065520,
+    "updated": 1797415065520
   },
   {
     "id": "item_9dfb7e02b3c6",
@@ -9984,6 +10441,48 @@
     "source_type": "pubmed",
     "created": 1796815895020,
     "updated": 1796815895020
+  },
+  {
+    "id": "item_e98c14655065",
+    "date": "2026-12-08",
+    "fetched_date": "2026-12-16",
+    "col": "ai",
+    "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
+    "sum": "它基于 AGX Dynamics 和 OpenPLX 构建，将可重复使用的物理模型和机器人资产与场景构成、任务定义和学习工作流程分开。 AGX Cave 在 GitHub 上开源：https://github.com/Algoryx/agxcave",
+    "full_text": "Robot learning for machines operating in complex physical environments requires simulation of coupled dynamics, contact, and material deformation. Integrating such models into learning environments, however, demands expertise in both computational physics and robotics. AGX Cave is a framework that connects physics-based simulation with configurable robot-learning environments. Built on AGX Dynamics and OpenPLX, it separates reusable physical models and robot assets from scene composition, task definitions, and learning workflows. The framework supports articulated machines interacting with objects and deformable terrain, as illustrated through RL and imitation learning in applications ranging from robotic manipulation and locomotion to forestry, space robotics, and excavation. In simulation, excavation experiments show how soil properties affect learned bucket-filling behaviour and rock-capturing success. For repeated truck loading, a high-level policy selects among independently trained RL policies to solve a long-horizon task in which each scoop reshapes the pile for the next. For humanoid locomotion, training on yielding ground produces a gait better adapted to changes in support as the foot deforms the ground. AGX Cave thus provides a common framework for investigating robot learning in settings where physical interactions are central to the task.\n\nAGX Cave is open source on GitHub: https://github.com/Algoryx/agxcave",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "HuggingFace Daily Papers（▲1）",
+    "url": "https://huggingface.co/papers/2612.15111",
+    "pdf_url": "https://arxiv.org/pdf/2612.15111.pdf",
+    "code_url": "https://github.com/Algoryx/agxcave",
+    "rel": "AI 圈每日精选论文",
+    "tags": [
+      "HF精选",
+      "AI前沿"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Karam Daaboul, Viktor Wiberg, Erik Wallin, Daniel Lindmark, Anna Johansson, Nikolaos Iakovidis, Gerhard Neumann, Martin Servin",
+      "journal": "arXiv / HF Daily",
+      "year": "2026",
+      "doi": "",
+      "arxiv_id": "2612.15111",
+      "upvotes": 1
+    },
+    "ai": {
+      "title_zh": "AGX Cave：用于自主重型机械和移动机器人的基于物理的学习框架",
+      "abstract_zh": "在复杂物理环境中运行的机器的机器人学习需要模拟耦合动力学、接触和材料变形。然而，将此类模型集成到学习环境中需要计算物理和机器人技术方面的专业知识。 AGX Cave 是一个将基于物理的模拟与可配置的机器人学习环境连接起来的框架。它基于 AGX Dynamics 和 OpenPLX 构建，将可重复使用的物理模型和机器人资产与场景构成、任务定义和学习工作流程分开。该框架支持铰接式机器与物体和可变形地形交互，如通过强化学习和模仿学习在机器人操纵和运动、林业、空间机器人和挖掘等应用中所展示的那样。在模拟中，挖掘实验显示了土壤特性如何影响学习的铲斗填充行为和岩石捕获的成功。对于重复的卡车装载，高级策略会在独立训练的 RL 策略中进行选择，以解决长期任务，其中每个铲子都会为下一个铲子重塑堆垛形状。对于人形运动，在屈服地面上进行训练会产生更好地适应脚使地面变形时支撑变化的步态。因此，AGX Cave 提供了一个通用框架，用于研究在物理交互为任务核心的环境中的机器人学习。 AGX Cave 在 GitHub 上开源：https://github.com/Algoryx/agxcave",
+      "tldr": "它基于 AGX Dynamics 和 OpenPLX 构建，将可重复使用的物理模型和机器人资产与场景构成、任务定义和学习工作流程分开。 AGX Cave 在 GitHub 上开源：https://github.com/Algoryx/agxcave",
+      "card_summary": "它基于 AGX Dynamics 和 OpenPLX 构建，将可重复使用的物理模型和机器人资产与场景构成、任务定义和学习工作流程分开。 AGX Cave 在 GitHub 上**开源**：https://github.com/Algoryx/agxcave",
+      "model": "自动中文编译"
+    },
+    "source_type": "huggingface",
+    "created": 1797415065520,
+    "updated": 1797415065520
   },
   {
     "id": "item_b16327f0e4d0",
@@ -20138,10 +20637,10 @@
     "done": false,
     "notes": "",
     "ai": {
-      "title_zh": "聚焦“Process-intensified continuous-flow synthesis of azaperon",
+      "title_zh": "通过微反应器系统工艺强化连续流动合成阿扎哌隆",
       "abstract_zh": "仅收录题录，摘要和结论请核对原文。",
-      "tldr": "聚焦“Process-intensified continuous-flow synthesis of azaperone via a microreactor system”，来自 Scientific Reports。",
-      "card_summary": "聚焦“Process-intensified continuous-flow synthesis of azaperone via a microreactor system”，来自 Scientific Reports。",
+      "tldr": "聚焦“通过微反应器系统工艺强化连续流动合成阿扎哌隆”，来自 Scientific Reports。",
+      "card_summary": "聚焦“通过微反应器系统工艺强化连续流动合成阿扎哌隆”，来自 Scientific Reports。",
       "model": "自动中文编译"
     },
     "pdf_url": "",
@@ -20203,7 +20702,7 @@
     "col": "paper",
     "src": "Frontiers in Food Science and Technology",
     "rel": "Crossref · 项目追踪 · 双乳液微胶囊",
-    "sum": "While the market for plant-based dairy alternatives is expanding rapidly, most products mainly focus on the sensory attributes of traditional dairy items and lack fu…",
+    "sum": "虽然植物性乳制品替代品市场正在迅速扩大，但大多数产品主要关注传统乳制品的感官属性，缺乏功能强化，例如益生菌的掺入。 最终，这项研究表明，SPI-SA 系统弥合了宏观结构完整性和生物活性之间的差距，为益生菌强化植物奶酪类似物提供了可调节的结构基础。",
     "full_text": "While the market for plant-based dairy alternatives is expanding rapidly, most products mainly focus on the sensory attributes of traditional dairy items and lack functional fortification, such as the incorporation of probiotic bacteria. The objective of this study was to develop and characterize novel water-in-oil-in-water (W/O/W) double emulsion-based gelled microcapsules for\n\nLactobacillus rhamnosus\n\nGG (LRGG) using a soy protein isolate (SPI) (3.0%–6.0% w/w) and sodium alginate (SA) (0.5%–2.0% w/w) composite with Ca\n\ncross-linking, aiming to tailor and customize the microcapsules for cheese-like textural characteristics from spread to semi-hard types, while preserving probiotic viability for incorporation into plant-based cheese analogues. Using Response Surface Methodology (RSM) under a 3\n\nfull factorial design with center-point replication, the complex interactions between the wall materials and their effects on physical, textural, and functional properties were systematically evaluated. The results revealed that SA concentration strongly enhanced bulk firmness and particle size (\n\n) through robust calcium cross-linking. In contrast, SPI played a crucial role in providing protection against simulated gastrointestinal fluids during digestion testing. Ultimately, this study demonstrates that the SPI-SA system bridges the gap between macroscopic structural integrity and biological viability, providing a tunable structural base for probiotic-fortified plant-based cheese analogues.",
     "source_type": "crossref",
     "tags": [
@@ -20223,10 +20722,15 @@
     "notes": "",
     "ai": {
       "title_zh": "定制大豆分离蛋白-海藻酸盐双乳液复合凝胶微胶囊，在植物性奶酪类似物中提供类似奶酪的质地和益生菌保护",
-      "abstract_zh": "While the market for plant-based dairy alternatives is expanding rapidly, most products mainly focus on the sensory attributes of traditional dairy items and lack functional fortification, such as the incorporation of probiotic bacteria. The objective of this study was to develop and characterize novel water-in-oil-in-water (W/O/W) double emulsion-based gelled microcapsules for Lactobacillus rhamnosus GG (LRGG) using a soy protein isolate (SPI) (3.0%–6.0% w/w) and sodium alginate (SA) (0.5%–2.0% w/w) composite with Ca cross-linking, aiming to tailor and customize the microcapsules for cheese-like textural characteristics from spread to semi-hard types, while preserving probiotic viability for incorporation into plant-based cheese analogues. Using Response Surface Methodology (RSM) under a 3 full factorial design with center-point replication, the complex interactions between the wall materials and their effects on physical, textural, and functional properties were systematically evaluated. The results revealed that SA concentration strongly enhanced bulk firmness and particle size ( ) through robust calcium cross-linking. In contrast, SPI played a crucial role in providing protection against simulated gastrointestinal fluids during digestion testing.\n\n最终，这项研究表明，SPI-SA 系统弥合了宏观结构完整性和生物活性之间的差距，为益生菌强化植物奶酪类似物提供了可调节的结构基础。",
-      "tldr": "While the market for plant-based dairy alternatives is expanding rapidly, most products mainly focus on the sensory attributes of traditional dairy items and lack fu…",
-      "card_summary": "While the market for plant-based dairy alternatives is expanding rapidly, most products mainly focus on the sensory attributes of traditio…",
-      "model": "自动中文编译"
+      "abstract_zh": "虽然植物性乳制品替代品市场正在迅速扩大，但大多数产品主要关注传统乳制品的感官属性，缺乏功能强化，例如益生菌的掺入。本研究的目的是使用大豆分离蛋白 (SPI) (3.0%–6.0% w/w) 和海藻酸钠 (SA) (0.5%–2.0% w/w) 复合物与 Ca 交联，开发和表征新型鼠李糖乳杆菌 GG (LRGG) 水包油包水 (W/O/W) 双乳液凝胶微胶囊，旨在为鼠李糖乳杆菌 GG (LRGG) 定制和定制微胶囊。类似奶酪的质地特征，从涂抹型到半硬型，同时保留益生菌的活力，以便掺入植物性奶酪类似物中。使用中心点复制的 3 全因子设计下的响应面方法 (RSM)，系统地评估了墙体材料之间的复杂相互作用及其对物理、纹理和功能特性的影响。结果表明，SA 浓度通过强大的钙交联显着增强了松密度和颗粒尺寸 ( )。相比之下，SPI 在消化测试期间提供针对模拟胃肠液的保护方面发挥着至关重要的作用。\n\n最终，这项研究表明，SPI-SA 系统弥合了宏观结构完整性和生物活性之间的差距，为益生菌强化植物奶酪类似物提供了可调节的结构基础。",
+      "tldr": "虽然植物性乳制品替代品市场正在迅速扩大，但大多数产品主要关注传统乳制品的感官属性，缺乏功能强化，例如益生菌的掺入。 最终，这项研究表明，SPI-SA 系统弥合了宏观结构完整性和生物活性之间的差距，为益生菌强化植物奶酪类似物提供了可调节的结构基础。",
+      "card_summary": "**虽然植物性乳制品替代品市场正在迅速扩大**，但大多数产品主要关注传统乳制品的感官属性，缺乏功能强化，例如益生菌的掺入。 最终，这项研究表明，SPI-SA 系统弥合了宏观结构完整性和生物活性之间的差距，为益生菌强化植物奶酪类似物提供了可调节的结构基础。",
+      "model": "自动中文编译",
+      "problem": "虽然植物性乳制品替代品市场正在迅速扩大，但大多数产品主要关注传统乳制品的感官属性，缺乏功能强化，例如益生菌的掺入。",
+      "method": "本研究的目的是使用大豆分离蛋白 (SPI) (3.0%–6.0% w/w) 和海藻酸钠 (SA) (0.5%–2.0% w/w) 复合物与 Ca 交联，开发和表征新型鼠李糖乳杆菌 GG (LRGG) 水包油包水 (W/O/W) 双乳液凝胶微胶囊，旨在为鼠李糖乳杆菌 GG (LRGG) 定制和定制微胶囊。 类似奶酪的质地特征，从涂抹型到半硬型，同时保留益生菌的活力，以便掺入植物性奶酪类似物中。",
+      "result": "最终，这项研究表明，SPI-SA 系统弥合了宏观结构完整性和生物活性之间的差距，为益生菌强化植物奶酪类似物提供了可调节的结构基础。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "generated_at": "2026-12-16T17:59:45"
     },
     "pdf_url": "",
     "code_url": "",
@@ -20262,10 +20766,10 @@
     "done": false,
     "notes": "",
     "ai": {
-      "title_zh": "**聚焦“Synthesis,** Characterization, and Catalytic performanc",
+      "title_zh": "硫酸化锆金属有机骨架MOF-808的合成、表征及催化性能",
       "abstract_zh": "仅收录题录，摘要和结论请核对原文。",
-      "tldr": "聚焦“Synthesis, Characterization, and Catalytic performance of sulfated zirconium metal-organic framework MOF-808”，来自 Egyptian Journal of Chemistry。",
-      "card_summary": "**聚焦“Synthesis,** Characterization, and Catalytic performance of sulfated zirconium metal-organic framework MOF-808”，来自 Egyptian Journal of Ch…",
+      "tldr": "聚焦“硫酸化锆金属有机骨架MOF-808的合成、表征及催化性能”，来自 Egyptian Journal of Chemistry。",
+      "card_summary": "聚焦“硫酸化锆金属有机骨架MOF-808的合成、表征及催化性能”，来自 Egyptian Journal of Chemistry。",
       "model": "自动中文编译"
     },
     "pdf_url": "",
