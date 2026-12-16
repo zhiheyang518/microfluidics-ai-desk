@@ -80,7 +80,7 @@
     "fetched_date": "2026-12-16",
     "col": "ai",
     "title": "Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review",
-    "sum": "Fraud systems compress boosted tree ensembles to reduce scoring cost, but analysts can review only a small fraction of incoming transactions. Compression is often as…",
+    "sum": "在第一次按时间顺序划分时，截断模型保留了至少 98.7% 的标签一致性，同时更改了高达 52% 的评论案例； 回想一下，所有 17 项更改的电子商务比较中都具有非劣效性，但在 22 项信用卡数据比较中，只有 7 项具有非劣效性。",
     "full_text": "Fraud systems compress boosted tree ensembles to reduce scoring cost, but analysts can review only a small fraction of incoming transactions. Compression is often assessed by label agreement or the area under the receiver operating characteristic curve (AUC), neither of which directly measures changes in the cases sent for review. We compare seven compression strategies on retrospective e-commerce and card-transaction windows using queue fidelity (QF): the fraction of the original review queue retained at a fixed capacity. On the first chronological split, truncated models retain at least 98.7% label agreement while changing up to 52% of review cases; a second split shows changes of up to 68%. Nine full models retrained with different seeds change about 3% of the e-commerce queue and 13% of the card queue without compression. Distillation generally preserves more cases at small model sizes; retained trees or small retrained models lead at larger sizes. In an exploratory selection analysis, adding QF to conventional model selection changed the chosen model in 39 of 48 dependent comparisons. Later-window QF rose in 31 of them, significantly in 22 under unadjusted pointwise 95% intervals, and fell in 7, never significantly; 16 of the 39 changed choices used larger models. Recall non-inferiority held in all 17 changed e-commerce comparisons but in only 7 of 22 on the card data. Exact-QF tree selection generally keeps more of the later queue than a smooth surrogate fitted on sampled rows. These findings support reporting queue overlap, fraud recall, scoring cost, and retraining variation when compressing fraud models.",
     "nature": "事实",
     "verify": "ok",
@@ -100,9 +100,9 @@
     "paper": {},
     "ai": {
       "title_zh": "Global Fidelity 隐藏队列流失：评估压缩树集成以进行回顾性欺诈审查",
-      "abstract_zh": "Fraud systems compress boosted tree ensembles to reduce scoring cost, but analysts can review only a small fraction of incoming transactions. Compression is often assessed by label agreement or the area under the receiver operating characteristic curve (AUC), neither of which directly measures changes in the cases sent for review. We compare seven compression strategies on retrospective e-commerce and card-transaction windows using queue fidelity (QF): the fraction of the original review queue retained at a fixed capacity. On the first chronological split, truncated models retain at least 98.7% label agreement while changing up to 52% of review cases; a second split shows changes of up to 68%. Nine full models retrained with different seeds change about 3% of the e-commerce queue and 13% of the card queue without compression. Distillation generally preserves more cases at small model sizes; retained trees or small retrained models lead at larger sizes. In an exploratory selection analysis, adding QF to conventional model selection changed the chosen model in 39 of 48 dependent comparisons. Later-window QF rose in 31 of them, significantly in 22 under unadjusted pointwise 95% intervals, and fell in 7, never significantly; 16 of the 39 changed choices used larger models. Recall non-inferiority held in all 17 changed e-commerce comparisons but in only 7 of 22 on the card data.\n\n与在采样行上拟合的平滑代理相比，精确 QF 树选择通常会保留更多的后续队列。这些发现支持在压缩欺诈模型时报告队列重叠、欺诈召回、评分成本和再训练变化。",
-      "tldr": "Fraud systems compress boosted tree ensembles to reduce scoring cost, but analysts can review only a small fraction of incoming transactions. Compression is often as…",
-      "card_summary": "Fraud systems compress boosted tree ensembles to reduce scoring cost, but analysts can review only a small fraction of incoming transactio…",
+      "abstract_zh": "欺诈系统压缩增强树集合以降低评分成本，但分析师只能审查传入交易的一小部分。压缩通常通过标签一致性或受试者工作特征曲线下面积 (AUC) 进行评估，这两者都不能直接测量送审病例的变化。我们使用队列保真度 (QF) 比较了追溯电子商务和卡交易窗口的七种压缩策略：以固定容量保留的原始审核队列的比例。在第一次按时间顺序划分时，截断模型保留了至少 98.7% 的标签一致性，同时更改了高达 52% 的评论案例；第二次分割显示变化高达 68%。使用不同种子重新训练的 9 个完整模型在未压缩的情况下改变了约 3% 的电子商务队列和 13% 的卡队列。蒸馏通常可以在小模型尺寸下保存更多的情况；保留的树木或经过重新训练的小型模型在尺寸较大时领先。在探索性选择分析中，将 QF 添加到传统模型选择中改变了 48 个相关比较中的 39 个所选择的模型。其中 31 家的后期窗口 QF 上升，其中 22 家在未调整的逐点 95% 区间下显着上升，7 家下降，但从未显着； 39 个更改选项中的 16 个使用了更大的型号。回想一下，所有 17 项更改的电子商务比较中都具有非劣效性，但在 22 项信用卡数据比较中，只有 7 项具有非劣效性。\n\n与在采样行上拟合的平滑代理相比，精确 QF 树选择通常会保留更多的后续队列。这些发现支持在压缩欺诈模型时报告队列重叠、欺诈召回、评分成本和再训练变化。",
+      "tldr": "在第一次按时间顺序划分时，截断模型保留了至少 98.7% 的标签一致性，同时更改了高达 52% 的评论案例； 回想一下，所有 17 项更改的电子商务比较中都具有非劣效性，但在 22 项信用卡数据比较中，只有 7 项具有非劣效性。",
+      "card_summary": "在第一次按时间顺序划分时，截断模型保留了至少 **98.7%** 的标签一致性，同时更改了高达 **52%** 的评论案例； 回想一下，所有 **17 项**更改的电子商务比较中都具有非劣效性，但在 **22 项**信用卡数据比较中，只有 **7 项**具有非劣效性。",
       "model": "自动中文编译"
     },
     "source_type": "rss",
@@ -1892,6 +1892,93 @@
     },
     "created": 1797328330035,
     "updated": 1797328330035
+  },
+  {
+    "id": "item_3a57fcffbbfb",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-16",
+    "col": "ai",
+    "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
+    "sum": "实验表明，DRAWAM 在标准 LIBERO 基准上实现了强大的分布性能，并在 LIBERO-Plus 和现实世界的机器人部署上实现了强大的零样本 OOD 泛化。 特别是，DRAWAM 在 LIBERO-Plus 上获得了 83.7% 的平均成功率，比 Fast-WAM-Joint 基线提高了 9.7%。",
+    "full_text": "World-Action Models (WAMs) adapt pretrained video generators for robot manipulation, but pixel-level future prediction entangles action-induced visual changes with scene appearances unrelated to the action, making control brittle under visual distribution shifts. Aligning policies with future static representation, such as semantic or geometric features, offers an alternative source of supervision, but these representations may still retain irrelevant background information. We propose DRAWAM, which disentangles physical dynamics from visual appearance through Dynamic Representation Alignment. DRAWAM uses learnable action queries to predict latent action targets provided by a pretrained Unified Latent Action Model (UniLAM). UniLAM integrates semantic and geometric transitions into a single latent action space for alignment, providing the policy with comprehensive and robust dynamic guidance. Experiments show that DRAWAM achieves strong in-distribution performance on the standard LIBERO benchmark and robust zero-shot OOD generalization on LIBERO-Plus and real-world robot deployments. In particular, DRAWAM attains an 83.7% average success rate on LIBERO-Plus, improving over the Fast-WAM-Joint baseline by 9.7%. Code will be released.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "HuggingFace Daily Papers（▲4）",
+    "url": "https://huggingface.co/papers/2612.24271",
+    "pdf_url": "https://arxiv.org/pdf/2612.24271.pdf",
+    "code_url": "",
+    "rel": "AI 圈每日精选论文",
+    "tags": [
+      "HF精选",
+      "AI前沿",
+      "World-Action Models",
+      "pretrained video generators",
+      "robot manipulation"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Zhihao Xie, Yuanhao Wang, Jingxin Wang, Yuxin Cheng, Ziyang Ye, Haobo Li, Yanzhe Wu, Boyao Han",
+      "journal": "arXiv / HF Daily",
+      "year": "2026",
+      "doi": "",
+      "arxiv_id": "2612.24271",
+      "upvotes": 4
+    },
+    "ai": {
+      "tldr": "实验表明，DRAWAM 在标准 LIBERO 基准上实现了强大的分布性能，并在 LIBERO-Plus 和现实世界的机器人部署上实现了强大的零样本 OOD 泛化。 特别是，DRAWAM 在 LIBERO-Plus 上获得了 83.7% 的平均成功率，比 Fast-WAM-Joint 基线提高了 9.7%。",
+      "model": "HuggingFace Daily",
+      "title_zh": "从国家到转型：重新审视世界行动模型中的表征一致性",
+      "abstract_zh": "世界动作模型（WAM）采用预先训练的视频生成器来进行机器人操作，但像素级的未来预测将动作引起的视觉变化与与动作无关的场景外观纠缠在一起，使得视觉分布变化下的控制变得脆弱。将策略与未来的静态表示（例如语义或几何特征）保持一致，提供了替代的监督来源，但这些表示可能仍然保留不相关的背景信息。我们提出了 DRAWAM，它通过动态表示对齐将物理动力学与视觉外观分开。 DRAWAM 使用可学习的动作查询来预测由预训练的统一潜在动作模型 (UniLAM) 提供的潜在动作目标。 UniLAM 将语义和几何转换集成到单个潜在行动空间中进行对齐，为政策提供全面且强大的动态指导。实验表明，DRAWAM 在标准 LIBERO 基准上实现了强大的分布性能，并在 LIBERO-Plus 和现实世界的机器人部署上实现了强大的零样本 OOD 泛化。特别是，DRAWAM 在 LIBERO-Plus 上获得了 83.7% 的平均成功率，比 Fast-WAM-Joint 基线提高了 9.7%。代码将被发布。",
+      "card_summary": "实验表明，DRAWAM 在标准 LIBERO 基准上实现了强大的分布性能，并在 LIBERO-Plus 和现实世界的机器人部署上实现了强大的零样本 OOD 泛化。"
+    },
+    "source_type": "huggingface",
+    "created": 1797405324950,
+    "updated": 1797405324950
+  },
+  {
+    "id": "item_901940bcced1",
+    "date": "2026-12-14",
+    "fetched_date": "2026-12-16",
+    "col": "ai",
+    "title": "Finding scientific opportunities for artificial intelligence",
+    "sum": "人工智能 (AI) 主要通过解决预定义的任务来推进科学发展，但确定人工智能可以在哪些方面进一步推进科学知识仍然具有挑战性。 在 5,261 条符合我们的人工智能准备标准并显示人工智能进展有限的记录中，当考虑所有科学方法时，47.2% 的记录显示出实质性进展。",
+    "full_text": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation. Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered. Most literature-supported proposals for AI addressed specific scientific subgoals. Task-specific evidence assembled by AI Science Navigator improved ratings of model-generated research plans. Studies of four questions selected from its candidate list yielded measurable performance gains. Our approach makes scientific target selection a systematic, evidence-informed step in AI-driven discovery.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "HuggingFace Daily Papers（▲9）",
+    "url": "https://huggingface.co/papers/2612.23625",
+    "pdf_url": "https://arxiv.org/pdf/2612.23625.pdf",
+    "code_url": "https://github.com/Jeryi-Sun/ai-science-navigator",
+    "rel": "AI 圈每日精选论文",
+    "tags": [
+      "HF精选",
+      "AI前沿"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Zhongxiang Sun, Jiahao Zhao, Haolang Lu, Jiayuan Ding, Qi Li, Liang Pang, Kun Wang, Jun Xu",
+      "journal": "arXiv / HF Daily",
+      "year": "2026",
+      "doi": "",
+      "arxiv_id": "2612.23625",
+      "upvotes": 9
+    },
+    "ai": {
+      "title_zh": "寻找人工智能的科学机会",
+      "abstract_zh": "人工智能 (AI) 主要通过解决预定义的任务来推进科学发展，但确定人工智能可以在哪些方面进一步推进科学知识仍然具有挑战性。我们开发了 AI Science Navigator 来识别科学文献中的研究机会。在 24 个领域的 24,349 条问题记录中，大多数研究计划优先考虑建立学习和验证的条件。在 5,261 条符合我们的人工智能准备标准并显示人工智能进展有限的记录中，当考虑所有科学方法时，47.2% 的记录显示出实质性进展。大多数文献支持的人工智能提案都涉及特定的科学子目标。 AI Science Navigator 收集的特定任务证据提高了模型生成的研究计划的评级。对从候选列表中选出的四个问题的研究产生了可衡量的性能提升。我们的方法使科学目标选择成为人工智能驱动发现中一个系统的、有证据支持的步骤。",
+      "tldr": "人工智能 (AI) 主要通过解决预定义的任务来推进科学发展，但确定人工智能可以在哪些方面进一步推进科学知识仍然具有挑战性。 在 5,261 条符合我们的人工智能准备标准并显示人工智能进展有限的记录中，当考虑所有科学方法时，47.2% 的记录显示出实质性进展。",
+      "card_summary": "人工智能 (AI) 主要通过解决预定义的任务来推进科学发展，但确定人工智能可以在哪些方面进一步推进科学知识仍然具有挑战性。 在 5,261 条符合我们的人工智能准备标准并显示人工智能进展有限的记录中，当考虑所有科学方法时，**47.2%** 的记录显示出实质性进展。",
+      "model": "自动中文编译"
+    },
+    "source_type": "huggingface",
+    "created": 1797405324950,
+    "updated": 1797405324950
   },
   {
     "id": "item_b23b539537d1",
@@ -14187,6 +14274,48 @@
     "updated": 1796634677613
   },
   {
+    "id": "item_d6c353b4377f",
+    "date": "2026-12-03",
+    "fetched_date": "2026-12-16",
+    "col": "ai",
+    "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
+    "sum": "热核纹理 (HKTex) 使用可学习的各向异性热核直接在表面上表示网格外观，避免 UV 接缝和参数化失真。 然而，它们近似椭圆形的足迹和逐渐衰减的响应会在锐利的边界上泄漏颜色，从而导致模糊和伪影。",
+    "full_text": "Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximately elliptical footprints and gradually decaying responses leak color across sharp boundaries, resulting in blur and artifacts. HKTex uses signed color residuals to compensate for this leakage, but doing so can trigger chains of compensatory updates among overlapping kernels, propagating errors into surrounding regions; clamping out-of-range RGB values further blocks gradients. We introduce CutTex, which learns a cut line for each kernel to cut away unwanted color influence and capture sharp transitions in text, barcodes, and high-contrast graphics. Instead of signed color residuals, CutTex blends directly learned RGB colors in [0,1]. To retain flexible control over this blend, we introduce learnable virtual heights: higher kernels suppress lower kernels' color contributions, providing layer-like control without changing geometry. We adapt HKTex's optimization to the augmented kernels and store cut parameters only for kernels that use them, limiting storage overhead. Experiments demonstrate improved reconstruction quality on both objects with sharp texture boundaries and general textured objects. Our code is publicly available at https://github.com/lhyfst/CutTex.",
+    "nature": "事实",
+    "verify": "ok",
+    "src": "HuggingFace Daily Papers",
+    "url": "https://huggingface.co/papers/2612.07945",
+    "pdf_url": "https://arxiv.org/pdf/2612.07945.pdf",
+    "code_url": "https://github.com/lhyfst/CutTex",
+    "rel": "AI 圈每日精选论文",
+    "tags": [
+      "HF精选",
+      "AI前沿"
+    ],
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "paper": {
+      "authors": "Heyuan Li, Xiaoning Huang, Shujian Yu, Fan Yang, Xiao Cao, Haolin Liu, Chunchao Guo, Yuda Qiu",
+      "journal": "arXiv / HF Daily",
+      "year": "2026",
+      "doi": "",
+      "arxiv_id": "2612.07945",
+      "upvotes": 0
+    },
+    "ai": {
+      "title_zh": "CutTex：通过可学习的切口和高度获得锐利的热内核纹理",
+      "abstract_zh": "热核纹理 (HKTex) 使用可学习的各向异性热核直接在表面上表示网格外观，避免 UV 接缝和参数化失真。然而，它们近似椭圆形的足迹和逐渐衰减的响应会在锐利的边界上泄漏颜色，从而导致模糊和伪影。 HKTex 使用带符号的颜色残差来补偿这种泄漏，但这样做可能会触发重叠内核之间的补偿更新链，将错误传播到周围区域；限制超出范围的 RGB 值会进一步阻止渐变。我们引入了 CutTex，它可以学习每个内核的切割线，以消除不需要的颜色影响并捕获文本、条形码和高对比度图形中的锐利过渡。 CutTex 不是带符号的颜色残差，而是直接在 [0,1] 中混合学习到的 RGB 颜色。为了保持对这种混合的灵活控制，我们引入了可学习的虚拟高度：较高的内核抑制较低的内核的颜色贡献，从而在不改变几何形状的情况下提供分层控制。我们将 HKTex 的优化调整为增强内核，并仅为使用它们的内核存储剪切参数，从而限制存储开销。实验表明，具有清晰纹理边界的对象和一般纹理对象的重建质量都有所提高。我们的代码可在 https://github.com/lhyfst/CutTex 上公开获取。",
+      "tldr": "热核纹理 (HKTex) 使用可学习的各向异性热核直接在表面上表示网格外观，避免 UV 接缝和参数化失真。 然而，它们近似椭圆形的足迹和逐渐衰减的响应会在锐利的边界上泄漏颜色，从而导致模糊和伪影。",
+      "card_summary": "**热核纹理 (HKTex)** 使用可学习的各向异性热核直接在表面上表示网格外观，避免 UV 接缝和参数化失真。 然而，它们近似椭圆形的足迹和逐渐衰减的响应会在锐利的边界上泄漏颜色，从而导致模糊和伪影。",
+      "model": "自动中文编译"
+    },
+    "source_type": "huggingface",
+    "created": 1797405324950,
+    "updated": 1797405324950
+  },
+  {
     "id": "item_0bbf0c0f39d1",
     "date": "2026-12-03",
     "fetched_date": "2026-12-16",
@@ -17151,6 +17280,51 @@
     "updated": 1797388095284
   },
   {
+    "id": "item_6777c75d428b",
+    "date": "2026-11-27",
+    "fetched_date": "2026-12-16",
+    "title": "Monodisperse, homogeneous and highly sensitive fluorescent microsphere for fingerprint development",
+    "url": "https://doi.org/10.1142/s1793292026501912",
+    "col": "paper",
+    "src": "Nano",
+    "rel": "Crossref · 项目追踪 · 二氧化硅微球双路线",
+    "sum": "然而，传统的指纹显色方法往往显色结果不明确，且存在吸入风险，可能引起不良反应甚至中毒。 这些结果表明所制备的SiO2/FITC在指纹图谱开发中具有良好的应用前景。",
+    "full_text": "Fingerprint identification is regarded as crucial evidence for identifying suspect. However, traditional fingerprint development methods often produce unclear development results, and carry inhalation risks that may cause adverse reactions or even poisoning. Fluorescent fingerprint development powders have excellent development performance and can shield against interference from colors that are far apart in wavelength from the emitted light. In this work, homogeneous fluorescent SiO\n\nmicrospheres (SiO\n\n/FITC) and surface-fluorescent SiO\n\nmicrospheres (SiO\n\n@FITC) were prepared using fluorescein isothiocyanate (FITC) as the fluorescent agent and SiO\n\nas the supporting matrix. FITC was well dispersed with the aid of SiO\n\n, thereby preventing aggregation-induced quenching. Moreover, simulation results show that FITC can form three hydrogen bonds with APTMS, and react to form a covalent bond, ensuring stable attachment to the SiO\n\nmicrospheres, and their stability. Comparative analysis revealed that SiO\n\n/FITC exhibited stronger fluorescence. When used as a developing powder, it clearly visualized fingerprints, including their third-level features of the fingerprints can be clearly shown. Furthermore, it clearly visualized fingerprints on materials such as stainless steel, aluminum foil, glass, resin, and plastic, and exhibited good stability. These results indicate that the prepared SiO\n\n/FITC has a good application prospect in fingerprint development.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "二氧化硅微球"
+    ],
+    "paper": {
+      "authors": "Fubin Pei, Yiming Su, Muwen Liang, Zhenguang Wang, Zhanyu Wang, Feng Huang, Huiping Feng, Zhaoyang Tong, Xihui Mu, Wu Lei",
+      "doi": "10.1142/s1793292026501912",
+      "journal": "Nano",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "用于指纹显色的单分散、均匀、高灵敏度荧光微球",
+      "abstract_zh": "指纹识别被视为识别犯罪嫌疑人的重要证据。然而，传统的指纹显色方法往往显色结果不明确，且存在吸入风险，可能引起不良反应甚至中毒。荧光指纹显影粉具有优异的显影性能，可以屏蔽与发射光波长相距较远的颜色的干扰。本工作以异硫氰酸荧光素（FITC）为荧光剂，SiO2为支撑基质，制备了均相荧光SiO2微球（SiO2/FITC）和表面荧光SiO2微球（SiO2@FITC）。 FITC 在 SiO2 的帮助下很好地分散，从而防止聚集引起的猝灭。此外，模拟结果表明FITC可以与APTMS形成三个氢键，并反应形成共价键，保证了SiO微球的稳定附着及其稳定性。对比分析表明SiO/FITC表现出更强的荧光。当用作显影粉时，可以清晰地显示指纹，包括指纹的三级特征都可以清晰显示。此外，它在不锈钢、铝箔、玻璃、树脂和塑料等材料上清晰可见指纹，并且表现出良好的稳定性。这些结果表明所制备的SiO2/FITC在指纹图谱开发中具有良好的应用前景。",
+      "tldr": "然而，传统的指纹显色方法往往显色结果不明确，且存在吸入风险，可能引起不良反应甚至中毒。 这些结果表明所制备的SiO2/FITC在指纹图谱开发中具有良好的应用前景。",
+      "card_summary": "然而，传统的指纹显色方法往往显色结果不明确，且存在吸入风险，可能引起不良反应甚至中毒。 这些结果表明所制备的SiO2/FITC在指纹图谱开发中具有良好的应用前景。",
+      "problem": "然而，传统的指纹显色方法往往显色结果不明确，且存在吸入风险，可能引起不良反应甚至中毒。",
+      "method": "荧光指纹显影粉具有优异的显影性能，可以屏蔽与发射光波长相距较远的颜色的干扰。 本工作以异硫氰酸荧光素（FITC）为荧光剂，SiO2为支撑基质，制备了均相荧光SiO2微球（SiO2/FITC）和表面荧光SiO2微球（SiO2@FITC）。",
+      "result": "这些结果表明所制备的SiO2/FITC在指纹图谱开发中具有良好的应用前景。",
+      "insight": "涉及方向：大语言模型 / Agent、液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:16:53"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405366075,
+    "updated": 1797405366075
+  },
+  {
     "id": "item_ef92e27e78e8",
     "date": "2026-11-27",
     "fetched_date": "2026-12-14",
@@ -17616,6 +17790,51 @@
     "updated": 1796635479604
   },
   {
+    "id": "item_599ce6d7355c",
+    "date": "2026-11-23",
+    "fetched_date": "2026-12-16",
+    "title": "Reflective Fiber-Tip Silica Microsphere Interferometer for Temperature Monitoring in Ethylene Glycol",
+    "url": "https://doi.org/10.3390/eng7120664",
+    "col": "paper",
+    "src": "Eng",
+    "rel": "Crossref · 项目追踪 · 二氧化硅微球双路线",
+    "sum": "我们通过实验研究了一种反射式光纤尖端干涉传感器，该传感器包含单模光纤末端的熔融石英微球和外镜，两者均浸入乙二醇中。 这些测量结果证明了所提出的用于乙二醇温度监测的单端架构的可行性，同时强调了在做出定量计量声明之前需要改进热参考、机械稳定性和重复加热-冷却循环。",
+    "full_text": "We experimentally investigate a reflective fiber-tip interferometric sensor comprising a fused-silica microsphere at the end of a single-mode fiber and an external mirror, both immersed in ethylene glycol. The sensor was interrogated with a broadband source, an optical circulator, and an optical spectrum analyzer. For the five retained heating spectra, the selected peak shifted from 1546.35 nm at 25.2 °C to 1548.53 nm at 65.2 °C. The fitted wavelength slope was 51.6 pm/°C (R2 = 0.9862). Ten consecutive spectral acquisitions at 40.5 °C showed a standard deviation of 0.163 nm in the tracked peak position. The positive shift is inconsistent with a fixed-gap response governed solely by the negative thermo-optic coefficient of ethylene glycol. The individual contributions to the shift were not isolated. These measurements establish the feasibility of the proposed single-ended architecture for temperature monitoring in ethylene glycol, while highlighting the need for improved thermal referencing, mechanical stabilization, and repeated heating–cooling cycles before quantitative metrological claims can be made.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "二氧化硅微球"
+    ],
+    "paper": {
+      "authors": "Susan Ximena Mendoza-Trejo, Yamil Alejandro Zúñiga-Ávalos, Yadira Aracely Fuentes-Rubio, René F. Domínguez-Cruz, Arturo Alberto Castillo-Guzmán, Romeo de Jesús Selvas-Aguilar",
+      "doi": "10.3390/eng7120664",
+      "journal": "Eng",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "用于乙二醇温度监测的反射式光纤头二氧化硅微球干涉仪",
+      "abstract_zh": "我们通过实验研究了一种反射式光纤尖端干涉传感器，该传感器包含单模光纤末端的熔融石英微球和外镜，两者均浸入乙二醇中。使用宽带源、光学循环器和光谱分析仪对该传感器进行询问。对于五个保留的加热光谱，所选峰从 25.2 °C 时的 1546.35 nm 移动到 65.2 °C 时的 1548.53 nm。拟合波长斜率为 51.6 pm/°C (R2 = 0.9862)。在 40.5 °C 下进行的 10 次连续光谱采集显示，跟踪峰值位置的标准偏差为 0.163 nm。正向偏移与仅由乙二醇的负热光系数控制的固定间隙响应不一致。个人对这一转变的贡献并不是孤立的。这些测量结果证明了所提出的用于乙二醇温度监测的单端架构的可行性，同时强调了在做出定量计量声明之前需要改进热参考、机械稳定性和重复加热-冷却循环。",
+      "tldr": "我们通过实验研究了一种反射式光纤尖端干涉传感器，该传感器包含单模光纤末端的熔融石英微球和外镜，两者均浸入乙二醇中。 这些测量结果证明了所提出的用于乙二醇温度监测的单端架构的可行性，同时强调了在做出定量计量声明之前需要改进热参考、机械稳定性和重复加热-冷却循环。",
+      "card_summary": "我们通过实验研究了一种反射式光纤尖端干涉传感器，该传感器包含单模光纤末端的熔融石英**微球**和外镜，两者均浸入乙二醇中。 这些测量结果证明了所提出的用于乙二醇温度监测的单端架构的可行性，同时强调了在做出定量计量声明之前需要改进热参考、机械稳定性和重复加热-冷却循环。",
+      "problem": "我们通过实验研究了一种反射式光纤尖端干涉传感器，该传感器包含单模光纤末端的熔融石英微球和外镜，两者均浸入乙二醇中。",
+      "method": "使用宽带源、光学循环器和光谱分析仪对该传感器进行询问。 对于五个保留的加热光谱，所选峰从 25.2 °C 时的 1546.35 nm 移动到 65.2 °C 时的 1548.53 nm。",
+      "result": "这些测量结果证明了所提出的用于乙二醇温度监测的单端架构的可行性，同时强调了在做出定量计量声明之前需要改进热参考、机械稳定性和重复加热-冷却循环。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:16:53"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405366071,
+    "updated": 1797405366071
+  },
+  {
     "id": "item_112effd99f12",
     "date": "2026-11-23",
     "fetched_date": "2026-12-15",
@@ -17875,6 +18094,52 @@
     "updated": 1796635479604
   },
   {
+    "id": "item_69baf18b13c2",
+    "date": "2026-11-18",
+    "fetched_date": "2026-12-16",
+    "title": "Swelling-Loaded Polystyrene Beads as Size-Defined\nConjugated Polymer Emitters for Imaging and Diagnostics",
+    "url": "https://doi.org/10.1021/acsomega.6c12942",
+    "col": "paper",
+    "src": "ACS Omega",
+    "rel": "Crossref · 项目追踪 · 种子溶胀与微球力学",
+    "sum": "共轭聚合物纳米粒子（CPN）是明亮的荧光探针，但它们的尺寸、尺寸分布和表面化学由聚合物的自组装决定，这限制了尺寸控制并导致聚集引起的发射变化。 因此，基于溶胀的负载为具有明确表面化学的尺寸限定的共轭聚合物发射器提供了一种简单的途径，特别是对于诊断形式。",
+    "full_text": "Conjugated polymer nanoparticles (CPNs) are bright fluorescent probes, but their size, size distribution and surface chemistry are defined by the self-assembly of the polymer, which limits size control and causes aggregation-induced changes in emission. Here, we decouple particle size from polymer self-assembly by loading a conjugated polymer, poly(2,5-di(hexyloxy)cyanoterephthalylidene) (CN-PPV), into preformed, commercially available polystyrene beads (50 nm to 10 μm) using a solvent swelling/deswelling procedure. The loaded beads retain the green, inherent emission of CN-PPV, in contrast to the red, aggregate-type emission of CN-PPV CPNs prepared by nanoprecipitation, consistent with the polymer being dispersed within the rigid polystyrene matrix. The loaded 200 nm beads retain the size and narrow size distribution of the parent beads, and no change in size is seen by electron microscopy for the larger beads, whereas the hydrodynamic diameter of the 50 nm beads increases after loading, consistent with surface-associated polymer and/or partial aggregation. Loaded 50 nm carboxylated beads give strong fluorescence in HeLa cells, and loaded 200 nm carboxylated beads were coupled to antibodies through their surface carboxyl groups and used as reporters in a Neisseria gonorrhoeae lateral flow test. Swelling-based loading therefore offers a simple route to size-defined conjugated polymer emitters with well-defined surface chemistry, particularly for diagnostic formats.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "导电微球",
+      "种子溶胀"
+    ],
+    "paper": {
+      "authors": "Yi Wang, Miao Zhao, Anton Uzunoff, Louis Obeid Mogridge, Klaus Suhling, Aliaksandra Rakovich, Matthew Broadsmith, Hannah Peace, Dermott O’Callaghan, Nicholas J. Long",
+      "doi": "10.1021/acsomega.6c12942",
+      "journal": "ACS Omega",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "膨胀负载聚苯乙烯珠作为用于成像和诊断的尺寸限定的共轭聚合物发射体",
+      "abstract_zh": "共轭聚合物纳米粒子（CPN）是明亮的荧光探针，但它们的尺寸、尺寸分布和表面化学由聚合物的自组装决定，这限制了尺寸控制并导致聚集引起的发射变化。在这里，我们通过使用溶剂溶胀/消溶胀程序将共轭聚合物聚（2,5-二（己氧基）氰基对苯二亚甲基）（CN-PPV）加载到预制的市售聚苯乙烯珠（50 nm至10 μm）中，从而将粒径与聚合物自组装分开。负载的珠子保留了 CN-PPV 的绿色、固有发射，与通过纳米沉淀制备的 CN-PPV CPN 的红色、聚集型发射相反，这与分散在刚性聚苯乙烯基质内的聚合物一致。加载的 200 nm 珠子保留了母体珠子的尺寸和狭窄的尺寸分布，并且通过电子显微镜观察到较大珠子的尺寸没有变化，而 50 nm 珠子的流体动力学直径在加载后增加，这与表面缔合聚合物和/或部分聚集一致。加载的 50 nm 羧化珠在 HeLa 细胞中发出强荧光，加载的 200 nm 羧化珠通过其表面羧基与抗体偶联，并在淋病奈瑟菌侧流测试中用作报告基因。因此，基于溶胀的负载为具有明确表面化学的尺寸限定的共轭聚合物发射器提供了一种简单的途径，特别是对于诊断形式。",
+      "tldr": "共轭聚合物纳米粒子（CPN）是明亮的荧光探针，但它们的尺寸、尺寸分布和表面化学由聚合物的自组装决定，这限制了尺寸控制并导致聚集引起的发射变化。 因此，基于溶胀的负载为具有明确表面化学的尺寸限定的共轭聚合物发射器提供了一种简单的途径，特别是对于诊断形式。",
+      "card_summary": "**共轭聚合物纳米粒子（CPN）是明亮的荧光探针**，但它们的尺寸、尺寸分布和表面化学由聚合物的自组装决定，这限制了尺寸控制并导致聚集引起的发射变化。 因此，基于溶胀的负载为具有明确表面化学的尺寸限定的共轭聚合物发射器提供了一种简单的途径，特别是对于诊断形式。",
+      "problem": "共轭聚合物纳米粒子（CPN）是明亮的荧光探针，但它们的尺寸、尺寸分布和表面化学由聚合物的自组装决定，这限制了尺寸控制并导致聚集引起的发射变化。",
+      "method": "在这里，我们通过使用溶剂溶胀/消溶胀程序将共轭聚合物聚（2,5-二（己氧基）氰基对苯二亚甲基）（CN-PPV）加载到预制的市售聚苯乙烯珠（50 nm至10 μm）中，从而将粒径与聚合物自组装分开。 负载的珠子保留了 CN-PPV 的绿色、固有发射，与通过纳米沉淀制备的 CN-PPV CPN 的红色、聚集型发射相反，这与分散在刚性聚苯乙烯基质内的聚合物一致。",
+      "result": "因此，基于溶胀的负载为具有明确表面化学的尺寸限定的共轭聚合物发射器提供了一种简单的途径，特别是对于诊断形式。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:16:55"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405368995,
+    "updated": 1797405368995
+  },
+  {
     "id": "item_b8659bb489ba",
     "date": "2026-11-18",
     "fetched_date": "2026-12-16",
@@ -18082,6 +18347,52 @@
     "updated": 1796635479382
   },
   {
+    "id": "item_4ffb7bd8381c",
+    "date": "2026-11-16",
+    "fetched_date": "2026-12-16",
+    "title": "High-fluence laser-induced damage in silica sol-gel antireflection coatings: role of particles",
+    "url": "https://doi.org/10.1117/1.oe.65.11.117106",
+    "col": "paper",
+    "src": "Optical Engineering",
+    "rel": "Crossref · 项目追踪 · 大尺寸微流控硅球与电子封装球硅",
+    "sum": "使用原位损伤测试对硅溶胶-凝胶减反射涂层的激光诱导损伤抗性进行表征。 单因素实验表明，超纯试剂与分析纯试剂相比，损伤密度降低70%以上。",
+    "full_text": "Characterization of laser-induced damage resistance for silica sol-gel antireflection coatings was performed using in situ damage testing. By comparing optical micrographs before and after laser-induced damage, it was found that most precursors leading to damage are visible under optical microscopy, likely originating from various defects on the coating surface. Detailed optical characterization identified four typical surface defect types on these coatings. Further characterization of these typical surface defects was performed, determining the causes of their formation, and laser-induced damage induced by dust particles was found to be dominant. To investigate particle-induced damage, silica particles (average size: 10 μm) were deposited on silica sol-gel coatings for in situ laser-induced damage testing. The experimental results further confirmed that damage precursors visible under optical microscopy during damage testing of the coatings were dust particles. Finite-difference time-domain simulations indicated micron-sized particles induce significant light field enhancement, potentially explaining particle-induced coating damage under high-fluence laser irradiation. Silica sols synthesized using reagents of different purities were employed to prepare coatings. Single-factor experiments showed that ultra-pure reagents reduced damage density by more than 70% compared with analytical-grade reagents.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "二氧化硅微球",
+      "防开裂"
+    ],
+    "paper": {
+      "authors": "Hongwei Yan, Changpeng Li, Lin Huang, Taixiang Liu, Yinbo Zheng, Ke Yang, Lin Yao, Zhuo Zhang, Yujie Qian",
+      "doi": "10.1117/1.oe.65.11.117106",
+      "journal": "Optical Engineering",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "高通量激光对硅溶胶-凝胶减反射涂层的损伤：颗粒的作用",
+      "abstract_zh": "使用原位损伤测试对硅溶胶-凝胶减反射涂层的激光诱导损伤抗性进行表征。通过比较激光诱导损伤前后的光学显微照片，发现大多数导致损伤的前体在光学显微镜下都是可见的，很可能源于涂层表面的各种缺陷。详细的光学特性确定了这些涂层上的四种典型表面缺陷类型。对这些典型的表面缺陷进行了进一步的表征，确定了其形成的原因，发现由灰尘颗粒引起的激光损伤是主要的。为了研究颗粒引起的损伤，将二氧化硅颗粒（平均尺寸：10 μm）沉积在二氧化硅溶胶-凝胶涂层上，进行原位激光诱导损伤测试。实验结果进一步证实，在涂层损伤测试过程中，光学显微镜下可见的损伤前体是灰尘颗粒。有限差分时域模拟表明微米级颗粒会引起显着的光场增强，这可能解释高通量激光照射下颗粒引起的涂层损伤。使用不同纯度的试剂合成的硅溶胶用于制备涂层。单因素实验表明，超纯试剂与分析纯试剂相比，损伤密度降低70%以上。",
+      "tldr": "使用原位损伤测试对硅溶胶-凝胶减反射涂层的激光诱导损伤抗性进行表征。 单因素实验表明，超纯试剂与分析纯试剂相比，损伤密度降低70%以上。",
+      "card_summary": "使用原位损伤测试对硅溶胶-凝胶减反射涂层的激光诱导损伤抗性进行表征。 单因素实验表明，超纯试剂与分析纯试剂相比，损伤密度**降低70%**以上。",
+      "problem": "使用原位损伤测试对硅溶胶-凝胶减反射涂层的激光诱导损伤抗性进行表征。",
+      "method": "通过比较激光诱导损伤前后的光学显微照片，发现大多数导致损伤的前体在光学显微镜下都是可见的，很可能源于涂层表面的各种缺陷。 详细的光学特性确定了这些涂层上的四种典型表面缺陷类型。",
+      "result": "单因素实验表明，超纯试剂与分析纯试剂相比，损伤密度降低70%以上。",
+      "insight": "涉及方向：大语言模型 / Agent。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:16:55"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405374155,
+    "updated": 1797405374155
+  },
+  {
     "id": "item_9310113eb117",
     "date": "2026-11-16",
     "fetched_date": "2026-12-14",
@@ -18219,6 +18530,52 @@
     "updated": 1796712722877
   },
   {
+    "id": "item_578e30089bc6",
+    "date": "2026-11-13",
+    "fetched_date": "2026-12-16",
+    "title": "Antibacterial and Scratch Self-Healing Properties of Tea Tree Oil/Tung Oil Dual-Microcapsule Composite UV Wood Coatings",
+    "url": "https://doi.org/10.3390/coatings16111351",
+    "col": "paper",
+    "src": "Coatings",
+    "rel": "Crossref · 项目追踪 · 全氟己酮与储能灭火微胶囊",
+    "sum": "为了增强UV木器涂料的抗菌性能和划痕自修复能力，本研究采用壳聚糖-阿拉伯树胶复合壁材，以茶树油和桐油为芯材，分别制备茶树油抗菌微胶囊和桐油自修复微胶囊。 极差分析表明，桐油自愈微胶囊添加量对划痕愈合的影响在数值上大于其他两个因素，但方差分析显示，桐油自愈微胶囊添加量、茶树油抗菌微胶囊添加量和涂层用量对自愈率的影响并未达到显着水平…",
+    "full_text": "Toenhance the antibacterial properties and scratch self-healing ability of UV wood coatings, in this study, a chitosan–gum arabic composite wall material was used, and tea tree oil and tung oil were used as core materials to prepare tea tree oil antibacterial microcapsules and tung oil self-healing microcapsules, respectively. The two types of microcapsules were then co-added into the UV coating to construct a dual-microcapsule composite functional coating. A three-factor, two-level orthogonal experiment was adopted to investigate the effects of the tung oil self-healing microcapsule addition amount, tea tree oil antibacterial microcapsule addition amount, and coating dosage on the color difference, gloss, antibacterial properties, and scratch self-healing properties of the coatings. Antibacterial test results showed that when the mass fractions of both types of microcapsules were 5%, sample 3-1# exhibited antibacterial rates of 72.0% against Escherichia coli and 83.6% against Staphylococcus aureus; when the tea tree oil antibacterial microcapsule addition amount was 10%, the tung oil self-healing microcapsule addition amount was 5%, sample 3-2# achieved the highest antibacterial rate against Staphylococcus aureus, reaching 85.0%. Scratch self-healing tests showed that when the tea tree oil antibacterial microcapsule addition amount was 10%, the tung oil self-healing microcapsule addition amount was 10%, sample 3-4# had the highest average self-healing rate of 11.79%; when the tea tree oil antibacterial microcapsule addition amount was 5%, the tung oil self-healing microcapsule addition amount was 10%, sample 3-3# had an average self-healing rate of 11.44% and a more balanced healing effect. Range analysis indicated that the effect of the tung oil self-healing microcapsule addition amount on scratch healing was numerically greater than that of the other two factors, but ANOVA showed that the effects of the tung oil self-healing microcapsule addition amount, tea tree oil antibacterial microcapsule addition amount, and coating dosage on the self-healing rate did not reach a significant level (p > 0.05). Considering the color difference, gloss, antibacterial properties, and scratch self-healing properties comprehensively, the self-healing microcapsule addition amount was the core variable affecting the comprehensive performance of coating appearance, antibacterial activity, and self-healing, followed by coating dosage, while the antibacterial microcapsule addition amount had the weakest influence. This study provides an experimental basis for the application of natural active component microcapsules in UV wood coatings with both antibacterial and self-healing functions.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "微胶囊",
+      "灭火"
+    ],
+    "paper": {
+      "authors": "Qing Chen, Xiaoxing Yan, Jun Li",
+      "doi": "10.3390/coatings16111351",
+      "journal": "Coatings",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "茶树油/桐油双微胶囊复合UV木器涂料的抗菌及划痕自修复性能",
+      "abstract_zh": "为了增强UV木器涂料的抗菌性能和划痕自修复能力，本研究采用壳聚糖-阿拉伯树胶复合壁材，以茶树油和桐油为芯材，分别制备茶树油抗菌微胶囊和桐油自修复微胶囊。然后将两种类型的微胶囊共同添加到UV涂料中，构建双微胶囊复合功能涂料。采用三因素两水平正交实验，考察了桐油自修复微胶囊添加量、茶树油抗菌微胶囊添加量和涂料用量对涂料色差、光泽、抗菌性能和划痕自修复性能的影响。抗菌测试结果显示，当两种微胶囊的质量分数均为5%时，样品3-1#对大肠杆菌的抗菌率为72.0%，对金黄色葡萄球菌的抗菌率为83.6%；当茶树油抗菌微胶囊添加量为10%、桐油自愈微胶囊添加量为5%时，样品3-2#对金黄色葡萄球菌的抗菌率最高，达到85.0%。\n\n划痕自修复试验表明，当茶树油抗菌微胶囊添加量为10%时，桐油自修复微胶囊添加量为10%时，3-4#样品平均自修复率最高，为11.79%；当茶树油抗菌微胶囊添加量为5%、桐油自愈微胶囊添加量为10%时，样品3-3#的平均自愈率为11.44%，愈合效果较为均衡。极差分析表明，桐油自愈微胶囊添加量对划痕愈合的影响在数值上大于其他两个因素，但方差分析显示，桐油自愈微胶囊添加量、茶树油抗菌微胶囊添加量和涂层用量对自愈率的影响并未达到显着水平（p > 0.05）。适当考虑色差、光泽、抗菌性",
+      "tldr": "为了增强UV木器涂料的抗菌性能和划痕自修复能力，本研究采用壳聚糖-阿拉伯树胶复合壁材，以茶树油和桐油为芯材，分别制备茶树油抗菌微胶囊和桐油自修复微胶囊。 极差分析表明，桐油自愈微胶囊添加量对划痕愈合的影响在数值上大于其他两个因素，但方差分析显示，桐油自愈微胶囊添加量、茶树油抗菌微胶囊添加量和涂层用量对自愈率的影响并未达到显着水平…",
+      "card_summary": "为了增强UV木器涂料的抗菌性能和划痕自修复能力，本研究采用壳聚糖-阿拉伯树胶复合壁材，以茶树油和桐油为芯材，分别制备茶树油抗菌**微胶囊**和桐油自修复微胶囊。",
+      "problem": "为了增强UV木器涂料的抗菌性能和划痕自修复能力，本研究采用壳聚糖-阿拉伯树胶复合壁材，以茶树油和桐油为芯材，分别制备茶树油抗菌微胶囊和桐油自修复微胶囊。",
+      "method": "然后将两种类型的微胶囊共同添加到UV涂料中，构建双微胶囊复合功能涂料。 采用三因素两水平正交实验，考察了桐油自修复微胶囊添加量、茶树油抗菌微胶囊添加量和涂料用量对涂料色差、光泽、抗菌性能和划痕自修复性能的影响。",
+      "result": "极差分析表明，桐油自愈微胶囊添加量对划痕愈合的影响在数值上大于其他两个因素，但方差分析显示，桐油自愈微胶囊添加量、茶树油抗菌微胶囊添加量和涂层用量对自愈率的影响并未达到显着水平（p > 0.05）。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:16:57"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405371822,
+    "updated": 1797405371822
+  },
+  {
     "id": "item_bdf8a44494ee",
     "date": "2026-11-13",
     "fetched_date": "2026-12-07",
@@ -18310,6 +18667,50 @@
     "source_type": "openalex",
     "created": 1797243166951,
     "updated": 1797243166951
+  },
+  {
+    "id": "item_71960f962851",
+    "date": "2026-11-10",
+    "fetched_date": "2026-12-16",
+    "title": "Optical Resonance\nTuning of Single Polystyrene Microspheres\nUsing the Phase-Change Material In3SbTe2 as\na Switchable Mirror",
+    "url": "https://doi.org/10.1021/acs.nanolett.6c03121",
+    "col": "paper",
+    "src": "Nano Letters",
+    "rel": "Crossref · 项目追踪 · 聚苯乙烯微球",
+    "sum": "介电纳米颗粒和微米颗粒由于其电和磁多极米氏模式和低损耗而表现出丰富的光学响应。 我们的工作是使用可重新编程的 IST 镜结构控制调节各种粒子的多极米氏模式的第一步。",
+    "full_text": "Dielectric nanoparticles and microparticles show rich optical responses due to their electric and magnetic multipolar Mie modes and low losses. These optical resonances can be modified via the particle size, shape, and dielectric environment. Here we tune the infrared multipolar Mie resonances of dielectric polystyrene microspheres using the plasmonic phase-change material In3SbTe2 (IST). IST exhibits a phase change between a dielectric amorphous phase and a crystalline phase that is metallic in the infrared. We show that a reversibly switchable particle-on-mirror geometry can be created by locally switching the IST under the polystyrene microspheres. Measuring the light-scattering spectra of single polystyrene microspheres before and after crystallization and reamorphization, we observe huge shifts of the resonance wavelength, e.g., from 5.2 to 8.9 μm and back for 6 μm diameter spheres. Our work is a first step toward a controlled tuning of multipolar Mie modes of various particles using reprogrammable IST mirror structures.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪"
+    ],
+    "paper": {
+      "authors": "Rebecca Rahmel, Hristiyana Kyoseva, Lukas Conrads, Matthias Wuttig, Gero von Plessen, Thomas Taubner",
+      "doi": "10.1021/acs.nanolett.6c03121",
+      "journal": "Nano Letters",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "使用相变材料 In3SbTe2 作为可切换镜对单个聚苯乙烯微球进行光学共振调谐",
+      "abstract_zh": "介电纳米颗粒和微米颗粒由于其电和磁多极米氏模式和低损耗而表现出丰富的光学响应。这些光学共振可以通过颗粒尺寸、形状和介电环境来改变。在这里，我们使用等离子体相变材料 In3SbTe2 (IST) 调节介电聚苯乙烯微球的红外多极米氏共振。 IST 表现出介电非晶相和红外波段金属晶相之间的相变。我们证明，可以通过在聚苯乙烯微球下局部切换 IST 来创建可逆切换的镜面粒子几何结构。通过测量单个聚苯乙烯微球在结晶和再晶化前后的光散射光谱，我们观察到共振波长的巨大变化，例如，对于 6 μm 直径的球体，从 5.2 到 8.9 μm 并返回。我们的工作是使用可重新编程的 IST 镜结构控制调节各种粒子的多极米氏模式的第一步。",
+      "tldr": "介电纳米颗粒和微米颗粒由于其电和磁多极米氏模式和低损耗而表现出丰富的光学响应。 我们的工作是使用可重新编程的 IST 镜结构控制调节各种粒子的多极米氏模式的第一步。",
+      "card_summary": "介电纳米颗粒和微米颗粒由于其电和磁多极米氏模式和低损耗而表现出丰富的光学响应。 我们的工作是使用可重新编程的 IST 镜结构控制调节各种粒子的多极米氏模式的第一步。",
+      "problem": "介电纳米颗粒和微米颗粒由于其电和磁多极米氏模式和低损耗而表现出丰富的光学响应。",
+      "method": "这些光学共振可以通过颗粒尺寸、形状和介电环境来改变。 在这里，我们使用等离子体相变材料 In3SbTe2 (IST) 调节介电聚苯乙烯微球的红外多极米氏共振。",
+      "result": "我们的工作是使用可重新编程的 IST 镜结构控制调节各种粒子的多极米氏模式的第一步。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:16:58"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405357892,
+    "updated": 1797405357892
   },
   {
     "id": "item_8264484cf49b",
@@ -18508,6 +18909,52 @@
     "source_type": "openalex",
     "created": 1796712705753,
     "updated": 1796712705753
+  },
+  {
+    "id": "item_8a9c4b009cfd",
+    "date": "2026-11-06",
+    "fetched_date": "2026-12-16",
+    "title": "Phase-Change Microcapsule-Reinforced MTES Superhydrophobic Coating for Anti-Icing and Corrosion Resistance",
+    "url": "https://doi.org/10.3390/coatings16111321",
+    "col": "paper",
+    "src": "Coatings",
+    "rel": "Crossref · 项目追踪 · 灭火与相变微胶囊",
+    "sum": "构建同时具有防冰和耐腐蚀性能的防护涂层对于电力设施等应用具有重要意义。 在最佳微胶囊含量下，涂层实现了超疏水性、延迟结冰和高耐腐蚀性的多功能协同增强。",
+    "full_text": "Constructing protective coatings that simultaneously combine anti-icing and corrosion-resistant properties is of great significance for applications such as power facilities. In this study, methyltriethoxysilane (MTES) was used as the film-forming matrix, and phase-change microcapsules were incorporated to construct a multifunctional composite coating on the surface of an Al substrate. The morphology and composition of the microcapsules and coatings were characterized by scanning electron microscope (SEM) and energy dispersive X-ray spectroscopy (EDS), the thermal properties were determined by differential scanning calorimetry (DSC), the surface wettability was evaluated using a contact angle goniometer, the anti-icing performance was assessed through surface temperature during cooling and ice nucleation time tests, and the corrosion resistance of the coatings was investigated by electrochemical impedance spectroscopy and polarization curves. The effects of microcapsule content (5%, 10%, 15%) on the coating’s performance were systematically studied. The results show that microcapsule doping significantly increases the coating roughness; the coating with 10% content exhibits the best performance, with a contact angle of 156.8°, a sliding angle as low as 7.7°, and weak droplet adhesion with easy detachment. At −16 °C, the nucleation time of the 10% coating is significantly prolonged, being 4.8 and 3.1 times that of the Al substrate and the pure MTES coating, respectively. Electrochemical tests indicate that the 10% coating has the largest capacitive arc radius and a maximum Rct of 6.091 × 106 Ω·cm2, with the minimum corrosion current density (2.97 × 10−10 A·cm2), which is approximately three orders of magnitude lower than that of the Al substrate. At the optimal microcapsule content, the coating achieves the multifunctional synergistic enhancement of superhydrophobicity, delayed icing, and high corrosion resistance.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "微胶囊",
+      "热响应"
+    ],
+    "paper": {
+      "authors": "Wansong Bai, Minghui Zhang, Feng Lv, Jun Xu, Yahui Zhang, Xiangguang Kong, Jialin Ni, Xu Zhang, Guowei Wang, Shuguang Zhang",
+      "doi": "10.3390/coatings16111321",
+      "journal": "Coatings",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "相变微胶囊增强MTES超疏水涂层防冰耐腐蚀",
+      "abstract_zh": "构建同时具有防冰和耐腐蚀性能的防护涂层对于电力设施等应用具有重要意义。本研究以甲基三乙氧基硅烷（MTES）为成膜基质，并掺入相变微胶囊，在铝基体表面构建多功能复合涂层。采用扫描电子显微镜（SEM）和能谱仪（EDS）对微胶囊和涂层的形貌和成分进行表征，采用差示扫描量热法（DSC）测定热性能，采用接触角测角仪评价表面润湿性，通过冷却时表面温度和冰核时间测试评价防冰性能，通过电化学阻抗谱和极化曲线研究涂层的耐腐蚀性能。系统研究了微胶囊含量（5%、10%、15%）对涂料性能的影响。结果表明，微胶囊掺杂显着提高了涂层的粗糙度；含量为10%的涂层表现出最好的性能，接触角为156.8°，滑动角低至7.7°，液滴附着力弱，易脱离。在-16℃下，10%涂层的成核时间显着延长，分别是Al基体和纯MTES涂层的4.8和3.1倍。\n\n电化学测试表明，10%涂层具有最大的电容弧半径和最大Rct，为6.091×106Ω·cm2，腐蚀电流密度最小（2.97×10−10A·cm2），比Al基体低约3个数量级。在最佳微胶囊含量下，涂层实现了超疏水性、延迟结冰和高耐腐蚀性的多功能协同增强。",
+      "tldr": "构建同时具有防冰和耐腐蚀性能的防护涂层对于电力设施等应用具有重要意义。 在最佳微胶囊含量下，涂层实现了超疏水性、延迟结冰和高耐腐蚀性的多功能协同增强。",
+      "card_summary": "构建同时具有防冰和耐腐蚀性能的防护涂层对于电力设施等应用具有重要意义。 在最佳**微胶囊**含量下，涂层实现了超疏水性、延迟结冰和高耐腐蚀性的多功能协同增强。",
+      "problem": "构建同时具有防冰和耐腐蚀性能的防护涂层对于电力设施等应用具有重要意义。",
+      "method": "本研究以甲基三乙氧基硅烷（MTES）为成膜基质，并掺入相变微胶囊，在铝基体表面构建多功能复合涂层。 采用扫描电子显微镜（SEM）和能谱仪（EDS）对微胶囊和涂层的形貌和成分进行表征，采用差示扫描量热法（DSC）测定热性能，采用接触角测角仪评价表面润湿性，通过冷却时表面温度和冰核时间测试评价防冰性能，通过电化学阻抗谱和极化曲线研究涂层的耐腐蚀性能。",
+      "result": "在最佳微胶囊含量下，涂层实现了超疏水性、延迟结冰和高耐腐蚀性的多功能协同增强。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:16:59"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405363029,
+    "updated": 1797405363029
   },
   {
     "id": "item_68027a19e190",
@@ -18896,6 +19343,50 @@
     "updated": 1796635479385
   },
   {
+    "id": "item_327d0a678a15",
+    "date": "2026-11-01",
+    "fetched_date": "2026-12-16",
+    "title": "High density hybridisation using ENIG bumping and anisotropic conductive films",
+    "url": "https://doi.org/10.1088/1748-0221/21/11/c11005",
+    "col": "paper",
+    "src": "Journal of Instrumentation",
+    "rel": "Crossref · 项目追踪 · 导电粒子与封装",
+    "sum": "细间距杂交工艺对于下一代像素探测器和高密度微电子组件至关重要。 结果为未来的高连接密度组件提供了宝贵的指导，并显示了 ENIG-ACF 工艺作为单芯片应用中传统凸块接合技术的可扩展、低成本替代方案的潜力。",
+    "full_text": "Fine-pitch hybridisation processes are essential for\n\nnext-generation pixel detectors and high-density microelectronic\n\nassemblies. Conventional bump-bonding techniques, although reliable,\n\nremain costly and difficult to implement for single-die\n\nIn this work, we present flip-chip hybridisation results combining\n\nElectroless Nickel Immersion Gold (ENIG) bumping with Anisotropic\n\nConductive Film (ACF) bonding, both developed in-house. This method\n\nenables fine-pitch interconnections without requiring wafer-level\n\nThe feasibility of the ENIG-ACF process for functional devices was\n\nevaluated by hybridising functional Timepix3 ASIC and Ti-LGAD\n\n(Trench Isolated Low-Gain Avalanche Detector) sensors with\n\n55 μm pitch. The approach was then extended to test\n\nstructures with 25 μm pitch, using aligned-particle ACFs. The\n\nanalysis revealed that the main limitation originated from the\n\nmismatch between ACF thickness and bump height, underlining the\n\nimportance of interface geometry optimisation. To address this, a\n\ndedicated simulation program was developed to model the isotropic\n\ngrowth of ENIG bumps and to determine the optimum bump height as a\n\nfunction of ACF thickness and pixel-matrix geometry.\n\nThe results provide valuable guidelines for future high connection\n\ndensity assemblies and show the potential of the ENIG-ACF process as\n\na scalable, low-cost alternative to conventional bump-bonding\n\ntechniques for single-die applications.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪"
+    ],
+    "paper": {
+      "authors": "Haripriya Bangaru, Giovanni Calderini, Dominik Dannheim, Rui De Oliveira, Ahmet Lale, Moritz Lauser, Mateus Vicente Barreto Pinto, Peter Svihra",
+      "doi": "10.1088/1748-0221/21/11/c11005",
+      "journal": "Journal of Instrumentation",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "使用 ENIG 凸块和各向异性导电膜进行高密度混合",
+      "abstract_zh": "细间距杂交工艺对于下一代像素探测器和高密度微电子组件至关重要。传统的凸块接合技术虽然可靠，但仍然成本高昂且难以在单芯片上实施。在这项工作中，我们展示了将化学镀镍浸金 (ENIG) 凸块与各向异性导电膜 (ACF) 接合相结合的倒装芯片混合结果，两者都是内部开发的。该方法无需晶圆级即可实现细间距互连。通过混合功能性 Timepix3 ASIC 和 55 μm 间距的 Ti-LGAD（沟槽隔离低增益雪崩探测器）传感器，评估了 ENIG-ACF 工艺用于功能器件的可行性。然后将该方法扩展到使用对齐颗粒 ACF 测试间距为 25 μm 的结构。分析表明，主要限制源于 ACF 厚度和凸块高度之间的不匹配，强调了界面几何优化的重要性。为了解决这个问题，开发了一个专用的模拟程序来模拟 ENIG 凸块的各向同性生长，并确定作为 ACF 厚度和像素矩阵几何形状的函数的最佳凸块高度。结果为未来的高连接密度组件提供了宝贵的指导，并显示了 ENIG-ACF 工艺作为单芯片应用中传统凸块接合技术的可扩展、低成本替代方案的潜力。",
+      "tldr": "细间距杂交工艺对于下一代像素探测器和高密度微电子组件至关重要。 结果为未来的高连接密度组件提供了宝贵的指导，并显示了 ENIG-ACF 工艺作为单芯片应用中传统凸块接合技术的可扩展、低成本替代方案的潜力。",
+      "card_summary": "细间距杂交工艺对于下一代像素探测器和高密度微电子组件至关重要。 结果为未来的高连接密度组件提供了宝贵的指导，并显示了 ENIG-ACF 工艺作为单芯片应用中传统凸块接合技术的可扩展、低成本替代方案的潜力。",
+      "problem": "细间距杂交工艺对于下一代像素探测器和高密度微电子组件至关重要。",
+      "method": "传统的凸块接合技术虽然可靠，但仍然成本高昂且难以在单芯片上实施。 在这项工作中，我们展示了将化学镀镍浸金 (ENIG) 凸块与各向异性导电膜 (ACF) 接合相结合的倒装芯片混合结果，两者都是内部开发的。",
+      "result": "结果为未来的高连接密度组件提供了宝贵的指导，并显示了 ENIG-ACF 工艺作为单芯片应用中传统凸块接合技术的可扩展、低成本替代方案的潜力。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:17:00"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405337817,
+    "updated": 1797405337817
+  },
+  {
     "id": "item_7fec5267f170",
     "date": "2026-11-01",
     "fetched_date": "2026-12-16",
@@ -19119,6 +19610,52 @@
     "updated": 1797214100621
   },
   {
+    "id": "item_0e3d27053308",
+    "date": "2026-10-26",
+    "fetched_date": "2026-12-16",
+    "title": "Visible Temperature Regulation of Phase Change Material Microcapsule‐Incorporated Fibrous Thermochromic Indicator",
+    "url": "https://doi.org/10.1002/adem.71371",
+    "col": "paper",
+    "src": "Advanced Engineering Materials",
+    "rel": "Crossref · 项目追踪 · 灭火与相变微胶囊",
+    "sum": "采用微胶囊相变材料 (MPCM) 的纺织品可通过缓冲外部温度波动提供智能温度调节并增强穿着舒适度。 掺有 MPCM 的纤维热致变色指示器还表现出显着的热缓冲效应，可作为温度管理和视觉温度警告的双功能平台，具有广阔的应用前景。",
+    "full_text": "Textiles incorporating microencapsulated phase change material (MPCM) offer intelligent temperature regulation and enhanced wearing comfort by buffering external temperature fluctuations. Real‐time temperature monitoring of such phase‐change material (PCM) textiles is essential for delivering objective temperature data and alerting wearers to ambient conditions. While thermochromic MPCM coatings have been explored for this purpose, challenges remain in controlling the relationship between thermochromic and phase change temperatures and in ensuring uniform coating distribution. In this work, MPCM‐incorporated fibrous thermochromic indicators were prepared by applying an MPCM/thermochromic pigment coating onto a hydrophobic fibrous substrate using the blade coating method. As a result, the MPCM/thermochromic pigment coating is uniformly deposited on one side of the hydrophobic fibrous substrate. The phase transition and thermal energy storage behavior of the MPCM are independent of the thermochromic pigment. The MPCM‐incorporated fibrous thermochromic indicators exhibit stable thermochromic properties from 22 to 34 °C and effective thermal energy storage between 24 and 29 °C. The enthalpy of the MPCM‐incorporated fibrous thermochromic indicator exceeds 12 J g −1 , with MPCM contribution over 80%. The MPCM‐incorporated fibrous thermochromic indicators also exhibit a significant thermal buffering effect, serving as a dual‐function platform for temperature management and visual temperature warning, with promising applications.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "微胶囊",
+      "热响应"
+    ],
+    "paper": {
+      "authors": "Kai Yang, Junbiao Cui, Yan Wang, Lin Liu, Mohanapriya Venkataraman, Jakub Wiener, Guocheng Zhu, Guoqing Zhang, Jiri Militky, Juming Yao",
+      "doi": "10.1002/adem.71371",
+      "journal": "Advanced Engineering Materials",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "相变材料微胶囊纤维热致变色指示器的可见温度调节",
+      "abstract_zh": "采用微胶囊相变材料 (MPCM) 的纺织品可通过缓冲外部温度波动提供智能温度调节并增强穿着舒适度。此类相变材料 (PCM) 纺织品的实时温度监测对于提供客观温度数据并提醒佩戴者环境条件至关重要。尽管已经为此目的探索了热致变色 MPCM 涂层，但在控制热致变色温度和相变温度之间的关系以及确保涂层分布均匀方面仍然存在挑战。在这项工作中，采用刮涂法将 MPCM/热致变色颜料涂层涂覆到疏水性纤维基材上，制备了掺有 MPCM 的纤维热致变色指示器。结果，MPCM/热致变色颜料涂层均匀沉积在疏水性纤维基材的一侧。 MPCM 的相变和热能存储行为与热致变色颜料无关。掺有 MPCM 的纤维热致变色指示器在 22 至 34 °C 范围内表现出稳定的热致变色性能，并在 24 至 29 °C 范围内表现出有效的热能存储。掺有MPC的纤维热致变色指示器的热函超过12 J g -1 ，MPCM的贡献率超过80%。\n\n掺有 MPCM 的纤维热致变色指示器还表现出显着的热缓冲效应，可作为温度管理和视觉温度警告的双功能平台，具有广阔的应用前景。",
+      "tldr": "采用微胶囊相变材料 (MPCM) 的纺织品可通过缓冲外部温度波动提供智能温度调节并增强穿着舒适度。 掺有 MPCM 的纤维热致变色指示器还表现出显着的热缓冲效应，可作为温度管理和视觉温度警告的双功能平台，具有广阔的应用前景。",
+      "card_summary": "采用**微胶囊**相变材料 (MPCM) 的纺织品可通过缓冲外部温度波动提供智能温度调节并增强穿着舒适度。 掺有 MPCM 的纤维热致变色指示器还表现出显着的热缓冲效应，可作为温度管理和视觉温度警告的双功能平台，具有广阔的应用前景。",
+      "problem": "采用微胶囊相变材料 (MPCM) 的纺织品可通过缓冲外部温度波动提供智能温度调节并增强穿着舒适度。",
+      "method": "此类相变材料 (PCM) 纺织品的实时温度监测对于提供客观温度数据并提醒佩戴者环境条件至关重要。 尽管已经为此目的探索了热致变色 MPCM 涂层，但在控制热致变色温度和相变温度之间的关系以及确保涂层分布均匀方面仍然存在挑战。",
+      "result": "掺有 MPCM 的纤维热致变色指示器还表现出显着的热缓冲效应，可作为温度管理和视觉温度警告的双功能平台，具有广阔的应用前景。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:17:01"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405363028,
+    "updated": 1797405363028
+  },
+  {
     "id": "item_3807374a13cd",
     "date": "2026-10-25",
     "fetched_date": "2026-12-15",
@@ -19166,6 +19703,52 @@
     "source_type": "openalex",
     "created": 1797297471178,
     "updated": 1797297471178
+  },
+  {
+    "id": "item_bf5c1433e391",
+    "date": "2026-10-23",
+    "fetched_date": "2026-12-16",
+    "title": "Single-Entity Electrochemistry Reveals Solvent-Dependent Polarity Inversion in Current Steps Resulting from Polystyrene Microsphere Collisions",
+    "url": "https://doi.org/10.1021/acs.analchem.6c04353",
+    "col": "paper",
+    "src": "Analytical Chemistry",
+    "rel": "Crossref · 项目追踪 · 种子溶胀与微球力学",
+    "sum": "单实体电化学将单个颗粒和电极之间的接触检测为离散电流步骤。 这些发现挑战了电流封锁框架内的传统假设，即惰性聚合物颗粒仅充当被动通量阻挡物体，并强调溶剂控制的界面通量调节是影响颗粒碰撞电化学的另一个因素。",
+    "full_text": "Single-entity electrochemistry detects encounters between individual particles and electrodes as discrete current steps. Electrochemically inert polymer beads are generally interpreted as obstructions that reduce redox flux to ultramicroelectrodes. This study demonstrates that polystyrene beads produce polarity-inverted collision responses depending on the solvent environment, resulting in current-decrease steps in aqueous media and current-increase steps in organic media. Conventional blocking behavior is observed for ferrocyanide and catechol in aqueous solution, whereas anthracene and catechol in organic solution generate positive collision steps. In both media, when catechol is used, signal reversal is not governed solely by redox identity but is influenced by the solvent environment and interactions between the bead and redox species. COMSOL simulations comparing a purely blocking bead and flux-active bead boundary reveal that a localized bead-associated flux contribution can reproduce the current-increase response. These findings challenge the conventional assumption within current-blockade frameworks that inert polymer particles act only as passive flux-blocking objects and highlight solvent-controlled interfacial flux modulation as an additional factor influencing particle-impact electrochemistry.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "导电微球",
+      "种子溶胀"
+    ],
+    "paper": {
+      "authors": "Yejin Lee, Yeji Kang, Changsuk Yun, Byung-Kwon Kim",
+      "doi": "10.1021/acs.analchem.6c04353",
+      "journal": "Analytical Chemistry",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "单实体电化学揭示了聚苯乙烯微球碰撞导致的电流步骤中溶剂依赖性极性反转",
+      "abstract_zh": "单实体电化学将单个颗粒和电极之间的接触检测为离散电流步骤。电化学惰性聚合物珠通常被解释为减少超微电极氧化还原通量的障碍物。这项研究表明，聚苯乙烯珠子会根据溶剂环境产生极性反转的碰撞响应，导致水介质中的电流减少步骤和有机介质中的电流增加步骤。亚铁氰化物和儿茶酚在水溶液中观察到传统的阻断行为，而蒽和儿茶酚在有机溶液中产生正碰撞步骤。在两种介质中，当使用儿茶酚时，信号反转不仅仅受氧化还原特性控制，还受到溶剂环境以及珠子和氧化还原物质之间相互作用的影响。 COMSOL 模拟比较了纯阻塞磁珠和磁通活性磁珠边界，结果表明，局部磁珠相关的磁通贡献可以重现电流增加响应。这些发现挑战了电流封锁框架内的传统假设，即惰性聚合物颗粒仅充当被动通量阻挡物体，并强调溶剂控制的界面通量调节是影响颗粒碰撞电化学的另一个因素。",
+      "tldr": "单实体电化学将单个颗粒和电极之间的接触检测为离散电流步骤。 这些发现挑战了电流封锁框架内的传统假设，即惰性聚合物颗粒仅充当被动通量阻挡物体，并强调溶剂控制的界面通量调节是影响颗粒碰撞电化学的另一个因素。",
+      "card_summary": "单实体电化学将单个颗粒和电极之间的接触检测为离散电流步骤。 这些发现挑战了电流封锁框架内的传统假设，即惰性聚合物颗粒仅充当被动通量阻挡物体，并强调溶剂控制的界面通量调节是影响颗粒碰撞电化学的另一个因素。",
+      "problem": "单实体电化学将单个颗粒和电极之间的接触检测为离散电流步骤。",
+      "method": "电化学惰性聚合物珠通常被解释为减少超微电极氧化还原通量的障碍物。 这项研究表明，聚苯乙烯珠子会根据溶剂环境产生极性反转的碰撞响应，导致水介质中的电流减少步骤和有机介质中的电流增加步骤。",
+      "result": "这些发现挑战了电流封锁框架内的传统假设，即惰性聚合物颗粒仅充当被动通量阻挡物体，并强调溶剂控制的界面通量调节是影响颗粒碰撞电化学的另一个因素。",
+      "insight": "涉及方向：CFD / 多相流仿真、液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:17:02"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405368996,
+    "updated": 1797405368996
   },
   {
     "id": "item_f0f7b76680f8",
@@ -19220,6 +19803,182 @@
     "updated": 1796635625711
   },
   {
+    "id": "item_26a42ccea186",
+    "date": "2026-10-19",
+    "fetched_date": "2026-12-16",
+    "title": "Robust Radiative Cooling in Functionalizable Silica\nMicrosphere Paints",
+    "url": "https://doi.org/10.1021/acsphotonics.6c01355",
+    "col": "paper",
+    "src": "ACS Photonics",
+    "rel": "Crossref · 项目追踪 · 二氧化硅微球双路线",
+    "sum": "基于二氧化硅微球的无序涂层为被动日间辐射冷却提供了可扩展且强大的平台。 这种稳健性使得可以根据表面化学或加工限制来选择微球尺寸，而不会影响冷却性能。",
+    "full_text": "Disordered coatings based on silica microspheres provide a scalable and robust platform for passive daytime radiative cooling. While particle-size optimization is often considered critical for enhancing solar scattering, the role of microsphere diameter once a coating operates in the multiple-scattering regime remains unclear. Here, we characterize the radiative cooling performance of disordered, multiply scattering photonic glass coatings with diameters ranging from 2 to 8 μm, deposited on a highly reflective substrate. Despite measurable differences in microscopic scattering properties, both the spectral radiative response and the net cooling performance are robust to variations in particle diameter within the investigated range. Outdoor thermal measurements reveal nearly identical steady-state temperature reductions across the full size range. These results identify this robustness as a property of the complete coating–substrate architecture: in the solar range, multiple scattering and the reflective substrate act together to maintain high reflectance, while in the mid-infrared range, the response is dominated by the intrinsic Si–O absorption of the silica layer. This robustness enables microsphere size to be selected based on surface chemistry or processing constraints without compromising cooling performance.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "二氧化硅微球"
+    ],
+    "paper": {
+      "authors": "Jorge Burgos, José Rodrigo Magana, Ares Lladós, Javier Pascualena Ferré, Sara Núñez-Sánchez, Juliana Jaramillo Fernández, Cefe López, Pedro David García",
+      "doi": "10.1021/acsphotonics.6c01355",
+      "journal": "ACS Photonics",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "功能化二氧化硅微球涂料中的强大辐射冷却",
+      "abstract_zh": "基于二氧化硅微球的无序涂层为被动日间辐射冷却提供了可扩展且强大的平台。虽然粒径优化通常被认为对于增强太阳散射至关重要，但一旦涂层在多重散射状态下工作，微球直径的作用仍不清楚。在这里，我们表征了沉积在高反射基板上的直径范围为 2 至 8 μm 的无序多重散射光子玻璃涂层的辐射冷却性能。尽管微观散射特性存在可测量的差异，但光谱辐射响应和净冷却性能对于研究范围内的颗粒直径变化都很稳健。室外热测量显示在整个尺寸范围内几乎相同的稳态温度降低。这些结果表明这种鲁棒性是完整涂层-基底结构的一个特性：在太阳光范围内，多重散射和反射基底共同作用以保持高反射率，而在中红外范围内，响应由二氧化硅层的固有 Si-O 吸收主导。这种稳健性使得可以根据表面化学或加工限制来选择微球尺寸，而不会影响冷却性能。",
+      "tldr": "基于二氧化硅微球的无序涂层为被动日间辐射冷却提供了可扩展且强大的平台。 这种稳健性使得可以根据表面化学或加工限制来选择微球尺寸，而不会影响冷却性能。",
+      "card_summary": "基于二氧化硅**微球**的无序涂层为被动日间辐射冷却提供了可扩展且强大的平台。 这种稳健性使得可以根据表面化学或加工限制来选择微球尺寸，而不会影响冷却性能。",
+      "problem": "基于二氧化硅微球的无序涂层为被动日间辐射冷却提供了可扩展且强大的平台。",
+      "method": "虽然粒径优化通常被认为对于增强太阳散射至关重要，但一旦涂层在多重散射状态下工作，微球直径的作用仍不清楚。 在这里，我们表征了沉积在高反射基板上的直径范围为 2 至 8 μm 的无序多重散射光子玻璃涂层的辐射冷却性能。",
+      "result": "这种稳健性使得可以根据表面化学或加工限制来选择微球尺寸，而不会影响冷却性能。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:17:02"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405366070,
+    "updated": 1797405366070
+  },
+  {
+    "id": "item_23bde507dcff",
+    "date": "2026-10-16",
+    "fetched_date": "2026-12-16",
+    "title": "Microcapsule-Based Self-Healing Concrete: Performance Evaluation and Engineering Challenges",
+    "url": "https://doi.org/10.3233/atde261114",
+    "col": "paper",
+    "src": "Advances in Transdisciplinary Engineering",
+    "rel": "Crossref · 项目追踪 · 灭火与相变微胶囊",
+    "sum": "基于微胶囊的自修复混凝土是一种嵌入修复剂或触发元素的创新混凝土材料。 这篇综述对于建筑和材料领域的制造商、政策制定者和研究人员来说很有价值。",
+    "full_text": "Microcapsule-based self-healing concrete is an innovative concrete material embedded with healing agents or triggering elements. It can automatically repair cracks upon their occurrence without manual inspection or intervention. This article also discusses the material’s mechanical property threshold effect and durability under harsh environments such as freeze-thaw cycles, chemical corrosion and fatigue loading. Economics are not covered, but future outlooks and challenges for its engineering application are highlighted. This review is valuable for manufacturers, policymakers, and researchers in the construction and materials fields.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "微胶囊",
+      "热响应"
+    ],
+    "paper": {
+      "authors": "Fei Tong, Yezhuan Liang, Jiamiao Zhang, Junxi Liang, Yinbo Li",
+      "doi": "10.3233/atde261114",
+      "journal": "Advances in Transdisciplinary Engineering",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "微胶囊自修复混凝土：性能评估和工程挑战",
+      "abstract_zh": "基于微胶囊的自修复混凝土是一种嵌入修复剂或触发元素的创新混凝土材料。它可以在出现裂缝时自动修复，无需人工检查或干预。本文还讨论了材料在冻融循环、化学腐蚀和疲劳载荷等恶劣环境下的力学性能阈值效应和耐久性。不涉及经济学，但强调了其工程应用的未来前景和挑战。这篇综述对于建筑和材料领域的制造商、政策制定者和研究人员来说很有价值。",
+      "tldr": "基于微胶囊的自修复混凝土是一种嵌入修复剂或触发元素的创新混凝土材料。 这篇综述对于建筑和材料领域的制造商、政策制定者和研究人员来说很有价值。",
+      "card_summary": "基于**微胶囊**的自修复混凝土是一种嵌入修复剂或触发元素的创新混凝土材料。 这篇综述对于建筑和材料领域的制造商、政策制定者和研究人员来说很有价值。",
+      "problem": "基于微胶囊的自修复混凝土是一种嵌入修复剂或触发元素的创新混凝土材料。",
+      "method": "它可以在出现裂缝时自动修复，无需人工检查或干预。 本文还讨论了材料在冻融循环、化学腐蚀和疲劳载荷等恶劣环境下的力学性能阈值效应和耐久性。",
+      "result": "这篇综述对于建筑和材料领域的制造商、政策制定者和研究人员来说很有价值。",
+      "insight": "涉及方向：大语言模型 / Agent。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:17:04"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405363030,
+    "updated": 1797405363030
+  },
+  {
+    "id": "item_76a8535e8560",
+    "date": "2026-10-15",
+    "fetched_date": "2026-12-16",
+    "title": "Probiotic microcapsule polysaccharide-protein composite system: construction, mechanism and application",
+    "url": "https://doi.org/10.1007/s00203-026-05245-2",
+    "col": "paper",
+    "src": "Archives of Microbiology",
+    "rel": "Crossref · 项目追踪 · 全氟己酮与储能灭火微胶囊",
+    "sum": "仅收录题录，摘要和结论请核对原文。",
+    "full_text": "",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "微胶囊",
+      "灭火"
+    ],
+    "paper": {
+      "authors": "Beini Peng, Tiantian Jia, Yifan Dai, Hengyi Xu",
+      "doi": "10.1007/s00203-026-05245-2",
+      "journal": "Archives of Microbiology",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "益生菌微胶囊多糖-蛋白质复合体系的构建、机理及应用",
+      "abstract_zh": "仅收录题录，摘要和结论请核对原文。",
+      "tldr": "聚焦“益生菌微胶囊多糖-蛋白质复合体系的构建、机理及应用”，来自 Archives of Microbiology。",
+      "card_summary": "聚焦“益生菌**微胶囊**多糖-蛋白质复合体系的构建、机理及应用”，来自 Archives of Microbiology。",
+      "model": "自动中文编译"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405371819,
+    "updated": 1797405371819
+  },
+  {
+    "id": "item_0efedd8e58f9",
+    "date": "2026-10-15",
+    "fetched_date": "2026-12-16",
+    "title": "Continuous-Flow\nSynthesis of Diisopropyl Xanthogen\nDisulfide with a Coiled Microreactor",
+    "url": "https://doi.org/10.1021/acs.iecr.6c02769",
+    "col": "paper",
+    "src": "Industrial &amp; Engineering\nChemistry Research",
+    "rel": "Crossref · 项目追踪 · 工艺与设备",
+    "sum": "二异丙基黄原二硫化物（DIP）是一种工业上重要的精细化学品，高效的连续流合成仍然是人们所希望的。 本研究建立了一种用于高效 DIP 合成的强化连续流策略。",
+    "full_text": "Diisopropyl xanthogen disulfide (DIP) is an industrially important fine chemical, for which efficient continuous-flow synthesis remains desirable. In this work, a continuous-flow process for DIP synthesis using potassium persulfate as an oxidant was developed in a coiled microreactor. Compared with batch operation, the continuous-flow process achieved a comparable DIP yield within 7.8 min rather than 30 min, with a nearly 2-fold increase in the space-time yield. Comparison with a split-and-recombine microreactor, together with computational fluid dynamics analysis, showed distinct transport characteristics between the two reactor configurations. Stable operation was demonstrated in two independent 12 h continuous flow runs. Reactor sizing up at a 10-fold higher flow rate afforded DIP in 86% isolated yield. This study establishes an intensified continuous flow strategy for efficient DIP synthesis.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪"
+    ],
+    "paper": {
+      "authors": "Wan-Jun Qin, Huan Yang, Xing-Jian Li, Xiao Wang",
+      "doi": "10.1021/acs.iecr.6c02769",
+      "journal": "Industrial &amp; Engineering\nChemistry Research",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "螺旋微反应器连续流合成二硫化二异丙基黄原",
+      "abstract_zh": "二异丙基黄原二硫化物（DIP）是一种工业上重要的精细化学品，高效的连续流合成仍然是人们所希望的。在这项工作中，在盘管微反应器中开发了一种使用过硫酸钾作为氧化剂的连续流动 DIP 合成工艺。与间歇操作相比，连续流工艺在 7.8 分钟内（而不是 30 分钟）内实现了相当的 DIP 产率，时空产率提高了近 2 倍。与分离和重组微反应器的比较以及计算流体动力学分析表明，两种反应器配置之间存在不同的传输特性。两次独立的 12 小时连续流动运行证明了稳定的运行。反应器尺寸增大 10 倍，流速可提供 86% 的 DIP 分离产率。本研究建立了一种用于高效 DIP 合成的强化连续流策略。",
+      "tldr": "二异丙基黄原二硫化物（DIP）是一种工业上重要的精细化学品，高效的连续流合成仍然是人们所希望的。 本研究建立了一种用于高效 DIP 合成的强化连续流策略。",
+      "card_summary": "二异丙基黄原二硫化物（DIP）是一种工业上重要的精细化学品，高效的连续流合成仍然是人们所希望的。 本研究建立了一种用于高效 DIP 合成的强化连续流策略。",
+      "problem": "二异丙基黄原二硫化物（DIP）是一种工业上重要的精细化学品，高效的连续流合成仍然是人们所希望的。",
+      "method": "在这项工作中，在盘管微反应器中开发了一种使用过硫酸钾作为氧化剂的连续流动 DIP 合成工艺。 与间歇操作相比，连续流工艺在 7.8 分钟内（而不是 30 分钟）内实现了相当的 DIP 产率，时空产率提高了近 2 倍。",
+      "result": "本研究建立了一种用于高效 DIP 合成的强化连续流策略。",
+      "insight": "涉及方向：CFD / 多相流仿真。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:17:05"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405354470,
+    "updated": 1797405354470
+  },
+  {
     "id": "item_85f5e2870409",
     "date": "2026-10-15",
     "fetched_date": "2026-12-15",
@@ -19269,6 +20028,47 @@
     "updated": 1797297471178
   },
   {
+    "id": "item_74d8f22df922",
+    "date": "2026-10-14",
+    "fetched_date": "2026-12-16",
+    "title": "Tailoring light emission in hybrid WS2 monolayer-coupled polystyrene microsphere/Au microcavities",
+    "url": "https://doi.org/10.1007/s11433-026-3096-4",
+    "col": "paper",
+    "src": "Science China Physics, Mechanics &amp; Astronomy",
+    "rel": "Crossref · 项目追踪 · 种子溶胀与微球力学",
+    "sum": "仅收录题录，摘要和结论请核对原文。",
+    "full_text": "",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "导电微球",
+      "种子溶胀"
+    ],
+    "paper": {
+      "authors": "Yatao Zhang, Xianyan Wei, Shulei Li, Jianguo Chen, Chaomian Wu, Jun Dai, Yunba Zheng, Fu Deng, Lujun Huang",
+      "doi": "10.1007/s11433-026-3096-4",
+      "journal": "Science China Physics, Mechanics &amp; Astronomy",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "混合 WS2 单层耦合聚苯乙烯微球/Au 微腔中的定制光发射",
+      "abstract_zh": "仅收录题录，摘要和结论请核对原文。",
+      "tldr": "聚焦“混合 WS2 单层耦合聚苯乙烯微球/Au 微腔中的定制光发射”，来自 Science China Physics, Mechanics &amp; Astronomy。",
+      "card_summary": "聚焦“混合 WS2 单层耦合聚苯乙烯**微球**/Au 微腔中的定制光发射”，来自 Science China Physics, Mechanics &amp; Astronomy。",
+      "model": "自动中文编译"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405368993,
+    "updated": 1797405368993
+  },
+  {
     "id": "item_a9cffb2437b3",
     "date": "2026-10-14",
     "fetched_date": "2026-12-14",
@@ -19309,6 +20109,169 @@
     },
     "created": 1797214198988,
     "updated": 1797226848168
+  },
+  {
+    "id": "item_2f3246a86d3f",
+    "date": "2026-10-13",
+    "fetched_date": "2026-12-16",
+    "title": "Process-intensified continuous-flow synthesis of azaperone via a microreactor system",
+    "url": "https://doi.org/10.1038/s41598-026-75668-w",
+    "col": "paper",
+    "src": "Scientific Reports",
+    "rel": "Crossref · 项目追踪 · 工艺与设备",
+    "sum": "仅收录题录，摘要和结论请核对原文。",
+    "full_text": "",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪"
+    ],
+    "paper": {
+      "authors": "Ali Ghobadian, Mohammad Javad Taghizadeh",
+      "doi": "10.1038/s41598-026-75668-w",
+      "journal": "Scientific Reports",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "聚焦“Process-intensified continuous-flow synthesis of azaperon",
+      "abstract_zh": "仅收录题录，摘要和结论请核对原文。",
+      "tldr": "聚焦“Process-intensified continuous-flow synthesis of azaperone via a microreactor system”，来自 Scientific Reports。",
+      "card_summary": "聚焦“Process-intensified continuous-flow synthesis of azaperone via a microreactor system”，来自 Scientific Reports。",
+      "model": "自动中文编译"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405354469,
+    "updated": 1797405354469
+  },
+  {
+    "id": "item_b05f75adc2b1",
+    "date": "2026-10-13",
+    "fetched_date": "2026-12-16",
+    "title": "Cross-flow microfluidic photocatalysis with metal-organic framework thin films",
+    "url": "https://doi.org/10.26434/chemrxiv.15010338/v1",
+    "col": "paper",
+    "src": "Crossref",
+    "rel": "Crossref · 项目追踪 · 金属有机框架连续合成",
+    "sum": "金属有机框架（MOF）提供了可调节的反应空间，将它们用作多孔光催化剂还允许催化剂回收和再利用。 这些发现凸显了错流微流体作为管理基于 MOF 的光催化中的质量传输和光传递的一种有前途的策略。",
+    "full_text": "Metal–organic frameworks (MOFs) offer tunable reaction space, and using them as porous photocatalysts also allows the catalyst to be recovered and reused. In practice, though, performance is often constrained by how quickly reactants diffuse through the porous material and how well light reaches the active sites. In this work, we present an approach that pairs a MOF thin-film photocatalyst with a cross-flow microfluidic reactor. The thin film sets a well-defined diffusion length, the transparent thin film let light reach the active layer, and crossflow microfluidics allow diffusion control. Together, these features give control over reactant transport and improve illumination of the photocatalyst. To build the photocatalyst, we noncovalently load Ru(bpy)3(PF6)2 (bpy = 2,2′-bipyridine) into mesopores created by defects in a hierarchically porous Zr-based UiO-66 thin film. The well-established aerobic oxidation of ethyl 2-bromo-2-phenylacetate to ethyl 2-oxo-2-phenylacetate serves as a benchmark reaction; it is a test case rather than the main finding of the study. Under cross-flow conditions, the photocatalyst reaches a turnover frequency about ten times that of the equivalent MOF powder system, and it also outperforms the homogeneous benchmark. These findings highlight cross-flow microfluidics as a promising strategy for managing both mass transport and light delivery in MOF-based photocatalysis.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "MOF"
+    ],
+    "paper": {
+      "authors": "Suvendu Panda, Bijan Sarkar, Rajarshi Ghosh, Pradipta Saha, Riju Paria, Ravichandran Shivanna, Ritesh Haldar",
+      "doi": "10.26434/chemrxiv.15010338/v1",
+      "journal": "",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "**金属有机框架（MOF）提供了可调节的反应空间**，将它们用作多孔光催化剂还允许催化剂回收和再利用",
+      "abstract_zh": "金属有机框架（MOF）提供了可调节的反应空间，将它们用作多孔光催化剂还允许催化剂回收和再利用。但在实践中，性能通常受到反应物在多孔材料中扩散的速度以及光到达活性位点的程度的限制。 In this work, we present an approach that pairs a MOF thin-film photocatalyst with a cross-flow microfluidic reactor.薄膜设置了明确的扩散长度，透明薄膜让光线到达活性层，横流微流体允许扩散控制。这些功能共同控制反应物传输并改善光催化剂的照明。为了构建光催化剂，我们将 Ru(bpy)3(PF6)2 (bpy = 2,2′-联吡啶) 非共价负载到由分层多孔 Zr 基 UiO-66 薄膜中的缺陷产生的介孔中。 2-溴-2-苯乙酸乙酯经有氧氧化生成 2-氧代-2-苯乙酸乙酯的成熟反应可作为基准反应； it is a test case rather than the main finding of the study.在错流条件下，光催化剂的周转频率约为同等 MOF 粉末系统的十倍，并且其性能也优于均质基准。这些发现凸显了错流微流体作为管理基于 MOF 的光催化中的质量传输和光传递的一种有前途的策略。",
+      "tldr": "金属有机框架（MOF）提供了可调节的反应空间，将它们用作多孔光催化剂还允许催化剂回收和再利用。 这些发现凸显了错流微流体作为管理基于 MOF 的光催化中的质量传输和光传递的一种有前途的策略。",
+      "card_summary": "**金属有机框架（MOF）提供了可调节的反应空间**，将它们用作多孔光催化剂还允许催化剂回收和再利用。 这些发现凸显了错流微流体作为管理基于 MOF 的光催化中的质量传输和光传递的一种有前途的策略。",
+      "problem": "金属有机框架（MOF）提供了可调节的反应空间，将它们用作多孔光催化剂还允许催化剂回收和再利用。",
+      "method": "但在实践中，性能通常受到反应物在多孔材料中扩散的速度以及光到达活性位点的程度的限制。 In this work, we present an approach that pairs a MOF thin-film photocatalyst with a cross-flow microfluidic reactor.薄膜设置了明确的扩散长度，透明薄膜让光线到达活性层，横流微流体允许扩散控制。",
+      "result": "这些发现凸显了错流微流体作为管理基于 MOF 的光催化中的质量传输和光传递的一种有前途的策略。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:17:09"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405328931,
+    "updated": 1797405328931
+  },
+  {
+    "id": "item_cd8e29fe28c9",
+    "date": "2026-10-12",
+    "fetched_date": "2026-12-16",
+    "title": "Tailoring soy protein isolate–alginate double emulsion composite gel microcapsules for cheese-like texture and probiotic protection in plant-based cheese analogues",
+    "url": "https://doi.org/10.3389/frfst.2026.1972949",
+    "col": "paper",
+    "src": "Frontiers in Food Science and Technology",
+    "rel": "Crossref · 项目追踪 · 双乳液微胶囊",
+    "sum": "While the market for plant-based dairy alternatives is expanding rapidly, most products mainly focus on the sensory attributes of traditional dairy items and lack fu…",
+    "full_text": "While the market for plant-based dairy alternatives is expanding rapidly, most products mainly focus on the sensory attributes of traditional dairy items and lack functional fortification, such as the incorporation of probiotic bacteria. The objective of this study was to develop and characterize novel water-in-oil-in-water (W/O/W) double emulsion-based gelled microcapsules for\n\nLactobacillus rhamnosus\n\nGG (LRGG) using a soy protein isolate (SPI) (3.0%–6.0% w/w) and sodium alginate (SA) (0.5%–2.0% w/w) composite with Ca\n\ncross-linking, aiming to tailor and customize the microcapsules for cheese-like textural characteristics from spread to semi-hard types, while preserving probiotic viability for incorporation into plant-based cheese analogues. Using Response Surface Methodology (RSM) under a 3\n\nfull factorial design with center-point replication, the complex interactions between the wall materials and their effects on physical, textural, and functional properties were systematically evaluated. The results revealed that SA concentration strongly enhanced bulk firmness and particle size (\n\n) through robust calcium cross-linking. In contrast, SPI played a crucial role in providing protection against simulated gastrointestinal fluids during digestion testing. Ultimately, this study demonstrates that the SPI-SA system bridges the gap between macroscopic structural integrity and biological viability, providing a tunable structural base for probiotic-fortified plant-based cheese analogues.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪"
+    ],
+    "paper": {
+      "authors": "Toshifumi Udo, Ethan He, Gopinath Mummaleti, Yang Jiao, Jinru Chen, Rakesh K. Singh, Fanbin Kong",
+      "doi": "10.3389/frfst.2026.1972949",
+      "journal": "Frontiers in Food Science and Technology",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "定制大豆分离蛋白-海藻酸盐双乳液复合凝胶微胶囊，在植物性奶酪类似物中提供类似奶酪的质地和益生菌保护",
+      "abstract_zh": "While the market for plant-based dairy alternatives is expanding rapidly, most products mainly focus on the sensory attributes of traditional dairy items and lack functional fortification, such as the incorporation of probiotic bacteria. The objective of this study was to develop and characterize novel water-in-oil-in-water (W/O/W) double emulsion-based gelled microcapsules for Lactobacillus rhamnosus GG (LRGG) using a soy protein isolate (SPI) (3.0%–6.0% w/w) and sodium alginate (SA) (0.5%–2.0% w/w) composite with Ca cross-linking, aiming to tailor and customize the microcapsules for cheese-like textural characteristics from spread to semi-hard types, while preserving probiotic viability for incorporation into plant-based cheese analogues. Using Response Surface Methodology (RSM) under a 3 full factorial design with center-point replication, the complex interactions between the wall materials and their effects on physical, textural, and functional properties were systematically evaluated. The results revealed that SA concentration strongly enhanced bulk firmness and particle size ( ) through robust calcium cross-linking. In contrast, SPI played a crucial role in providing protection against simulated gastrointestinal fluids during digestion testing.\n\n最终，这项研究表明，SPI-SA 系统弥合了宏观结构完整性和生物活性之间的差距，为益生菌强化植物奶酪类似物提供了可调节的结构基础。",
+      "tldr": "While the market for plant-based dairy alternatives is expanding rapidly, most products mainly focus on the sensory attributes of traditional dairy items and lack fu…",
+      "card_summary": "While the market for plant-based dairy alternatives is expanding rapidly, most products mainly focus on the sensory attributes of traditio…",
+      "model": "自动中文编译"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405341879,
+    "updated": 1797405341879
+  },
+  {
+    "id": "item_306362f99a29",
+    "date": "2026-10-11",
+    "fetched_date": "2026-12-16",
+    "title": "Synthesis, Characterization, and Catalytic performance of sulfated zirconium metal-organic framework MOF-808",
+    "url": "https://doi.org/10.21608/ejchem.2026.514295.13774",
+    "col": "paper",
+    "src": "Egyptian Journal of Chemistry",
+    "rel": "Crossref · 项目追踪 · 金属有机框架连续合成",
+    "sum": "仅收录题录，摘要和结论请核对原文。",
+    "full_text": "",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "MOF"
+    ],
+    "paper": {
+      "authors": "Safa Mohb, shawky M. hassan, shady M. El Dafrawy",
+      "doi": "10.21608/ejchem.2026.514295.13774",
+      "journal": "Egyptian Journal of Chemistry",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "**聚焦“Synthesis,** Characterization, and Catalytic performanc",
+      "abstract_zh": "仅收录题录，摘要和结论请核对原文。",
+      "tldr": "聚焦“Synthesis, Characterization, and Catalytic performance of sulfated zirconium metal-organic framework MOF-808”，来自 Egyptian Journal of Chemistry。",
+      "card_summary": "**聚焦“Synthesis,** Characterization, and Catalytic performance of sulfated zirconium metal-organic framework MOF-808”，来自 Egyptian Journal of Ch…",
+      "model": "自动中文编译"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405328931,
+    "updated": 1797405328931
   },
   {
     "id": "item_c0b5324accd3",
@@ -19552,6 +20515,52 @@
     "updated": 1797243170741
   },
   {
+    "id": "item_c1c3f6bfb146",
+    "date": "2026-10-07",
+    "fetched_date": "2026-12-16",
+    "title": "Skin-Inspired\nMonolithic Multimodal Optical Fibers\nvia Thermochromic Microcapsule-Doped Elastomers",
+    "url": "https://doi.org/10.1021/acs.nanolett.6c03593",
+    "col": "paper",
+    "src": "Nano Letters",
+    "rel": "Crossref · 项目追踪 · 全氟己酮与储能灭火微胶囊",
+    "sum": "受人体皮肤的启发，我们开发了一款用于温度、压力和弯曲的单片 POF 传感器。 该设计为可穿戴设备和人机界面中的多模态传感提供了一种全光学方法。",
+    "full_text": "Inspired by human skin, we developed a monolithic POF sensor for temperature, pressure, and bending. Red, yellow, and green thermochromic microcapsules were embedded in a PDMS matrix. Temperature was detected through wavelength-selective absorption, with a maximum sensitivity of 9.28%/°C. Pressure and bending were measured through deformation-induced radiation loss and macrobending loss, with sensitivities of 116.83%/mm and 0.48%/deg, respectively. Temperature and mechanical signals exhibit two distinct spectral responses: wavelength-selective thermal modulation and broadband mechanical attenuation, respectively. Based on this spectral orthogonality, it is possible to effectively distinguish between the two at the physical level. Pressure and bending were separated using spatially distributed sensing channels. The fibers retained an elongation at break above 135% and operated over bending angles from 0° to 90°. Integration into a smart glove enabled simultaneous recognition of joint movement, relative grip pressure, and object temperature. This design provides an all-optical approach to multimodal sensing in wearable devices and human–machine interfaces.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "微胶囊",
+      "灭火"
+    ],
+    "paper": {
+      "authors": "Qingrong Liu, Yanxue Wu, Shijie Liu, Min Li, Wanmin Li, Xueli Zhou, Luquan Ren",
+      "doi": "10.1021/acs.nanolett.6c03593",
+      "journal": "Nano Letters",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "采用热致变色微胶囊掺杂弹性体的受皮肤启发的整体多模态光纤",
+      "abstract_zh": "受人体皮肤的启发，我们开发了一款用于温度、压力和弯曲的单片 POF 传感器。红色、黄色和绿色热致变色微胶囊嵌入 PDMS 基质中。通过波长选择性吸收检测温度，最大灵敏度为9.28%/℃。通过变形引起的辐射损耗和宏弯损耗测量压力和弯曲，灵敏度分别为116.83%/mm和0.48%/deg。温度和机械信号表现出两种不同的光谱响应：分别是波长选择性热调制和宽带机械衰减。基于这种谱正交性，可以在物理层面上有效区分两者。使用空间分布的传感通道将压力和弯曲分开。纤维的断裂伸长率保持在 135% 以上，并且在 0° 至 90° 的弯曲角度下运行。集成到智能手套中可以同时识别关节运动、相对握力压力和物体温度。该设计为可穿戴设备和人机界面中的多模态传感提供了一种全光学方法。",
+      "tldr": "受人体皮肤的启发，我们开发了一款用于温度、压力和弯曲的单片 POF 传感器。 该设计为可穿戴设备和人机界面中的多模态传感提供了一种全光学方法。",
+      "card_summary": "**受人体皮肤的启发**，我们开发了一款用于温度、压力和弯曲的单片 POF 传感器。 该设计为可穿戴设备和人机界面中的多模态传感提供了一种全光学方法。",
+      "problem": "受人体皮肤的启发，我们开发了一款用于温度、压力和弯曲的单片 POF 传感器。",
+      "method": "红色、黄色和绿色热致变色微胶囊嵌入 PDMS 基质中。 通过波长选择性吸收检测温度，最大灵敏度为9.28%/℃。",
+      "result": "该设计为可穿戴设备和人机界面中的多模态传感提供了一种全光学方法。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:17:12"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405371820,
+    "updated": 1797405371820
+  },
+  {
     "id": "item_2635ea66a1e2",
     "date": "2026-10-04",
     "fetched_date": "2026-12-15",
@@ -19599,6 +20608,52 @@
     "source_type": "openalex",
     "created": 1797297471178,
     "updated": 1797297471178
+  },
+  {
+    "id": "item_50d8a53fd9b6",
+    "date": "2026-10-01",
+    "fetched_date": "2026-12-16",
+    "title": "Polystyrene Nanodiscs\nvia Seeded Dispersion Polymerization\nfor Enhanced Sensitivity in Turbidimetric Immunoassays",
+    "url": "https://doi.org/10.1021/acsapm.6c03512",
+    "col": "paper",
+    "src": "ACS Applied Polymer Materials",
+    "rel": "Crossref · 项目追踪 · 种子溶胀与微球力学",
+    "sum": "颗粒形状在基于聚集的生物传感中发挥着关键但尚未充分探索的作用，特别是在需要定量检测的纳米尺度上。 这些发现证明了聚合物纳米颗粒的形状与生物传感性能之间的直接联系，并可能为设计基于形状工程聚合物纳米颗粒的下一代高灵敏度免疫测定系统提供通用平台。",
+    "full_text": "Particle shape plays a critical yet underexplored role in aggregation-based biosensing, particularly at the nanoscale, where quantitative detection is required. In this study, we demonstrate a simple strategy for engineering nonspherical polymer nanoparticles that substantially enhance the sensitivity of turbidimetric immunoassays. Polystyrene (PS) nanospheres with diameters of a few hundred nanometers, suitable for quantitative turbidimetric detection, were synthesized via dispersion polymerization under unconventional conditions. The nanospheres were subsequently deformed into disc-shaped nanoparticles (∼300 nm) through seeded dispersion polymerization coupled with phase separation and selective extraction. The resultant PS nanodiscs exhibited markedly enhanced aggregation behavior upon antigen–antibody interactions, forming larger anisotropic aggregates via face-to-face stacking than their spherical counterparts. Consequently, the nanodiscs achieved an approximately four-fold improvement in detection sensitivity, while providing a wider quantitative detection range. These findings demonstrate a direct link between the shape of polymer nanoparticles and biosensing performance and may provide a versatile platform for designing next-generation high-sensitivity immunoassay systems based on shape-engineered polymer nanoparticles.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "导电微球",
+      "种子溶胀"
+    ],
+    "paper": {
+      "authors": "Hayato Yokose, Yosuke Okamura",
+      "doi": "10.1021/acsapm.6c03512",
+      "journal": "ACS Applied Polymer Materials",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "通过种子分散聚合的聚苯乙烯纳米圆盘可增强比浊免疫分析的灵敏度",
+      "abstract_zh": "颗粒形状在基于聚集的生物传感中发挥着关键但尚未充分探索的作用，特别是在需要定量检测的纳米尺度上。在这项研究中，我们展示了一种设计非球形聚合物纳米颗粒的简单策略，可显着提高比浊免疫测定的灵敏度。在非常规条件下通过分散聚合合成了直径为数百纳米、适合定量比浊检测的聚苯乙烯（PS）纳米球。随后通过种子分散聚合结合相分离和选择性萃取，纳米球变形为盘状纳米粒子（~300 nm）。所得的 PS 纳米圆盘在抗原-抗体相互作用时表现出显着增强的聚集行为，通过面对面堆叠形成比球形对应物更大的各向异性聚集体。因此，纳米圆盘的检测灵敏度提高了大约四倍，同时提供了更广泛的定量检测范围。这些发现证明了聚合物纳米颗粒的形状与生物传感性能之间的直接联系，并可能为设计基于形状工程聚合物纳米颗粒的下一代高灵敏度免疫测定系统提供通用平台。",
+      "tldr": "颗粒形状在基于聚集的生物传感中发挥着关键但尚未充分探索的作用，特别是在需要定量检测的纳米尺度上。 这些发现证明了聚合物纳米颗粒的形状与生物传感性能之间的直接联系，并可能为设计基于形状工程聚合物纳米颗粒的下一代高灵敏度免疫测定系统提供通用平台。",
+      "card_summary": "颗粒形状在基于聚集的生物传感中发挥着关键但尚未充分探索的作用，特别是在需要定量检测的纳米尺度上。 这些发现证明了聚合物纳米颗粒的形状与生物传感性能之间的直接联系，并可能为设计基于形状工程聚合物纳米颗粒的下一代高灵敏度免疫测定系统提供通用平台。",
+      "problem": "颗粒形状在基于聚集的生物传感中发挥着关键但尚未充分探索的作用，特别是在需要定量检测的纳米尺度上。",
+      "method": "在这项研究中，我们展示了一种设计非球形聚合物纳米颗粒的简单策略，可显着提高比浊免疫测定的灵敏度。 在非常规条件下通过分散聚合合成了直径为数百纳米、适合定量比浊检测的聚苯乙烯（PS）纳米球。",
+      "result": "这些发现证明了聚合物纳米颗粒的形状与生物传感性能之间的直接联系，并可能为设计基于形状工程聚合物纳米颗粒的下一代高灵敏度免疫测定系统提供通用平台。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:17:14"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405368993,
+    "updated": 1797405368993
   },
   {
     "id": "item_b83a8703fcef",
@@ -19838,6 +20893,50 @@
     "source_type": "openalex",
     "created": 1797297471178,
     "updated": 1797297471178
+  },
+  {
+    "id": "item_110b1a0b5524",
+    "date": "2026-09-30",
+    "fetched_date": "2026-12-16",
+    "title": "Low-Temperature Rapid Curing of Anisotropic Conductive Film (ACF) Using Electron Beam Radiation : Development and Characterization",
+    "url": "https://doi.org/10.29279/jitr.k.2026.31.3.139",
+    "col": "paper",
+    "src": "Korea Industrial Technology Convergence Society",
+    "rel": "Crossref · 项目追踪 · 导电粒子与封装",
+    "sum": "各向异性导电薄膜（ACF）是平板显示器中玻璃上芯片和薄膜上芯片接合的核心互连材料，但它仍然严重依赖日本制造商的进口。 这些发现证明了电子束固化作为一种​​能源友好型方法本地化下一代 ACF 技术的潜力。",
+    "full_text": "Anisotropic conductive film (ACF) is a core interconnection material for chip-on-glass and chip-on-film bonding in flat panel displays, yet it remains heavily dependent on imports from Japanese manufacturers. Conventional thermosetting ACFs require curing at 150–185℃ for 6–15 s, causing substrate deformation and pad cracking. This study developed an electron-beam-curable, low-temperature rapid-curing epoxy for ACF and evaluated its electrical and reliability characteristics. Complete curing of the UV-curable epoxy was achieved at doses of 20–40 kGy, with glass transition temperature rising from 43.43℃ to 47.72℃ with increasing radiation. Circuits with a 100-㎛ pitch showed an average contact resistance of 20.7 mΩ, substantially lower than commercial ACF products, and curing performance was unaffected under a 3-mm thick aluminum shielding layer. However, reliability testing under high-temperature/high-humidity and thermal-cycling conditions increased contact resistance to 320–610 mΩ, indicating a need for further process optimization. These findings demonstrate the potential of electron-beam curing as an energy-friendly approach to localizing next-generation ACF technology.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪"
+    ],
+    "paper": {
+      "authors": ", Kyoung-Ho Kim",
+      "doi": "10.29279/jitr.k.2026.31.3.139",
+      "journal": "Korea Industrial Technology Convergence Society",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "使用电子束辐射低温快速固化各向异性导电膜 (ACF)：开发和表征",
+      "abstract_zh": "各向异性导电薄膜（ACF）是平板显示器中玻璃上芯片和薄膜上芯片接合的核心互连材料，但它仍然严重依赖日本制造商的进口。传统的热固性ACF需要在150-185℃下固化6-15秒，导致基材变形和焊盘开裂。本研究开发了一种用于 ACF 的电子束固化、低温快速固化环氧树脂，并评估了其电气和可靠性特性。紫外光固化环氧树脂在20-40 kGy剂量下实现完全固化，随着辐射的增加，玻璃化转变温度从43.43℃上升到47.72℃。 100㎛间距的电路的平均接触电阻为20.7mΩ，远低于商业ACF产品，并且在3mm厚的铝屏蔽层下固化性能不受影响。然而，高温/高湿和热循环条件下的可靠性测试将接触电阻增加至320-610 mΩ，表明需要进一步优化工艺。这些发现证明了电子束固化作为一种​​能源友好型方法本地化下一代 ACF 技术的潜力。",
+      "tldr": "各向异性导电薄膜（ACF）是平板显示器中玻璃上芯片和薄膜上芯片接合的核心互连材料，但它仍然严重依赖日本制造商的进口。 这些发现证明了电子束固化作为一种​​能源友好型方法本地化下一代 ACF 技术的潜力。",
+      "card_summary": "各向异性导电薄膜（ACF）是平板显示器中玻璃上芯片和薄膜上芯片接合的核心互连材料，但它仍然严重依赖日本制造商的进口。 这些发现证明了电子束固化作为一种​​能源友好型方法本地化下一代 ACF 技术的潜力。",
+      "problem": "各向异性导电薄膜（ACF）是平板显示器中玻璃上芯片和薄膜上芯片接合的核心互连材料，但它仍然严重依赖日本制造商的进口。",
+      "method": "传统的热固性ACF需要在150-185℃下固化6-15秒，导致基材变形和焊盘开裂。 本研究开发了一种用于 ACF 的电子束固化、低温快速固化环氧树脂，并评估了其电气和可靠性特性。",
+      "result": "这些发现证明了电子束固化作为一种​​能源友好型方法本地化下一代 ACF 技术的潜力。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:17:16"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405337815,
+    "updated": 1797405337815
   },
   {
     "id": "item_707361dbcbf3",
@@ -20123,6 +21222,175 @@
     "source_type": "openalex",
     "created": 1796913142146,
     "updated": 1796913142146
+  },
+  {
+    "id": "item_fd1e0b7fd4a5",
+    "date": "2026-09-21",
+    "fetched_date": "2026-12-16",
+    "title": "Highly Stable Polystyrene Microsphere‐Modified 2D MXene‐Based Flexible Pressure Sensor for Underwater Impact Detection",
+    "url": "https://doi.org/10.1002/admt.71348",
+    "col": "paper",
+    "src": "Advanced Materials Technologies",
+    "rel": "Crossref · 项目追踪 · 种子溶胀与微球力学",
+    "sum": "水下撞击是许多事故的主要原因，压力传感器对于检测水下撞击至关重要。 这项工作将介绍一种开发灵活传感材料和阵列的新方法，以有效检测水下影响。",
+    "full_text": "Underwater impacts are a leading cause of numerous accidents, and pressure sensors are essential for detecting them. However, the inherent characteristics of existing rigid pressure sensors make it difficult to effectively detect impacts. Here, we fabricate 3D layered polystyrene/MXene nanocomposite films by incorporating polystyrene microspheres into MXene nanoflakes, which exhibit outstanding flexible pressure‐sensing performance. Finite element analysis indicates that the presence of polystyrene microspheres modulates the pressure‐sensing pathway of nanocomposite films by adjusting stress distribution. The sensitivity of the sensor based on this nanocomposite film has been improved by 4005.67% compared to pristine MXene films. Meanwhile, it maintains stable performance even under bending conditions, with sensitivity decreasing by only 6.1%. Ultimately, the sensing array system based on this sensor achieves effective detection of simulated underwater impacts. This work will introduce a novel approach to developing flexible sensing materials and arrays for effectively detecting underwater impacts.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "导电微球",
+      "种子溶胀"
+    ],
+    "paper": {
+      "authors": "Lianjia Zhao, Chaoyuan Fan, Kunyuan Gao, Zhuangzhuang Liao, Wei Gao, Xiaohuan Li, Yongyao Chen",
+      "doi": "10.1002/admt.71348",
+      "journal": "Advanced Materials Technologies",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "用于水下冲击检测的高度稳定的聚苯乙烯微球改性的基于 2D MXene 的柔性压力传感器",
+      "abstract_zh": "水下撞击是许多事故的主要原因，压力传感器对于检测水下撞击至关重要。然而，现有刚性压力传感器的固有特性使其难以有效检测冲击。在这里，我们通过将聚苯乙烯微球合并到 MXene 纳米片中来制造 3D 层状聚苯乙烯/MXene 纳米复合薄膜，该薄膜表现出出色的柔性压力传感性能。有限元分析表明，聚苯乙烯微球的存在通过调节应力分布来调节纳米复合材料薄膜的压力传感路径。与原始MXene薄膜相比，基于这种纳米复合薄膜的传感器的灵敏度提高了4005.67%。同时，即使在弯曲条件下也能保持稳定的性能，灵敏度仅下降6.1%。最终，基于该传感器的传感阵列系统实现了模拟水下撞击的有效检测。这项工作将介绍一种开发灵活传感材料和阵列的新方法，以有效检测水下影响。",
+      "tldr": "水下撞击是许多事故的主要原因，压力传感器对于检测水下撞击至关重要。 这项工作将介绍一种开发灵活传感材料和阵列的新方法，以有效检测水下影响。",
+      "card_summary": "**水下撞击是许多事故的主要原因**，压力传感器对于检测水下撞击至关重要。 这项工作将介绍一种开发灵活传感材料和阵列的新方法，以有效检测水下影响。",
+      "problem": "水下撞击是许多事故的主要原因，压力传感器对于检测水下撞击至关重要。",
+      "method": "然而，现有刚性压力传感器的固有特性使其难以有效检测冲击。 在这里，我们通过将聚苯乙烯微球合并到 MXene 纳米片中来制造 3D 层状聚苯乙烯/MXene 纳米复合薄膜，该薄膜表现出出色的柔性压力传感性能。",
+      "result": "这项工作将介绍一种开发灵活传感材料和阵列的新方法，以有效检测水下影响。",
+      "insight": "涉及方向：CFD / 多相流仿真、液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:17:16"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405368994,
+    "updated": 1797405368994
+  },
+  {
+    "id": "item_4ae796d741cb",
+    "date": "2026-09-20",
+    "fetched_date": "2026-12-16",
+    "title": "Thermocapillary migration of a concentric double emulsion in creeping flow",
+    "url": "https://doi.org/10.1007/s44369-026-00017-3",
+    "col": "paper",
+    "src": "Discover Fluid Mechanics",
+    "rel": "Crossref · 项目追踪 · 双乳液微胶囊",
+    "sum": "仅收录题录，摘要和结论请核对原文。",
+    "full_text": "",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪"
+    ],
+    "paper": {
+      "authors": "Kareem E. Ragab, M. S. Faltas, Hager A. Hamam",
+      "doi": "10.1007/s44369-026-00017-3",
+      "journal": "Discover Fluid Mechanics",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "蠕动流中同心双乳液的热毛细管迁移",
+      "abstract_zh": "仅收录题录，摘要和结论请核对原文。",
+      "tldr": "聚焦“蠕动流中同心双乳液的热毛细管迁移”，来自 Discover Fluid Mechanics。",
+      "card_summary": "**聚焦“蠕动流中同心双乳液的热毛细管迁移”**，来自 Discover Fluid Mechanics。",
+      "model": "自动中文编译"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405341879,
+    "updated": 1797405341879
+  },
+  {
+    "id": "item_d8372e2cef42",
+    "date": "2026-09-18",
+    "fetched_date": "2026-12-16",
+    "title": "Pharmaceutical Applications of Cellulose Microsphere",
+    "url": "https://doi.org/10.1201/9781003596127-16",
+    "col": "paper",
+    "src": "Spherical Cellulose",
+    "rel": "Crossref · 项目追踪 · 二氧化硅微球双路线",
+    "sum": "仅收录题录，摘要和结论请核对原文。",
+    "full_text": "",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "二氧化硅微球"
+    ],
+    "paper": {
+      "authors": "Tahreem Fatima, Shumaila Kiran, Rabia Azmat, Muhammad Sakander Majid, Maryam Jameel, Muhammad Umar Ijaz",
+      "doi": "10.1201/9781003596127-16",
+      "journal": "Spherical Cellulose",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "纤维素微球的医药应用",
+      "abstract_zh": "仅收录题录，摘要和结论请核对原文。",
+      "tldr": "聚焦“纤维素微球的医药应用”，来自 Spherical Cellulose。",
+      "card_summary": "聚焦“纤维素**微球**的医药应用”，来自 Spherical Cellulose。",
+      "model": "自动中文编译"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405366075,
+    "updated": 1797405366075
+  },
+  {
+    "id": "item_cbd121b9c936",
+    "date": "2026-09-18",
+    "fetched_date": "2026-12-16",
+    "title": "Gas-permeable and stretchable nanoscale anisotropic conductive film for room-temperature, pressure-free interconnections",
+    "url": "https://doi.org/10.1126/sciadv.aeh6203",
+    "col": "paper",
+    "src": "Science Advances",
+    "rel": "Crossref · 项目追踪 · 导电粒子与封装",
+    "sum": "随着可拉伸电子产品在功能和应用范围方面的进步，互连技术变得至关重要。 使用所提出的 ACF 与可拉伸布线（500 微米间距）集成的发光二极管即使在 500% 应变下也能保持导电和线间绝缘。",
+    "full_text": "As stretchable electronics advance in functionality and application scope, interconnection technologies have become critical. Devices in wearable and soft-robotic systems require thinness, stretchability, gas permeability, and damage-free bonding conditions. Accordingly, interconnection technologies must exhibit similar properties without compromising device performance. Conventional interconnection approaches rarely satisfy these requirements simultaneously owing to constraints such as typical thickness of several micrometers, low gas permeability, and the requirement for harsh bonding conditions (heat, pressure, or ultraviolet). This study presents an ultrathin, highly stretchable, gas-permeable nanoscale anisotropic conductive film (ACF) enabling damage-free bonding. The proposed ACF consists of patterned disks of silver nanowires infiltrated with styrene-ethylene-butylene-styrene block copolymer. The resulting nanoscale film (∼300-nanometer thickness) exhibits mechanical and electrical stretchability exceeding 500% strain with a water vapor transmission rate of 1200 grams per square meter per day. A bonding process based on liquid volatilization enables conformal adhesion to uneven surfaces without heat or external pressure, allowing device-to-skin and device-to-device interconnections. Light-emitting diodes integrated with stretchable wiring (500-micrometer pitch) using the proposed ACF maintained electrical conduction and interwire insulation even under 500% strain.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪"
+    ],
+    "paper": {
+      "authors": "Shumpei Katayama, Lulu Sun, Tomoki Shigehara, Daishi Inoue, Daisuke Hashizume, Shinjiro Umezu, Kenjiro Fukuda, Sunghoon Lee, Takao Someya",
+      "doi": "10.1126/sciadv.aeh6203",
+      "journal": "Science Advances",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "用于室温、无压互连的透气且可拉伸的纳米级各向异性导电薄膜",
+      "abstract_zh": "随着可拉伸电子产品在功能和应用范围方面的进步，互连技术变得至关重要。可穿戴和软机器人系统中的设备需要薄度、可拉伸性、透气性和无损伤的粘合条件。因此，互连技术必须在不影响器件性能的情况下表现出类似的特性。由于典型厚度为几微米、低透气性以及对恶劣粘合条件（热、压力或紫外线）的要求等限制，传统的互连方法很少同时满足这些要求。这项研究提出了一种超薄、高度可拉伸、透气的纳米级各向异性导电薄膜 (ACF)，可实现无损伤粘合。所提出的 ACF 由银纳米线图案盘组成，其中渗透有苯乙烯-乙烯-丁烯-苯乙烯嵌段共聚物。所得纳米级薄膜（约 300 纳米厚度）表现出超过 500% 应变的机械和电气拉伸性，水蒸气透过率为每天每平方米 1200 克。基于液体挥发的粘合工艺可以在不加热或外部压力的情况下对不平坦的表面进行保形粘合，从而实现设备与皮肤以及设备与设备的互连。使用所提出的 ACF 与可拉伸布线（500 微米间距）集成的发光二极管即使在 500% 应变下也能保持导电和线间绝缘。",
+      "tldr": "随着可拉伸电子产品在功能和应用范围方面的进步，互连技术变得至关重要。 使用所提出的 ACF 与可拉伸布线（500 微米间距）集成的发光二极管即使在 500% 应变下也能保持导电和线间绝缘。",
+      "card_summary": "随着可拉伸电子产品在功能和应用范围方面的进步，互连技术变得至关重要。 使用所提出的 ACF 与可拉伸布线（**500 微米**间距）集成的发光二极管即使在 **500%** 应变下也能保持导电和线间绝缘。",
+      "problem": "随着可拉伸电子产品在功能和应用范围方面的进步，互连技术变得至关重要。",
+      "method": "可穿戴和软机器人系统中的设备需要薄度、可拉伸性、透气性和无损伤的粘合条件。 因此，互连技术必须在不影响器件性能的情况下表现出类似的特性。",
+      "result": "使用所提出的 ACF 与可拉伸布线（500 微米间距）集成的发光二极管即使在 500% 应变下也能保持导电和线间绝缘。",
+      "insight": "涉及方向：见原文摘要。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:17:18"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405337814,
+    "updated": 1797405337814
   },
   {
     "id": "item_6f1882cb647b",
@@ -20705,6 +21973,52 @@
     "source_type": "openalex",
     "created": 1797311777842,
     "updated": 1797311777842
+  },
+  {
+    "id": "item_3494ed6dbbb7",
+    "date": "2026-08-25",
+    "fetched_date": "2026-12-16",
+    "title": "Architecting Dandelion‐Like Silica Nanotube Superparticles Via Hierarchical Emulsion‐Mediated Sol‐Gel Synthesis",
+    "url": "https://doi.org/10.1002/smll.75401",
+    "col": "paper",
+    "src": "Small",
+    "rel": "Crossref · 项目追踪 · 大尺寸微流控硅球与电子封装球硅",
+    "sum": "将纳米管组装成结合高活性位点密度和高效传质的 3D 超结构仍然是一个重大挑战。 通过将分层界面组织与各向异性中空生长联系起来，这项工作为直接构建可访问的 3D 二氧化硅纳米管结构提供了化学设计原理。",
+    "full_text": "The assembly of nanotubes into 3D superstructures that combine high active‐site density with efficient mass transport remains a significant challenge. Conventional silica nanotubes tend to tangle and form disordered aggregates, burying functional interfaces and limiting practical applications. Herein, we introduce a hierarchical emulsion‐mediated sol‐gel strategy for the direct construction of dandelion‐like silica nanotube superparticles (D‐SiO\n\nNTS) composed of radially aligned nanotube bundles. In a biphasic pentanol–water system, organosilane‐rich droplets and surface‐localized water‐enriched nanodroplets create interfacial microdomains that confine the hydrolysis and co‐condensation of tetraethyl orthosilicate and (3‐mercaptopropyl)trimethoxysilane. This interfacial confinement disfavors lateral deposition and biases growth toward outward anisotropic extension, ultimately yielding dandelion‐like hollow microspheres covered with radially arranged silica nanotubes. The resulting open‐framework architecture provides highly accessible pore channels and abundant thiol groups for post‐functionalization. As a proof of concept, L‐cysteine‐functionalized D‐SiO\n\nNTS are immobilized in a glass micropipette to create a confined coordination interface for ionic‐current‐based Cu\n\nsensing. The sensor exhibits a broad detection range (0.1 µM to 100 mM), a low detection limit (0.047 µM), excellent selectivity, and stable performance over nine days. By linking hierarchical interfacial organization to anisotropic hollow growth, this work provides a chemical design principle for directly constructing accessible 3D silica nanotube architectures.",
+    "source_type": "crossref",
+    "tags": [
+      "项目追踪",
+      "二氧化硅微球",
+      "防开裂"
+    ],
+    "paper": {
+      "authors": "Chunyan Chen, Chao Deng, Yingying Wang, Ya Zhou, Zhichun Shangguan, Nannan Liu, Yajun Wang",
+      "doi": "10.1002/smll.75401",
+      "journal": "Small",
+      "year": "2026"
+    },
+    "nature": "事实",
+    "verify": "warn",
+    "star": false,
+    "read": false,
+    "done": false,
+    "notes": "",
+    "ai": {
+      "title_zh": "通过分层乳液介导的溶胶凝胶合成构建蒲公英状二氧化硅纳米管超粒子",
+      "abstract_zh": "将纳米管组装成结合高活性位点密度和高效传质的 3D 超结构仍然是一个重大挑战。传统的二氧化硅纳米管往往会缠结并形成无序的聚集体，掩盖功能界面并限制实际应用。在此，我们引入了一种分层乳液介导的溶胶凝胶策略，用于直接构建由径向排列的纳米管束组成的蒲公英状二氧化硅纳米管超粒子（D-SiO NTS）。在双相戊醇-水体系中，富含有机硅烷的液滴和表面局部富水的纳米液滴形成界面微域，限制原硅酸四乙酯和(3-巯基丙基)三甲氧基硅烷的水解和共缩合。这种界面限制不利于横向沉积，并使生长偏向向外各向异性延伸，最终产生覆盖有径向排列的二氧化硅纳米管的蒲公英状中空微球。由此产生的开放框架结构为后功能化提供了高度可及的孔隙通道和丰富的硫醇基团。作为概念证明，L-半胱氨酸功能化的 D-SiO NTS 被固定在玻璃微量移液器中，为基于离子电流的 Cu 传感创建一个有限的配位界面。该传感器具有宽检测范围（0.1 µM 至 100 mM）、低检测限（0.047 µM）、出色的选择性以及超过 9 天的稳定性能。\n\n通过将分层界面组织与各向异性中空生长联系起来，这项工作为直接构建可访问的 3D 二氧化硅纳米管结构提供了化学设计原理。",
+      "tldr": "将纳米管组装成结合高活性位点密度和高效传质的 3D 超结构仍然是一个重大挑战。 通过将分层界面组织与各向异性中空生长联系起来，这项工作为直接构建可访问的 3D 二氧化硅纳米管结构提供了化学设计原理。",
+      "card_summary": "**将纳米管组装成结合高活性位点密度和高效传质的** 3D 超结构仍然是一个重大挑战。 通过将分层界面组织与各向异性中空生长联系起来，这项工作为直接构建可访问的 3D 二氧化硅纳米管结构提供了化学设计原理。",
+      "problem": "将纳米管组装成结合高活性位点密度和高效传质的 3D 超结构仍然是一个重大挑战。",
+      "method": "传统的二氧化硅纳米管往往会缠结并形成无序的聚集体，掩盖功能界面并限制实际应用。 在此，我们引入了一种分层乳液介导的溶胶凝胶策略，用于直接构建由径向排列的纳米管束组成的蒲公英状二氧化硅纳米管超粒子（D-SiO NTS）。",
+      "result": "通过将分层界面组织与各向异性中空生长联系起来，这项工作为直接构建可访问的 3D 二氧化硅纳米管结构提供了化学设计原理。",
+      "insight": "涉及方向：液滴 / 微粒 / LNP 体系。建议结合原文方法细节与实验指标评估借鉴价值。",
+      "model": "自动中文编译",
+      "generated_at": "2026-12-16T15:17:19"
+    },
+    "pdf_url": "",
+    "code_url": "",
+    "created": 1797405374154,
+    "updated": 1797405374154
   },
   {
     "id": "item_19609b4c0a2a",
