@@ -9,13 +9,20 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import gzip
+import http.client
+import io
+import ipaddress
 import json
 import mimetypes
-import os
+import socket
+import ssl
 import sys
 import threading
 import urllib.parse
 import webbrowser
+import zlib
+from contextlib import closing
 from http import HTTPStatus
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -26,6 +33,88 @@ import fetcher  # noqa: E402
 
 FETCH_LOCK = threading.Lock()
 DATA_LOCK = threading.Lock()
+PUBLIC_DATA = {
+    "/data/items.json", "/data/items-index.json", "/data/items-bodies.json", "/data/items.js",
+    "/data/meta.json", "/data/companies.json", "/data/events.json", "/data/feeds.opml",
+}
+
+
+def _run_refresh(*, do_ai: bool, do_push: bool, daily: bool = False) -> dict | None:
+    """两个入口共用抓取互斥锁，网络阶段不占用数据锁。"""
+    if not FETCH_LOCK.acquire(blocking=False):
+        return None
+    try:
+        with DATA_LOCK:
+            cfg = fetcher.load_config()
+            if daily:
+                last = str(fetcher.load_meta().get("last_fetch") or "")[:10]
+                if (cfg.get("app") or {}).get("auto_daily_fetch") is False or last >= dt.date.today().isoformat():
+                    return None
+        return fetcher.run_fetch_pipeline(cfg, do_ai=do_ai, do_push=do_push, data_lock=DATA_LOCK)
+    finally:
+        FETCH_LOCK.release()
+
+
+def _public_socket(host: str, port: int, timeout: int) -> socket.socket:
+    # 检查全部解析结果，再直接连接已检查的地址，避免在连接时二次解析域名。
+    addresses = socket.getaddrinfo(host, port, type=socket.SOCK_STREAM)
+    for _, _, _, _, addr in addresses:
+        ip = ipaddress.ip_address(addr[0])
+        if (not ip.is_global or ip.is_multicast or ip.is_reserved
+                or isinstance(ip, ipaddress.IPv6Address) and (ip.is_site_local or ip.sixtofour or ip.teredo)):
+            raise ValueError("目标地址非公网单播地址")
+    error = OSError("无法连接")
+    for family, kind, proto, _, addr in addresses:
+        sock = socket.socket(family, kind, proto)
+        try:
+            sock.settimeout(timeout)
+            sock.connect(addr)
+            return sock
+        except OSError as exc:
+            sock.close()
+            error = exc
+    raise error
+
+
+def _fetch_public_article(url: str, timeout: int = 15) -> str:
+    """仅抓取公开 HTTP(S)，每跳重新校验，TLS 仍按原域名验证证书。"""
+    limit = 8 * 1024 * 1024
+    for _ in range(6):
+        parts = urllib.parse.urlsplit(url)
+        if (parts.scheme not in ("http", "https") or not parts.hostname
+                or parts.username is not None or "\\" in parts.netloc or "%" in parts.netloc
+                or parts.port == 0 or any(ord(ch) < 32 for ch in url)):
+            raise ValueError("无效的原文链接")
+        host = parts.hostname.encode("idna").decode("ascii")
+        secure = parts.scheme == "https"
+        port = parts.port or (443 if secure else 80)
+        path = urllib.parse.urlunsplit(("", "", parts.path or "/", parts.query, ""))
+        path = urllib.parse.quote(path, safe="/?:@%&=+,$;!~*'()[]")
+        with closing(http.client.HTTPConnection(host, port, timeout=timeout)) as conn:
+            conn.auto_open = False
+            conn.sock = _public_socket(host, port, timeout)
+            if secure:
+                conn.sock = ssl.create_default_context().wrap_socket(conn.sock, server_hostname=host)
+            authority = f"[{host}]" if ":" in host else host
+            if parts.port is not None:
+                authority += f":{port}"
+            conn.request("GET", path, headers={"Host": authority, "User-Agent": fetcher.UA})
+            with conn.getresponse() as response:
+                if response.status in (301, 302, 303, 307, 308) and response.getheader("Location"):
+                    url = urllib.parse.urljoin(url, response.getheader("Location"))
+                    continue
+                if response.status != 200:
+                    return ""
+                raw = response.read(limit + 1)
+        if len(raw) > limit:
+            return ""
+        if raw.startswith(b"\x1f\x8b"):
+            with gzip.GzipFile(fileobj=io.BytesIO(raw)) as stream:
+                raw = stream.read(limit + 1)
+            if len(raw) > limit or raw.startswith(b"\x1f\x8b"):
+                return ""
+        return fetcher.parse_article_fulltext(raw)
+    return ""
 
 
 def sanitize_config_for_ui(cfg: dict) -> dict:
@@ -93,19 +182,21 @@ class DeskHandler(SimpleHTTPRequestHandler):
         path = parsed.path
 
         if path == "/api/status":
-            cfg = fetcher.load_config()
+            with DATA_LOCK:
+                cfg = fetcher.load_config()
+                meta = fetcher.load_meta()
             self._send_json({
                 "ok": True,
                 "live": True,
                 "llm_ready": fetcher.llm_is_ready(cfg),
                 "push_ready": bool((cfg.get("push") or {}).get("enabled")),
-                "meta": fetcher.load_meta(),
+                "meta": meta,
             })
             return
 
         if path == "/api/data":
-            cfg = fetcher.load_config()
             with DATA_LOCK:
+                cfg = fetcher.load_config()
                 items = fetcher.load_items()
                 meta = fetcher.load_meta()
                 companies = fetcher.load_companies()
@@ -121,12 +212,14 @@ class DeskHandler(SimpleHTTPRequestHandler):
             return
 
         if path == "/api/config":
-            cfg = fetcher.load_config()
+            with DATA_LOCK:
+                cfg = fetcher.load_config()
             self._send_json({"ok": True, "config": sanitize_config_for_ui(cfg)})
             return
 
         if path == "/api/opml":
-            cfg = fetcher.load_config()
+            with DATA_LOCK:
+                cfg = fetcher.load_config()
             opml = fetcher.generate_opml(cfg).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "text/x-opml; charset=utf-8")
@@ -136,11 +229,11 @@ class DeskHandler(SimpleHTTPRequestHandler):
             self.wfile.write(opml)
             return
 
-        # 安全限制：禁止通过静态文件直接读取含密钥的 config.local.json
-        if Path(path.lstrip("/")).name in ("config.local.json", ".env"):
-            self.send_error(HTTPStatus.FORBIDDEN, "Forbidden")
-            return
+        super().do_GET()
 
+    def send_head(self):
+        # GET 和 HEAD 共用解码后的静态资源白名单，不暴露目录索引或本地配置。
+        path = urllib.parse.unquote(self.path.split("?", 1)[0].split("#", 1)[0])
         if path in ("/", "", "/index.html"):
             page = (ROOT / "index.html").read_bytes().replace(
                 b'<head>', b'<head><meta name="desk-live" content="1">', 1)
@@ -149,9 +242,18 @@ class DeskHandler(SimpleHTTPRequestHandler):
             self.send_header("Cache-Control", "no-store")
             self.send_header("Content-Length", str(len(page)))
             self.end_headers()
-            self.wfile.write(page)
-            return
-        super().do_GET()
+            return io.BytesIO(page)
+
+        if path == "/manifest.webmanifest":
+            return super().send_head()
+        if ((path.startswith("/assets/") or path in PUBLIC_DATA) and not any(c in path for c in "\\:\0")
+                and all(p and not p.startswith(".") and p.rstrip(". ").casefold() != "config.local.json"
+                        for p in path.split("/")[1:])):
+            target = Path(self.translate_path(self.path)).resolve()
+            if target.is_relative_to(ROOT / path.split("/")[1]) and not target.is_dir():
+                return super().send_head()
+        self.send_error(HTTPStatus.FORBIDDEN, "Forbidden")
+        return None
 
     def do_POST(self) -> None:
         parsed = urllib.parse.urlsplit(self.path)
@@ -169,8 +271,8 @@ class DeskHandler(SimpleHTTPRequestHandler):
                 if not isinstance(items, list):
                     self._send_json({"ok": False, "error": "items 必须为数组"}, 400)
                     return
-                cfg = fetcher.load_config()
                 with DATA_LOCK:
+                    cfg = fetcher.load_config()
                     disk_items = fetcher.load_items()
                     disk_map = {str(x.get("id")): x for x in disk_items if x.get("id")}
                     merged_map: dict[str, dict] = {}
@@ -182,22 +284,26 @@ class DeskHandler(SimpleHTTPRequestHandler):
                         iid = str(inc.get("id") or "")
                         if not iid or iid in deleted_ids:
                             continue
+                        inc.pop("_has_body", None)
                         cur = merged_map.get(iid)
+                        if not cur and (inc.get("project") or {}).get("checked"):
+                            # 陈旧标签页不应恢复已清理或已删除的抓取记录。
+                            continue
                         if not cur:
                             merged_map[iid] = inc
                         else:
                             inc_u = int(inc.get("updated") or 0)
                             cur_u = int(cur.get("updated") or 0)
                             if inc_u > cur_u:
-                                merged_map[iid] = inc
-                            else:
-                                # 仅合并用户交互态（已读/收藏/批注），不覆盖后台更新好的正文和摘要
-                                cur["read"] = bool(inc.get("read")) or bool(cur.get("read"))
-                                cur["star"] = bool(inc.get("star"))
-                                if inc.get("notes"):
-                                    cur["notes"] = inc.get("notes")
-                                if inc.get("full_text") and len(inc.get("full_text", "")) > len(cur.get("full_text", "")):
-                                    cur["full_text"] = inc["full_text"]
+                                # 页面只编辑这些字段，不得用旧快照覆盖已核验的项目数据。
+                                for field in ("col", "date", "title", "sum", "full_text", "src", "url", "ai", "updated"):
+                                    if field in inc:
+                                        cur[field] = inc[field]
+                            cur["read"] = bool(inc.get("read")) or bool(cur.get("read"))
+                            if "star" in inc:
+                                cur["star"] = bool(inc["star"])
+                            if inc.get("notes") or (inc_u > cur_u and "notes" in inc):
+                                cur["notes"] = inc["notes"]
                     merged = sorted(
                         merged_map.values(),
                         key=lambda x: (x.get("date", ""), int(x.get("updated") or 0)),
@@ -215,62 +321,66 @@ class DeskHandler(SimpleHTTPRequestHandler):
                 if not isinstance(companies, list):
                     self._send_json({"ok": False, "error": "companies 必须为数组"}, 400)
                     return
-                cfg = fetcher.load_config()
                 with DATA_LOCK:
+                    cfg = fetcher.load_config()
                     fetcher.save_companies(companies)
                     fetcher.save_all_data(fetcher.load_items(), fetcher.load_meta(), cfg)
                 self._send_json({"ok": True, "count": len(companies)})
                 return
 
             if path == "/api/refresh":
-                if not FETCH_LOCK.acquire(blocking=False):
+                meta = _run_refresh(do_ai=bool(body.get("do_ai", True)), do_push=bool(body.get("do_push", False)))
+                if meta is None:
                     self._send_json({"ok": False, "error": "正在抓取中，请稍候完成"}, 409)
                     return
-                try:
-                    cfg = fetcher.load_config()
-                    do_ai = bool(body.get("do_ai", True))
-                    do_push = bool(body.get("do_push", False))
-                    with DATA_LOCK:
-                        meta = fetcher.run_fetch_pipeline(cfg, do_ai=do_ai, do_push=do_push)
-                        items = fetcher.load_items()
-                    self._send_json({"ok": True, "meta": meta, "items": items})
-                finally:
-                    FETCH_LOCK.release()
+                with DATA_LOCK:
+                    # 抓取返回后可能已有同步写入，响应的条目和统计使用同一份快照。
+                    items = fetcher.load_items()
+                    meta = fetcher.load_meta() or meta
+                self._send_json({"ok": True, "meta": meta, "items": items})
                 return
 
             if path == "/api/fetch-fulltext":
-                item_id = body.get("id", "")
-                url = (body.get("url") or "").strip()
-                with DATA_LOCK:
-                    items = fetcher.load_items()
-                    target = next((x for x in items if x.get("id") == item_id), None)
-                if not url and target:
-                    url = target.get("url") or ""
+                item_id = body.get("id")
+                target = None
+                if item_id:
+                    with DATA_LOCK:
+                        target = next((x for x in fetcher.load_items() if x.get("id") == item_id), None)
+                url = str(body.get("url") or (target or {}).get("url") or "").strip()
                 if not url:
                     self._send_json({"ok": False, "error": "该条目没有可抓取的原文链接"}, 400)
                     return
-                text = fetcher.fetch_article_fulltext(url, timeout=15)
-                if not text:
+                try:
+                    text = _fetch_public_article(url)
+                except ValueError:
+                    self._send_json({"ok": False, "error": "仅支持公开的 HTTP(S) 原文链接"}, 400)
+                    return
+                except (OSError, EOFError, zlib.error, http.client.HTTPException):
+                    text = ""
+                if not text or fetcher.EXCLUDED_ITEM_RE.search(text):
                     self._send_json({"ok": False, "error": "未能从该网页提取到正文（可能受登录墙或防爬限制，建议点击“打开原文”阅读）"}, 422)
                     return
                 ai_updated = None
                 if target:
-                    cfg = fetcher.load_config()
+                    # 翻译可能联网。生成结束后只回写正文和摘要，保留期间的用户操作。
+                    candidate = dict(target, full_text=text)
+                    summary = fetcher._build_local_zh_summary(candidate)
                     with DATA_LOCK:
                         items = fetcher.load_items()
                         for x in items:
-                            if x.get("id") == item_id:
-                                x["full_text"] = text
-                                x["ai"] = fetcher._build_local_zh_summary(x)
-                                ai_updated = x["ai"]
+                            if x.get("id") == item_id and x.get("url") == target.get("url"):
+                                x["full_text"] = candidate["full_text"]
+                                if x.get("ai") == target.get("ai"):
+                                    x["ai"] = ai_updated = summary
                                 x["updated"] = int(dt.datetime.now().timestamp() * 1000)
+                                fetcher.save_all_data(items, fetcher.load_meta(), fetcher.load_config())
                                 break
-                        fetcher.save_all_data(items, fetcher.load_meta(), cfg)
                 self._send_json({"ok": True, "full_text": text, "ai": ai_updated, "length": len(text)})
                 return
 
             if path == "/api/ai/summarize":
-                cfg = fetcher.load_config()
+                with DATA_LOCK:
+                    cfg = fetcher.load_config()
                 item_id = body.get("id", "")
                 item = body.get("item")
                 if not item and item_id:
@@ -291,15 +401,15 @@ class DeskHandler(SimpleHTTPRequestHandler):
                                     x["sum"] = ai_res["tldr"]
                                 x["updated"] = int(dt.datetime.now().timestamp() * 1000)
                                 break
-                        fetcher.save_all_data(items, fetcher.load_meta(), cfg)
+                        fetcher.save_all_data(items, fetcher.load_meta(), fetcher.load_config())
                 self._send_json({"ok": True, "ai": ai_res})
                 return
 
             if path == "/api/ai/compare":
-                cfg = fetcher.load_config()
                 ids = body.get("ids") or []
                 use_llm = bool(body.get("use_llm", True))
                 with DATA_LOCK:
+                    cfg = fetcher.load_config()
                     items = fetcher.load_items()
                 selected = [x for x in items if x.get("id") in set(ids)]
                 if len(selected) < 2 and isinstance(body.get("items"), list):
@@ -309,13 +419,13 @@ class DeskHandler(SimpleHTTPRequestHandler):
                 return
 
             if path == "/api/ai/chat":
-                cfg = fetcher.load_config()
                 question = str(body.get("question") or "").strip()
                 scope = str(body.get("scope") or "article")
                 item_id = str(body.get("item_id") or "")
                 selected_text = str(body.get("selected_text") or "").strip()
                 history = body.get("history") if isinstance(body.get("history"), list) else []
                 with DATA_LOCK:
+                    cfg = fetcher.load_config()
                     items = fetcher.load_items()
                     companies = fetcher.load_companies()
                 res = fetcher.answer_ai_copilot(
@@ -332,12 +442,15 @@ class DeskHandler(SimpleHTTPRequestHandler):
                 return
 
             if path == "/api/ai/briefing":
-                cfg = fetcher.load_config()
                 use_llm = bool(body.get("use_llm", True))
                 with DATA_LOCK:
                     items = fetcher.load_items()
+                    cfg = fetcher.load_config()
+                briefing = fetcher.build_executive_briefing(items, cfg, use_llm=use_llm)
+                with DATA_LOCK:
+                    items = fetcher.load_items()
+                    cfg = fetcher.load_config()
                     meta = fetcher.load_meta()
-                    briefing = fetcher.build_executive_briefing(items, cfg, use_llm=use_llm)
                     meta["briefing"] = briefing
                     meta["daily_summary"] = fetcher.build_daily_summary_paragraphs(items, cfg, briefing=briefing)
                     meta["weekly_archive"] = fetcher.build_weekly_archive(items)
@@ -346,8 +459,8 @@ class DeskHandler(SimpleHTTPRequestHandler):
                 return
 
             if path == "/api/push":
-                cfg = fetcher.load_config()
                 with DATA_LOCK:
+                    cfg = fetcher.load_config()
                     items = fetcher.load_items()
                 results = fetcher.push_daily_digest(items, cfg, force=True)
                 if not results:
@@ -405,10 +518,9 @@ class DeskHandler(SimpleHTTPRequestHandler):
                 if "rss_feeds" in body and isinstance(body["rss_feeds"], list):
                     patch.setdefault("sources", {})["rss_feeds"] = body["rss_feeds"]
 
-                new_cfg = fetcher.save_local_config(patch)
-                # 同步刷新 OPML
-                fetcher.DATA_DIR.mkdir(parents=True, exist_ok=True)
-                fetcher.OPML_PATH.write_text(fetcher.generate_opml(new_cfg), encoding="utf-8")
+                with DATA_LOCK:
+                    new_cfg = fetcher.save_local_config(patch)
+                    fetcher.save_opml(new_cfg)
                 self._send_json({"ok": True, "config": sanitize_config_for_ui(new_cfg)})
                 return
 
@@ -429,19 +541,9 @@ def _start_auto_daily_fetch(cfg: dict) -> None:
         time.sleep(8)
         while True:
             try:
-                cur_cfg = fetcher.load_config()
-                if (cur_cfg.get("app") or {}).get("auto_daily_fetch") is not False:
-                    meta = fetcher.load_meta()
-                    last_d = str(meta.get("last_fetch") or "")[:10]
-                    today_s = dt.date.today().isoformat()
-                    if last_d < today_s:
-                        if FETCH_LOCK.acquire(blocking=False):
-                            try:
-                                print(f"[{dt.datetime.now().strftime('%H:%M:%S')}] 自动每日抓取触发（上次抓取：{last_d or '无'}）...")
-                                res = fetcher.run_fetch_pipeline(cur_cfg, do_ai=True, do_push=False)
-                                print(f"[{dt.datetime.now().strftime('%H:%M:%S')}] 自动抓取完成：累计 {res.get('total_items', 0)} 条，本次新增 {res.get('new_items', 0)} 条。")
-                            finally:
-                                FETCH_LOCK.release()
+                res = _run_refresh(do_ai=True, do_push=False, daily=True)
+                if res is not None:
+                    print(f"[{dt.datetime.now().strftime('%H:%M:%S')}] 自动抓取完成：累计 {res.get('total_items', 0)} 条，本次新增 {res.get('new_items', 0)} 条。")
             except Exception as e:
                 print(f"[{dt.datetime.now().strftime('%H:%M:%S')}] 自动每日抓取异常：{e}")
             # 每 15 分钟检查一次（跨零点后自动抓次日新内容）
@@ -464,7 +566,7 @@ def main() -> None:
 
     if args.fetch_if_empty and not fetcher.load_items():
         print("首次启动未发现本地数据，正在自动执行初始多源抓取...")
-        fetcher.run_fetch_pipeline(cfg, do_ai=False, do_push=False)
+        fetcher.run_fetch_pipeline(cfg, do_ai=False, do_push=False, data_lock=DATA_LOCK)
 
     _start_auto_daily_fetch(cfg)
 

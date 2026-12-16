@@ -9,7 +9,8 @@ import urllib.parse as url
 import xml.etree.ElementTree as ET
 
 CN = dt.timezone(dt.timedelta(hours=8))
-TOPIC = re.compile(r'微流控|器官芯片|液滴微流控|微液滴|微全流控|微通道反应|微反应|微球制备|微球材料|光电微球|超低阿尔法微球|球形硅微粉|单分散微球|导电微球|导电金球|各向异性导电膜|间隔物微球|聚苯乙烯微球|二氧化硅微球|微胶囊|相变微囊|灭火微囊|全氟己酮|FK-5-1-12|储能消防|金属有机框架|金属有机骨架|MOFs?材料|UiO-66|ZIF-8|\bMOFs?\b', re.I)
+TOPIC = re.compile(r'微流控|器官芯片|液滴微流控|微液滴|微全流控|微通道反应|微反应|微球制备|微球材料|光电微球|超低阿尔法微球|球形硅微粉|单分散微球|导电微球|导电金球|各向异性导电膜|间隔物微球|聚苯乙烯微球|二氧化硅微球|微胶囊|相变微囊|碳捕集|多孔材料|气体吸附|比表面积|'
+                   + alerts.MOF_RE + '|' + alerts.TOPICS['cap'], re.I)
 BID = re.compile(r'采购意向|预采购|公开招标|竞争性磋商|竞争性谈判|招标|采购|磋商|询价|竞价|中标|中选|比选|成交|更正|终止|废标|流标|失败公告|遴选')
 APPLICATION = re.compile(r'量产|产业化|投产|生产线|商业化|落地|中试|规模化|供应链|应用于|设备应用|签约|国产化|灭火|热管理|试生产|交付|获批上市|导入客户|国产替代|客户验证|商业供货')
 SKIP = re.compile(r'市场规模|趋势报告|市场展望|论坛|展会预告|手帕|文创|活动预告|综述|招商加盟|培训班|报告会')
@@ -30,6 +31,8 @@ EXTRA_NEWS = [
     ('industry','金属有机框架 产业化'), ('industry','微反应器 产业化'),
     ('industry','全氟己酮 微胶囊'), ('industry','相变微胶囊 热管理'),
     ('industry','单分散二氧化硅 电子封装'), ('bid','灭火微囊 储能'),
+    ('bid','全氟己酮 招标'), ('bid','储能 消防 招标'),
+    ('bid','碳捕集 吸附 招标'), ('bid','微流控 采购意向'),
     ('industry','MOF 连续流 合成'), ('industry','储能 灭火微胶囊'),
     ('industry','球形硅微粉 低阿尔法'), ('patent','全氟己酮 微胶囊 专利'),
     ('funding','微流控 融资'), ('funding','单分散微球 融资'),
@@ -147,6 +150,8 @@ def collect(get,stable_id,excluded,previous=()):
                 key=re.sub(r'\W+','',record[1]).lower()
                 if key in seen or excluded.search(' '.join(record[1:3])):
                     continue
+                if record[4] == 'bid' and alerts.is_bid_noise(record[1]):
+                    continue
                 seen.add(key)
                 items.append(make_item(record,stable_id,now))
                 log['count']+=1
@@ -164,6 +169,13 @@ def collect(get,stable_id,excluded,previous=()):
     ccgp_hits, ccgp_log = alerts.ccgp(get, unpack, today, excluded, previous)
     logs.append(ccgp_log)
     for record, meta in ccgp_hits:
+        key = re.sub(r'\W+', '', record[1]).lower()
+        if key not in seen:
+            items.append(make_item(record, stable_id, now, meta))
+            seen.add(key)
+    zcy_hits, zcy_log = alerts.zcy_intentions(today, excluded, previous)
+    logs.append(zcy_log)
+    for record, meta in zcy_hits:
         key = re.sub(r'\W+', '', record[1]).lower()
         if key not in seen:
             items.append(make_item(record, stable_id, now, meta))

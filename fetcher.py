@@ -11,6 +11,7 @@ import project_sources
 import alerts
 import functools
 import concurrent.futures
+from contextlib import nullcontext
 import copy
 import datetime as dt
 import email.utils
@@ -137,7 +138,10 @@ def save_local_config(patch: dict) -> dict:
         except Exception:
             existing = {}
     merged = deep_merge(existing, patch)
-    LOCAL_CONFIG_PATH.write_text(json.dumps(merged, ensure_ascii=False, indent=2), encoding="utf-8")
+    payload = json.dumps(merged, ensure_ascii=False, indent=2)
+    if EXCLUDED_ITEM_RE.search(payload):
+        raise ValueError("配置未通过内容检查")
+    LOCAL_CONFIG_PATH.write_text(payload, encoding="utf-8")
     return load_config()
 
 
@@ -1197,7 +1201,14 @@ def fetch_article_fulltext(url: str, timeout: int = 12) -> str:
     if not url or not url.startswith(("http://", "https://")):
         return ""
     try:
-        raw = http_get(url, timeout=timeout)
+        return parse_article_fulltext(http_get(url, timeout=timeout))
+    except Exception:
+        return ""
+
+
+def parse_article_fulltext(raw: bytes) -> str:
+    """解析已取回的正文，供本地服务复用，不发起网络请求。"""
+    try:
         if raw.startswith(b"\x1f\x8b"):
             raw = gzip.decompress(raw)
         if raw.lstrip().startswith(b"%PDF-") or raw[:4] in (b"PK\x03\x04", b"\x89PNG", b"\xff\xd8\xff"):
@@ -1898,7 +1909,9 @@ def fetch_single_rss(feed: dict) -> tuple[list[dict], dict]:
             # 专项源要求主题和事件同时出现，避免误收其他行业的招采或融资。
             if signal_any:
                 lead = f"{title} {body_text[:180]}".lower()
-                if not any(k in lead for k in signal_any) or not any(k in lead for k in keywords):
+                if not any(k in lead for k in signal_any) or (keywords and not any(k in lead for k in keywords)):
+                    continue
+                if "采购招标" in tags and alerts.is_bid_noise(title, body_text[:180]):
                     continue
 
             # 识别 arXiv 链接自动补 PDF
@@ -2552,7 +2565,15 @@ def generate_opml(cfg: dict) -> str:
             lines.append(f'      <outline type="rss" text="{t}" title="{t}" xmlUrl="{u}"/>')
         lines.append('    </outline>')
     lines.extend(['  </body>', '</opml>', ''])
-    return "\n".join(lines)
+    opml = "\n".join(lines)
+    if EXCLUDED_ITEM_RE.search(opml):
+        raise ValueError("订阅源未通过内容检查")
+    return opml
+
+
+def save_opml(cfg: dict) -> None:
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    OPML_PATH.write_text(generate_opml(cfg), encoding="utf-8")
 
 
 # ==================== 多渠道推送（飞书 / 企业微信 / 邮件） ====================
@@ -2721,7 +2742,10 @@ def load_companies() -> list[dict]:
 
 def save_companies(companies: list[dict]) -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
-    COMPANIES_JSON.write_text(json.dumps(companies, ensure_ascii=False, indent=2), encoding="utf-8")
+    payload = json.dumps(companies, ensure_ascii=False, indent=2)
+    if EXCLUDED_ITEM_RE.search(payload):
+        raise ValueError("企业数据未通过内容检查")
+    COMPANIES_JSON.write_text(payload, encoding="utf-8")
 
 
 def load_events() -> list[dict]:
@@ -2735,15 +2759,24 @@ def load_events() -> list[dict]:
     return []
 
 
-def save_all_data(items: list[dict], meta: dict, cfg: dict) -> None:
+def save_all_data(items: list[dict], meta: dict, cfg: dict, *, events: list[dict] | None = None,
+                  update_opml: bool = True) -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     companies = load_companies()
-    events = load_events()
-    if EXCLUDED_ITEM_RE.search(json.dumps([items, companies, events, meta], ensure_ascii=False)):
+    write_events = events is not None
+    if not write_events:
+        events = load_events()
+    js_payload = json.dumps({"items": items, "meta": meta, "companies": companies, "events": events}, ensure_ascii=False)
+    if EXCLUDED_ITEM_RE.search(js_payload):
         raise ValueError("发布数据未通过内容检查")
+    if update_opml:
+        save_opml(cfg)
+    if write_events:
+        tmp = EVENTS_JSON.with_suffix(".tmp")
+        tmp.write_text(json.dumps(events, ensure_ascii=False, indent=2), encoding="utf-8")
+        tmp.replace(EVENTS_JSON)
     ITEMS_JSON.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
     META_JSON.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
-    OPML_PATH.write_text(generate_opml(cfg), encoding="utf-8")
     # 拆分首屏轻量索引（剔除长正文与长译文，首屏体积瘦身 ~75%）+ 按需加载正文包
     slim_items: list[dict] = []
     bodies: dict[str, dict] = {}
@@ -2777,7 +2810,6 @@ def save_all_data(items: list[dict], meta: dict, cfg: dict) -> None:
         encoding="utf-8",
     )
     # 同步生成 JS 包装文件，确保直接双击 index.html (file://) 时无 CORS 限制也能加载真实数据、企业库与会议日历
-    js_payload = json.dumps({"items": items, "meta": meta, "companies": companies, "events": events}, ensure_ascii=False)
     ITEMS_JS.write_text(f"window.__DESK_DATA__ = {js_payload};\n", encoding="utf-8")
 
 
@@ -2844,7 +2876,22 @@ def merge_items(existing: list[dict], incoming: list[dict], max_keep: int = 600)
         )
         if match:
             if (inc.get("project") or {}).get("checked") and match.get("url") == inc.get("url"):
-                match["project"] = copy.deepcopy(inc["project"])
+                prior = match.get("project") or {}
+                fresh = copy.deepcopy(inc["project"])
+                for field in ("number", "buyer", "amount", "supplier", "fileStart", "fileEnd", "deadline", "planMonth"):
+                    if not fresh.get(field) and prior.get(field):
+                        fresh[field] = prior[field]
+                match["project"] = fresh
+                # 已核验公告仅联动更新公开摘要，保留个人精读和批注。
+                if (inc.get("full_text") and (match.get("ai") or {}).get("model") == "公开来源摘要"
+                        and (inc.get("ai") or {}).get("model") == "公开来源摘要"):
+                    match["full_text"] = inc["full_text"]
+                    match["ai"] = copy.deepcopy(inc["ai"])
+                    summary = inc.get("sum")
+                    if fresh.get("origin") == "中国政府采购网":
+                        summary = alerts.bid_summary(fresh)
+                    if summary:
+                        match["sum"] = match["ai"]["card_summary"] = summary
             # 保留用户个人状态（星标、已读、笔记、AI精读、核验状态），只补全缺失的全文/PDF/引用数
             if inc.get("project") and not match.get("project"):
                 match["project"] = copy.deepcopy(inc["project"])
@@ -3098,20 +3145,20 @@ def _enrich_single_project_item(it: dict) -> bool:
             if len(ft) >= 140 and not EXCLUDED_ITEM_RE.search(ft):
                 it["full_text"] = ft[:6500]
                 if kind == "bid":
-                    m_sup = re.search(r"(?:中标|成交)?供应商名称[：:\s]+([^\n；;，,]{2,36})", ft)
+                    supplier = alerts.bid_supplier(ft)
                     m_buy = re.search(r"(?:采购人|采购单位)(?:名称)?[：:\s]+([^\n；;，,]{2,32})", ft)
-                    m_amt = re.search(r"(?:中标|成交|预算)(?:总)?金额[：:\s]+([^\n；;，,]{2,26})", ft)
-                    m_num = re.search(r"项目编号[：:\s]+([A-Za-z0-9\-_]{6,42})", ft)
+                    amount = alerts.bid_amount(ft, alerts.is_bid_result(it.get("title", ""), url))
+                    number = alerts.bid_number(ft)
                     m_gov = re.search(r"(https?://(?:www\.)?ccgp(?:-[a-z]+)?\.gov\.cn/[^\s<>\"']+)", ft)
                     proj.update(alerts.bid_dates(ft))
-                    if m_sup and not proj.get("supplier"):
-                        proj["supplier"] = m_sup.group(1).strip()
+                    if supplier and not proj.get("supplier"):
+                        proj["supplier"] = supplier
                     if m_buy and not proj.get("buyer"):
                         proj["buyer"] = m_buy.group(1).strip()
-                    if m_amt and not proj.get("amount"):
-                        proj["amount"] = m_amt.group(1).strip()
-                    if m_num and not proj.get("number"):
-                        proj["number"] = m_num.group(1).strip()
+                    if amount and not proj.get("amount"):
+                        proj["amount"] = amount
+                    if number and not proj.get("number"):
+                        proj["number"] = number
                     if m_gov and not proj.get("primary"):
                         proj["primary"] = m_gov.group(1).strip()
                 changed = True
@@ -3150,9 +3197,80 @@ def enrich_project_items(items: list[dict], max_items: int = 120) -> int:
     return done
 
 
-def run_fetch_pipeline(cfg: dict | None = None, do_ai: bool = True, do_push: bool = False) -> dict:
-    cfg = cfg or load_config()
-    existing = load_items()
+def _bid_noise(item: dict) -> bool:
+    return ((item.get("project") or {}).get("kind") == "bid"
+            and alerts.is_bid_noise(item.get("title"), (item.get("sum") or "") + " " + (item.get("full_text") or "")))
+
+
+def update_bid_reviews(items: list[dict], now: dt.datetime | None = None) -> None:
+    """按项目编号及发布日期关联后续公告。复用编号的再次招标不继承旧变更。"""
+    now = now or dt.datetime.now(project_sources.CN)
+    if now.tzinfo:
+        now = now.astimezone(project_sources.CN)
+    today = now.date().isoformat()
+    cutoff = (now.date() - dt.timedelta(days=30)).isoformat()
+    notices = {}
+    originals = []
+    for item in items:
+        p = item.get("project") or {}
+        if p.get("kind") != "bid":
+            continue
+        p.pop("reviewChange", None)
+        p.pop("closedByNotice", None)
+        title, url = item.get("title") or "", item.get("url") or ""
+        number = (p.get("number") or "").strip()
+        day = item.get("date") or ""
+        result = alerts.is_bid_result(title, url)
+        if result or alerts.is_bid_change(title, url):
+            if number:
+                notices.setdefault(number, []).append((day, result))
+            if re.search(r"结果类型\s*[：:]\s*(?:废标|流标|终止)", item.get("full_text") or ""):
+                p["closedByNotice"] = True
+            continue
+        if p.get("planMonth") or re.search(r"采购意向|征求意见|需求公示|招标预告", title):
+            continue
+        deadline = (p.get("deadline") or "").replace("T", " ")
+        if deadline:
+            if deadline[:10] < today or (len(deadline) >= 16 and deadline[:16] <= now.strftime("%Y-%m-%d %H:%M")):
+                continue
+        elif (day and day < cutoff) or (p.get("fileEnd") or "9999")[:10] < today:
+            continue
+        originals.append((p, number, day))
+
+    for p, number, day in originals:
+        later = [result for date, result in notices.get(number, ()) if date >= day]
+        if later or p.get("inlineChange"):
+            p["reviewChange"] = True
+        if any(later):
+            p["closedByNotice"] = True
+
+
+def _merge_during_refresh(before: list[dict], fetched: list[dict], latest: list[dict]) -> list[dict]:
+    """将抓取期间的增删和字段修改叠加到抓取结果，避免旧快照回写。"""
+    base = {x["id"]: x for x in before}
+    disk = {x["id"]: x for x in latest}
+    result = {x["id"]: x for x in fetched if x["id"] not in base or x["id"] in disk}
+    for key, current in disk.items():
+        old = base.get(key)
+        if old == current:
+            continue
+        if not old or key not in result:
+            result[key] = current
+            continue
+        row = result[key]
+        for field, value in current.items():
+            if field not in old or value != old[field]:
+                row[field] = value
+    return sorted(result.values(), key=lambda x: (x.get("date", ""), x.get("updated", 0)), reverse=True)
+
+
+def run_fetch_pipeline(cfg: dict | None = None, do_ai: bool = True, do_push: bool = False, *,
+                       data_lock=None) -> dict:
+    lock = data_lock if data_lock is not None else nullcontext()
+    with lock:
+        cfg = cfg or load_config()
+        existing = load_items()
+        events = load_events()
     incoming: list[dict] = []
     logs: list[dict] = []
 
@@ -3173,29 +3291,14 @@ def run_fetch_pipeline(cfg: dict | None = None, do_ai: bool = True, do_push: boo
             incoming.extend(its)
             logs.extend(lgs)
 
-    events = load_events()
     if events:
         logs.extend(alerts.discover(events, http_get, project_sources.unpack, dt.datetime.now(project_sources.CN).date()))
-        payload = json.dumps(events, ensure_ascii=False, indent=2)
-        if EXCLUDED_ITEM_RE.search(payload):
-            raise ValueError("日程未通过内容检查")
-        tmp = EVENTS_JSON.with_suffix(".tmp")
-        tmp.write_text(payload, encoding="utf-8")
-        tmp.replace(EVENTS_JSON)
 
     max_keep = int(cfg.get("app", {}).get("max_items_keep", 600))
-    merged, added = merge_items(existing, incoming, max_keep=max_keep)
-
-    # 自动为缺少正文的项目追踪条目补全招采公告全文、专利说明书、论文摘要与新闻正文
+    merged, added = merge_items([x for x in existing if not _bid_noise(x)],
+                                [x for x in incoming if not _bid_noise(x)], max_keep=max_keep)
     enrich_project_items(merged, max_items=36)
-    # 相同公告编号有后续变更时，暂停原公告报名提醒。
-    revised = {x["project"]["number"] for x in merged
-               if (x.get("project") or {}).get("kind") == "bid" and x["project"].get("number")
-               and re.search(r"更正|延期|终止|流标|变更|澄清|中标结果", x.get("title", ""))}
-    for x in merged:
-        proj = x.get("project") or {}
-        if proj.get("kind") == "bid" and proj.get("number") in revised:
-            proj["reviewChange"] = True
+    update_bid_reviews(merged)
 
     # 若启用了大模型，自动对最新未精读的若干条目生成五维结构化总结
     ai_done = 0
@@ -3211,7 +3314,7 @@ def run_fetch_pipeline(cfg: dict | None = None, do_ai: bool = True, do_push: boo
                 it["updated"] = int(dt.datetime.now().timestamp() * 1000)
                 ai_done += 1
             except Exception as e:
-                ai_errors.append(f"{it.get('title', '')[:30]}: {str(e)[:80]}")
+                ai_errors.append(f"{it.get('title', '')[:30]}: {type(e).__name__}")
                 break
 
     # 对所有尚未有中文编译、缺少标粗摘要、或之前翻译遇限流仍残留英文的条目，自动自愈并发重译（零 Key 可用）
@@ -3268,9 +3371,29 @@ def run_fetch_pipeline(cfg: dict | None = None, do_ai: bool = True, do_push: boo
         "daily_summary": daily_summary,
         "weekly_archive": weekly_archive,
         "sources": logs,
-        "push_results": push_results,
+        "push_results": [{"channel": r["channel"], "ok": r["ok"]} for r in push_results],
     }
-    save_all_data(merged, meta, cfg)
+    with lock:
+        if data_lock is not None:
+            latest = load_items()
+            if latest != existing:
+                merged = _merge_during_refresh(existing, merged, latest)
+                update_bid_reviews(merged)
+                meta["total_items"] = len(merged)
+                # 仅在并发编辑改变内容或条目集合时重算本地简报，无网络调用。
+                def report_fields(rows):
+                    return {x["id"]: (x.get("title"), x.get("sum"), x.get("date"), x.get("col"), x.get("ai"))
+                            for x in rows}
+
+                if report_fields(existing) != report_fields(latest):
+                    meta["briefing"] = build_executive_briefing(merged, cfg, use_llm=False)
+                    meta["daily_summary"] = build_daily_summary_paragraphs(merged, cfg, briefing=meta["briefing"])
+                    meta["weekly_archive"] = build_weekly_archive(merged)
+            last_sync = load_meta().get("last_sync")
+            if last_sync:
+                meta["last_sync"] = last_sync
+            cfg = load_config()
+        save_all_data(merged, meta, cfg, events=events or None)
     return meta
 
 
@@ -3283,8 +3406,7 @@ def main() -> None:
 
     cfg = load_config()
     if args.opml_only:
-        DATA_DIR.mkdir(parents=True, exist_ok=True)
-        OPML_PATH.write_text(generate_opml(cfg), encoding="utf-8")
+        save_opml(cfg)
         print(f"已生成 OPML: {OPML_PATH}")
         return
 
