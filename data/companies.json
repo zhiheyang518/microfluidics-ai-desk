@@ -33,7 +33,8 @@
     "topics": [
       "beads",
       "equip"
-    ]
+    ],
+    "role": "装备生态"
   },
   {
     "id": "dpbio",
@@ -70,7 +71,8 @@
     "takeaway": "从“卖通用微流控组件”升级为“卖垂直应用整机 + 配套耗材芯片”，客单价和复购粘性显著更高。",
     "topics": [
       "equip"
-    ]
+    ],
+    "role": "装备生态"
   },
   {
     "id": "dxfluidics",
@@ -111,7 +113,8 @@
       "note": "官网销售邮箱",
       "source": "https://www.dxfluidics.com",
       "checked": "2026-12-15"
-    }
+    },
+    "role": "装备生态"
   },
   {
     "id": "haolitech",
@@ -143,7 +146,8 @@
     "topics": [
       "beads",
       "equip"
-    ]
+    ],
+    "role": "标杆竞品"
   },
   {
     "id": "xellar",
@@ -175,7 +179,8 @@
     "topics": [
       "beads",
       "equip"
-    ]
+    ],
+    "role": "装备生态"
   },
   {
     "id": "xtalpi",
@@ -206,7 +211,8 @@
     "takeaway": "重资产全自动工站适合头部平台；垂直细分团队更宜以“轻量化仿真 + 代理模型 + 紧凑闭环”切入。",
     "topics": [
       "equip"
-    ]
+    ],
+    "role": "装备生态"
   },
   {
     "id": "dptech",
@@ -243,7 +249,8 @@
     "takeaway": "微流控 CFD 代理模型与逆向设计工具可借鉴其云端工具化、标准化 API 接入思路。",
     "topics": [
       "equip"
-    ]
+    ],
+    "role": "装备生态"
   },
   {
     "id": "chemicalai",
@@ -276,7 +283,8 @@
     "takeaway": "“在线实时表征（视觉/光谱）+ 自动寻优”是微流控从自动化迈向智能化的关键桥梁。",
     "topics": [
       "equip"
-    ]
+    ],
+    "role": "装备生态"
   },
   {
     "id": "fluigent",
@@ -312,7 +320,8 @@
     "takeaway": "硬件厂商开放清晰 API 就能借力全球开发者生态；其 RayDrop 抗污染结构也值得液滴制备借鉴。",
     "topics": [
       "equip"
-    ]
+    ],
+    "role": "装备生态"
   },
   {
     "id": "elveflow",
@@ -347,7 +356,8 @@
     "takeaway": "极致的开发者文档、标准应用笔记与开放 SDK 是建立专业仪器品牌护城河的重要手段。",
     "topics": [
       "equip"
-    ]
+    ],
+    "role": "装备生态"
   },
   {
     "id": "spherebio",
@@ -379,7 +389,8 @@
     "takeaway": "把 AI 视觉识别嵌入液滴分选闭环，用“单细胞级高通量功能筛选”创造极高商业价值。",
     "topics": [
       "equip"
-    ]
+    ],
+    "role": "装备生态"
   },
   {
     "id": "particleworks",
@@ -414,7 +425,8 @@
     "topics": [
       "beads",
       "equip"
-    ]
+    ],
+    "role": "装备生态"
   },
   {
     "id": "manabio",
@@ -442,7 +454,8 @@
     "takeaway": "“先建标准化高通量产数据管线，再以数据喂养代理模型”是 AI+微流控最高效的研发范式。",
     "topics": [
       "equip"
-    ]
+    ],
+    "role": "装备生态"
   },
   {
     "id": "chemify",
@@ -469,7 +482,8 @@
     "takeaway": "“输入目标指标 → 反向求解工艺 → 自动化执行验证”的闭环逻辑与微流控颗粒逆向设计高度一致。",
     "topics": [
       "equip"
-    ]
+    ],
+    "role": "装备生态"
   },
   {
     "id": "avatarget",
@@ -503,7 +517,8 @@
     "topics": [
       "beads",
       "equip"
-    ]
+    ],
+    "role": "装备生态"
   },
   {
     "id": "metis",
@@ -535,7 +550,8 @@
     "takeaway": "证明“微流控制备工艺 + AI 配方发现模型”在生物医药递送载体领域具备极高的资本与商业化认可度。",
     "topics": [
       "equip"
-    ]
+    ],
+    "role": "装备生态"
   },
   {
     "id": "singleron",
@@ -568,7 +584,8 @@
     "takeaway": "把复杂微流控流体操作封装进标准化耗材芯片 + 傻瓜式自动主机，是打入医院与药企终端的核心经验。",
     "topics": [
       "equip"
-    ]
+    ],
+    "role": "装备生态"
   },
   {
     "id": "10xgenomics",
@@ -600,7 +617,8 @@
     "takeaway": "微流控设备真正的长期护城河在于“专用功能微球/耗材芯片 + 数据分析软件”一体化绑定。",
     "topics": [
       "equip"
-    ]
+    ],
+    "role": "装备生态"
   },
   {
     "id": "dolomite",
@@ -637,7 +655,8 @@
     ],
     "contact": {
       "note": "原产品线已停止支持，仅作历史参考"
-    }
+    },
+    "role": "装备生态"
   },
   {
     "id": "emulate",
@@ -670,7 +689,8 @@
     "takeaway": "用公开可核验的大规模盲测基准数据建立监管与药企信任，是高端微流控系统进入核心研发流程的关键。",
     "topics": [
       "equip"
-    ]
+    ],
+    "role": "装备生态"
   },
   {
     "id": "jbufa",
@@ -709,7 +729,8 @@
       }
     ],
     "strengths": "全国渠道与央国企储能项目准入资质完备，是全氟己酮灭火微胶囊切入储能电池包被动/主动安全的核心下游对接目标。",
-    "takeaway": "重点关注其储能 Pack 级热失控触发温度规范、安装空间约束与车规/电站级耐久性验证门槛。"
+    "takeaway": "重点关注其储能 Pack 级热失控触发温度规范、安装空间约束与车规/电站级耐久性验证门槛。",
+    "role": "合作集成商"
   },
   {
     "id": "gad5119",
@@ -748,7 +769,8 @@
       }
     ],
     "strengths": "长期聚焦交通与储能电池箱特种灭火细分市场，对微胶囊灭火贴片/涂层在狭小模组内的应用痛点理解深。",
-    "takeaway": "对接重点：询问电池箱内灭火贴片/微胶囊触发温度窗口、防误触发要求及单 kWh 消防成本上限。"
+    "takeaway": "对接重点：询问电池箱内灭火贴片/微胶囊触发温度窗口、防误触发要求及单 kWh 消防成本上限。",
+    "role": "下游客户"
   },
   {
     "id": "jad119",
@@ -787,7 +809,8 @@
       }
     ],
     "strengths": "产品出海与国内工商业储能客户覆盖广，对低成本、免维护、无源热触发灭火材料有明确应用场景。",
-    "takeaway": "适合直接探讨无源热触发全氟己酮微胶囊贴片在配电箱与工商业储能柜中的替代/互补价值。"
+    "takeaway": "适合直接探讨无源热触发全氟己酮微胶囊贴片在配电箱与工商业储能柜中的替代/互补价值。",
+    "role": "下游客户"
   },
   {
     "id": "juhua",
@@ -822,7 +845,8 @@
       }
     ],
     "strengths": "全氟己酮上游原料规模与成本控制国内领先，可直接用于核定灭火微胶囊芯材采购成本边界。",
-    "takeaway": "用于锚定全氟己酮公斤级/吨级工业原料成本，避免下游测算脱离真实物料底价。"
+    "takeaway": "用于锚定全氟己酮公斤级/吨级工业原料成本，避免下游测算脱离真实物料底价。",
+    "role": "上游原料"
   },
   {
     "id": "capchem",
@@ -861,7 +885,8 @@
       }
     ],
     "strengths": "兼具电池厂客户入口与有机氟合成能力，是全氟己酮上游原料及电池热安全合作的重要产业链节点。",
-    "takeaway": "重点参考其在电池安全阻燃材料体系中的验证标准与含氟原料供应链口径。"
+    "takeaway": "重点参考其在电池安全阻燃材料体系中的验证标准与含氟原料供应链口径。",
+    "role": "上游原料"
   },
   {
     "id": "promethean",
@@ -900,7 +925,8 @@
       }
     ],
     "strengths": "证明了“连续流合成 MOF”在工业级放大中的技术与经济可行性，是 MOF 连续流工艺路线最直接的国际对标企业。",
-    "takeaway": "重点对标其连续流防堵管、活化洗涤成本控制及面向工业碳捕集/气体分离的吨级售价区间。"
+    "takeaway": "重点对标其连续流防堵管、活化洗涤成本控制及面向工业碳捕集/气体分离的吨级售价区间。",
+    "role": "标杆竞品"
   },
   {
     "id": "numat",
@@ -939,7 +965,8 @@
       }
     ],
     "strengths": "精准切入高附加值、强安全刚需的半导体电子特气赛道，避开了低价普通吸附剂内卷。",
-    "takeaway": "对 MOF 选品调研的重大启发：高值特种气体存储/分离、半导体洁净净化往往比泛吸附更快跑通商业闭环。"
+    "takeaway": "对 MOF 选品调研的重大启发：高值特种气体存储/分离、半导体洁净净化往往比泛吸附更快跑通商业闭环。",
+    "role": "标杆竞品"
   },
   {
     "id": "svante",
@@ -975,7 +1002,8 @@
       }
     ],
     "strengths": "打通了“MOF 吨级合成（BASF）→ 结构化涂布成型 → 碳捕集整机交付”全链路，验证了 MOF 从克级到千吨级的工程标准。",
-    "takeaway": "MOF 走向下游应用不能只卖松散粉体，必须同步考虑成型/涂布压降、水热稳定性与循环寿命。"
+    "takeaway": "MOF 走向下游应用不能只卖松散粉体，必须同步考虑成型/涂布压降、水热稳定性与循环寿命。",
+    "role": "标杆竞品"
   },
   {
     "id": "syncmof",
@@ -1010,7 +1038,8 @@
       }
     ],
     "strengths": "将 MOF 材料与除湿/气体分离小型化装备捆绑输出，便于在工业细分场景快速试点验证。",
-    "takeaway": "适合作为 MOF-801 等水分吸附/除湿及 CO₂ 分离下游场景参考。"
+    "takeaway": "适合作为 MOF-801 等水分吸附/除湿及 CO₂ 分离下游场景参考。",
+    "role": "标杆竞品"
   },
   {
     "id": "carbonenergy",
@@ -1049,7 +1078,8 @@
       }
     ],
     "strengths": "国内较早打通 CCUS 工业示范项目的团队之一，熟悉国内碳捕集与吸附材料招采与工程验证流程。",
-    "takeaway": "可作为国内工业碳捕集吸附材料下游需求调研的对接样本。"
+    "takeaway": "可作为国内工业碳捕集吸附材料下游需求调研的对接样本。",
+    "role": "下游客户"
   },
   {
     "id": "nanomicro",
@@ -1091,7 +1121,8 @@
       }
     ],
     "strengths": "拥有完整精准微球制造平台，年报持续披露导电金球、ACF 与间隔物硅球国产替代进展，是 PS 与硅球两组的核心国内标杆。",
-    "takeaway": "重点对标其光电微球粒径分布、镀层工艺、客户导入周期与公开产品规格书。"
+    "takeaway": "重点对标其光电微球粒径分布、镀层工艺、客户导入周期与公开产品规格书。",
+    "role": "标杆竞品"
   },
   {
     "id": "sekisui",
@@ -1127,7 +1158,8 @@
       }
     ],
     "strengths": "专利壁垒深厚（本站已收录 6 篇核心海外专利），覆盖种子溶胀、耐热后交联、多形变段 K 值与 DSC 放热控制。",
-    "takeaway": "PS 导电微球组研发对标与参数体检的第一参照系。"
+    "takeaway": "PS 导电微球组研发对标与参数体检的第一参照系。",
+    "role": "标杆竞品"
   },
   {
     "id": "dexerials",
@@ -1163,7 +1195,8 @@
       }
     ],
     "strengths": "定义下一代细间距封装对导电微球的压缩回复率、防短路与热压稳定性硬指标。",
-    "takeaway": "既是 ACF 下游需求标杆，其专利（如 WO2023190055A1）也是 PS 基球 K20 模量区间的直接参考。"
+    "takeaway": "既是 ACF 下游需求标杆，其专利（如 WO2023190055A1）也是 PS 基球 K20 模量区间的直接参考。",
+    "role": "下游客户"
   },
   {
     "id": "resonac",
@@ -1200,7 +1233,8 @@
       }
     ],
     "strengths": "同时横跨 PS 导电微球下游（ACF）与二氧化硅微球下游（EMC 塑封料），公开专利与技术白皮书含金量极高。",
-    "takeaway": "PS 组与硅球组均可将其公开封装规格作为高端国产替代的目标标尺。"
+    "takeaway": "PS 组与硅球组均可将其公开封装规格作为高端国产替代的目标标尺。",
+    "role": "下游客户"
   },
   {
     "id": "novoray",
@@ -1240,7 +1274,8 @@
       }
     ],
     "strengths": "国内电子级球硅产品矩阵最全、下游覆盖全球主流封装厂与覆铜板厂，适合纳米低杂质二氧化硅路线对标。",
-    "takeaway": "重点关注其在金属离子杂质（Na/K/Fe/U/Th ppb 级）、球形度与表面硅烷偶联改性上的公开指标。"
+    "takeaway": "重点关注其在金属离子杂质（Na/K/Fe/U/Th ppb 级）、球形度与表面硅烷偶联改性上的公开指标。",
+    "role": "标杆竞品"
   },
   {
     "id": "yokechem",
@@ -1275,7 +1310,8 @@
       }
     ],
     "strengths": "具备半导体材料头部客户认证通道，是球形二氧化硅切入先进封装供应链的重要参考。",
-    "takeaway": "关注其亚微米/纳米球硅与大尺寸复配级配应用需求。"
+    "takeaway": "关注其亚微米/纳米球硅与大尺寸复配级配应用需求。",
+    "role": "标杆竞品"
   },
   {
     "id": "estone",
@@ -1314,7 +1350,8 @@
       }
     ],
     "strengths": "同时具备新能源安全阻燃材料和半导体 Low-α 球硅产线，与微胶囊阻燃及低杂质硅球均具业务交叉点。",
-    "takeaway": "可跟踪其 Low-α 球形二氧化硅客户导入进度与技术路线。"
+    "takeaway": "可跟踪其 Low-α 球形二氧化硅客户导入进度与技术路线。",
+    "role": "标杆竞品"
   },
   {
     "id": "admatechs",
@@ -1354,7 +1391,8 @@
       }
     ],
     "strengths": "全球底部填充胶（Underfill）纳米/亚微米球形二氧化硅的绝对标杆，粒径控制与低放射性水准代表行业天花板。",
-    "takeaway": "二氧化硅纳米低杂质路线的核心国际对标对象。"
+    "takeaway": "二氧化硅纳米低杂质路线的核心国际对标对象。",
+    "role": "标杆竞品"
   },
   {
     "id": "vdobiotech",
@@ -1396,6 +1434,970 @@
       }
     ],
     "strengths": "覆盖聚苯乙烯与二氧化硅双材质微球规模化制备与表面官能化改性，具备清晰的产品目录与定价体系。",
-    "takeaway": "适合作为微球类应用调研与公开规格/报价参照样本。"
+    "takeaway": "适合作为微球类应用调研与公开规格/报价参照样本。",
+    "role": "标杆竞品"
+  },
+  {
+    "id": "vitalong",
+    "name": "威特龙消防",
+    "en_name": "Vitalong Fire",
+    "region": "中国 · 四川成都（高新区）",
+    "region_type": "domestic",
+    "category": "灭火微胶囊与储能消防",
+    "role": "合作集成商",
+    "topics": [
+      "cap"
+    ],
+    "stage": "成都本土工业与储能消防专精特新“小巨人”",
+    "ai_level": "中高（智慧消防监测 + 工业/储能特种灭火系统）",
+    "website": "http://www.vitalong.cn/",
+    "contact": {
+      "phone": "4006-028-119 / 028-66765761",
+      "email": "vitalong@vitalong.cn",
+      "note": "官方客服热线、成都总部电话与公开邮箱",
+      "source": "http://www.vitalong.cn/",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "威特龙",
+      "储能消防",
+      "气体灭火",
+      "特种消防"
+    ],
+    "tagline": "扎根成都高新区的工业与新能源储能特种消防系统代表企业，覆盖电站火灾防控与气体灭火集成",
+    "products": [
+      {
+        "name": "新能源与储能电站特种消防系统",
+        "spec": "覆盖电化学储能舱、压气储能及工业高危场景火灾防控"
+      },
+      {
+        "name": "自动气体灭火与智慧预警装置",
+        "spec": "适配工业设施、配电室及狭小空间早期火灾快速抑制"
+      }
+    ],
+    "strengths": "具备全国工业与能源项目交付资质且总部位于成都高新区，是灭火微胶囊最便于面对面开展联合测试与需求对接的消防系统集成商。",
+    "takeaway": "重点对接储能柜/配电柜级热触发微胶囊贴片或复合灭火模块的工程装机与认证要求。"
+  },
+  {
+    "id": "hyperstrong",
+    "name": "海博思创",
+    "en_name": "HyperStrong",
+    "region": "中国 · 北京（科创板上市）",
+    "region_type": "domestic",
+    "category": "灭火微胶囊与储能消防",
+    "role": "下游客户",
+    "topics": [
+      "cap"
+    ],
+    "stage": "国内大型电化学储能系统集成龙头",
+    "ai_level": "高（大数据云平台 + 电池热失控多参量AI预警）",
+    "website": "https://www.hyperstrong.com/",
+    "contact": {
+      "phone": "010-56352618",
+      "email": "info@hyperstrong.com",
+      "note": "官方客户咨询电话与商务邮箱",
+      "source": "https://www.hyperstrong.com/contact-us/customer",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "海博思创",
+      "储能系统",
+      "电化学储能",
+      "储能消防"
+    ],
+    "tagline": "国内头部电化学储能系统集成商，规模化交付大型独立储能电站与工商业储能柜，高度重视 Pack 级热安全防护",
+    "products": [
+      {
+        "name": "HyperBlock 液冷大型储能系统",
+        "spec": "集成 Pack 级消防、全氟己酮抑爆与多级热失控隔离"
+      },
+      {
+        "name": "HyperCube 工商业储能一体柜",
+        "spec": "紧凑空间对无源热触发微胶囊灭火贴片具备直接适配场景"
+      }
+    ],
+    "strengths": "国内储能装机规模位居前列，代表大型电站业主和集成商对消防材料的真实采购口径与安全测试门槛。",
+    "takeaway": "调研其电池模组级消防触发温度窗口、防复燃时长、单 MWh 消防预算及 GB 45944 合规要求。"
+  },
+  {
+    "id": "sungrow",
+    "name": "阳光电源（储能系统）",
+    "en_name": "Sungrow Power",
+    "region": "中国 · 安徽合肥（创业板 300274）",
+    "region_type": "domestic",
+    "category": "灭火微胶囊与储能消防",
+    "role": "下游客户",
+    "topics": [
+      "cap"
+    ],
+    "stage": "全球头部储能系统集成与光储领军企业",
+    "ai_level": "高（智能热管理 + 电池安全预警与诊断）",
+    "website": "https://cn.sungrowpower.com/",
+    "contact": {
+      "phone": "400-119-7799 / 0551-65327878",
+      "email": "Sales@sungrowpower.com",
+      "note": "官方储能/光伏业务热线、总部总机与国内销售邮箱",
+      "source": "https://cn.sungrowpower.com/",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "阳光电源",
+      "PowerTitan",
+      "储能系统",
+      "储能消防"
+    ],
+    "tagline": "全球领先的光伏逆变器与大型液冷储能系统（PowerTitan / PowerStack）龙头，定义储能安全行业高标准",
+    "products": [
+      {
+        "name": "PowerTitan 大型液冷储能系统",
+        "spec": "面向大型独立储能电站，采用多层级火灾探测与全氟己酮抑制"
+      },
+      {
+        "name": "PowerStack 工商业液冷储能系统",
+        "spec": "强调电芯/Pack 级精准热隔离与紧凑空间安全防护"
+      }
+    ],
+    "strengths": "全球出货体量极大且安全认证（UL9540A/国标）标准严苛，其需求口径可直接锚定高端储能灭火微胶囊产品规格。",
+    "takeaway": "对接重点：了解其 Pack 内部被动阻燃与无源微胶囊灭火片在电芯间隙、汇流排与控制箱中的应用可行性。"
+  },
+  {
+    "id": "kehua",
+    "name": "科华数能",
+    "en_name": "Kehua Digital Energy",
+    "region": "中国 · 福建厦门（A股 002335）",
+    "region_type": "domestic",
+    "category": "灭火微胶囊与储能消防",
+    "role": "下游客户",
+    "topics": [
+      "cap"
+    ],
+    "stage": "国内储能变流器（PCS）与光储系统主力集成商",
+    "ai_level": "中高（智慧能源管理 + 储能安全监控）",
+    "website": "https://digitalenergy.kehua.com.cn/",
+    "contact": {
+      "phone": "400-808-9986",
+      "email": "",
+      "note": "官方全国客服与业务咨询热线（官网在线咨询入口可用）",
+      "source": "https://digitalenergy.kehua.com.cn/customer#contact",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "科华数能",
+      "科华数据",
+      "储能系统",
+      "储能消防"
+    ],
+    "tagline": "覆盖大型储能电站、工商业储能一体机与数据中心高可靠电力防护系统，具备广泛电站与配电柜安全场景",
+    "products": [
+      {
+        "name": "S³-EStore 液冷储能系统与工商业一体柜",
+        "spec": "配置 Pack 级热失控早期预警与气体消防保护"
+      },
+      {
+        "name": "数据中心与工业配电安全解决方案",
+        "spec": "机柜/配电箱内部局部过热起火精准灭火需求明确"
+      }
+    ],
+    "strengths": "同时覆盖“储能柜 + 数据中心配电柜”两大无源微胶囊灭火高价值下游场景。",
+    "takeaway": "适合探讨全氟己酮微胶囊灭火贴片在电气开关柜、UPS 电池架和工商业储能柜中的免维护安全方案。"
+  },
+  {
+    "id": "sanjiang",
+    "name": "高新投三江（三江消防）",
+    "en_name": "HTI Sanjiang",
+    "region": "中国 · 广东深圳",
+    "region_type": "domestic",
+    "category": "灭火微胶囊与储能消防",
+    "role": "合作集成商",
+    "topics": [
+      "cap"
+    ],
+    "stage": "国内资深智能消防报警与工业/储能灭火系统厂商",
+    "ai_level": "中高（消防物联网 + 多传感早期火灾识别）",
+    "website": "https://www.sanjiang-security.com/",
+    "contact": {
+      "phone": "0755-26909106 / 400-7700-119",
+      "email": "sales@sz-sanjiang.com",
+      "note": "官网公开联系电话、服务热线与销售邮箱",
+      "source": "https://www.sanjiang-security.com/",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "三江消防",
+      "高新投三江",
+      "气体灭火",
+      "储能消防"
+    ],
+    "tagline": "国内老牌火灾自动报警与气体灭火系统制造商，近年来持续拓展储能电站、配电设施与园区特种消防方案",
+    "products": [
+      {
+        "name": "储能消防探测报警与气体灭火联动系统",
+        "spec": "覆盖极早期烟温气探测与全氟己酮/七氟丙烷抑制"
+      },
+      {
+        "name": "工业电气火灾监控与小型自动灭火方案",
+        "spec": "面向配电柜、储能仓及通信基站等密闭电气空间"
+      }
+    ],
+    "strengths": "消防渠道网络和工程取证经验深厚，可作为灭火微胶囊产品借壳消防整机渠道切入电网与储能项目的合作伙伴。",
+    "takeaway": "核对消防行业 3C/型式检验要求及与主动报警系统的复合应用模式。"
+  },
+  {
+    "id": "deepmaterial",
+    "name": "镝普材料",
+    "en_name": "DeepMaterial",
+    "region": "中国 · 广东深圳",
+    "region_type": "domestic",
+    "category": "灭火微胶囊与储能消防",
+    "role": "标杆竞品",
+    "topics": [
+      "cap"
+    ],
+    "stage": "全氟己酮微胶囊灭火材料与特种灌封胶代表厂商",
+    "ai_level": "中（特种微胶囊配方与电子胶粘剂应用）",
+    "website": "http://www.deepmaterial.cn/",
+    "contact": {
+      "phone": "",
+      "email": "sales@deepmaterial.cn",
+      "note": "官网公开销售咨询邮箱",
+      "source": "http://www.deepmaterial.cn/",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "镝普材料",
+      "全氟己酮微胶囊",
+      "灭火贴",
+      "自激发灭火"
+    ],
+    "tagline": "主营电子封装胶粘剂及全氟己酮微胶囊灭火材料、自激发灭火贴片与灭火灌封胶，切入换电柜与配电箱小空间消防",
+    "products": [
+      {
+        "name": "全氟己酮微胶囊灭火贴与自激发灭火片",
+        "spec": "面向配电箱、锂电换电柜及狭小密闭电力设备早期灭火"
+      },
+      {
+        "name": "自激发灭火灌封胶与功能电子材料",
+        "spec": "将热响应灭火微胶囊复配至有机硅/环氧基材中"
+      }
+    ],
+    "strengths": "直接面向与微胶囊组高度重合的“全氟己酮微胶囊贴片/复配胶”细分应用，可直观参考其产品形态与下游落地话术。",
+    "takeaway": "重点对标其标称触发温度、载药量、耐候老化寿命及客户主要采购场景（配电箱/换电柜/电池箱）。"
+  },
+  {
+    "id": "swchem",
+    "name": "西南化工研究设计院（西南院）",
+    "en_name": "Southwest Research & Design Institute of Chemical Industry",
+    "region": "中国 · 四川成都（双流区）",
+    "region_type": "domestic",
+    "category": "MOF 与多孔材料",
+    "role": "合作集成商",
+    "topics": [
+      "mof"
+    ],
+    "stage": "全国变压吸附（PSA）气体分离与碳捕集工程绝对龙头",
+    "ai_level": "中高（工业吸附工艺包模拟 + 大型碳捕集/制氢工程）",
+    "website": "https://www.swchem.com/",
+    "contact": {
+      "phone": "028-85968035（变压吸附）/ 028-85962857（催化剂）",
+      "email": "sales@swrchem.com",
+      "note": "官网联系页公开业务咨询电话与商务邮箱",
+      "source": "https://www.swchem.com/hhxny/gywm/lxwm/A161002007Gone1.html",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "西南化工研究设计院",
+      "西南院",
+      "变压吸附",
+      "PSA",
+      "碳捕集",
+      "昊华科技"
+    ],
+    "tagline": "隶属中国中化/昊华科技，位于成都，是国内工业变压吸附（PSA）气体分离、碳捕集（CCUS）及特种催化剂与吸附剂的领军院所",
+    "products": [
+      {
+        "name": "工业变压吸附（PSA）与烟气 CO₂ 捕集装置",
+        "spec": "长期采购与评价高性能多孔固体吸附剂及成型颗粒"
+      },
+      {
+        "name": "特种气体净化、制氢与工业催化剂产品",
+        "spec": "覆盖石化、煤化工、电子特气与新能源气体分离场景"
+      }
+    ],
+    "strengths": "就在成都本地，掌握全国最大规模的气体吸附分离工程入口，是 MOF 吸附剂从克级走向公斤/吨级工业验证的最优质本地下游合作方。",
+    "takeaway": "重点对接其工业 PSA/TSA 对 MOF 成型颗粒强度、耐水蒸气稳定性、压降及吨级可接受成本的硬指标。"
+  },
+  {
+    "id": "jalon",
+    "name": "建龙微纳",
+    "en_name": "Jalon Micro-Nano",
+    "region": "中国 · 河南洛阳（科创板 688357）",
+    "region_type": "domestic",
+    "category": "MOF 与多孔材料",
+    "role": "下游客户",
+    "topics": [
+      "mof"
+    ],
+    "stage": "国内工业分子筛与多孔吸附剂龙头上市公司",
+    "ai_level": "中高（规模化多孔吸附剂成型与连续化生产）",
+    "website": "https://www.jalon.cn/",
+    "contact": {
+      "phone": "400-0379-956",
+      "email": "info@jalon.cn",
+      "note": "官网全国服务热线与公开商务邮箱",
+      "source": "https://www.jalon.cn/",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "建龙微纳",
+      "分子筛",
+      "多孔吸附剂",
+      "碳捕集",
+      "VOCs"
+    ],
+    "tagline": "国内最大成型分子筛吸附剂厂商之一，产品广泛应用于制氧制氢、气体干燥分离、VOCs 治理及能源化工吸附催化",
+    "products": [
+      {
+        "name": "气体分离与制氧/制氢成型多孔吸附剂",
+        "spec": "具备从粉体合成到微球/条状成型与工业装填完整产线"
+      },
+      {
+        "name": "工业碳捕集、VOCs 吸附与特种催化多孔材料",
+        "spec": "持续探索新型多孔框架吸附材料在高端分离中的替代空间"
+      }
+    ],
+    "strengths": "在多孔吸附材料的工业成型、客户渠道与成本核算方面经验极深，既是下游合作探索对象也是 MOF 替代分子筛时的直接经济性标尺。",
+    "takeaway": "对接重点：明确 MOF 在哪些高值分离/除湿/VOCs 细分场景下相对传统分子筛具备不可替代的性能溢价。"
+  },
+  {
+    "id": "basemof",
+    "name": "蓝壳洁能（BaseMOF）",
+    "en_name": "BaseMOF",
+    "region": "中国 · 北京",
+    "region_type": "domestic",
+    "category": "MOF 与多孔材料",
+    "role": "标杆竞品",
+    "topics": [
+      "mof"
+    ],
+    "stage": "国内工业级 MOF 碳捕集（CCUS）工程落地代表",
+    "ai_level": "中高（MOF 浆液/粉体规模化制备 + 工业碳捕集工艺包）",
+    "website": "https://www.basemof.com.cn/",
+    "contact": {
+      "phone": "010-82005890",
+      "email": "contact@basemof.com",
+      "note": "官网联系页公开电话与邮箱",
+      "source": "https://www.basemof.com.cn/contact",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "蓝壳洁能",
+      "BaseMOF",
+      "MOF碳捕集",
+      "CCUS"
+    ],
+    "tagline": "专注基于 MOF 材料的吸收-吸附耦合气体分离技术，推动国内大型工业烟气碳捕集与油气轻烃回收工程化落地",
+    "products": [
+      {
+        "name": "工业级 MOF 粉体与吸附浆液材料",
+        "spec": "面向万吨级规模化碳捕集与天然气 C2+ 轻烃回收"
+      },
+      {
+        "name": "MOF 碳捕集成套分离装置",
+        "spec": "已在油田/工业碳捕集示范项目中实现连续稳定运行"
+      }
+    ],
+    "strengths": "国内极少数真正将 MOF 推向大型工业工程示范的企业，完整打通了材料放大与工艺装置交付。",
+    "takeaway": "重点对标其 MOF 工业合成路线、成本结构以及面向能源化工业主的商业化交付模式。"
+  },
+  {
+    "id": "kargen",
+    "name": "碳语新材（Kargen）",
+    "en_name": "Kargen New Materials",
+    "region": "中国 · 广东珠海",
+    "region_type": "domestic",
+    "category": "MOF 与多孔材料",
+    "role": "标杆竞品",
+    "topics": [
+      "mof"
+    ],
+    "stage": "国内规模化 MOF 量产与新能源隔膜涂布代表企业",
+    "ai_level": "中高（绿色低溶剂 MOF 量产工艺与多场景应用开发）",
+    "website": "https://www.kargen.cn/",
+    "contact": {
+      "phone": "",
+      "email": "kargen@kargen.cn",
+      "note": "官网联系页公开商务邮箱",
+      "source": "https://www.kargen.cn/contact",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "碳语新材",
+      "Kargen",
+      "MOF量产",
+      "电池隔膜",
+      "VOCs"
+    ],
+    "tagline": "专注 MOF 金属有机框架材料绿色规模化制备，重点布局锂电隔膜涂布、碳捕集、空气除湿与 VOCs 吸附等高潜下游",
+    "products": [
+      {
+        "name": "锂电池隔膜涂布用功能 MOF 材料",
+        "spec": "提升隔膜耐热性、电解液浸润性与枝晶抑制能力"
+      },
+      {
+        "name": "碳捕集、空气除湿与 VOCs 净化 MOF 粉体/成型材",
+        "spec": "具备规模化工业供给与定制改性能力"
+      }
+    ],
+    "strengths": "产品方向（锂电隔膜 MOF + VOCs 吸附）与国内 MOF 应用研发焦点高度重合，极具市场选品参考价值。",
+    "takeaway": "关注其在电池隔膜涂布和工业除湿/VOCs 中的客户验证指标与粒径分散要求（微流控窄粒径分布的潜在差异化优势）。"
+  },
+  {
+    "id": "jinhonggas",
+    "name": "金宏气体",
+    "en_name": "Jinhong Gas",
+    "region": "中国 · 江苏苏州（科创板 688106）",
+    "region_type": "domestic",
+    "category": "MOF 与多孔材料",
+    "role": "下游客户",
+    "topics": [
+      "mof"
+    ],
+    "stage": "国内大型电子特气与高纯气体综合服务龙头",
+    "ai_level": "中（电子特气纯化与气体供应链数字化）",
+    "website": "http://www.jinhonggroup.com/",
+    "contact": {
+      "phone": "400-828-7377",
+      "email": "",
+      "note": "官网公开全国业务与客服咨询热线",
+      "source": "http://www.jinhonggroup.com/",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "金宏气体",
+      "电子特气",
+      "气体纯化",
+      "吸附剂"
+    ],
+    "tagline": "国内领先的半导体电子特种气体与大宗高纯气体供应商，对高选择性气体纯化及剧毒特气安全吸附存储材料存在高附加值需求",
+    "products": [
+      {
+        "name": "超纯氨、氧化亚氮、硅烷等半导体电子特气",
+        "spec": "对 ppb 级痕量水分/杂质选择性吸附纯化材料门槛极高"
+      },
+      {
+        "name": "电子特气纯化器与现场制气系统",
+        "spec": "可对标海外 NuMat MOF 电子特气安全存储/纯化高值赛道"
+      }
+    ],
+    "strengths": "半导体电子特气纯化与低压安全存储是目前全球 MOF 单价最高、商业壁垒最深的细分下游之一。",
+    "takeaway": "调研国内半导体特气厂在 ppb 级纯化柱填料与低压安全吸附气瓶方面的国产替代需求。"
+  },
+  {
+    "id": "huategas",
+    "name": "华特气体",
+    "en_name": "Huate Gas",
+    "region": "中国 · 广东佛山（科创板 688268）",
+    "region_type": "domestic",
+    "category": "MOF 与多孔材料",
+    "role": "下游客户",
+    "topics": [
+      "mof"
+    ],
+    "stage": "国内半导体电子特种气体国产替代领军企业",
+    "ai_level": "中（高纯特气合成与精密纯化）",
+    "website": "http://www.huategas.com/",
+    "contact": {
+      "phone": "0757-85123416",
+      "email": "",
+      "note": "公开公司总机与业务咨询电话",
+      "source": "http://www.huategas.com/",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "华特气体",
+      "电子特气",
+      "半导体特气",
+      "气体纯化"
+    ],
+    "tagline": "率先打破极大规模集成电路用特种气体海外垄断的国内龙头，覆盖光刻气、蚀刻气及特种气体纯化设备",
+    "products": [
+      {
+        "name": "集成电路用光刻气与含氟/含硼电子特气",
+        "spec": "服务国内外头部晶圆代工厂，对纯化吸附材料稳定性要求极严"
+      },
+      {
+        "name": "特种气体纯化与安全供气系统",
+        "spec": "对高容吸附、低压存储安全介质具备长期技术关注"
+      }
+    ],
+    "strengths": "深度切入晶圆厂核心供应链，适合作为 MOF 高附加值电子特气纯化/安全存储方向的下游调研标的。",
+    "takeaway": "核查其在气体纯化吸附剂国产化方面的痛点及对新型 MOF 吸附介质的评估意愿。"
+  },
+  {
+    "id": "darbond",
+    "name": "德邦科技",
+    "en_name": "Darbond Technology",
+    "region": "中国 · 山东烟台 / 苏州 / 四川（科创板 688035）",
+    "region_type": "domestic",
+    "category": "PS 导电微球与 ACF",
+    "role": "下游客户",
+    "topics": [
+      "ps",
+      "silica"
+    ],
+    "stage": "国内高端电子封装胶粘剂与导电/半导体封装材料龙头",
+    "ai_level": "中高（高端电子材料配方研发与车规/半导体认证）",
+    "website": "https://www.darbond.com/",
+    "contact": {
+      "phone": "0512-52691088 / 028-37616166",
+      "email": "sales@darbond.com",
+      "note": "官网联系页公开华东/西南（四川）业务电话与销售邮箱",
+      "source": "https://www.darbond.com/index/contact.html",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "德邦科技",
+      "电子封装胶",
+      "导电胶",
+      "底部填充胶",
+      "ACF"
+    ],
+    "tagline": "专注集成电路封装材料、智能终端显示封装胶膜与新能源动力电池胶，兼具导电微球与纳米球形硅微粉双重下游需求",
+    "products": [
+      {
+        "name": "半导体先进封装底部填充胶（Underfill）与导电胶",
+        "spec": "直接采购高纯亚微米球形二氧化硅与精密导电微粒子"
+      },
+      {
+        "name": "显示模组与智能终端精密封装胶膜",
+        "spec": "面向国内主流面板厂、封测厂与消费电子龙头"
+      }
+    ],
+    "strengths": "同时覆盖 PS 导电微球和低杂质二氧化硅微球两大下游场景，且在四川设有业务联络点，对接路径短。",
+    "takeaway": "重点沟通其封装胶对亚微米硅球分散性/低 α 杂质以及 3–10 μm 导电微球压接力学性能的入厂检验指标。"
+  },
+  {
+    "id": "huitian",
+    "name": "回天新材",
+    "en_name": "Huitian New Materials",
+    "region": "中国 · 湖北襄阳 / 上海（创业板 300041）",
+    "region_type": "domestic",
+    "category": "PS 导电微球与 ACF",
+    "role": "下游客户",
+    "topics": [
+      "ps"
+    ],
+    "stage": "国内工程胶粘剂与电子导电/显示封装材料主力厂商",
+    "ai_level": "中（规模化电子胶粘剂配方与产线品控）",
+    "website": "https://www.huitian.net.cn/",
+    "contact": {
+      "phone": "400-0300041 / 0710-3626888",
+      "email": "",
+      "note": "官网公开全国服务热线与总部电话",
+      "source": "https://www.huitian.net.cn/",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "回天新材",
+      "电子胶粘剂",
+      "导电胶",
+      "显示封装"
+    ],
+    "tagline": "国内头部胶粘新材料企业，布局消费电子、半导体封装、显示模组导电胶及新能源电池导热/结构胶体系",
+    "products": [
+      {
+        "name": "电子与通信用导电胶/各向异性封装胶粘剂",
+        "spec": "面向国产消费电子与汽车电子精密互连场景"
+      },
+      {
+        "name": "锂电/储能电池包导热与防火密封胶",
+        "spec": "与储能热安全及阻燃功能填料体系存在协同空间"
+      }
+    ],
+    "strengths": "国内电子胶粘剂体量大、国产上游材料导入意愿强，是导电微球及功能填料国产替代的重点对接客户。",
+    "takeaway": "调研其国产导电微球导入周期、粒径规格（3/5/10 μm）及批次稳定性审核标准。"
+  },
+  {
+    "id": "phichem",
+    "name": "飞凯材料",
+    "en_name": "PhiChem Corp.",
+    "region": "中国 · 上海（创业板 300398）",
+    "region_type": "domestic",
+    "category": "PS 导电微球与 ACF",
+    "role": "下游客户",
+    "topics": [
+      "ps",
+      "silica"
+    ],
+    "stage": "国内屏幕显示材料与半导体封装材料龙头",
+    "ai_level": "中高（显示液晶/光刻胶/半导体封装全链条研发）",
+    "website": "https://www.phichem.com.cn/",
+    "contact": {
+      "phone": "",
+      "email": "contact@phichem.com.cn",
+      "note": "官网联系页公开商务邮箱",
+      "source": "https://www.phichem.com.cn/contact/",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "飞凯材料",
+      "和成显示",
+      "显示封装",
+      "环氧塑封料",
+      "微球"
+    ],
+    "tagline": "业务横跨平板显示材料（液晶/盒厚间隔材料）、半导体环氧塑封料（EMC）与先进封装化学品，深度绑定国内面板与封测厂",
+    "products": [
+      {
+        "name": "屏幕显示液晶材料与显示封装配套材料",
+        "spec": "直接关联液晶间隔物微球与面板驱动绑定封装生态"
+      },
+      {
+        "name": "半导体级环氧塑封料（EMC）与液态封装材",
+        "spec": "高度依赖电子级低杂质球形二氧化硅微粉"
+      }
+    ],
+    "strengths": "兼具显示面板下游和半导体 EMC 封装下游，可一次调研 PS 间隔/导电微球与电子级硅球双重需求。",
+    "takeaway": "对接其封装材料事业部，确认国产球硅与显示间隔物微球的验证测试流程。"
+  },
+  {
+    "id": "anscwh",
+    "name": "安诺思创（苏州）",
+    "en_name": "Anscwh New Materials",
+    "region": "中国 · 江苏苏州",
+    "region_type": "domestic",
+    "category": "PS 导电微球与 ACF",
+    "role": "下游客户",
+    "topics": [
+      "ps",
+      "beads"
+    ],
+    "stage": "国产 ACF 各向异性导电膜与微球改性专精企业",
+    "ai_level": "中（精密电子涂布与导电微球表面包覆改性）",
+    "website": "https://www.anscwh.com/",
+    "contact": {
+      "phone": "",
+      "email": "anscwh@163.com",
+      "note": "官网联系页公开邮箱",
+      "source": "https://www.anscwh.com/contact.html",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "安诺思创",
+      "ACF",
+      "各向异性导电膜",
+      "导电微球"
+    ],
+    "tagline": "聚焦国产各向异性导电胶膜（ACF）、特种丙烯酸树脂及 2–20 μm 导电微球表面覆镍/金与绝缘包覆改性",
+    "products": [
+      {
+        "name": "国产各向异性导电胶膜（ACF）",
+        "spec": "面向显示驱动绑定与微电子精密互连，持续需求高一致性 PS 基球"
+      },
+      {
+        "name": "2–20 μm 导电微球及绝缘包覆改性服务",
+        "spec": "覆盖镀镍/金及外层绝缘树脂包覆工艺"
+      }
+    ],
+    "strengths": "直接处于国产 ACF 替代核心环节，对上游高质量、防皱缩、窄 CV% 的 3–10 μm PS 基球有明确刚需。",
+    "takeaway": "极适合 PS 导电微球组了解国产 ACF 厂对基球 10% 压缩强度（K10/F10）与热压回复率的真实验收门槛。"
+  },
+  {
+    "id": "nanoparticletech",
+    "name": "苏州纳博微",
+    "en_name": "NanoParticleTech",
+    "region": "中国 · 江苏苏州",
+    "region_type": "domestic",
+    "category": "PS 导电微球与 ACF",
+    "role": "标杆竞品",
+    "topics": [
+      "ps",
+      "beads"
+    ],
+    "stage": "国产 ACF/ACP 导电微球专项厂商",
+    "ai_level": "中（精密聚合物基球金属化镀覆）",
+    "website": "https://www.nanoparticletech.com/",
+    "contact": {
+      "phone": "",
+      "email": "eva.xu@nanoparticletech.com",
+      "note": "官网公开商务联系邮箱",
+      "source": "https://www.nanoparticletech.com/",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "纳博微",
+      "导电微球",
+      "ACF",
+      "ACP",
+      "镀镍金微球"
+    ],
+    "tagline": "专注为各向异性导电膜（ACF）和导电浆料（ACP）提供柔性聚合物核镀镍/金精密导电微球",
+    "products": [
+      {
+        "name": "ACF / ACP 专用镀镍金聚合物导电微球",
+        "spec": "针对显示面板 COG/COF 与半导体微间距互连场景"
+      },
+      {
+        "name": "单分散精密功能微球定制",
+        "spec": "注重窄粒径分布与镀层致密结合力"
+      }
+    ],
+    "strengths": "垂直聚焦导电微球细分赛道，是国内直接对标的专精同行样本。",
+    "takeaway": "用于对标国内同行导电微球的粒径规格体系、镀层工艺路线及客户认证节奏。"
+  },
+  {
+    "id": "hhck",
+    "name": "华海诚科",
+    "en_name": "Huahai Chengke",
+    "region": "中国 · 江苏连云港（科创板 688535）",
+    "region_type": "domestic",
+    "category": "硅球与电子封装填料",
+    "role": "下游客户",
+    "topics": [
+      "silica"
+    ],
+    "stage": "国内半导体环氧塑封料（EMC）龙头上市公司",
+    "ai_level": "中高（先进封装 EMC 配方与低 α 填料复配技术）",
+    "website": "http://www.hhck-em.com/",
+    "contact": {
+      "phone": "0518-81066807",
+      "email": "sales@hhck-em.com",
+      "note": "官网公开电话与销售邮箱",
+      "source": "http://www.hhck-em.com/",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "华海诚科",
+      "环氧塑封料",
+      "EMC",
+      "球形二氧化硅",
+      "低阿尔法"
+    ],
+    "tagline": "国内半导体封装用环氧塑封料（EMC）与电子胶粘剂领军企业，球形二氧化硅填料占其配方质量比达 70%–90%",
+    "products": [
+      {
+        "name": "集成电路先进封装环氧塑封料（EMC/GMC）",
+        "spec": "面向 QFN/BGA/FC/HBM 封装，大量采购低杂质及 Low-α 球形硅微粉"
+      },
+      {
+        "name": "液态电子封装胶粘剂（Underfill/HUF）",
+        "spec": "对亚微米单分散二氧化硅微球的球形度与低粘度级配要求极高"
+      }
+    ],
+    "strengths": "球形二氧化硅在半导体封装领域最直接的国产头部大客户，具备明确的国产填料导入与分级复配需求。",
+    "takeaway": "重点调研其液态封装胶对亚微米/纳米低杂质硅球（Stöber 路线）的金属离子上限、表面改性及吨价区间。"
+  },
+  {
+    "id": "syst",
+    "name": "生益科技",
+    "en_name": "Shengyi Technology",
+    "region": "中国 · 广东东莞（A股 600183）",
+    "region_type": "domestic",
+    "category": "硅球与电子封装填料",
+    "role": "下游客户",
+    "topics": [
+      "silica"
+    ],
+    "stage": "全球高频高速覆铜板（CCL）核心龙头",
+    "ai_level": "高（高频高速低介电材料配方与智能化制造）",
+    "website": "https://www.syst.com.cn/",
+    "contact": {
+      "phone": "0769-88986318 / 0769-22271828",
+      "email": "",
+      "note": "官网联系方式页总机（可转采购/研发对接，官网另载 IR 邮箱）",
+      "source": "https://www.syst.com.cn/cn/lxfs/index_46.aspx",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "生益科技",
+      "覆铜板",
+      "CCL",
+      "球形硅微粉",
+      "低介电"
+    ],
+    "tagline": "全球第二大覆铜板（CCL）制造商，AI 服务器与高速交换机用高频高速基板持续拉动高端低介电球形二氧化硅采购",
+    "products": [
+      {
+        "name": "AI 服务器用高频高速覆铜板（M7/M8 级）",
+        "spec": "要求极低 Df 介电损耗、超低杂质与窄粒径分布球形二氧化硅填料"
+      },
+      {
+        "name": "IC 封装载板基材",
+        "spec": "要求亚微米级球硅实现超低热膨胀系数（CTE）与高填充流动"
+      }
+    ],
+    "strengths": "高端球形二氧化硅全球级超级下游买家，其 Df/Dk 与杂质标准直接代表行业最高景气方向。",
+    "takeaway": "调研其高频高速覆铜板对亚微米低羟基/低介电二氧化硅微球的核心评价指标。"
+  },
+  {
+    "id": "welchmat",
+    "name": "月旭科技",
+    "en_name": "Welch Materials",
+    "region": "中国 · 上海",
+    "region_type": "domestic",
+    "category": "硅球与电子封装填料",
+    "role": "下游客户",
+    "topics": [
+      "silica",
+      "beads"
+    ],
+    "stage": "国内分析色谱柱与单分散硅胶微球填料主力厂商",
+    "ai_level": "中（精密多孔硅胶微球键合与装柱品控）",
+    "website": "https://www.welchmat.com/",
+    "contact": {
+      "phone": "400-810-6969 / 021-50276769",
+      "email": "marketing@welchmat.com",
+      "note": "官网公开客服热线、上海电话与市场邮箱",
+      "source": "https://www.welchmat.com/",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "月旭科技",
+      "色谱柱",
+      "硅胶微球",
+      "色谱填料"
+    ],
+    "tagline": "国内领先的液相色谱柱与分离填料供应商，广泛采用 1.8–50 μm 高纯单分散全多孔/核壳硅胶微球",
+    "products": [
+      {
+        "name": "Ultisil / Xtimate 系列高纯硅胶液相色谱柱",
+        "spec": "对基球粒径 CV%、孔径分布、比表面积与金属残留控制极严"
+      },
+      {
+        "name": "工业制备色谱填料与纯化介质",
+        "spec": "大粒径单分散硅胶与聚合物微球具备明确国产供应链需求"
+      }
+    ],
+    "strengths": "相比半导体封装，色谱填料对微球单分散性（CV < 5%）和孔道调控给付的克价溢价更高，非常适合微流控/精准成球路线切入。",
+    "takeaway": "对接重点：核对 5–50 μm 及大粒径多孔硅胶微球的耐压强度、孔径口径与批次验收标准。"
+  },
+  {
+    "id": "bestchrom",
+    "name": "博格隆",
+    "en_name": "Bestchrom",
+    "region": "中国 · 上海 / 浙江平湖",
+    "region_type": "domestic",
+    "category": "硅球与电子封装填料",
+    "role": "下游客户",
+    "topics": [
+      "silica",
+      "beads"
+    ],
+    "stage": "国内生物制药层析分离微球介质龙头",
+    "ai_level": "中（规模化层析微球基架与配基偶联）",
+    "website": "https://www.bestchrom.com/",
+    "contact": {
+      "phone": "400-820-5172",
+      "email": "info@bestchrom.com",
+      "note": "官网公开客服热线与商务邮箱",
+      "source": "https://www.bestchrom.com/",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "博格隆",
+      "层析介质",
+      "单分散微球",
+      "硅胶微球",
+      "聚合物微球"
+    ],
+    "tagline": "国内生物制药下游纯化用层析微球介质核心厂商，覆盖琼脂糖、聚合物与无机硅胶微球分离纯化场景",
+    "products": [
+      {
+        "name": "生物制药亲和/离子交换/疏水层析微球",
+        "spec": "覆盖 30–150 μm 窄分布大粒径微球，对耐压防破碎要求高"
+      },
+      {
+        "name": "小分子与多肽纯化用硅胶/聚合物填料",
+        "spec": "面向国内制药企业国产替代刚需"
+      }
+    ],
+    "strengths": "直接覆盖大尺寸（>50–150 μm）单分散防开裂微球在生物分离纯化中的高附加值应用场景。",
+    "takeaway": "适合调研大粒径单分散微球（>100 μm）在层析填料领域的机械强度、孔隙率与商业售价空间。"
+  },
+  {
+    "id": "sepax",
+    "name": "赛分科技",
+    "en_name": "Sepax Technologies",
+    "region": "中国 · 江苏苏州（科创板上市）",
+    "region_type": "domestic",
+    "category": "硅球与电子封装填料",
+    "role": "下游客户",
+    "topics": [
+      "silica",
+      "beads"
+    ],
+    "stage": "国内分析色谱与工业纯化微球填料上市代表",
+    "ai_level": "中高（单分散硅胶/聚苯乙烯微球表面键合技术）",
+    "website": "https://www.sepax-tech.com.cn/",
+    "contact": {
+      "phone": "400-636-8880 / 0512-69369025",
+      "email": "",
+      "note": "官网联系页公开业务热线与苏州总机",
+      "source": "https://www.sepax-tech.com.cn/contact/",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "赛分科技",
+      "色谱填料",
+      "硅胶微球",
+      "聚苯乙烯微球"
+    ],
+    "tagline": "科创板上市色谱介质领军企业，专注单分散硅胶微球与交联聚苯乙烯-二乙烯基苯（PS-DVB）微球表面键合与应用",
+    "products": [
+      {
+        "name": "分析级与工业纯化用单分散硅胶微球填料",
+        "spec": "应用于抗体、胰岛素、mRNA 及多肽药物分析与大规模纯化"
+      },
+      {
+        "name": "交联聚苯乙烯（PS-DVB）聚合物微球填料",
+        "spec": "兼具耐酸碱与高机械强度，直接呼应 PS 与硅球双方向"
+      }
+    ],
+    "strengths": "同时横跨单分散硅胶微球与交联聚苯乙烯微球两大体系，招股书与年报披露了详尽的微球指标与下游定价。",
+    "takeaway": "重点对标其 PS-DVB 与硅胶微球的粒径 CV%、耐压极限及工业客户验证周期。"
+  },
+  {
+    "id": "eprui",
+    "name": "伊普瑞生物",
+    "en_name": "Eprui Biotech",
+    "region": "中国 · 上海",
+    "region_type": "domestic",
+    "category": "微球量产与器官芯片",
+    "role": "标杆竞品",
+    "topics": [
+      "ps",
+      "silica",
+      "beads"
+    ],
+    "stage": "国内单分散标准微球、间隔物与特种微球供应商",
+    "ai_level": "中（多材质单分散微球目录化供应）",
+    "website": "https://www.epruibiotech.cn/",
+    "contact": {
+      "phone": "",
+      "email": "info@epruibiotech.cn",
+      "note": "官网公开商务邮箱",
+      "source": "https://www.epruibiotech.cn/",
+      "checked": "2026-12-16"
+    },
+    "keywords": [
+      "伊普瑞",
+      "单分散微球",
+      "聚苯乙烯微球",
+      "二氧化硅微球",
+      "间隔物微球"
+    ],
+    "tagline": "专业提供单分散聚苯乙烯（PS）微球、二氧化硅微球、荧光微球、液晶间隔物及标准校准微球",
+    "products": [
+      {
+        "name": "0.1–200 μm 单分散聚苯乙烯与二氧化硅微球",
+        "spec": "覆盖微米级标准粒径分布与表面官能团定制"
+      },
+      {
+        "name": "液晶显示间隔物微球与电子封装测试微球",
+        "spec": "便于快速对照国内微球目录规格与市场价格带"
+      }
+    ],
+    "strengths": "覆盖 PS 与二氧化硅全粒径段目录化产品，适合微球类应用调研快速对标市面规格。",
+    "takeaway": "用于横向核对国产单分散 PS/硅球在大粒径段与窄 CV% 段的市场供给现状。"
   }
 ]

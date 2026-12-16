@@ -10,10 +10,10 @@
     ],
     "kind": "学术会议",
     "priority": "高",
-    "focus": "MOF/COF/HOF 晶态多孔材料合成、气体吸附分离、能源催化与产业应用，适合提前对接国内 MOF 课题组与产业转化团队",
+    "focus": "北京中和化研新材料科技发展中心等组织，聚焦 MOF/COF/HOF 合成、气体吸附分离与产业应用（当前仅见媒体转载一轮通知，出行前请核对主办方二轮通知）",
     "url": "",
     "source": "待核实",
-    "pending": "未查到主办方本届日程",
+    "pending": "仅见媒体转载第一轮通知，无独立主办官网，出行前请复核",
     "archived": false
   },
   {
@@ -32,6 +32,23 @@
     "source": "ESIE 公开官网",
     "checked": "2026-12-16",
     "dateConflict": false,
+    "archived": false
+  },
+  {
+    "id": "ev_ccs_cmff_2027",
+    "name": "中国化学会第十五届晶态材料前沿论坛（2027）",
+    "start_date": "2027-03-20",
+    "end_date": "2027-03-22",
+    "city": "河南 · 洛阳（洛阳师范学院承办）",
+    "topics": [
+      "mof"
+    ],
+    "kind": "国内顶会",
+    "priority": "高",
+    "focus": "中国化学会晶体化学专委会主办（卜显和、杨国昱主席，规模约 500 人），国内 MOF/COF 晶态多孔材料精准创制与功能革新核心论坛，适合对接科研与产业转化团队",
+    "url": "https://www.chemsoc.org.cn/meeting/home/m736",
+    "source": "中国化学会官网",
+    "checked": "2026-12-16",
     "archived": false
   },
   {
@@ -56,18 +73,19 @@
     "id": "ev_cies_2027",
     "name": "CIES 2027 第十七届中国国际储能大会暨展览会",
     "start_date": "2027-03-31",
-    "end_date": "2027-04-02",
-    "city": "浙江 · 杭州国际博览中心",
+    "end_date": "2027-04-01",
+    "city": "浙江 · 杭州洲际酒店",
     "topics": [
       "cap"
     ],
     "kind": "峰会展会",
     "priority": "高",
-    "focus": "聚焦电化学储能电站安全标准、热失控预警与灭火方案（全氟己酮/微囊阻燃），华东储能与消防厂商密集参会",
-    "url": "https://www.energystorageexpo.cn/",
-    "source": "待核实",
-    "pending": "会议与展览场地待分别确认",
-    "archived": false
+    "focus": "3 月 30 日布展、3 月 31 日–4 月 1 日会议展览；聚焦储能系统集成、安全标准与热失控消防（全氟己酮/微囊阻燃），华东储能与消防厂商密集参会",
+    "url": "https://www.energystorageexpo.cn/pages_25/",
+    "source": "CIES 2027 官网日程",
+    "archived": false,
+    "checked": "2026-12-16",
+    "dateConflict": false
   },
   {
     "id": "ev_cite_2027",
@@ -82,9 +100,45 @@
     "kind": "行业展会",
     "priority": "中",
     "focus": "覆盖新型显示、电子元器件与封装材料产业链，适合对接显示驱动芯片绑定（ACF/导电微球）与电子填料下游客户",
-    "url": "https://www.citeexpo.com/",
-    "source": "待核实",
-    "pending": "展期待主办方确认",
+    "url": "https://www.cite2027.com/",
+    "source": "CITE 2027 官网",
+    "archived": false,
+    "checked": "2026-12-16"
+  },
+  {
+    "id": "ev_ccs_nccu4_2027",
+    "name": "中国化学会第四届全国二氧化碳资源化利用学术会议（NCCU4）",
+    "start_date": "2027-04-23",
+    "end_date": "2027-04-26",
+    "city": "湖南 · 长沙（湖南大学承办）",
+    "topics": [
+      "mof"
+    ],
+    "kind": "全国学术会议",
+    "priority": "高",
+    "focus": "何鸣元、韩布兴主席（约 1000 人），覆盖 CO₂ 吸附捕集、膜分离与多孔材料工程化（征稿及缴费优惠至 4/6；注：学会主目录曾标 5/21-24，出行前请以微官网最新日程为准）",
+    "url": "https://www.chemsoc.org.cn/meeting/NCCU4/",
+    "source": "中国化学会微官网",
+    "checked": "2026-12-16",
+    "archived": false
+  },
+  {
+    "id": "ev_ccs_nsec26_2027",
+    "name": "中国化学会第26届全国色谱学术报告会及仪器展览会（26th NSEC）",
+    "start_date": "2027-04-23",
+    "end_date": "2027-04-27",
+    "city": "河南 · 郑州（郑州大学承办）",
+    "topics": [
+      "silica",
+      "beads",
+      "equip"
+    ],
+    "kind": "全国学术会议",
+    "priority": "高",
+    "focus": "张玉奎、常俊标主席（约 1200 人，优惠缴费截止 2027-04-01），国内色谱填料与仪器顶级盛会，聚集单分散硅胶微球、聚合物微球与微流控芯片分离厂商及客户",
+    "url": "https://www.chemsoc.org.cn/meeting/26thNSEC/",
+    "source": "中国化学会微官网",
+    "checked": "2026-12-16",
     "archived": false
   },
   {
@@ -103,6 +157,24 @@
     "source": "中国化学与物理电源行业协会",
     "checked": "2026-12-16",
     "dateConflict": false,
+    "archived": false
+  },
+  {
+    "id": "ev_ccs_rp22_2027",
+    "name": "中国化学会第22届反应性高分子学术研讨会",
+    "start_date": "2027-05-15",
+    "end_date": "2027-05-16",
+    "city": "山东 · 烟台（鲁东大学承办）",
+    "topics": [
+      "ps",
+      "beads"
+    ],
+    "kind": "全国学术会议",
+    "priority": "中",
+    "focus": "《离子交换与吸附》编辑部等联合承办（约 300 人），覆盖功能高分子、交联聚合物微球与离子交换/吸附微球材料研发及应用对接",
+    "url": "https://www.chemsoc.org.cn/meeting/home/m749",
+    "source": "中国化学会官网",
+    "checked": "2026-12-16",
     "archived": false
   },
   {
@@ -152,10 +224,11 @@
     "kind": "专业展会",
     "priority": "高",
     "focus": "垂直消防应急装备展，重点覆盖新能源储能消防、全氟己酮自动灭火装置及新型环保灭火药剂",
-    "url": "",
-    "source": "待核实",
-    "pending": "缺主办方直链",
-    "archived": false
+    "url": "https://www.cbfe119.com/about/?1-3.html",
+    "source": "CBFE 2027 官网日程",
+    "archived": false,
+    "checked": "2026-12-16",
+    "dateConflict": false
   },
   {
     "id": "ev_euromof_2027",
@@ -195,6 +268,26 @@
     "archived": false
   },
   {
+    "id": "ev_ccs_cic20_2027",
+    "name": "中国化学会第二十届全国胶体与界面化学学术会议",
+    "start_date": "2027-08-19",
+    "end_date": "2027-08-22",
+    "city": "山东 · 济南（山东大学承办）",
+    "topics": [
+      "cap",
+      "beads",
+      "silica",
+      "ps"
+    ],
+    "kind": "全国学术会议",
+    "priority": "高",
+    "focus": "郝京诚主席（约 1300 人），覆盖乳液与双乳液、微胶囊封装、表面活性剂及单分散胶体微球（硅球/PS 球）界面调控与制备",
+    "url": "https://www.chemsoc.org.cn/meeting/home/m706",
+    "source": "中国化学会官网",
+    "checked": "2026-12-16",
+    "archived": false
+  },
+  {
     "id": "ev_chinafire_2027",
     "name": "CHINA FIRE 2027 第二十二届中国国际消防设备技术交流展览会",
     "start_date": "2027-09-09",
@@ -208,7 +301,24 @@
     "focus": "中国消防协会主办、亚洲规模最大消防展，涵盖储能消防、气体/微囊灭火系统与全国核心消防集成商",
     "url": "https://www.fireexpo.cn/",
     "source": "待核实",
-    "pending": "届次及场地待核实",
+    "pending": "官网直连超时，具体届次与展期请以中国消防协会官方通知为准",
+    "archived": false
+  },
+  {
+    "id": "ev_ccs_czc23_2027",
+    "name": "中国化学会第23届全国分子筛学术大会",
+    "start_date": "2027-09-24",
+    "end_date": "2027-09-27",
+    "city": "山西 · 太原（太原理工大学 / 中科院山西煤化所承办）",
+    "topics": [
+      "mof"
+    ],
+    "kind": "全国学术会议",
+    "priority": "高",
+    "focus": "李晋平主席（约 1000 人），定位“基础创新+产业落地”，涵盖多孔吸附材料精准创制、能源气体高效分离、低碳催化及规模化制备与工业工程创新",
+    "url": "https://www.chemsoc.org.cn/meeting/home/m715",
+    "source": "中国化学会官网",
+    "checked": "2026-12-16",
     "archived": false
   },
   {
@@ -263,7 +373,7 @@
     "focus": "聚焦国内微流控芯片量产、液滴微球制备、单细胞及仪器产业化应用",
     "url": "https://www.microcontrol-expo.cn/",
     "source": "待核实",
-    "pending": "同名论坛届次与年份待确认",
+    "pending": "官网直连异常，届次与日期出行前请复核",
     "archived": false
   }
 ]
