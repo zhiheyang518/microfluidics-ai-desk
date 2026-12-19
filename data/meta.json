@@ -1,16 +1,16 @@
 {
-  "last_fetch": "2026-12-19T09:41:07",
-  "project_fetch": "2026-12-19T09:41:07+08:00",
-  "total_items": 929,
-  "new_items": 34,
+  "last_fetch": "2026-12-19T13:44:00",
+  "project_fetch": "2026-12-19T13:44:00+08:00",
+  "total_items": 930,
+  "new_items": 1,
   "ai_summarized": 0,
-  "zh_translated": 32,
+  "zh_translated": 2,
   "ai_errors": [],
   "llm_ready": false,
   "briefing": {
     "date": "2026-12-19",
     "headline": "12-18 焦点：瞬时物理信息神经网络替代患者… × 莱顿弗罗斯特液滴的内部热分层（当日新发 32 条）",
-    "lead": "截至 2026-12-19 已累计沉淀 **929 条**高信号微流控与 AI 情报（最近更新日期 **2026-12-18**，当日收录 **32 条**）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向**玻璃基芯片**与**原位在线监测**演进；算法端以 **PINN 物理神经网络**与深度学习液滴分选压低试错成本；资本与临床端则通过**亿元级融资**与 **FDA / ClinicalTrials** 加速验证闭环商业价值。",
+    "lead": "截至 2026-12-19 已累计沉淀 **930 条**高信号微流控与 AI 情报（最近更新日期 **2026-12-18**，当日收录 **32 条**）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向**玻璃基芯片**与**原位在线监测**演进；算法端以 **PINN 物理神经网络**与深度学习液滴分选压低试错成本；资本与临床端则通过**亿元级融资**与 **FDA / ClinicalTrials** 加速验证闭环商业价值。",
     "sections": [
       {
         "key": "signals",
@@ -285,12 +285,12 @@
     ],
     "mode": "structured_synthesis",
     "model": "本地事实提炼与研判引擎",
-    "generated_at": "2026-12-19T09:41:07"
+    "generated_at": "2026-12-19T13:43:59"
   },
   "daily_summary": [
     {
       "title": "主编研判：12-18 焦点：瞬时物理信息神经网络替代患者… × 莱顿弗罗斯特液滴的内部热分层（当日新发 32 条）",
-      "text": "截至 2026-12-19 已累计沉淀 929 条高信号微流控与 AI 情报（最近更新日期 2026-12-18，当日收录 32 条）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向玻璃基芯片与原位在线监测演进；算法端以 PINN 物理神经网络与深度学习液滴分选压低试错成本；资本与临床端则通过亿元级融资与 FDA / ClinicalTrials 加速验证闭环商业价值。"
+      "text": "截至 2026-12-19 已累计沉淀 930 条高信号微流控与 AI 情报（最近更新日期 2026-12-18，当日收录 32 条）。剔除无关泛科技噪音后，当前主线聚焦三条高确定性方向：硬件端向玻璃基芯片与原位在线监测演进；算法端以 PINN 物理神经网络与深度学习液滴分选压低试错成本；资本与临床端则通过亿元级融资与 FDA / ClinicalTrials 加速验证闭环商业价值。"
     },
     {
       "title": "本期 3 个最值得关注的关键变化",
@@ -508,8 +508,8 @@
       "week": "2026-W49",
       "span": "11-30 ~ 12-06",
       "counts": {
-        "total": 99,
-        "company": 14,
+        "total": 100,
+        "company": 15,
         "funding": 2,
         "patent": 1,
         "clinical": 8,
@@ -517,7 +517,7 @@
         "tool": 4,
         "ai": 34
       },
-      "overview": "本周（11-30 ~ 12-06）高信号看点集中在 **资金流信息平台上线两周年 银行加快构…**、**共进微电子B轮融资**、**迈瑞新专利揭秘** 等实质突破。全周涵盖产业/融资/专利 14 条、临床试验 8 项、顶刊与学者论文 39 篇及开源工具 4 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
+      "overview": "本周（11-30 ~ 12-06）高信号看点集中在 **资金流信息平台上线两周年 银行加快构…**、**共进微电子B轮融资**、**迈瑞新专利揭秘** 等实质突破。全周涵盖产业/融资/专利 15 条、临床试验 8 项、顶刊与学者论文 39 篇及开源工具 4 个，已自动过滤低相关泛科技条目，下方按研判价值精选呈现。",
       "highlights": [
         {
           "id": "item_300f0a066487",
@@ -957,6 +957,46 @@
       "count": 6
     },
     {
+      "source": "学者追踪: 褚良银教授团队（四川大学）",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "source": "学者追踪: 潘大伟博士/教授（四川大学）",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source": "学者追踪: 谢锐教授（四川大学褚良银团队）",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "学者追踪: 骆广生教授团队（清华大学）",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "source": "学者追踪: 王凯教授/博士（清华大学微化工AI）",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "source": "学者追踪: 徐建鸿教授（清华大学液滴微流控）",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "学者追踪: David A. Weitz 教授（哈佛液滴微流控）",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "学者追踪: Andrew J. deMello 教授（ETH 微流控AI）",
+      "status": "ok",
+      "count": 6
+    },
+    {
       "source": "OpenAlex: 项目追踪 · 金属有机框架连续合成",
       "status": "ok",
       "count": 3
@@ -1035,141 +1075,6 @@
       "source": "OpenAlex: 项目追踪 · 大尺寸微流控硅球与电子封装球硅",
       "status": "ok",
       "count": 6
-    },
-    {
-      "source": "学者追踪: 褚良银教授团队（四川大学）",
-      "status": "ok",
-      "count": 12
-    },
-    {
-      "source": "学者追踪: 潘大伟博士/教授（四川大学）",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "source": "学者追踪: 谢锐教授（四川大学褚良银团队）",
-      "status": "ok",
-      "count": 8
-    },
-    {
-      "source": "学者追踪: 骆广生教授团队（清华大学）",
-      "status": "ok",
-      "count": 12
-    },
-    {
-      "source": "学者追踪: 王凯教授/博士（清华大学微化工AI）",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "source": "学者追踪: 徐建鸿教授（清华大学液滴微流控）",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "学者追踪: David A. Weitz 教授（哈佛液滴微流控）",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "学者追踪: Andrew J. deMello 教授（ETH 微流控AI）",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "RSS: 微流控行业与公司报道（中文）",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "RSS: 微球制备与高通量微流控动态",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "RSS: 器官芯片与微球产业动态（中文）",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "RSS: 单细胞与数字微流控动态",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "RSS: LNP 递送与连续微流控动态",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "RSS: 微流控与微球投融资动态",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "RSS: 微流控芯片与工艺专利动态",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "RSS: 器官芯片与 FDA/NMPA 监管动态",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "RSS: Fluigent 官方动态与产品",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "RSS: 全球微流控产业报道（国际）",
-      "status": "ok",
-      "count": 7
-    },
-    {
-      "source": "RSS: bioRxiv Bioengineering（免费预印本）",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "RSS: arXiv Fluid Dynamics",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "RSS: arXiv AI for Science",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "RSS: Nature 综合科研动态",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "RSS: 储能消防与全氟己酮招采动态（中文）",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "RSS: MOF与微球设备招采动态（中文）",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "source": "RSS: Micromachines（开放获取微流控期刊）",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "RSS: AI 制药与自动化实验公司动态",
-      "status": "ok",
-      "count": 6
-    },
-    {
-      "source": "RSS: 量子位 QbitAI",
-      "status": "ok",
-      "count": 8
     },
     {
       "source": "ClinicalTrials.gov 临床试验",
@@ -1308,14 +1213,14 @@
       "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E8%83%B6%E5%9B%8A+%E5%BA%94%E7%94%A8&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 2,
-      "scanned": 61
+      "scanned": 62
     },
     {
       "source": "项目追踪 · 产业应用 · 二氧化硅微球",
       "url": "https://news.google.com/rss/search?q=%E4%BA%8C%E6%B0%A7%E5%8C%96%E7%A1%85%E5%BE%AE%E7%90%83&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 41
+      "scanned": 40
     },
     {
       "source": "项目追踪 · 产业应用 · 导电微球",
@@ -1357,7 +1262,7 @@
       "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E5%8F%8D%E5%BA%94%E5%99%A8+%E4%BA%A7%E4%B8%9A%E5%8C%96&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 61
+      "scanned": 60
     },
     {
       "source": "项目追踪 · 产业应用 · 全氟己酮 微胶囊",
@@ -1406,7 +1311,7 @@
       "url": "https://news.google.com/rss/search?q=%E7%A2%B3%E6%8D%95%E9%9B%86+%E5%90%B8%E9%99%84+%E6%8B%9B%E6%A0%87&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 1
+      "scanned": 2
     },
     {
       "source": "项目追踪 · 采购招标 · 微流控 采购意向",
@@ -1455,14 +1360,14 @@
       "url": "https://news.google.com/rss/search?q=%E5%8D%95%E5%88%86%E6%95%A3%E5%BE%AE%E7%90%83+%E8%9E%8D%E8%B5%84&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 3
+      "scanned": 2
     },
     {
       "source": "项目追踪 · 融资 · 微胶囊 融资",
       "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E8%83%B6%E5%9B%8A+%E8%9E%8D%E8%B5%84&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 16
+      "scanned": 15
     },
     {
       "source": "项目追踪 · 融资 · 微反应器 融资",
@@ -1490,14 +1395,109 @@
       "url": "https://news.google.com/rss/search?q=%E4%BA%8C%E6%B0%A7%E5%8C%96%E7%A1%85%E5%BE%AE%E7%90%83+%E4%B8%93%E5%88%A9&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 10
+      "scanned": 11
     },
     {
       "source": "项目追踪 · 专利 · 微胶囊 专利",
       "url": "https://news.google.com/rss/search?q=%E5%BE%AE%E8%83%B6%E5%9B%8A+%E4%B8%93%E5%88%A9&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
       "status": "ok",
       "count": 0,
-      "scanned": 40
+      "scanned": 41
+    },
+    {
+      "source": "RSS: 微球制备与高通量微流控动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 单细胞与数字微流控动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: LNP 递送与连续微流控动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 器官芯片与微球产业动态（中文）",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 微流控行业与公司报道（中文）",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 器官芯片与 FDA/NMPA 监管动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: AI 制药与自动化实验公司动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 微流控芯片与工艺专利动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 微流控与微球投融资动态",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: Micromachines（开放获取微流控期刊）",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: 全球微流控产业报道（国际）",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "source": "RSS: bioRxiv Bioengineering（免费预印本）",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: arXiv AI for Science",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: arXiv Fluid Dynamics",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: MOF与微球设备招采动态（中文）",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: 储能消防与全氟己酮招采动态（中文）",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "source": "RSS: Fluigent 官方动态与产品",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: Nature 综合科研动态",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "source": "RSS: 量子位 QbitAI",
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "会议 · ESIE 储能国际峰会暨展览会",
